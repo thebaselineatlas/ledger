@@ -11164,9 +11164,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-jarry-vs-monzon-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "509608d4cd3c70c748b4635045d6f2de9d6e9e608c9d3f968355bb0d8941512e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
