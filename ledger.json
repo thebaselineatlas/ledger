@@ -10804,9 +10804,9 @@
   },
   {
    "name": "temuco-challenger-2026-villanueva-vs-janvier-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e989147f372e8cfc963fa91a42129c9de8e0e9b7b29ec02e3ac4cea10d4d70d9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
