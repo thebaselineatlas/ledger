@@ -10294,9 +10294,9 @@
   },
   {
    "name": "angers-2026-ponchet-vs-kostovic-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae5cc65306c2afa20a19a1453a59abbc075b2172e1968669814cf899e7078ad3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
