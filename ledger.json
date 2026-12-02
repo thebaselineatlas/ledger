@@ -10414,9 +10414,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-albot-vs-loge-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a106a6e2c50b5b90199919a20d5ca7bda1577d4a4cb52ec15ac77ab0848d789",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
@@ -10534,9 +10534,9 @@
   },
   {
    "name": "trnava-challenger-2026-brunclik-vs-catry-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a1a27a059eb8b9b338348ea1eea52085df88d398c30cb627b5c80765544feed5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
