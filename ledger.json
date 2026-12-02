@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 372,
+ "count": 373,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11159,6 +11159,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-02T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "temuco-challenger-2026-maria-zarate-vs-ribeiro-marcondes-qf-r1",
+   "state": "tba-locked",
+   "sha256": "da34b8a5573f31796c95dd1171c92e588d0c073bc281c5953cd3ae2aff910a42",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T19:11:19Z",
+    "match": "temuco-challenger-2026-maria-zarate-vs-ribeiro-marcondes-qf",
+    "model": "v1.0-2026-11",
+    "most_likely": "Ribeiro Marcondes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.363938,
+     0.636062
+    ],
+    "players": [
+     "carlos-maria-zarate",
+     "igor-ribeiro-marcondes"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-03T03:00:00Z",
     "tour": "atp"
    }
   }
