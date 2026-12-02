@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 383,
+ "count": 385,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11339,6 +11339,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "soma-bay-2-challenger-2026-arzhankin-vs-ehab-r16-r1",
+   "state": "tba-locked",
+   "sha256": "f68ffcc5ec7bbc0f66e18575942e445d183e039044a8f84852e6586c5d4c729f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T22:40:13Z",
+    "match": "soma-bay-2-challenger-2026-arzhankin-vs-ehab-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Arzhankin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.64682,
+     0.35318
+    ],
+    "players": [
+     "anton-arzhankin",
+     "marwan-ehab"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "soma-bay-2-challenger-2026-hussey-vs-borg-r16-r1",
+   "state": "tba-locked",
+   "sha256": "b4c15c758388cbfc0fc91733f81c2a754150f566a850b00dab47821e2e0e9fe9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T22:40:13Z",
+    "match": "soma-bay-2-challenger-2026-hussey-vs-borg-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Hussey in 2",
+    "most_likely_score": "",
+    "p": [
+     0.776822,
+     0.223178
+    ],
+    "players": [
+     "giles-hussey",
+     "leo-borg"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T10:30:00Z",
     "tour": "atp"
    }
   },
