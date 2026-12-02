@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 385,
+ "count": 387,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -10773,6 +10773,36 @@
    }
   },
   {
+   "name": "trnava-challenger-2026-maxted-vs-ursu-r16-r1",
+   "state": "tba-locked",
+   "sha256": "f544adf052d11060ba9b0e201283baf618f7ece8e93c560939daada8fe2c8d29",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T23:40:13Z",
+    "match": "trnava-challenger-2026-maxted-vs-ursu-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Maxted in 2",
+    "most_likely_score": "",
+    "p": [
+     0.758925,
+     0.241075
+    ],
+    "players": [
+     "lui-maxted",
+     "vadym-ursu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-krutykh-vs-vasilev-r16-r1",
    "state": "tba-locked",
    "sha256": "ea538c0b698abc2a10fa0825aa57d6455467f17deb56736f53f446d4117a09eb",
@@ -11459,6 +11489,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-challenger-2026-siniakov-vs-donald-r16-r1",
+   "state": "tba-locked",
+   "sha256": "5027493fa2ef2048e7dde22218c96316562e6716ab73e0372a358bb7ace79eed",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T23:40:13Z",
+    "match": "trnava-challenger-2026-siniakov-vs-donald-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Donald in 2",
+    "most_likely_score": "",
+    "p": [
+     0.278193,
+     0.721807
+    ],
+    "players": [
+     "daniel-siniakov",
+     "matthew-donald"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T11:30:00Z",
     "tour": "atp"
    }
   },
