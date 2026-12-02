@@ -10084,9 +10084,9 @@
   },
   {
    "name": "temuco-challenger-2026-maria-zarate-vs-kuhar-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "07eefe938d13f525844eafe0bd9d2df2722d678280e68c60618fa208a7a24856",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
