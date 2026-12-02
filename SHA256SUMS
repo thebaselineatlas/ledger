@@ -13,6 +13,7 @@ c05e4daa0774f8cb4a5da4e12012123942e46ef13a7a663eca9f812bc60fda7c  records/angers
 15b1fcf2c190a7d32af380371bbb3f4e534f676082513c3c701b74daf202ffc8  records/angers-2026-leonard-vs-kostovic-r32-r1.json
 9dc15a9709ec87018ab8ac8865d8eb348151df5d637fe89b03ffe9cc83af0f95  records/angers-2026-ngounoue-vs-burel-r32-r1.json
 f9281ac46bb26222a811af8ed21e9bbf2526adbc0c37aa4b9bd89826751dc67b  records/angers-2026-podrez-vs-bolkvadze-r32-r1.json
+1af8e1fa9efe972677a178bfbf40be849df3647f4a27d70142a85edf5c5e5b6a  records/angers-2026-podrez-vs-falkowska-r16-r1.json
 ae5cc65306c2afa20a19a1453a59abbc075b2172e1968669814cf899e7078ad3  records/angers-2026-ponchet-vs-kostovic-r16-r1.json
 1934687c4fda8b7b3fde0f58b1c8f50a23a2db17242c0e67bc36ad1ba036091a  records/angers-2026-pridankina-vs-pigato-r16-r1.json
 dfcf9057110047135a5754d47b8bc28e1aa5e6d80cf148d4010ae8299f66f8f1  records/angers-2026-pridankina-vs-ryser-r32-r1.json
@@ -119,6 +120,7 @@ da64965e716caae1285a663349fd0e2ab5072f8888e66ccc239f7c9ed5371e46  records/chisin
 9b94f7cca8af682e62913efd1dc04c980d4e3fdd88e44f3d0a2c667eba657df0  records/chisinau-2-challenger-2026-prihodko-vs-monday-r32-r1.json
 e44eeec6094c0fde48bb7eb4f47995c9315522e1fd6a63e7da10dd20fa02441a  records/chisinau-2-challenger-2026-rottoli-vs-boitan-r32-r1.json
 fb2dedf9768929204068c8ef453bcda1b7360911cca42530bc28b5b1c1c64387  records/chisinau-2-challenger-2026-sanchez-martinez-vs-bakshi-r32-r1.json
+1356effd56e9ca52b7d033e81308fee9e8bfe845b36460d54ec252f02752e781  records/chisinau-2-challenger-2026-sanchez-martinez-vs-rincon-r16-r1.json
 df34ea88340fa9238a70745ba821e7b4559517c7e8083b38d532dea937ef81b4  records/chisinau-2-challenger-2026-sheehy-vs-rincon-r32-r1.json
 3be96e97f2aac53100a2a33f4983ae9e480857eedc6941f7834eff7e069764c3  records/chisinau-2-challenger-2026-wehnelt-vs-de-jonge-r16-r1.json
 1a53501ca278e60aab9c6cba111723b39bd38afeaabf40fb18fbb5cce1999ddf  records/chisinau-2-challenger-2026-wehnelt-vs-wessels-r32-r1.json
@@ -339,8 +341,10 @@ a1a27a059eb8b9b338348ea1eea52085df88d398c30cb627b5c80765544feed5  records/trnava
 b568082f5261bf297a61d7f35d5284511a14260adb1b236d50506b3f0ed06899  records/trnava-challenger-2026-heck-vs-siniakov-r32-r1.json
 d38ee065790bb699537f89091c826ad8a3cadbdf6c0fc4a60b2e73ccadaab8e9  records/trnava-challenger-2026-hemery-vs-miyoshi-r32-r1.json
 1ce35b9c3076f976a0fb7b80e19b7e9ab19ed3199801e6aed776c3fb0430706b  records/trnava-challenger-2026-maxted-vs-kingsley-r32-r1.json
+82e5b9c81eee0b3e25fe35791e56c5983c439e801d44c93c766c698daa515a11  records/trnava-challenger-2026-miyoshi-vs-young-r16-r1.json
 e6bd75ecd7640718e08e90a452f97f14027dfa4025ce0ece9fddd7ca48cc0b15  records/trnava-challenger-2026-paldanius-vs-ivanov-r32-r1.json
 4f5c1b433acb3abb5291fd8cb060ff0708117f4d330585fa2032c028c7586b8d  records/trnava-challenger-2026-paroulek-vs-gengel-r32-r1.json
+45f7cd465ff3b8bf0ad5ae36ca56836cefe3fe8008a685e059bfe02cf883f02c  records/trnava-challenger-2026-paroulek-vs-vrbensky-r16-r1.json
 275358b45b66bec1ec7fde854cfdee041b8d12ee3245ccdae2d5388892211685  records/trnava-challenger-2026-petkovic-vs-vrbensky-r32-r1.json
 4e087a05f97b59e3c57e0eb38bb8030baa2d4b94be740b94444fc7f067567bf0  records/trnava-challenger-2026-pokorny-vs-karol-r32-r1.json
 4260f46965038b3ef11358db83bf45707ccf8700149de87c42526962a96a5798  records/trnava-challenger-2026-sorger-vs-karol-r16-r1.json

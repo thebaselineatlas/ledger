@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 379,
+ "count": 383,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -10653,6 +10653,36 @@
    }
   },
   {
+   "name": "trnava-challenger-2026-miyoshi-vs-young-r16-r1",
+   "state": "tba-locked",
+   "sha256": "82e5b9c81eee0b3e25fe35791e56c5983c439e801d44c93c766c698daa515a11",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T22:10:14Z",
+    "match": "trnava-challenger-2026-miyoshi-vs-young-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Young in 2",
+    "most_likely_score": "",
+    "p": [
+     0.455165,
+     0.544835
+    ],
+    "players": [
+     "kenta-miyoshi",
+     "gavin-young"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-challenger-2026-wiskandt-vs-chan-r16-r1",
    "state": "tba-graded",
    "sha256": "b187d9569e74c9df7c0ba3aae9105820cb748d569d18a7327087b1f4f2f39d8f",
@@ -11223,6 +11253,36 @@
    }
   },
   {
+   "name": "chisinau-2-challenger-2026-sanchez-martinez-vs-rincon-r16-r1",
+   "state": "tba-locked",
+   "sha256": "1356effd56e9ca52b7d033e81308fee9e8bfe845b36460d54ec252f02752e781",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "chisinau-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T22:10:14Z",
+    "match": "chisinau-2-challenger-2026-sanchez-martinez-vs-rincon-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Rincon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.242574,
+     0.757426
+    ],
+    "players": [
+     "benito-sanchez-martinez",
+     "daniel-rincon"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "chisinau-2-challenger-2026-wehnelt-vs-de-jonge-r16-r1",
    "state": "tba-locked",
    "sha256": "3be96e97f2aac53100a2a33f4983ae9e480857eedc6941f7834eff7e069764c3",
@@ -11340,6 +11400,66 @@
     "season": 2026,
     "start_utc": "2026-12-03T08:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-challenger-2026-paroulek-vs-vrbensky-r16-r1",
+   "state": "tba-locked",
+   "sha256": "45f7cd465ff3b8bf0ad5ae36ca56836cefe3fe8008a685e059bfe02cf883f02c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T22:10:14Z",
+    "match": "trnava-challenger-2026-paroulek-vs-vrbensky-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Vrbensky in 2",
+    "most_likely_score": "",
+    "p": [
+     0.48722,
+     0.51278
+    ],
+    "players": [
+     "tadeas-paroulek",
+     "michael-vrbensky"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "angers-2026-podrez-vs-falkowska-r16-r1",
+   "state": "tba-locked",
+   "sha256": "1af8e1fa9efe972677a178bfbf40be849df3647f4a27d70142a85edf5c5e5b6a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T22:10:14Z",
+    "match": "angers-2026-podrez-vs-falkowska-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Podrez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.812078,
+     0.187922
+    ],
+    "players": [
+     "veronika-podrez",
+     "weronika-falkowska"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T10:00:00Z",
+    "tour": "wta"
    }
   },
   {
