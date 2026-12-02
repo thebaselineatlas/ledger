@@ -9904,9 +9904,9 @@
   },
   {
    "name": "angers-2026-pridankina-vs-pigato-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1934687c4fda8b7b3fde0f58b1c8f50a23a2db17242c0e67bc36ad1ba036091a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
