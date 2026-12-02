@@ -10774,9 +10774,9 @@
   },
   {
    "name": "quito-2026-kulambayeva-vs-zolotareva-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cb2179c20f4e173a312cec82d2fdd8e14c7884b7b5ac46b1a3beec8e0e8e91e4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
