@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 373,
+ "count": 376,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11159,6 +11159,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-02T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "chisinau-2-challenger-2026-wehnelt-vs-de-jonge-r16-r1",
+   "state": "tba-locked",
+   "sha256": "3be96e97f2aac53100a2a33f4983ae9e480857eedc6941f7834eff7e069764c3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "chisinau-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T20:40:14Z",
+    "match": "chisinau-2-challenger-2026-wehnelt-vs-de-jonge-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "de Jonge in 2",
+    "most_likely_score": "",
+    "p": [
+     0.489268,
+     0.510732
+    ],
+    "players": [
+     "kai-wehnelt",
+     "daniel-de-jonge"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "chisinau-2-challenger-2026-feldbausch-vs-rottoli-r16-r1",
+   "state": "tba-locked",
+   "sha256": "e4afdc820176cc196280a0399c9d3f9497a0b3a4c6d10f4a3653a83fa2736d34",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "chisinau-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T20:40:14Z",
+    "match": "chisinau-2-challenger-2026-feldbausch-vs-rottoli-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Feldbausch in 2",
+    "most_likely_score": "",
+    "p": [
+     0.878275,
+     0.121725
+    ],
+    "players": [
+     "kilian-feldbausch",
+     "lorenzo-rottoli"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "chisinau-2-challenger-2026-blancaneaux-vs-jeff-planinsek-r16-r1",
+   "state": "tba-locked",
+   "sha256": "802c7fb3209269185582d3012183f089a38ae4629ed94fba21eca346d78c7ee2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "chisinau-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T20:40:14Z",
+    "match": "chisinau-2-challenger-2026-blancaneaux-vs-jeff-planinsek-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Blancaneaux in 2",
+    "most_likely_score": "",
+    "p": [
+     0.608075,
+     0.391925
+    ],
+    "players": [
+     "geoffrey-blancaneaux",
+     "filip-jeff-planinsek"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T08:30:00Z",
     "tour": "atp"
    }
   },
