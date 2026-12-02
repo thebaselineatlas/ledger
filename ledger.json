@@ -11044,9 +11044,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-dellien-vs-kozlov-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aa409777e61c8e683cfd38631da5e78554c746c9f1d1b03a3459d30707373ae1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
