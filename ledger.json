@@ -9394,9 +9394,9 @@
   },
   {
    "name": "angers-2026-iliev-vs-shuai-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f5af9c3a48bb6e673724bbff85407959ab0ea6bd314536d0ba6b42744a21607b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
