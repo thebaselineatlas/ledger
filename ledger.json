@@ -10744,9 +10744,9 @@
   },
   {
    "name": "quito-2026-riera-vs-alves-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "72668bdb875528da9a5eb9b33e2df0cc8d4d8130a487f4f93aba221aadafa21f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
