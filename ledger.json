@@ -10714,9 +10714,9 @@
   },
   {
    "name": "quito-2026-oz-vs-hercog-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f4845e214dd542df2030ef891608b833414a13827b674a9d8d7ad94ec69b1df7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
