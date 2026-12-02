@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 376,
+ "count": 378,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -10443,6 +10443,36 @@
    }
   },
   {
+   "name": "soma-bay-2-challenger-2026-binda-vs-makk-r16-r1",
+   "state": "tba-locked",
+   "sha256": "52b049b794016400d593637b223517318c8e7c43d31c33a165531c31892e5550",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T21:10:16Z",
+    "match": "soma-bay-2-challenger-2026-binda-vs-makk-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Makk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.421915,
+     0.578085
+    ],
+    "players": [
+     "alexandr-binda",
+     "peter-makk"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "soma-bay-2-challenger-2026-durasovic-vs-zakaryia-r16-r1",
    "state": "tba-graded",
    "sha256": "723bd5a585c1b5d1fbb9416fae710983f195e19bf93f88488a6e4902eb1ca9ef",
@@ -11219,6 +11249,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "soma-bay-2-challenger-2026-cerny-vs-oetzbach-r16-r1",
+   "state": "tba-locked",
+   "sha256": "d5e3e495c1d1fe58e0753041231774ca94277256ae6a33e4264d011d5d57dd91",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-02T21:10:16Z",
+    "match": "soma-bay-2-challenger-2026-cerny-vs-oetzbach-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Cerny in 2",
+    "most_likely_score": "",
+    "p": [
+     0.528885,
+     0.471115
+    ],
+    "players": [
+     "matyas-cerny",
+     "adrian-oetzbach"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T09:00:00Z",
     "tour": "atp"
    }
   },
