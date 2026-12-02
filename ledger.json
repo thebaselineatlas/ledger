@@ -10654,9 +10654,9 @@
   },
   {
    "name": "angers-2026-kartal-vs-minnen-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "49ad8fc456f75472d74a51fbd3455b83590c88e70d88b21a72736e8cea3c5b25",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -11014,9 +11014,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-magadan-vs-meligeni-rodrigues-alves-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "734c3a0b7732af6463f8efdb78859cf706ca239916d1f4d3c723bda082479510",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
