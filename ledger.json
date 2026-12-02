@@ -11074,9 +11074,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-heredia-vs-haita-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7ab9cc31bc50007b6e67fc7426934de61f65e2b8c6f2b996eb5b7cdc80cd1818",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
