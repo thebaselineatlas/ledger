@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 565,
+ "count": 566,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12454,9 +12454,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-gonzalez-vs-hernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e62684048f65ed0f8e9109a353a96d0fe1bcd7909f03d5bdc2ec6949069ba454",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -13114,9 +13114,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-gava-vs-crevelaro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1d8504981299cecbe658ad8328113ac2e02832083e22e6161c251e577f505f66",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -14374,9 +14374,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-sabbatini-vs-kontopoulos-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "25448b409e9134fd855b1e8a486bffa533fe3273d24abc3bc5535c15246ccf67",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -15094,9 +15094,9 @@
   },
   {
    "name": "itf-w15-lima-2026-leslie-vs-rodero-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9914a8b6485db9abadc209c540e427a169f37cc91d50f6caf4f9b9cb7fce4a53",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -16144,9 +16144,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-ceuca-vs-rus-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ce4e1d86deee79cfbe9ea0b9fc1d2a464009af37d25fd36ab73342e9ed13102d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16204,9 +16204,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-niemeier-vs-grubor-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6f2aca6cd283520efeff3ae4897f1d82dc21326178a9e52d7773bf75c2d10434",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16234,9 +16234,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-yesypchuk-vs-marton-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cb62773d60c4d6f6885335573577277e021fb6b9aeea30ff244f3c98d8a92a9e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16949,6 +16949,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2026-darderi-vs-echazu-r1",
+   "state": "tba-locked",
+   "sha256": "e501bf4af7f2e624b0cb36a095352c353f189cfc39d0b6f593a217dfcb24d34e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:55:23Z",
+    "match": "itf-m15-lima-2026-darderi-vs-echazu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Echazu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.324336,
+     0.675664
+    ],
+    "players": [
+     "vito-antonio-darderi",
+     "mauricio-echazu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T18:30:00Z",
     "tour": "atp"
    }
   }
