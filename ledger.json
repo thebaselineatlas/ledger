@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 618,
+ "count": 619,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12844,9 +12844,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-liborio-vs-guadagno-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "473d5adefbb6902058b873baac89d48e96974c548133919d3141b5e3bc4ddf07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -12874,9 +12874,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-lora-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2b449a9b6cddada28abaf5cc1ad023ac990e346010c68e71efd98f2201c34781",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -13624,9 +13624,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-chayka-vs-fabre-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d277acfa17a30bbdf742ad0edd824c0e9b96a960f996a1efd4a3d4efc70cedd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -13714,9 +13714,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-tazabekov-vs-ahouda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "af7792744be831e882951bb8cbfcc006628c0a4e23ef9db5f456d31313837836",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -16054,9 +16054,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-shcherbinina-vs-hu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c121096dacbe760e94ba9723a05d3ce8debf28b430c3ba44d74fc855de4a3727",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -16204,9 +16204,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-vozniak-vs-sahdiieva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "548e1cf702ab99a2aec2f0b5828f41e7cc1f1b87b39186f1a45fb48db1059082",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -18540,6 +18540,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T10:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-sakellaridis-vs-bertimon-r1",
+   "state": "tba-locked",
+   "sha256": "add5d232a41542f5dd716aa8ec4d40e2d788a371d72255d4d2fae37a46098f15",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T23:25:21Z",
+    "match": "itf-m15-heraklion-13-2026-sakellaridis-vs-bertimon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bertimon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.109881,
+     0.890119
+    ],
+    "players": [
+     "michalis-sakellaridis",
+     "maxence-bertimon"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
    }
   }
  ]
