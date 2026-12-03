@@ -11224,9 +11224,9 @@
   },
   {
    "name": "quito-2026-labrana-vs-semenistaja-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b856f78b8e7bebf72803f6b0cf92ae304a4640e840f5747d5b7040e01fcfb73",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
