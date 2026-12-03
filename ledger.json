@@ -12544,9 +12544,9 @@
   },
   {
    "name": "itf-m15-monastir-42-2026-djonov-vs-thies-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b9f4328afef0aa617046959b640b9569aec973ee431cd5c21e9a05a7218c6b6f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-42",
@@ -13354,9 +13354,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-ajdukovic-vs-echeverria-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "91ad862b7611e06c5b5b19283b5fce0d0ad3bd4d31eebafba6f835a6c244c0b5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -13444,9 +13444,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-perez-contri-vs-sahtali-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "166afb80cbacc5e677381e71e87d4cbe7e710a46e4ab0dd0811a7b908f3113bb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -14044,9 +14044,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-safonov-vs-salbiev-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3cb139b39e072fb2637b3d7bacc38ca836eb295163af8769aea47ab99c3112a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -15514,9 +15514,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-cabassers-morros-vs-drobysheva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "62c4918036b551f3c37f786b3db439ec4bab01dddc3a8508b40f570fe4786fc8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -15784,9 +15784,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-raggi-vs-langlais-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ee5f78782b90f505414e08796c79ddfe1e4862c15075236602ba99472d0d49ad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
@@ -15814,9 +15814,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-slavikova-vs-rojas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "733d565217c866ddfa6779be31e3d592e0f37ed38c6cb462a0e619cf2a4835be",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
