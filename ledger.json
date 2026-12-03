@@ -12604,9 +12604,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-blanchar-vs-best-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f824b1130dedf61ecab73ac5cd0640cdb988a8cfb36e0af71bbabfe3d99f3346",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -13684,9 +13684,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-karki-vs-brumm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3d6c5b9eb8f4ee548aa0385344acf03905479f3e8ae853a7a5ed214f986d9ff6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -16264,9 +16264,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-amariei-vs-maduzzi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "70f8159c288889cbf5d52026d11af9732326e0f74576402364e54ea6402be100",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
