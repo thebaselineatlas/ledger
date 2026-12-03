@@ -10654,9 +10654,9 @@
   },
   {
    "name": "trnava-challenger-2026-miyoshi-vs-young-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "82e5b9c81eee0b3e25fe35791e56c5983c439e801d44c93c766c698daa515a11",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -11644,9 +11644,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-arzhankin-vs-ehab-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f68ffcc5ec7bbc0f66e18575942e445d183e039044a8f84852e6586c5d4c729f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -11704,9 +11704,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-cerny-vs-oetzbach-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d5e3e495c1d1fe58e0753041231774ca94277256ae6a33e4264d011d5d57dd91",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
