@@ -12034,9 +12034,9 @@
   },
   {
    "name": "itf-m15-antalya-10-2026-yazdani-vs-radjenovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5e54e09c3199a0c3bf178be16324c81ebed6d792e6c561314b1ddf24a2166b0b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-10",
@@ -12484,9 +12484,9 @@
   },
   {
    "name": "itf-m15-monastir-42-2026-batin-vs-rapagnetta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c766465b1513c279e56652df9861a6c860b3e87641251eff06254261086ecebc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-42",
@@ -14644,9 +14644,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-stankovic-vs-pedone-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3832860669a7da487919dabdebd258169a7d544ffed6bbf2e162830ec39d0d79",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -14974,9 +14974,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-marino-vs-lacinova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a48697b65f2875c357547ac79bd09d6e6287216655ed36f24c027a0014aeee3c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
@@ -15484,9 +15484,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-schaedel-vs-nosei-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "09a878f68e47182f6a5e1b3bd35278de623446422a6e163b817bcb39080bb839",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -15694,9 +15694,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-choi-vs-sagandykova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2a4c9cc6dbf6bf5564d6d77ff2f95d39206401cf3eb54b2b0e5d772615095689",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
