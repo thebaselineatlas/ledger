@@ -249,6 +249,7 @@ bbb6a62445272960583643d586f645602bd7a8530e13643ebfb33196d13428f6  records/itf-m1
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
 1c50bd344fee712783698351e65047b74d6641eeac9c9b2fbcf7082f211b2767  records/itf-m15-san-diego-ca-2-2026-hashimoto-vs-lofman-r1.json
 3d6c5b9eb8f4ee548aa0385344acf03905479f3e8ae853a7a5ed214f986d9ff6  records/itf-m15-san-diego-ca-2-2026-karki-vs-brumm-r1.json
+c5b341a862e2e013acde7ce81943770b57ec20320b09ae463fb5c928330f73bb  records/itf-m15-san-diego-ca-2-2026-liu-vs-brunkow-r1.json
 7c7df5837ce7f0444f3abdd05fda8823d7fe0d4ff3638e6974862eaab1170473  records/itf-m15-san-diego-ca-2-2026-papamalamis-vs-kleege-r1.json
 143add50838033d991479dffc2cf800ba205092aa473ab681bb6686157987262  records/itf-m15-san-diego-ca-2-2026-pieczkowski-vs-kobierski-r1.json
 a6972edde66d7048eeb98c79529fca860733fc64ea7f05a5203b638636af0701  records/itf-m15-san-diego-ca-2-2026-zamora-vs-baena-r1.json
@@ -309,6 +310,7 @@ a48697b65f2875c357547ac79bd09d6e6287216655ed36f24c027a0014aeee3c  records/itf-w1
 41bc704ebc01ec53c849950ed94807878a91428e52030a6d0ce02c9f9f86866c  records/itf-w15-antalya-10-2026-yoruk-vs-boehner-r1.json
 833676aa08905b4f48439a834778b129b80b421f664e8cabc54a5b641cd465d2  records/itf-w15-lima-2026-barrera-aguirre-vs-hayashida-r1.json
 1e6c0d89ae76ff7630a874dcc6247e1df88e54374312f01991df6ffffba4834f  records/itf-w15-lima-2026-fajardo-vs-xu-r1.json
+0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1  records/itf-w15-lima-2026-hernandez-vs-rodriguez-r1.json
 9914a8b6485db9abadc209c540e427a169f37cc91d50f6caf4f9b9cb7fce4a53  records/itf-w15-lima-2026-leslie-vs-rodero-r1.json
 eee42b5ef1be3682807406b8dbd47c2b54870f596589d1974e372a8001c211a3  records/itf-w15-lima-2026-moyano-vs-zharkikh-r1.json
 a0ee1c2ae7e09c9d1ac260ce754c27a1728bf4b62ebd0bc2f8c41dea2d8c695b  records/itf-w15-lima-2026-sousa-salazar-vs-wagner-r1.json
@@ -349,6 +351,7 @@ f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a  records/itf-w3
 45f5d89b2f62d1a99e97dfefad916021c77ec4cf75878d1902166fe59773246d  records/itf-w35-boca-raton-fl-4-2026-lopez-vs-sieg-r1.json
 c121096dacbe760e94ba9723a05d3ce8debf28b430c3ba44d74fc855de4a3727  records/itf-w35-boca-raton-fl-4-2026-shcherbinina-vs-hu-r1.json
 9b0a6ede547987720f29d6cb74e05db60f0810ba924461e309903766037b2c24  records/itf-w35-boca-raton-fl-4-2026-tanguilig-vs-podhajecka-r1.json
+748ba29e6678611ee8bfff62f1060efe8b60f8bdabdcf469dcfc181eda6fe20b  records/itf-w35-boca-raton-fl-4-2026-thamm-vs-burgic-r1.json
 548e1cf702ab99a2aec2f0b5828f41e7cc1f1b87b39186f1a45fb48db1059082  records/itf-w35-boca-raton-fl-4-2026-vozniak-vs-sahdiieva-r1.json
 306ba52767e2ff691ac6b36106cf7079825fd7a3b0ccb33bc47521ff9ae40a1e  records/itf-w50-heraklion-5-2026-allen-vs-grammatikopoulou-r1.json
 9360736785b0efdecb9c0e53a349e7833e14223fb4eb176db2b08294dd9f4866  records/itf-w50-heraklion-5-2026-cvetkovic-vs-gjorcheska-r1.json

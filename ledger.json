@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 553,
+ "count": 556,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -16589,6 +16589,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-liu-vs-brunkow-r1",
+   "state": "tba-locked",
+   "sha256": "c5b341a862e2e013acde7ce81943770b57ec20320b09ae463fb5c928330f73bb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T13:56:47Z",
+    "match": "itf-m15-san-diego-ca-2-2026-liu-vs-brunkow",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brunkow in 2",
+    "most_likely_score": "",
+    "p": [
+     0.417972,
+     0.582028
+    ],
+    "players": [
+     "lucca-liu",
+     "gianluca-brunkow"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T18:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2026-hernandez-vs-rodriguez-r1",
+   "state": "tba-locked",
+   "sha256": "0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T13:56:47Z",
+    "match": "itf-w15-lima-2026-hernandez-vs-rodriguez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.052751,
+     0.947249
+    ],
+    "players": [
+     "miranda-judith-hernandez",
+     "victoria-rodriguez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-boca-raton-fl-4-2026-thamm-vs-burgic-r1",
+   "state": "tba-locked",
+   "sha256": "748ba29e6678611ee8bfff62f1060efe8b60f8bdabdcf469dcfc181eda6fe20b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T13:56:47Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-thamm-vs-burgic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Thamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.873173,
+     0.126827
+    ],
+    "players": [
+     "mariella-thamm",
+     "ema-burgic"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T16:00:00Z",
     "tour": "wta"
    }
   }
