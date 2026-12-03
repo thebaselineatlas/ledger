@@ -10444,9 +10444,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-binda-vs-makk-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "52b049b794016400d593637b223517318c8e7c43d31c33a165531c31892e5550",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -11584,9 +11584,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-wehnelt-vs-de-jonge-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3be96e97f2aac53100a2a33f4983ae9e480857eedc6941f7834eff7e069764c3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
@@ -11764,9 +11764,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-blancaneaux-vs-jeff-planinsek-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "802c7fb3209269185582d3012183f089a38ae4629ed94fba21eca346d78c7ee2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
