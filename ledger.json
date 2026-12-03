@@ -12934,9 +12934,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-sumann-vs-lien-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "251bf442786206c36989d3329a5a4939e908be305593f850be8fbaa16dc96082",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -14254,9 +14254,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-johnston-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "468211da39baa441ce2bcd4152b9e21d9bb163a5eda415b98d6751d28295ad24",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
