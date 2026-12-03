@@ -13144,9 +13144,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-malacarne-vs-tosetto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eed14affb329f697858aa21ca01739aa10207d28b0b5c690ebbe114e3325d931",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -13174,9 +13174,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-orlov-vs-garcia-finetto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "56c2f9f173bad38dc17bc60b40ad07bcfc5ae1537632d7c5504e1976da4d3466",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -13204,9 +13204,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-zancheta-vs-zanellato-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9e7ddfe88f55c4ee0ce3f7eadce9a9d6237185fc01f9cd121c4aef8346a23407",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -14914,9 +14914,9 @@
   },
   {
    "name": "itf-w50-selva-gardena-2026-shymanovich-vs-mazzola-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "75142fa4c352288570dec6e47a87be0927f3662afa50b1ad2ef469245b1cd3a4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-selva-gardena",
