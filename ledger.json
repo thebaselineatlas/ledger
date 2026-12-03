@@ -11794,9 +11794,9 @@
   },
   {
    "name": "trnava-challenger-2026-siniakov-vs-donald-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5027493fa2ef2048e7dde22218c96316562e6716ab73e0372a358bb7ace79eed",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -13384,9 +13384,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-kelm-vs-blaydes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b2080e71606d39c04075da2c2cd517f84eaba128f3bc8d2c061dba5019b33d43",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -14674,9 +14674,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-cvetkovic-vs-gjorcheska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9360736785b0efdecb9c0e53a349e7833e14223fb4eb176db2b08294dd9f4866",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -14764,9 +14764,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-nepliy-vs-sagmar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "af05708de41416359409c3d268f05bb924eabce898e0f6891607b47c89a3d8eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -14794,9 +14794,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-serban-vs-zanolini-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "832ca5ccd36a60df4504a82618acfa583378ad7181ac990f81bb694f7eb79717",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -15304,9 +15304,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-amorim-vs-iankovskaia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d768498274a6e38e39877c9ccea0341a68e63f57a83c54724b3771edd20e7af6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -15844,9 +15844,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-taraba-wallberg-vs-taranova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4cf49c6f6bb4a0130d126a6c974bd70ad0cee7da67b4d14b190bc73d02bd212c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
@@ -16504,9 +16504,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-ewald-vs-terentyeva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe36adb83f21620b68d9ac1bf0ba252e9257298f70b92a71670fe4f472da5c58",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -16564,9 +16564,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-zelinskaya-vs-visscher-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a0b15ab5e3a6ad75aa215791cc1ac608c04bc2e2dc4c2f6378196e1d18331024",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
