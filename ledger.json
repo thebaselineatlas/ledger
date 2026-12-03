@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 597,
+ "count": 606,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11973,6 +11973,36 @@
    }
   },
   {
+   "name": "trnava-challenger-2026-karol-vs-catry-qf-r1",
+   "state": "tba-locked",
+   "sha256": "e78c7ec8a662ed36bb5c3b0c2873d67d49d21166f6c113c41e7708ec2108a06f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "trnava-challenger-2026-karol-vs-catry-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Karol in 2",
+    "most_likely_score": "",
+    "p": [
+     0.57284,
+     0.42716
+    ],
+    "players": [
+     "milos-karol",
+     "robin-catry"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-antalya-10-2026-basile-vs-michalik-r1",
    "state": "tba-graded",
    "sha256": "69fa43a9cef188c9614a90dc18d0a1d2647230dfcd9340588f9847ff256f7ca3",
@@ -13504,9 +13534,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-dlimi-vs-marshall-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "571db44e6b3943fa08417a1b189e5107d174d27714e98e387e29657624a78ad5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -13684,9 +13714,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-bertran-vs-lynch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c9c827fcb3e7cee56535b184547a3e6fb4f0cd9e419da3be0590b79d6fef8f6a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -13836,7 +13866,7 @@
    "name": "itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1",
    "state": "tba-locked",
    "sha256": "df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -14224,9 +14254,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-bolivar-idarraga-vs-bertimon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c04d2b401dbb05c0f0eaa130c53f527346d61d811c606d0164248a847a5cc9e7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -14314,9 +14344,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-segura-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d140120a9d320c1cda96d2d408d66ded129f43e5fb133fde1f23b58e07821c22",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -14494,9 +14524,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-pizzigoni-vs-sakellaridis-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b515dc6eab4744b41a6ae73b7f1a1ef329d8cb0f1bc818d186fe990d9554536d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -15994,9 +16024,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-tanguilig-vs-podhajecka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9b0a6ede547987720f29d6cb74e05db60f0810ba924461e309903766037b2c24",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -16829,6 +16859,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-challenger-2026-maxted-vs-vrbensky-qf-r1",
+   "state": "tba-locked",
+   "sha256": "0137fae6bd488b26014902277227172840e1fca522bb0925f83a56b8f4a4cc12",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "trnava-challenger-2026-maxted-vs-vrbensky-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maxted in 2",
+    "most_likely_score": "",
+    "p": [
+     0.651892,
+     0.348108
+    ],
+    "players": [
+     "lui-maxted",
+     "michael-vrbensky"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
     "tour": "atp"
    }
   },
@@ -17673,6 +17733,36 @@
    }
   },
   {
+   "name": "itf-w50-selva-gardena-2026-shymanovich-vs-laboutkova-r1",
+   "state": "tba-locked",
+   "sha256": "0cdc05355a59115a246c0622c08ff6ea3f63d008bafc9beac7d6f40910ee2e5f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-selva-gardena",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-w50-selva-gardena-2026-shymanovich-vs-laboutkova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shymanovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.707456,
+     0.292544
+    ],
+    "players": [
+     "iryna-shymanovich",
+     "aneta-laboutkova"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-melilla-2026-schaedel-vs-teixido-garcia-r1",
    "state": "tba-locked",
    "sha256": "a96536e6e3b4263db93880773d15b02ffb54b78630d642397b4a62e639aa12e7",
@@ -17909,6 +17999,186 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-04T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-madrid-3-2026-gonzalez-galino-vs-sheyngezikht-r1",
+   "state": "tba-locked",
+   "sha256": "deb4ddeaedde40a4e79eafe2b592c0002c6627fa14d1d23cad773f1ab485f6d7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-madrid-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-m15-madrid-3-2026-gonzalez-galino-vs-sheyngezikht",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sheyngezikht in 2",
+    "most_likely_score": "",
+    "p": [
+     0.344568,
+     0.655432
+    ],
+    "players": [
+     "valentin-gonzalez-galino",
+     "leonid-sheyngezikht"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-madrid-3-2026-manzanera-pertusa-vs-pinto-sansano-r1",
+   "state": "tba-locked",
+   "sha256": "99d9ab10c6ffbd3e8b96747a081feeb59f33c7de92b57b52dc3ac11bda83fd4b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-madrid-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-m15-madrid-3-2026-manzanera-pertusa-vs-pinto-sansano",
+    "model": "v1.1-2026-12",
+    "most_likely": "Manzanera Pertusa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.733725,
+     0.266275
+    ],
+    "players": [
+     "alejandro-manzanera-pertusa",
+     "oscar-pinto-sansano"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-madrid-3-2026-perez-ramos-vs-hernandez-r1",
+   "state": "tba-locked",
+   "sha256": "0d8bc452cd607670a7d6195d3152a0ca50125948a3687b5ff6341b37b6b3f511",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-madrid-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-m15-madrid-3-2026-perez-ramos-vs-hernandez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Perez Ramos in 2",
+    "most_likely_score": "",
+    "p": [
+     0.500753,
+     0.499247
+    ],
+    "players": [
+     "pablo-perez-ramos",
+     "carles-hernandez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-gima-vs-sabbatini-r1",
+   "state": "tba-locked",
+   "sha256": "33dd438c4a73022fd18ea830a20da79e0f411358fc2ac1447229aac2c0272b32",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-m15-heraklion-13-2026-gima-vs-sabbatini",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gima in 2",
+    "most_likely_score": "",
+    "p": [
+     0.798613,
+     0.201387
+    ],
+    "players": [
+     "sebastian-gima",
+     "matteo-sabbatini"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-knitter-vs-garcia-r1",
+   "state": "tba-locked",
+   "sha256": "9d725e3343464d7f26f875505ce43d1a987f9e21ba70bc5fc37ddad6b00b72ac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-m15-heraklion-13-2026-knitter-vs-garcia",
+    "model": "v1.1-2026-12",
+    "most_likely": "2001 Garcia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.130829,
+     0.869171
+    ],
+    "players": [
+     "kacper-knitter",
+     "alejandro-2001-garcia"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-weightman-vs-campbell-r1",
+   "state": "tba-locked",
+   "sha256": "14550bcf0fe589243da49cfbe6edfe1bf187545afc0474c1b18cc2e5c1c9e1ea",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:10:26Z",
+    "match": "itf-m15-heraklion-13-2026-weightman-vs-campbell",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weightman in 2",
+    "most_likely_score": "",
+    "p": [
+     0.852877,
+     0.147123
+    ],
+    "players": [
+     "oscar-weightman",
+     "nicholas-campbell"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:00:00Z",
     "tour": "atp"
    }
   }
