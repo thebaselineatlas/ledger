@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 396,
+ "count": 397,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11699,6 +11699,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "temuco-challenger-2026-nefve-vs-soto-r16-r1",
+   "state": "tba-locked",
+   "sha256": "d57542ae2c1468f6c730702d2529e9e552f2e15ed67c47d6cd44da112c845347",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T06:40:12Z",
+    "match": "temuco-challenger-2026-nefve-vs-soto-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Soto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.370617,
+     0.629383
+    ],
+    "players": [
+     "axel-nefve",
+     "matias-soto"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T18:30:00Z",
     "tour": "atp"
    }
   },
