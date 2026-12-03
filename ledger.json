@@ -11554,9 +11554,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-sanchez-martinez-vs-rincon-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1356effd56e9ca52b7d033e81308fee9e8bfe845b36460d54ec252f02752e781",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
@@ -11824,9 +11824,9 @@
   },
   {
    "name": "trnava-challenger-2026-paroulek-vs-vrbensky-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "45f7cd465ff3b8bf0ad5ae36ca56836cefe3fe8008a685e059bfe02cf883f02c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
