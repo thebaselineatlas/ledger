@@ -12994,9 +12994,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-camargo-lima-vs-pereira-xavier-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "335140b6b91f94bb9ce6d011023afad6cb8da472ca0e54e46962187a2cec7c66",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -13024,9 +13024,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-carvalho-vs-ortenblad-nogueira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7cc54271d0784b8a57da23e40888f7143d71dd6bcc9198a06b5ccb4cc660ef86",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -13054,9 +13054,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-didoni-bonini-vs-schenekenberg-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8ab367a5085351449ae09f0d04838e59d016e9c9a3463214aa4ef44f0fd25dee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
