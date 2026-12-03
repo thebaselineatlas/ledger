@@ -11254,9 +11254,9 @@
   },
   {
    "name": "quito-2026-rencheli-vs-cherubini-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1db49d09644902f1896f447e34ddfc5c48b9965d2b778ca5960a17cfb774fc0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
