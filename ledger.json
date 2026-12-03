@@ -12154,9 +12154,9 @@
   },
   {
    "name": "itf-m15-lima-2026-plunger-vs-castro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6d5b2224a779fd73b9634f3e68e47be04270a40f11936ef23dc217a00d8f6356",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -12424,9 +12424,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-pinto-sansano-vs-de-schepper-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f7c859f21bbf2375480b22ead51d727772cf5176a35a3a157426eb658f0398ec",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -15334,9 +15334,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-ferrer-perez-vs-maloney-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "90b7eacecd1dff94343582bf0ec2ee686bda0bb5e750bf229847857e559b7402",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -15364,9 +15364,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-pawelska-vs-chiarello-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8328761a7df3acfc230ae4060b8a249b27b283263b30fb717be21307b8dd54d7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -15424,9 +15424,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-tomase-vs-makarova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a93014e9b8fe826fe301dae046556a4c07de5f8f903d70f466c470d128a74a70",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -15544,9 +15544,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-giraldi-requena-vs-teixido-garcia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae0d32b76644be8c458ad04fd5e847aa70562db446a96a4ebb4baa2cf617a41d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -15604,9 +15604,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-natal-vs-paun-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aec2e64a045ae4c758f705506d6852e1da483b81254abbc21e706a110d2a6b6a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
