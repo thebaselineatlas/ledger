@@ -12214,9 +12214,9 @@
   },
   {
    "name": "itf-m15-lima-2026-kapasi-vs-crivellaro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3bdfd1727691cf21ddbc324b36b5450e6423684d30b642fbee67a0f448588f03",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -12634,9 +12634,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-eldin-vs-basel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "12813b5be8338d774fdfc88ff62f9d7cc21b8ba0310342c17a38365cfce7759b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -12964,9 +12964,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-andre-vs-rakhmatullayev-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff9bcaef30f60c62ce49d9caf3dab732d50a2e7a458874ce596b5ea498d3f16b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -13534,9 +13534,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-george-vs-puello-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bcfb9f40508d82585941cd76413512d38fbc447d2dca0cf121facbdc882f2707",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -13714,9 +13714,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-papamalamis-vs-kleege-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c7df5837ce7f0444f3abdd05fda8823d7fe0d4ff3638e6974862eaab1170473",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -13744,9 +13744,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-pieczkowski-vs-kobierski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "143add50838033d991479dffc2cf800ba205092aa473ab681bb6686157987262",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -13774,9 +13774,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-zamora-vs-baena-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a6972edde66d7048eeb98c79529fca860733fc64ea7f05a5203b638636af0701",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -14434,9 +14434,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-christodoulou-vs-bertimon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "725941de278184d09ab1944ccf7e096ed4211c4e9195d0d824eb7361b616efdb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -15124,9 +15124,9 @@
   },
   {
    "name": "itf-w15-lima-2026-sousa-salazar-vs-wagner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a0ee1c2ae7e09c9d1ac260ce754c27a1728bf4b62ebd0bc2f8c41dea2d8c695b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -17344,9 +17344,9 @@
   },
   {
    "name": "itf-m15-lima-2026-darderi-vs-echazu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e501bf4af7f2e624b0cb36a095352c353f189cfc39d0b6f593a217dfcb24d34e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
