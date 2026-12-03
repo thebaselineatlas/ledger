@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 556,
+ "count": 557,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -16590,6 +16590,36 @@
     "season": 2026,
     "start_utc": "2026-12-03T10:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-gwalior-2026-rejchtman-vinciguerra-vs-rathi-r1",
+   "state": "tba-locked",
+   "sha256": "8aaf1f506be808863244cba42d92478332b645da7485185004bf1e7a5c8bddcd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-gwalior",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T16:10:22Z",
+    "match": "itf-m15-gwalior-2026-rejchtman-vinciguerra-vs-rathi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rejchtman Vinciguerra in 2",
+    "most_likely_score": "",
+    "p": [
+     0.805621,
+     0.194379
+    ],
+    "players": [
+     "william-rejchtman-vinciguerra",
+     "arjun-rathi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T04:00:00Z",
+    "tour": "atp"
    }
   },
   {
