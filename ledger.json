@@ -12394,9 +12394,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-parisca-vs-carrascosa-diaz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "888fdb58138ebcc35d790647c71f43847981231c4d097efd15149cb90a4c8086",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -13084,9 +13084,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-oliveira-vs-noatto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4e2b2cad61858b49ac2d906b0e9f15d4424a491857604b110cced878cd6bfde4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -14884,9 +14884,9 @@
   },
   {
    "name": "itf-w50-selva-gardena-2026-kovinic-vs-urgesi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a70fdaa1231c0a4aed425fa6106880e26367f39c0584c1bba483a6a2b8b60a5a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-selva-gardena",
@@ -15874,9 +15874,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-villet-vs-mariani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2bc8bffc08e8027523f3cd65369639b569c2aff626eababb79c7fea383e60d9f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
