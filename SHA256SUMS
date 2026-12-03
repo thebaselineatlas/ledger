@@ -219,6 +219,8 @@ c79636159da1df641390f823b6c79392514c82de17a622984adda8fab7f4b76e  records/herson
 4f5723d9e4da79d67ece65ead83c351b20124e0dafaf4b0997f132705931551e  records/itf-m15-antalya-10-2026-kucukhuseyin-vs-ujvary-r1.json
 51ed5671b8b0ac73ec60d81eb07fb2825b0e995d75ef94a67d730dddc5a3efbc  records/itf-m15-antalya-10-2026-wagner-vs-miletich-r1.json
 5e54e09c3199a0c3bf178be16324c81ebed6d792e6c561314b1ddf24a2166b0b  records/itf-m15-antalya-10-2026-yazdani-vs-radjenovic-r1.json
+e15270f3ca00d156f60e7a6048a220ab0aaf4f194c59baf0dd8effdb83db7d90  records/itf-m15-gwalior-2026-djosic-vs-karthik-r1.json
+26aa5b8988a70f341d14631803b3f2fd1998e0019802116358065ec1120694c7  records/itf-m15-gwalior-2026-kamath-vs-sodhi-r1.json
 8aaf1f506be808863244cba42d92478332b645da7485185004bf1e7a5c8bddcd  records/itf-m15-gwalior-2026-rejchtman-vinciguerra-vs-rathi-r1.json
 01311a3915716d49c8163a624de78a05dd980baa61d0fb15067146a9323cf4d1  records/itf-m15-heraklion-13-2026-bacaloni-vs-delicata-r1.json
 603bc9a1ac9058783b50b0c24f1d726527ede832d1de487f19f7ad3e8d4cbd3c  records/itf-m15-heraklion-13-2026-borrelli-vs-hasson-r1.json
@@ -229,6 +231,10 @@ f7fc00ec4a3ac74d4b7e86af9d07d558cfa3d34cfe33c2bcdcf6a4ae153f1db9  records/itf-m1
 061f2fc7a493582550e115b65a4acd1f60840f18ba619c648dc5324ca15d9da2  records/itf-m15-heraklion-13-2026-longwe-smit-vs-kimhi-r1.json
 b515dc6eab4744b41a6ae73b7f1a1ef329d8cb0f1bc818d186fe990d9554536d  records/itf-m15-heraklion-13-2026-pizzigoni-vs-sakellaridis-r1.json
 25448b409e9134fd855b1e8a486bffa533fe3273d24abc3bc5535c15246ccf67  records/itf-m15-heraklion-13-2026-sabbatini-vs-kontopoulos-r1.json
+697f087a0173eab5ef7858aef68ad250324c3441e38a72a659ef60f39cebda86  records/itf-m15-islamabad-3-2026-alkotop-vs-palan-r1.json
+8ed68f7c86a320eb56826b6b97373d48c5122a6c1e8226f9eb7f6a8548e35994  records/itf-m15-islamabad-3-2026-cherie-ligniere-vs-lutkovskii-r1.json
+531a2377eed9fbea15e9c355709bd31e7f0e4cb5d1e977cf89e995a933951eef  records/itf-m15-islamabad-3-2026-kirkin-vs-ivanov-r1.json
+79b67d7619f549af2c998f528ccdad21e6226fbfd19ae784639f5542abf8d9b9  records/itf-m15-islamabad-3-2026-tamm-vs-shoaib-r1.json
 4ebfbf7ebf96a9197ed3d0c8b6659b899de4ab2173d3a3b005e9022df980df27  records/itf-m15-lima-2026-bocchi-vs-rubini-garcia-belaunde-r1.json
 d455decc62065d6c0643027eb1354fe71fcc3ddceecf7f9edd9a4da265eef782  records/itf-m15-lima-2026-carballo-vs-lopez-r1.json
 30e802b027bd5563fac57a0743b0978436cea73fa5061ea74385c4746ae681d2  records/itf-m15-lima-2026-darderi-vs-giangrasso-r1.json
@@ -309,6 +315,8 @@ af7792744be831e882951bb8cbfcc006628c0a4e23ef9db5f456d31313837836  records/itf-m2
 a48697b65f2875c357547ac79bd09d6e6287216655ed36f24c027a0014aeee3c  records/itf-w15-antalya-10-2026-marino-vs-lacinova-r1.json
 9761dc8cd3d70e512f4ecf1e4f95be85dd2f3723467dc213b9c5545560faec7f  records/itf-w15-antalya-10-2026-oana-vs-petkovic-r1.json
 41bc704ebc01ec53c849950ed94807878a91428e52030a6d0ce02c9f9f86866c  records/itf-w15-antalya-10-2026-yoruk-vs-boehner-r1.json
+5af89b58b88034ff3ac64d1c13579195ee086dde93a87ab26c7ca18ab7f92b41  records/itf-w15-gurugram-2-2026-laron-vs-yodpetch-r1.json
+f1ef7da6f9b558be1b89e5d482434ba84a746fec9a092ca6e59d708e0a195d43  records/itf-w15-gurugram-2-2026-nugroho-vs-ahlawat-r1.json
 833676aa08905b4f48439a834778b129b80b421f664e8cabc54a5b641cd465d2  records/itf-w15-lima-2026-barrera-aguirre-vs-hayashida-r1.json
 1e6c0d89ae76ff7630a874dcc6247e1df88e54374312f01991df6ffffba4834f  records/itf-w15-lima-2026-fajardo-vs-xu-r1.json
 0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1  records/itf-w15-lima-2026-hernandez-vs-rodriguez-r1.json

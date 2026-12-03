@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 557,
+ "count": 565,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11014,9 +11014,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-mena-vs-claverie-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ef8b5fe3bcfadebb4456409b96f339cecaa2acaeaf093f3b4112e0267a6eb3d2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
@@ -11314,9 +11314,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-tobon-vs-david-turcanu-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c93f58b83f772650bf70680fd98f9b35afb5cb7d96d174e6aa3aeb45f5dd6664",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
@@ -11494,9 +11494,9 @@
   },
   {
    "name": "temuco-challenger-2026-agustin-gomez-vs-barranco-cosano-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2223d40f24e118a4b2c2c0d03ed17a214d14463143baf3f3828b6b2b63dd59b0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
@@ -12064,9 +12064,9 @@
   },
   {
    "name": "itf-m15-lima-2026-bocchi-vs-rubini-garcia-belaunde-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4ebfbf7ebf96a9197ed3d0c8b6659b899de4ab2173d3a3b005e9022df980df27",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -12094,9 +12094,9 @@
   },
   {
    "name": "itf-m15-lima-2026-carballo-vs-lopez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d455decc62065d6c0643027eb1354fe71fcc3ddceecf7f9edd9a4da265eef782",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -12184,9 +12184,9 @@
   },
   {
    "name": "itf-m15-lima-2026-darderi-vs-giangrasso-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "30e802b027bd5563fac57a0743b0978436cea73fa5061ea74385c4746ae681d2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -12814,9 +12814,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-edengren-vs-kodjoed-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "518c5f44b4cabb2c47076acc38c23b8c91a5be3c27e7483a75a102d3fa92a29e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -12844,9 +12844,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-hornung-vs-miguel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "faacf091cb78789c0c68c3547285e61a41dd1a01cbe5f1230c552f5735c2cdbe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -12874,9 +12874,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-rihane-vs-jefferson-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "abdb99d557861029b330c702cdb7230cf079ff3672c49f6284c7642a3925b1ab",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -14074,9 +14074,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-pignaton-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -14134,9 +14134,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-rivadeneira-gallegos-vs-mackenzie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5c676518ed42f835836582fe51f99a2f1e457216668fe1175de024669741887a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -15394,9 +15394,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-fontenel-vs-bekker-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab2d7596888a8571db9f39d16dd179e2b693b85516bc151bc816ff36bdcfaf31",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -15634,9 +15634,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-ruan-vs-teixido-garcia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eca534f6e71f23829a3d29c741030a419e33d3fb0a296f714d884b77e52a5a6d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -16114,9 +16114,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-brancaccio-vs-herazo-gonzalez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "797952242a49fe899f53488d8ea08d8dd9ef55df6dc55e351c634b2fb08f36cf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16623,6 +16623,36 @@
    }
   },
   {
+   "name": "itf-m15-gwalior-2026-djosic-vs-karthik-r1",
+   "state": "tba-locked",
+   "sha256": "e15270f3ca00d156f60e7a6048a220ab0aaf4f194c59baf0dd8effdb83db7d90",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-gwalior",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-m15-gwalior-2026-djosic-vs-karthik",
+    "model": "v1.1-2026-12",
+    "most_likely": "Djosic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.561818,
+     0.438182
+    ],
+    "players": [
+     "nikola-djosic",
+     "pranav-karthik"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-san-diego-ca-2-2026-liu-vs-brunkow-r1",
    "state": "tba-locked",
    "sha256": "c5b341a862e2e013acde7ce81943770b57ec20320b09ae463fb5c928330f73bb",
@@ -16710,6 +16740,216 @@
     "season": 2026,
     "start_utc": "2026-12-03T16:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-gwalior-2026-kamath-vs-sodhi-r1",
+   "state": "tba-locked",
+   "sha256": "26aa5b8988a70f341d14631803b3f2fd1998e0019802116358065ec1120694c7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-gwalior",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-m15-gwalior-2026-kamath-vs-sodhi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sodhi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.470362,
+     0.529638
+    ],
+    "players": [
+     "madhwin-kamath",
+     "saheb-sodhi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-gurugram-2-2026-laron-vs-yodpetch-r1",
+   "state": "tba-locked",
+   "sha256": "5af89b58b88034ff3ac64d1c13579195ee086dde93a87ab26c7ca18ab7f92b41",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-gurugram-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-w15-gurugram-2-2026-laron-vs-yodpetch",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yodpetch in 2",
+    "most_likely_score": "",
+    "p": [
+     0.32304,
+     0.67696
+    ],
+    "players": [
+     "maayan-laron",
+     "kamonwan-yodpetch"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-gurugram-2-2026-nugroho-vs-ahlawat-r1",
+   "state": "tba-locked",
+   "sha256": "f1ef7da6f9b558be1b89e5d482434ba84a746fec9a092ca6e59d708e0a195d43",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-gurugram-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-w15-gurugram-2-2026-nugroho-vs-ahlawat",
+    "model": "v1.1-2026-12",
+    "most_likely": "Madelyn Nugroho in 2",
+    "most_likely_score": "",
+    "p": [
+     0.795488,
+     0.204512
+    ],
+    "players": [
+     "priska-madelyn-nugroho",
+     "shruti-ahlawat"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-islamabad-3-2026-alkotop-vs-palan-r1",
+   "state": "tba-locked",
+   "sha256": "697f087a0173eab5ef7858aef68ad250324c3441e38a72a659ef60f39cebda86",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-islamabad-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-m15-islamabad-3-2026-alkotop-vs-palan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Palan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.386671,
+     0.613329
+    ],
+    "players": [
+     "mohammad-alkotop",
+     "dominik-palan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-islamabad-3-2026-cherie-ligniere-vs-lutkovskii-r1",
+   "state": "tba-locked",
+   "sha256": "8ed68f7c86a320eb56826b6b97373d48c5122a6c1e8226f9eb7f6a8548e35994",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-islamabad-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-m15-islamabad-3-2026-cherie-ligniere-vs-lutkovskii",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cherie Ligniere in 2",
+    "most_likely_score": "",
+    "p": [
+     0.870914,
+     0.129086
+    ],
+    "players": [
+     "edoardo-cherie-ligniere",
+     "radimir-lutkovskii"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-islamabad-3-2026-kirkin-vs-ivanov-r1",
+   "state": "tba-locked",
+   "sha256": "531a2377eed9fbea15e9c355709bd31e7f0e4cb5d1e977cf89e995a933951eef",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-islamabad-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-m15-islamabad-3-2026-kirkin-vs-ivanov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kirkin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.858404,
+     0.141596
+    ],
+    "players": [
+     "ergi-kirkin",
+     "saveliy-ivanov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-islamabad-3-2026-tamm-vs-shoaib-r1",
+   "state": "tba-locked",
+   "sha256": "79b67d7619f549af2c998f528ccdad21e6226fbfd19ae784639f5542abf8d9b9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-islamabad-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T17:10:34Z",
+    "match": "itf-m15-islamabad-3-2026-tamm-vs-shoaib",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.653865,
+     0.346135
+    ],
+    "players": [
+     "kristjan-tamm",
+     "muhammad-shoaib"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
    }
   }
  ]
