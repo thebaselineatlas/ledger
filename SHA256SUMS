@@ -260,6 +260,7 @@ e62684048f65ed0f8e9109a353a96d0fe1bcd7909f03d5bdc2ec6949069ba454  records/itf-m1
 e2ad16f5ba00c6e613e405f63904917d493700331868fa31f977bf2ce4e5a8d3  records/itf-m15-madrid-3-2026-leote-prata-vs-munk-mesa-r1.json
 99d9ab10c6ffbd3e8b96747a081feeb59f33c7de92b57b52dc3ac11bda83fd4b  records/itf-m15-madrid-3-2026-manzanera-pertusa-vs-pinto-sansano-r1.json
 888fdb58138ebcc35d790647c71f43847981231c4d097efd15149cb90a4c8086  records/itf-m15-madrid-3-2026-parisca-vs-carrascosa-diaz-r1.json
+2753958adb615da2f75b7e932cf5d6162f3e359bbf1ca9284ac386d0b4702ce2  records/itf-m15-madrid-3-2026-parisca-vs-munk-mesa-r1.json
 c556e8efa10418acd16df88a2f02eceffa3dbab2cb921d2167e839f484d927cb  records/itf-m15-madrid-3-2026-perez-ramos-vs-baybars-r1.json
 0d8bc452cd607670a7d6195d3152a0ca50125948a3687b5ff6341b37b6b3f511  records/itf-m15-madrid-3-2026-perez-ramos-vs-hernandez-r1.json
 921f4900a3038e754c10821ed11aea445a3b5e65aa106dcf270b34e3c8e059d0  records/itf-m15-madrid-3-2026-perez-socas-vs-sheyngezikht-r1.json
@@ -359,7 +360,9 @@ f14a7b757abc54fa6aad57b549fcc7ff8f44038e689d0ab82139d5d4d68e3d8f  records/itf-w1
 1798629afa7b2e5f7ef600fc3a1b3316b678bae591bbafd7e64d132e259832b9  records/itf-w15-lousada-2-2026-chiarello-vs-maloney-r1.json
 90b7eacecd1dff94343582bf0ec2ee686bda0bb5e750bf229847857e559b7402  records/itf-w15-lousada-2-2026-ferrer-perez-vs-maloney-r1.json
 ab2d7596888a8571db9f39d16dd179e2b693b85516bc151bc816ff36bdcfaf31  records/itf-w15-lousada-2-2026-fontenel-vs-bekker-r1.json
+10e85c23771b0f478965b5097aa374f449f3669e9de9b09d802779973a47d3f4  records/itf-w15-lousada-2-2026-fontenel-vs-blazkova-r1.json
 5120a424c87c432b114868423d86adcad3931f0cc0a95b434972ee75bac8906e  records/itf-w15-lousada-2-2026-iankovskaia-vs-novais-r1.json
+6ccbcccf27f44f81d48c5a33b0e612c58ad1287fe0beba0a23e211b1194d60c3  records/itf-w15-lousada-2-2026-makarova-vs-jialin-r1.json
 05e9ceaca3490f962392851e399653a4531a00ccf67a26d3382ecaea7226032a  records/itf-w15-lousada-2-2026-novais-vs-losciale-r1.json
 8328761a7df3acfc230ae4060b8a249b27b283263b30fb717be21307b8dd54d7  records/itf-w15-lousada-2-2026-pawelska-vs-chiarello-r1.json
 8932f14ce01a2344dada9f39a673993b5947b23f589c0dbdf5314068a07e59ae  records/itf-w15-lousada-2-2026-reva-vs-jialin-r1.json
@@ -572,6 +575,7 @@ a1a27a059eb8b9b338348ea1eea52085df88d398c30cb627b5c80765544feed5  records/trnava
 1bd2dd4fd3db68772bf0be72f959e489a96b572cdb05c548427d302d5d060432  records/trnava-challenger-2026-catry-vs-barton-r32-r1.json
 b568082f5261bf297a61d7f35d5284511a14260adb1b236d50506b3f0ed06899  records/trnava-challenger-2026-heck-vs-siniakov-r32-r1.json
 d38ee065790bb699537f89091c826ad8a3cadbdf6c0fc4a60b2e73ccadaab8e9  records/trnava-challenger-2026-hemery-vs-miyoshi-r32-r1.json
+e9e01dc2e4b642708531eadc47b7e21c190556a1c3e66490d54db899a1be270e  records/trnava-challenger-2026-ivanov-vs-wiskandt-qf-r1.json
 e78c7ec8a662ed36bb5c3b0c2873d67d49d21166f6c113c41e7708ec2108a06f  records/trnava-challenger-2026-karol-vs-catry-qf-r1.json
 1ce35b9c3076f976a0fb7b80e19b7e9ab19ed3199801e6aed776c3fb0430706b  records/trnava-challenger-2026-maxted-vs-kingsley-r32-r1.json
 f544adf052d11060ba9b0e201283baf618f7ece8e93c560939daada8fe2c8d29  records/trnava-challenger-2026-maxted-vs-ursu-r16-r1.json
@@ -589,6 +593,7 @@ e6bd75ecd7640718e08e90a452f97f14027dfa4025ce0ece9fddd7ca48cc0b15  records/trnava
 90ead2eeb9e25e02e96a9d6705220d0f47fff7acfaed3f99607454616cf83c28  records/trnava-challenger-2026-ursu-vs-baum-r32-r1.json
 b187d9569e74c9df7c0ba3aae9105820cb748d569d18a7327087b1f4f2f39d8f  records/trnava-challenger-2026-wiskandt-vs-chan-r16-r1.json
 64919fdf02ba737ad007235f3643a066dd27f4144212eba17c9e13e70bc068be  records/trnava-challenger-2026-wiskandt-vs-recek-r32-r1.json
+5bc9296b35b1229e251d6edbcd19dabd9cedd5eb94d03ced5222bfa4cd51d5ad  records/trnava-challenger-2026-young-vs-siniakov-qf-r1.json
 d981e9fcff1d4e19e324bb530b3a3ccd6e2abde276a1673138d985775fe72a07  records/wta-finals-2026-andreeva-vs-muchova-rr-r1.json
 16076afe10e4e8da00acad375f1bd67b83b9993dbf3374d8b3ba6b587c284eb1  records/wta-finals-2026-andreeva-vs-shnaider-rr-r1.json
 92a04fe86650a54008e29cd4cceb3bc22f443b8c339cdc20399362215574b7bf  records/wta-finals-2026-kostyuk-vs-gauff-rr-r1.json
