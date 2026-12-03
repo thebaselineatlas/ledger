@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 574,
+ "count": 580,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11884,9 +11884,9 @@
   },
   {
    "name": "angers-2026-zavatska-vs-burel-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "79ea2284a51b271fd2c9704f6c51438af8d136092828c4452170466ca088dfc2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -17160,6 +17160,186 @@
     "season": 2026,
     "start_utc": "2026-12-04T05:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-20-2026-berto-vs-waldner-r1",
+   "state": "tba-locked",
+   "sha256": "a17605cc12300a63ba024c5ca71f097311a74505f19debac7e97260cd2577c98",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-20",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T20:11:30Z",
+    "match": "itf-m15-sharm-elsheikh-20-2026-berto-vs-waldner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Berto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.612045,
+     0.387955
+    ],
+    "players": [
+     "lorenzo-berto",
+     "niklas-waldner"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-20-2026-brouwer-vs-iakubenko-r1",
+   "state": "tba-locked",
+   "sha256": "2fb66985c12488475a49a65c1d86891704ca82f7cb6eea50824e423d8256324f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-20",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T20:11:30Z",
+    "match": "itf-m15-sharm-elsheikh-20-2026-brouwer-vs-iakubenko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brouwer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.71843,
+     0.28157
+    ],
+    "players": [
+     "gijs-brouwer",
+     "volodymyr-iakubenko"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-20-2026-paardekooper-vs-kukasian-r1",
+   "state": "tba-locked",
+   "sha256": "d67c5ce4d05aca7bd5e0c1d08978b8d5e20e535ab4ca223a2570d1be7b9bf1da",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-20",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T20:11:30Z",
+    "match": "itf-m15-sharm-elsheikh-20-2026-paardekooper-vs-kukasian",
+    "model": "v1.1-2026-12",
+    "most_likely": "Paardekooper in 2",
+    "most_likely_score": "",
+    "p": [
+     0.599354,
+     0.400646
+    ],
+    "players": [
+     "stijn-paardekooper",
+     "artur-kukasian"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher-r1",
+   "state": "tba-locked",
+   "sha256": "45d15ae533bc1ede123fdfa70280e1992b7132b201e06ee60704eb24af969bb9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-sharm-elsheikh-22",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T20:11:30Z",
+    "match": "itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher",
+    "model": "v1.1-2026-12",
+    "most_likely": "Daems in 2",
+    "most_likely_score": "",
+    "p": [
+     0.566245,
+     0.433755
+    ],
+    "players": [
+     "josy-daems",
+     "stephanie-judith-visscher"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-sharm-elsheikh-22-2026-ma-vs-alhussein-abdel-aziz-r1",
+   "state": "tba-locked",
+   "sha256": "9bd385ebdab23c51ec39f74deea3b08ba012d32dd5dee87e13f0c93deece1265",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-sharm-elsheikh-22",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T20:11:30Z",
+    "match": "itf-w15-sharm-elsheikh-22-2026-ma-vs-alhussein-abdel-aziz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.855422,
+     0.144578
+    ],
+    "players": [
+     "connie-ma",
+     "lamis-alhussein-abdel-aziz"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-sharm-elsheikh-22-2026-terentyeva-vs-perapekhina-r1",
+   "state": "tba-locked",
+   "sha256": "840ce232057ddea014727a7d2d333febba7a9dd2542d9495952e3e904d6ae6c4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-sharm-elsheikh-22",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T20:11:30Z",
+    "match": "itf-w15-sharm-elsheikh-22-2026-terentyeva-vs-perapekhina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Perapekhina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.100597,
+     0.899403
+    ],
+    "players": [
+     "alisa-terentyeva",
+     "yuliya-perapekhina"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T08:00:00Z",
+    "tour": "wta"
    }
   },
   {
