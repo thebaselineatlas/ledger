@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 395,
+ "count": 396,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11819,6 +11819,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "angers-2026-zavatska-vs-burel-r16-r1",
+   "state": "tba-locked",
+   "sha256": "79ea2284a51b271fd2c9704f6c51438af8d136092828c4452170466ca088dfc2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T06:10:17Z",
+    "match": "angers-2026-zavatska-vs-burel-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Burel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.257001,
+     0.742999
+    ],
+    "players": [
+     "katarina-zavatska",
+     "clara-burel"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T18:00:00Z",
     "tour": "wta"
    }
   },
