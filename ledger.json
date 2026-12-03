@@ -11854,9 +11854,9 @@
   },
   {
    "name": "angers-2026-podrez-vs-falkowska-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1af8e1fa9efe972677a178bfbf40be849df3647f4a27d70142a85edf5c5e5b6a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
