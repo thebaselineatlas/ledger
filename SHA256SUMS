@@ -123,6 +123,7 @@ e4afdc820176cc196280a0399c9d3f9497a0b3a4c6d10f4a3653a83fa2736d34  records/chisin
 03b7b5af1d8830b4ef1ed75af03599afb348d27d52bc1ad6656a18336cf515ed  records/chisinau-2-challenger-2026-ivanovski-vs-yevseyev-r32-r1.json
 da64965e716caae1285a663349fd0e2ab5072f8888e66ccc239f7c9ed5371e46  records/chisinau-2-challenger-2026-jeff-planinsek-vs-purtseladze-r32-r1.json
 75b56c19d6468b5989df75f780366d9f06da13f433742b77ed9963fe06878e4b  records/chisinau-2-challenger-2026-mchugh-vs-teodor-pieleanu-r32-r1.json
+880a5a0b3d866d8590a54c7f09e6eb51a80f3ca4afa5098bd39d7618f7e82a94  records/chisinau-2-challenger-2026-monday-vs-faurel-qf-r1.json
 757c3d9155e4f1d316753fc6c556b75cd03c29e14425661551ae629570e99d33  records/chisinau-2-challenger-2026-monday-vs-mchugh-r16-r1.json
 9b94f7cca8af682e62913efd1dc04c980d4e3fdd88e44f3d0a2c667eba657df0  records/chisinau-2-challenger-2026-prihodko-vs-monday-r32-r1.json
 e44eeec6094c0fde48bb7eb4f47995c9315522e1fd6a63e7da10dd20fa02441a  records/chisinau-2-challenger-2026-rottoli-vs-boitan-r32-r1.json
@@ -310,8 +311,10 @@ eed14affb329f697858aa21ca01739aa10207d28b0b5c690ebbe114e3325d931  records/itf-m2
 91ad862b7611e06c5b5b19283b5fce0d0ad3bd4d31eebafba6f835a6c244c0b5  records/itf-m25-monastir-8-2026-ajdukovic-vs-echeverria-r1.json
 5df9b245e506637d9bf6e8ddf2556ecf17dd801e75f36d67defa4d6f8edc5efa  records/itf-m25-monastir-8-2026-burdet-vs-rahmani-r1.json
 dd8b6cb6641e8ed6a819a4a41138988675bad5b2e902696e694646f3f6b6dbf7  records/itf-m25-monastir-8-2026-carboni-vs-iannaccone-r1.json
+e6f5e4272afe754ed966ad965138e9008f5f64f27e4da368436c8e120cd07312  records/itf-m25-monastir-8-2026-echeverria-vs-pankin-r1.json
 5733854c9c869015109d20bdd16516e289f728bfab8233fccae8082d12f92f60  records/itf-m25-monastir-8-2026-jamji-vs-pankin-r1.json
 b2080e71606d39c04075da2c2cd517f84eaba128f3bc8d2c061dba5019b33d43  records/itf-m25-monastir-8-2026-kelm-vs-blaydes-r1.json
+8ecdf5decde2e8550b887d6ee53cbe40bcba6165a42242eed97ce10bb71e1e9f  records/itf-m25-monastir-8-2026-kelm-vs-lagutin-r1.json
 a4c3e05b978624b07c721c330cf6db0a706fb08aa72b0a13271d819c3f1bf9ca  records/itf-m25-monastir-8-2026-pereira-vs-carboni-r1.json
 e8998859905e1c7c1c345a7d67c1a6ed39eec80520932d85d489511ba28bf4bd  records/itf-m25-monastir-8-2026-pereira-vs-primucci-r1.json
 166afb80cbacc5e677381e71e87d4cbe7e710a46e4ab0dd0811a7b908f3113bb  records/itf-m25-monastir-8-2026-perez-contri-vs-sahtali-r1.json
@@ -360,7 +363,9 @@ ab2d7596888a8571db9f39d16dd179e2b693b85516bc151bc816ff36bdcfaf31  records/itf-w1
 a93014e9b8fe826fe301dae046556a4c07de5f8f903d70f466c470d128a74a70  records/itf-w15-lousada-2-2026-tomase-vs-makarova-r1.json
 62c4918036b551f3c37f786b3db439ec4bab01dddc3a8508b40f570fe4786fc8  records/itf-w15-melilla-2026-cabassers-morros-vs-drobysheva-r1.json
 a75f0c3d863f56c78bb9f8dcd3abf76c8fe16494f085d20b8ee4247fffe2ec54  records/itf-w15-melilla-2026-corvi-vs-bienzobas-fernandez-r1.json
+73e09d9da516f820a176521e870fae07b30b59ef41ea8b77fe640dc3828ab287  records/itf-w15-melilla-2026-corvi-vs-ruan-r1.json
 ae0d32b76644be8c458ad04fd5e847aa70562db446a96a4ebb4baa2cf617a41d  records/itf-w15-melilla-2026-giraldi-requena-vs-teixido-garcia-r1.json
+12c9bc452f191d78af099a6c589c716c7077304b6a2a0769ab0375779d45fa75  records/itf-w15-melilla-2026-natal-vs-bojovic-r1.json
 aec2e64a045ae4c758f705506d6852e1da483b81254abbc21e706a110d2a6b6a  records/itf-w15-melilla-2026-natal-vs-paun-r1.json
 eca534f6e71f23829a3d29c741030a419e33d3fb0a296f714d884b77e52a5a6d  records/itf-w15-melilla-2026-ruan-vs-teixido-garcia-r1.json
 cb006fbd006a158840d044d5fd18238fadefa9e2f944f8899b335941a9953aeb  records/itf-w15-melilla-2026-sarganella-vs-bojovic-r1.json
@@ -518,9 +523,11 @@ d5e3e495c1d1fe58e0753041231774ca94277256ae6a33e4264d011d5d57dd91  records/soma-b
 b4c15c758388cbfc0fc91733f81c2a754150f566a850b00dab47821e2e0e9fe9  records/soma-bay-2-challenger-2026-hussey-vs-borg-r16-r1.json
 95e32fb147c3d3e2c7ddb6dde37a6b6b4a67b44ba5121c0e1d66aba72e887811  records/soma-bay-2-challenger-2026-hussey-vs-marek-r32-r1.json
 117b78cf9a398b6a10a91aa7bce2bc28add8578b45d9e3947147a134fda8970c  records/soma-bay-2-challenger-2026-lazarov-vs-misolic-r32-r1.json
+40ac84cc885d8e405407b1bd0c87556d0aea60bbdc1a841d0532e42a4d1d27e1  records/soma-bay-2-challenger-2026-makk-vs-oetzbach-qf-r1.json
 c5c6f1c254b9a3ab7776667af1edf902b691fec3e219987b522408ec0ab9cb04  records/soma-bay-2-challenger-2026-makk-vs-sciahbasi-r32-r1.json
 5ec87f59b8796118faacd03fe12f3f29e90131a911b4990602a2c9577d8578c7  records/soma-bay-2-challenger-2026-milev-vs-funk-r32-r1.json
 f23b9875e58e1b714954f0c41ad85f708f54d83904f220250aba444dc43e6102  records/soma-bay-2-challenger-2026-milev-vs-gulin-r16-r1.json
+e24d194dcfc3649854a74ee0688a6a37e8435dde6fefb19f39b1faf2a70fe32b  records/soma-bay-2-challenger-2026-misolic-vs-naw-qf-r1.json
 c1e8d0e3f67c967a05e5e6389dd6b11105d20feade8f0e6410e101f9835ccb08  records/soma-bay-2-challenger-2026-naw-vs-giustino-r32-r1.json
 7009e9295cfd581e1bdac6dc327630521d85d4984a871fb9fede463b2842a1b1  records/soma-bay-2-challenger-2026-oetzbach-vs-jubb-r32-r1.json
 9efe24a1db5055f835fc8b0aa46efec41034ac6e84ffd79c6b6869d12b2fe1bd  records/soma-bay-2-challenger-2026-ouakaa-vs-gulin-r32-r1.json

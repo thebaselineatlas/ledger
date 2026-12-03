@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 606,
+ "count": 613,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11853,6 +11853,36 @@
    }
   },
   {
+   "name": "chisinau-2-challenger-2026-monday-vs-faurel-qf-r1",
+   "state": "tba-locked",
+   "sha256": "880a5a0b3d866d8590a54c7f09e6eb51a80f3ca4afa5098bd39d7618f7e82a94",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "chisinau-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "chisinau-2-challenger-2026-monday-vs-faurel-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Faurel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.497441,
+     0.502559
+    ],
+    "players": [
+     "johannus-monday",
+     "thomas-faurel"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "angers-2026-podrez-vs-falkowska-r16-r1",
    "state": "tba-graded",
    "sha256": "1af8e1fa9efe972677a178bfbf40be849df3647f4a27d70142a85edf5c5e5b6a",
@@ -11939,6 +11969,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-03T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "soma-bay-2-challenger-2026-misolic-vs-naw-qf-r1",
+   "state": "tba-locked",
+   "sha256": "e24d194dcfc3649854a74ee0688a6a37e8435dde6fefb19f39b1faf2a70fe32b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "soma-bay-2-challenger-2026-misolic-vs-naw-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Misolic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.720751,
+     0.279249
+    ],
+    "players": [
+     "filip-misolic",
+     "hazem-naw"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
     "tour": "atp"
    }
   },
@@ -16683,6 +16743,36 @@
    }
   },
   {
+   "name": "soma-bay-2-challenger-2026-makk-vs-oetzbach-qf-r1",
+   "state": "tba-locked",
+   "sha256": "40ac84cc885d8e405407b1bd0c87556d0aea60bbdc1a841d0532e42a4d1d27e1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "soma-bay-2-challenger-2026-makk-vs-oetzbach-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.666035,
+     0.333965
+    ],
+    "players": [
+     "peter-makk",
+     "adrian-oetzbach"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-monastir-8-2026-pereira-vs-carboni-r1",
    "state": "tba-locked",
    "sha256": "a4c3e05b978624b07c721c330cf6db0a706fb08aa72b0a13271d819c3f1bf9ca",
@@ -16799,6 +16889,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-8-2026-echeverria-vs-pankin-r1",
+   "state": "tba-locked",
+   "sha256": "e6f5e4272afe754ed966ad965138e9008f5f64f27e4da368436c8e120cd07312",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-8",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "itf-m25-monastir-8-2026-echeverria-vs-pankin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pankin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.455452,
+     0.544548
+    ],
+    "players": [
+     "john-echeverria",
+     "semen-pankin"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
     "tour": "atp"
    }
   },
@@ -16980,6 +17100,36 @@
     "season": 2026,
     "start_utc": "2026-12-03T16:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-8-2026-kelm-vs-lagutin-r1",
+   "state": "tba-locked",
+   "sha256": "8ecdf5decde2e8550b887d6ee53cbe40bcba6165a42242eed97ce10bb71e1e9f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-8",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "itf-m25-monastir-8-2026-kelm-vs-lagutin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lagutin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.252497,
+     0.747503
+    ],
+    "players": [
+     "yannik-kelm",
+     "pavel-lagutin"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -17793,6 +17943,36 @@
    }
   },
   {
+   "name": "itf-w15-melilla-2026-natal-vs-bojovic-r1",
+   "state": "tba-locked",
+   "sha256": "12c9bc452f191d78af099a6c589c716c7077304b6a2a0769ab0375779d45fa75",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-melilla",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "itf-w15-melilla-2026-natal-vs-bojovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bojovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.257146,
+     0.742854
+    ],
+    "players": [
+     "lucia-natal",
+     "jana-bojovic"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-42-2026-morais-vs-jade-r1",
    "state": "tba-locked",
    "sha256": "6cb6c9260ab70fcacaa21e5bfdd6afc5ba9c7f22afafe2dedca0a61684579fcb",
@@ -18060,6 +18240,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T10:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-melilla-2026-corvi-vs-ruan-r1",
+   "state": "tba-locked",
+   "sha256": "73e09d9da516f820a176521e870fae07b30b59ef41ea8b77fe640dc3828ab287",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-melilla",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T22:41:23Z",
+    "match": "itf-w15-melilla-2026-corvi-vs-ruan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Corvi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.746199,
+     0.253801
+    ],
+    "players": [
+     "aurora-corvi",
+     "zi-ying-ruan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T10:30:00Z",
+    "tour": "wta"
    }
   },
   {
