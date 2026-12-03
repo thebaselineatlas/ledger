@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 568,
+ "count": 574,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12244,9 +12244,9 @@
   },
   {
    "name": "itf-m15-lima-2026-zeitune-vs-connel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f176fdcd5938e60e3a5dd7f744386e59d465343e018a5715e9c6f67dfd87cecf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -12904,9 +12904,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-manning-vs-munkhammar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a9cfe233c37a406dd13e837588ec7838a86c02bc363c69aaf541742a02591532",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -13624,9 +13624,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-torres-vs-gomez-osorio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "76e29ac879a38887f1781e4fa35f3f4ee932ae0ac7489f6839df6c6b3bcd1b91",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -14224,9 +14224,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-garcia-vs-bynoe-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d26f5de96e73e0b4adcdf75726a0697b4794314620c6862c45ad3f864084116d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -14344,9 +14344,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-gima-vs-virgili-berini-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f7fc00ec4a3ac74d4b7e86af9d07d558cfa3d34cfe33c2bcdcf6a4ae153f1db9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -15184,9 +15184,9 @@
   },
   {
    "name": "itf-w15-lima-2026-moyano-vs-zharkikh-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eee42b5ef1be3682807406b8dbd47c2b54870f596589d1974e372a8001c211a3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -16174,9 +16174,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-mettraux-vs-gatica-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9d4a005fa5bc54ee60c0ab7b19feace1df6503c191adb85d4b125a1c39e459e2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16294,9 +16294,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-zantedeschi-vs-pulchartova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "65d7020f618e1e90ed6dda8411c38528aa78990777e93ff09e8733946f4c9533",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16324,9 +16324,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-zamburek-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "84b1644cabcd45c6318b4b5b74b0b86c81213533b7ecf20a3d7759d512b2a797",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -16893,6 +16893,156 @@
    }
   },
   {
+   "name": "itf-w15-antalya-10-2026-amiraghyan-vs-petkovic-r1",
+   "state": "tba-locked",
+   "sha256": "5b04abbddb395d7bbae9dc3396ba7245fe443b5a317bb3cd2c716b6a4d19ea40",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-10",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T19:40:22Z",
+    "match": "itf-w15-antalya-10-2026-amiraghyan-vs-petkovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Amiraghyan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.570078,
+     0.429922
+    ],
+    "players": [
+     "ani-amiraghyan",
+     "anna-petkovic"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T07:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-10-2026-jankovic-vs-tsujioka-r1",
+   "state": "tba-locked",
+   "sha256": "388c42a4b2e2887cb665e72d91cf252311f56e7d9c17b7388682b09562bae6dd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-10",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T19:40:22Z",
+    "match": "itf-w15-antalya-10-2026-jankovic-vs-tsujioka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tsujioka in 2",
+    "most_likely_score": "",
+    "p": [
+     0.355134,
+     0.644866
+    ],
+    "players": [
+     "masa-jankovic",
+     "shiho-tsujioka"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T07:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-10-2026-noguchi-vs-trevisan-r1",
+   "state": "tba-locked",
+   "sha256": "392b6825e0d6a8ebb7424456afcd6cec0724c37a43c6a79c6fffc35e1d216540",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-10",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T19:40:22Z",
+    "match": "itf-w15-antalya-10-2026-noguchi-vs-trevisan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Trevisan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.430158,
+     0.569842
+    ],
+    "players": [
+     "sae-noguchi",
+     "federica-trevisan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T07:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-10-2026-basile-vs-ujvary-r1",
+   "state": "tba-locked",
+   "sha256": "1dd7635447a98423752a1f5a0e6f137daaea41cd7debd452a6d971be1f18e9c1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-10",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T19:40:22Z",
+    "match": "itf-m15-antalya-10-2026-basile-vs-ujvary",
+    "model": "v1.1-2026-12",
+    "most_likely": "Basile in 2",
+    "most_likely_score": "",
+    "p": [
+     0.501108,
+     0.498892
+    ],
+    "players": [
+     "alessio-basile",
+     "matthias-ujvary"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-10-2026-behrmann-vs-miletich-r1",
+   "state": "tba-locked",
+   "sha256": "4e8e7ce9da1a6c8d90b52cd9b5a9650d31fd8554cdb817e78d7731b41ba1ddcc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-10",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T19:40:22Z",
+    "match": "itf-m15-antalya-10-2026-behrmann-vs-miletich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Behrmann in 2",
+    "most_likely_score": "",
+    "p": [
+     0.775783,
+     0.224217
+    ],
+    "players": [
+     "thilo-behrmann",
+     "iannis-miletich"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-islamabad-3-2026-alkotop-vs-palan-r1",
    "state": "tba-locked",
    "sha256": "697f087a0173eab5ef7858aef68ad250324c3441e38a72a659ef60f39cebda86",
@@ -17039,6 +17189,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T18:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-raquillet-vs-kountourakis-r32-r1",
+   "state": "tba-locked",
+   "sha256": "e6b254942e745262455ca4e5534db97b0921c229702a1a78e590a800ffa93507",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T19:40:22Z",
+    "match": "hersonissos-5-challenger-2026-raquillet-vs-kountourakis-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Raquillet in 2",
+    "most_likely_score": "",
+    "p": [
+     0.76996,
+     0.23004
+    ],
+    "players": [
+     "leo-raquillet",
+     "ioannis-kountourakis"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-04T07:30:00Z",
     "tour": "atp"
    }
   }
