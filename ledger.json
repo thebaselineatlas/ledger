@@ -11614,9 +11614,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-feldbausch-vs-rottoli-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e4afdc820176cc196280a0399c9d3f9497a0b3a4c6d10f4a3653a83fa2736d34",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
