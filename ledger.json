@@ -10774,9 +10774,9 @@
   },
   {
    "name": "trnava-challenger-2026-maxted-vs-ursu-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f544adf052d11060ba9b0e201283baf618f7ece8e93c560939daada8fe2c8d29",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -11674,9 +11674,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-hussey-vs-borg-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b4c15c758388cbfc0fc91733f81c2a754150f566a850b00dab47821e2e0e9fe9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
