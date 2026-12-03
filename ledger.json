@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 388,
+ "count": 394,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -10983,6 +10983,36 @@
    }
   },
   {
+   "name": "bogota-2-challenger-2026-mena-vs-claverie-r16-r1",
+   "state": "tba-locked",
+   "sha256": "ef8b5fe3bcfadebb4456409b96f339cecaa2acaeaf093f3b4112e0267a6eb3d2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T03:10:15Z",
+    "match": "bogota-2-challenger-2026-mena-vs-claverie-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Mena in 2",
+    "most_likely_score": "",
+    "p": [
+     0.647223,
+     0.352777
+    ],
+    "players": [
+     "facundo-mena",
+     "lorenzo-claverie"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-pietri-vs-castagnola-r32-r1",
    "state": "tba-locked",
    "sha256": "20a3a5a466ca1819a0a3bd740560d2ed77851a58349c1e69015018b833e97288",
@@ -11129,6 +11159,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-02T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "quito-2026-labrana-vs-semenistaja-r16-r1",
+   "state": "tba-locked",
+   "sha256": "0b856f78b8e7bebf72803f6b0cf92ae304a4640e840f5747d5b7040e01fcfb73",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T03:10:15Z",
+    "match": "quito-2026-labrana-vs-semenistaja-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Semenistaja in 2",
+    "most_likely_score": "",
+    "p": [
+     0.181434,
+     0.818566
+    ],
+    "players": [
+     "fernanda-labrana",
+     "darja-semenistaja"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "quito-2026-rencheli-vs-cherubini-r16-r1",
+   "state": "tba-locked",
+   "sha256": "f1db49d09644902f1896f447e34ddfc5c48b9965d2b778ca5960a17cfb774fc0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T03:10:15Z",
+    "match": "quito-2026-rencheli-vs-cherubini-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Cherubini in 2",
+    "most_likely_score": "",
+    "p": [
+     0.332983,
+     0.667017
+    ],
+    "players": [
+     "abigail-rencheli",
+     "diletta-cherubini"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "quito-2026-vogt-vs-tona-r16-r1",
+   "state": "tba-locked",
+   "sha256": "40582fee5699752ebb3dd3f7a295a6135955b40e8a5f59517698fb5e7d01b90f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T03:10:15Z",
+    "match": "quito-2026-vogt-vs-tona-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Vogt in 2",
+    "most_likely_score": "",
+    "p": [
+     0.614068,
+     0.385932
+    ],
+    "players": [
+     "marie-vogt",
+     "miriana-tona"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "bogota-2-challenger-2026-tobon-vs-david-turcanu-r16-r1",
+   "state": "tba-locked",
+   "sha256": "c93f58b83f772650bf70680fd98f9b35afb5cb7d96d174e6aa3aeb45f5dd6664",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T03:10:15Z",
+    "match": "bogota-2-challenger-2026-tobon-vs-david-turcanu-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Tobon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.70924,
+     0.29076
+    ],
+    "players": [
+     "miguel-tobon",
+     "radu-david-turcanu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T15:00:00Z",
     "tour": "atp"
    }
   },
@@ -11310,6 +11460,36 @@
     "season": 2026,
     "start_utc": "2026-12-02T03:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "quito-2026-strakhova-vs-reasco-gonzalez-r16-r1",
+   "state": "tba-locked",
+   "sha256": "0cdb1bf77cb50419d3ead3600c93b65f06d0ef84fedd2c0bf878e1a6e7df8809",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T03:10:15Z",
+    "match": "quito-2026-strakhova-vs-reasco-gonzalez-r16",
+    "model": "v1.0-2026-11",
+    "most_likely": "Strakhova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.629479,
+     0.370521
+    ],
+    "players": [
+     "valeriya-strakhova",
+     "mell-reasco-gonzalez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T15:00:00Z",
+    "tour": "wta"
    }
   },
   {

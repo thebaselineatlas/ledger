@@ -66,6 +66,7 @@ e20f14f67c08caea73e013f97c8b402a932d1d6e18e0f33c01dd84148139cb08  records/bogota
 7ab9cc31bc50007b6e67fc7426934de61f65e2b8c6f2b996eb5b7cdc80cd1818  records/bogota-2-challenger-2026-heredia-vs-haita-r16-r1.json
 509608d4cd3c70c748b4635045d6f2de9d6e9e608c9d3f968355bb0d8941512e  records/bogota-2-challenger-2026-jarry-vs-monzon-r16-r1.json
 734c3a0b7732af6463f8efdb78859cf706ca239916d1f4d3c723bda082479510  records/bogota-2-challenger-2026-magadan-vs-meligeni-rodrigues-alves-r16-r1.json
+ef8b5fe3bcfadebb4456409b96f339cecaa2acaeaf093f3b4112e0267a6eb3d2  records/bogota-2-challenger-2026-mena-vs-claverie-r16-r1.json
 d1c2eec0a1d1a69538f40fc036d99ac48b8a44133c0da68a3db0bf7ee0a59247  records/bogota-2-challenger-2026-mena-vs-covato-r32-r1.json
 576d6d365ceebd230ea3889f8969fece45ea0c93fb19ab61f217cbbbfeec129d  records/bogota-2-challenger-2026-monzon-vs-farjat-r32-r1.json
 1f36463049d40bd682b4cd1b274e7cbf67f70709a221cdb12a2b141b7874a67f  records/bogota-2-challenger-2026-nikles-vs-kozlov-r32-r1.json
@@ -73,6 +74,7 @@ d1c2eec0a1d1a69538f40fc036d99ac48b8a44133c0da68a3db0bf7ee0a59247  records/bogota
 15e7e5fa7586ce3be73ac66c32d36e3f24e5df5821f26a5aff1e68c383bfd712  records/bogota-2-challenger-2026-sebastian-gomez-vs-meligeni-rodrigues-alves-r32-r1.json
 86960bf5b329ce7d2f96f1603548f7440fd46af0adb1f72baa0261be8cf84399  records/bogota-2-challenger-2026-sebastian-osorio-vs-tobon-r32-r1.json
 504512ca7f8ca851be4b210b0e175e220bf8f87c4812a494495affb6ccbfba18  records/bogota-2-challenger-2026-tenti-vs-dellien-r32-r1.json
+c93f58b83f772650bf70680fd98f9b35afb5cb7d96d174e6aa3aeb45f5dd6664  records/bogota-2-challenger-2026-tobon-vs-david-turcanu-r16-r1.json
 899438bc16cf12be61e738d77ca238d3d9a13112488d471ee3c02bf3d752bdd0  records/buenos-aires-2026-ayala-vs-burillo-r32-r1.json
 7555ba0a8af7c2e2efbf19e3369939dc5c9bd760a54bd15dd9cb99fd94b1e7df  records/buenos-aires-2026-bonardi-vs-monnet-r32-r1.json
 7817dd19895df863c4c2d8232ac97f188c0834ccaefab0b2c5ebfeb3fe96b195  records/buenos-aires-2026-bosio-vs-samson-r32-r1.json
@@ -254,6 +256,7 @@ bd1fede8479e63d3aa3e5d0fe3cfab3427b9baeee618532e3a41c7eaa572ce24  records/playfo
 a932ed73599b0688328a92f66f9d21933961cef30ebfc5e1babd285a35790cd3  records/quito-2026-kulambayeva-vs-colmegna-r32-r1.json
 cb2179c20f4e173a312cec82d2fdd8e14c7884b7b5ac46b1a3beec8e0e8e91e4  records/quito-2026-kulambayeva-vs-zolotareva-r16-r1.json
 e294c4dee692146d5668acf83e3279655e45d4a1accde812f5c9e619c883a72b  records/quito-2026-labrana-vs-ayala-r32-r1.json
+0b856f78b8e7bebf72803f6b0cf92ae304a4640e840f5747d5b7040e01fcfb73  records/quito-2026-labrana-vs-semenistaja-r16-r1.json
 122c06105d66428bc9766356eb1a8503aabdcef0d7b4825a735ac156405f4e8c  records/quito-2026-lepchenko-vs-rencheli-r32-r1.json
 cd6ac59ea566cca07f5f24e33933aceb5039967a4301e9db808a92ea26e9908b  records/quito-2026-ma-vs-hercog-r32-r1.json
 3092f2f9f8966afc118b78b770a80cc221ef4bb528413aadc68bae75ede69602  records/quito-2026-maria-vs-larraya-guidi-r32-r1.json
@@ -262,12 +265,15 @@ e63a668ec80b98fb99945ff2c09465dc3146bb43b8950af4c9789e44f1318d01  records/quito-
 40bc27f3e376a663ae8c01f509603d7e3762d9b2f63108c5fd95573e302ad0e0  records/quito-2026-oz-vs-fernandez-r32-r1.json
 f4845e214dd542df2030ef891608b833414a13827b674a9d8d7ad94ec69b1df7  records/quito-2026-oz-vs-hercog-r16-r1.json
 a699bc1e7aed27640e9ad9a798503f6e892246ebdc7187a2a98ab5c0bc15259c  records/quito-2026-reasco-gonzalez-vs-osborne-r32-r1.json
+f1db49d09644902f1896f447e34ddfc5c48b9965d2b778ca5960a17cfb774fc0  records/quito-2026-rencheli-vs-cherubini-r16-r1.json
 72668bdb875528da9a5eb9b33e2df0cc8d4d8130a487f4f93aba221aadafa21f  records/quito-2026-riera-vs-alves-r16-r1.json
 40dd3a3497a18dbd925419d855fda2cb698091710648db90702fd496e03a122c  records/quito-2026-riera-vs-gonzalez-daniele-r32-r1.json
+0cdb1bf77cb50419d3ead3600c93b65f06d0ef84fedd2c0bf878e1a6e7df8809  records/quito-2026-strakhova-vs-reasco-gonzalez-r16-r1.json
 e02fa83acb930c48d062c42a62dc077ea6c76a3b32479707770679c82bb5eebf  records/quito-2026-teixido-garcia-vs-alves-r32-r1.json
 8492a2b5b70b438a06badefdab7f7dc945481641a21b3134439fb583dbca16c7  records/quito-2026-tona-vs-papamichail-r32-r1.json
 9949623cf675bf33ecc0f4041b263b6032c50a57d5d86d23f8994cf18a58816f  records/quito-2026-vargas-vs-pigossi-r32-r1.json
 62b14c4ac99124e8da988895e9deb73c182f368e002ff280857ac27102f888dc  records/quito-2026-vogt-vs-romero-r32-r1.json
+40582fee5699752ebb3dd3f7a295a6135955b40e8a5f59517698fb5e7d01b90f  records/quito-2026-vogt-vs-tona-r16-r1.json
 f26451ae89b2735a518a2b903ba343343581f8cf06e4cab3dd95761792fe9610  records/quito-2026-wolff-vs-strakhova-r32-r1.json
 add1e69a914f5e49b3f98745fd6c62ffb80836361a29515b3787b82f2881ebc5  records/quito-2026-zolotareva-vs-samson-r32-r1.json
 78d8e72fb4937d2268ad46fac3d9176ce94a2a5b3207f8207a6c9bc24ab03459  records/san-salvador-challenger-2026-alvarado-vs-carlos-alvarez-valdes-r32-r1.json
