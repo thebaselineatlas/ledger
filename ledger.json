@@ -14614,9 +14614,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-ivanova-vs-stoyanov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1823ed7a2d39a7a9ae019c45f209d1d5ac34306b2675e4a5ab807d322a9866e4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
