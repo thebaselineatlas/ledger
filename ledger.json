@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 552,
+ "count": 553,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -10830,6 +10830,36 @@
     "season": 2026,
     "start_utc": "2026-12-03T09:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "angers-2026-jacquemot-vs-falei-r16-r1",
+   "state": "tba-locked",
+   "sha256": "8647b3847419d7f790cc4b6abf8609b66ba817b87be64a5efeaff6a0a2d64d49",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T07:41:20Z",
+    "match": "angers-2026-jacquemot-vs-falei-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Falei in 2",
+    "most_likely_score": "",
+    "p": [
+     0.454473,
+     0.545527
+    ],
+    "players": [
+     "elsa-jacquemot",
+     "aliona-falei"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-03T19:30:00Z",
+    "tour": "wta"
    }
   },
   {
