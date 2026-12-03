@@ -13234,9 +13234,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-burdet-vs-rahmani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5df9b245e506637d9bf6e8ddf2556ecf17dd801e75f36d67defa4d6f8edc5efa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -13294,9 +13294,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-jamji-vs-pankin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5733854c9c869015109d20bdd16516e289f728bfab8233fccae8082d12f92f60",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -13324,9 +13324,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-potenza-vs-lagutin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a8a2805b5726dd686bd153fede9e56b79a1014f0697c706ee1928676d30c7d57",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -13864,9 +13864,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-anavatan-vs-iakubenko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae6230205935d703e04da022d7ce266cb87817c3ab2aa36e758422149f671c8a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -13894,9 +13894,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-brouwer-vs-lawlor-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4274dd8ffa86ddad293f264c171a5036b201189cb10bb475e791a81dd561661f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -13954,9 +13954,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-werblinski-vs-waldner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0fb5c0faddb3b1808e5203984bb4fc80c5f7996eea0178575f93bb455ce54e1e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -14584,9 +14584,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-allen-vs-grammatikopoulou-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "306ba52767e2ff691ac6b36106cf7079825fd7a3b0ccb33bc47521ff9ae40a1e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -15034,9 +15034,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-yoruk-vs-boehner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "41bc704ebc01ec53c849950ed94807878a91428e52030a6d0ce02c9f9f86866c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
@@ -15664,9 +15664,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-banks-vs-mansouri-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a159e4ec1fb7aff513966509e3595b191e48fca2145fe6d1b768b73c27977948",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
@@ -16354,9 +16354,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-hrabavets-vs-alhussein-abdel-aziz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7e0edbad40852b8da7aed77e4892806d20a1b4b26463e49a8c02878ee3312de6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -16384,9 +16384,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-ma-vs-el-sayed-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "70ab03a9518cb7ff46c3e9869075668064e70c9e153f24dcea698af589a31ad9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -16414,9 +16414,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d685aaca8471ae362e82c74187930d21e41198a3edc9dbb62af142023be1c8e1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -16444,9 +16444,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-pushkareva-vs-ezzat-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d56b2b65301281332da31c30354afe54a64ccb1f103d66054e5eadc34e2bca5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
