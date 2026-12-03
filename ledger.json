@@ -11344,9 +11344,9 @@
   },
   {
    "name": "angers-2026-dodin-vs-hodzic-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a2d339144ac48b3abe8578ad4411f7d0c036ecc033d4c189e0318b1a3ddb54ce",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -11734,9 +11734,9 @@
   },
   {
    "name": "temuco-challenger-2026-nefve-vs-soto-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d57542ae2c1468f6c730702d2529e9e552f2e15ed67c47d6cd44da112c845347",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
