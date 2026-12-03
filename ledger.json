@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 566,
+ "count": 568,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11284,9 +11284,9 @@
   },
   {
    "name": "quito-2026-vogt-vs-tona-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "40582fee5699752ebb3dd3f7a295a6135955b40e8a5f59517698fb5e7d01b90f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
@@ -11524,9 +11524,9 @@
   },
   {
    "name": "quito-2026-strakhova-vs-reasco-gonzalez-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0cdb1bf77cb50419d3ead3600c93b65f06d0ef84fedd2c0bf878e1a6e7df8809",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
@@ -16829,6 +16829,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-gurugram-2-2026-dipakbhai-kanabar-vs-yashina-r1",
+   "state": "tba-locked",
+   "sha256": "f65c715c1483953b5ef20864934df850a8ea2d9650470540c84954add620003c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-gurugram-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T18:10:32Z",
+    "match": "itf-w15-gurugram-2-2026-dipakbhai-kanabar-vs-yashina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dipakbhai Kanabar in 2",
+    "most_likely_score": "",
+    "p": [
+     0.640282,
+     0.359718
+    ],
+    "players": [
+     "jensi-dipakbhai-kanabar",
+     "ekaterina-yashina-neu"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T06:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-gurugram-2-2026-pankratova-vs-patil-r1",
+   "state": "tba-locked",
+   "sha256": "6d5c7806d4b1f47038cc3aafd47a899fddee8af9de5eee5e961c4aa13974d6f4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-gurugram-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-03T18:10:32Z",
+    "match": "itf-w15-gurugram-2-2026-pankratova-vs-patil",
+    "model": "v1.1-2026-12",
+    "most_likely": "M. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.793203,
+     0.206797
+    ],
+    "players": [
+     "pankratova-m",
+     "sonal-patil"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T06:00:00Z",
     "tour": "wta"
    }
   },
