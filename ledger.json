@@ -12124,9 +12124,9 @@
   },
   {
    "name": "itf-m15-lima-2026-nannelli-vs-bobo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "efd6261ca0c82868d924de189b5fe9137f3d3358725e0ae40caf48754c97e3ac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -14104,9 +14104,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-mccormick-vs-almeida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "950f5a5b2b19f68711e57bedc1742fac1ae591cb35a608cb281410a1c35138d2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -14164,9 +14164,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-schlagenhauf-vs-domenc-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "57b36cf9c849c217de5796ab774bf7de7345e8e5417acd268c18617764b6dd14",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -14314,9 +14314,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-foley-vs-knitter-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b15136c4a6e506bfa47a45a73d77d627649b480ba08299af6512addf5b9cbdbe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -15064,9 +15064,9 @@
   },
   {
    "name": "itf-w15-lima-2026-barrera-aguirre-vs-hayashida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "833676aa08905b4f48439a834778b129b80b421f664e8cabc54a5b641cd465d2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -16684,9 +16684,9 @@
   },
   {
    "name": "itf-w15-lima-2026-hernandez-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
