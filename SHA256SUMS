@@ -327,6 +327,7 @@ abdb99d557861029b330c702cdb7230cf079ff3672c49f6284c7642a3925b1ab  records/itf-m1
 0dc94e31ccb72fcdf8b0eb1d440f44331a93bfa1e92ec5935eec0b71da663477  records/itf-m25-barueri-2026-gava-vs-zanellato-r1.json
 eed14affb329f697858aa21ca01739aa10207d28b0b5c690ebbe114e3325d931  records/itf-m25-barueri-2026-malacarne-vs-tosetto-r1.json
 4e2b2cad61858b49ac2d906b0e9f15d4424a491857604b110cced878cd6bfde4  records/itf-m25-barueri-2026-oliveira-vs-noatto-r1.json
+65af4b2a3053fea78f827b83003e9c8ea6039f9b1b180153a2cdeaa00edddd8c  records/itf-m25-barueri-2026-orlov-vs-didoni-bonini-r1.json
 56c2f9f173bad38dc17bc60b40ad07bcfc5ae1537632d7c5504e1976da4d3466  records/itf-m25-barueri-2026-orlov-vs-garcia-finetto-r1.json
 9e7ddfe88f55c4ee0ce3f7eadce9a9d6237185fc01f9cd121c4aef8346a23407  records/itf-m25-barueri-2026-zancheta-vs-zanellato-r1.json
 91ad862b7611e06c5b5b19283b5fce0d0ad3bd4d31eebafba6f835a6c244c0b5  records/itf-m25-monastir-8-2026-ajdukovic-vs-echeverria-r1.json
@@ -342,10 +343,12 @@ e8998859905e1c7c1c345a7d67c1a6ed39eec80520932d85d489511ba28bf4bd  records/itf-m2
 a8a2805b5726dd686bd153fede9e56b79a1014f0697c706ee1928676d30c7d57  records/itf-m25-monastir-8-2026-potenza-vs-lagutin-r1.json
 a46c8be440b92d31f1e436fa88c873a250d1fb46f59720a54f3ced1ccd8a4139  records/itf-m25-monastir-8-2026-sahtali-vs-rahmani-r1.json
 c04d2b401dbb05c0f0eaa130c53f527346d61d811c606d0164248a847a5cc9e7  records/itf-m25-port-st-lucie-fl-2026-bolivar-idarraga-vs-bertimon-r1.json
+100d1eb28518349caccaeced793c8a86f328353528b58deb75eb241ea6d87587  records/itf-m25-port-st-lucie-fl-2026-domenc-vs-bolivar-idarraga-r1.json
 89d2a9b8c886e15dc5a6263421b9363b8b4bca7dbc9cc9ca924fafd8ca990c04  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe-r1.json
 d140120a9d320c1cda96d2d408d66ded129f43e5fb133fde1f23b58e07821c22  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-segura-r1.json
 d26f5de96e73e0b4adcdf75726a0697b4794314620c6862c45ad3f864084116d  records/itf-m25-port-st-lucie-fl-2026-garcia-vs-bynoe-r1.json
 468211da39baa441ce2bcd4152b9e21d9bb163a5eda415b98d6751d28295ad24  records/itf-m25-port-st-lucie-fl-2026-johnston-vs-johns-r1.json
+1cda1d38c1b0b8aa12d8455815c5be7aa08ef5402927a920375984239190ccc2  records/itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-mackenzie-r1.json
 b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03  records/itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-pignaton-r1.json
 950f5a5b2b19f68711e57bedc1742fac1ae591cb35a608cb281410a1c35138d2  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-almeida-r1.json
 97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1.json
@@ -378,6 +381,7 @@ f1ef7da6f9b558be1b89e5d482434ba84a746fec9a092ca6e59d708e0a195d43  records/itf-w1
 1e6c0d89ae76ff7630a874dcc6247e1df88e54374312f01991df6ffffba4834f  records/itf-w15-lima-2026-fajardo-vs-xu-r1.json
 0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1  records/itf-w15-lima-2026-hernandez-vs-rodriguez-r1.json
 9914a8b6485db9abadc209c540e427a169f37cc91d50f6caf4f9b9cb7fce4a53  records/itf-w15-lima-2026-leslie-vs-rodero-r1.json
+bd5654002cfdfa435fcc4afeb53ebe98f66e5676264a9433000ea44acc6f41b0  records/itf-w15-lima-2026-lizarazo-vs-xu-r1.json
 dde7dee31999fc9fc869169160c06149c1c70590a98d6604b07b4efbeb5fa0a0  records/itf-w15-lima-2026-moyano-vs-leslie-r1.json
 eee42b5ef1be3682807406b8dbd47c2b54870f596589d1974e372a8001c211a3  records/itf-w15-lima-2026-moyano-vs-zharkikh-r1.json
 14ba664701396fb815db7b49ea26ff02eee92bf6126ee42402b17f81475de06a  records/itf-w15-lima-2026-sousa-salazar-vs-rodriguez-r1.json

@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 666,
+ "count": 670,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -17913,6 +17913,36 @@
    }
   },
   {
+   "name": "itf-m25-barueri-2026-orlov-vs-didoni-bonini-r1",
+   "state": "tba-locked",
+   "sha256": "65af4b2a3053fea78f827b83003e9c8ea6039f9b1b180153a2cdeaa00edddd8c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-barueri",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T05:10:19Z",
+    "match": "itf-m25-barueri-2026-orlov-vs-didoni-bonini",
+    "model": "v1.1-2026-12",
+    "most_likely": "Orlov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.787918,
+     0.212082
+    ],
+    "players": [
+     "vladyslav-orlov",
+     "joao-pedro-didoni-bonini"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-sharm-elsheikh-20-2026-berto-vs-waldner-r1",
    "state": "tba-locked",
    "sha256": "a17605cc12300a63ba024c5ca71f097311a74505f19debac7e97260cd2577c98",
@@ -18149,6 +18179,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-mackenzie-r1",
+   "state": "tba-locked",
+   "sha256": "1cda1d38c1b0b8aa12d8455815c5be7aa08ef5402927a920375984239190ccc2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T05:10:19Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-mackenzie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mackenzie in 2",
+    "most_likely_score": "",
+    "p": [
+     0.480193,
+     0.519807
+    ],
+    "players": [
+     "bruno-kuzuhara",
+     "jamie-mackenzie"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:00:00Z",
     "tour": "atp"
    }
   },
@@ -19023,6 +19083,36 @@
    }
   },
   {
+   "name": "itf-m25-port-st-lucie-fl-2026-domenc-vs-bolivar-idarraga-r1",
+   "state": "tba-locked",
+   "sha256": "100d1eb28518349caccaeced793c8a86f328353528b58deb75eb241ea6d87587",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T05:10:19Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-domenc-vs-bolivar-idarraga",
+    "model": "v1.1-2026-12",
+    "most_likely": "Domenc in 2",
+    "most_likely_score": "",
+    "p": [
+     0.724402,
+     0.275598
+    ],
+    "players": [
+     "mathys-domenc",
+     "juan-miguel-bolivar-idarraga"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe-r1",
    "state": "tba-locked",
    "sha256": "89d2a9b8c886e15dc5a6263421b9363b8b4bca7dbc9cc9ca924fafd8ca990c04",
@@ -19799,6 +19889,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2026-lizarazo-vs-xu-r1",
+   "state": "tba-locked",
+   "sha256": "bd5654002cfdfa435fcc4afeb53ebe98f66e5676264a9433000ea44acc6f41b0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T05:10:19Z",
+    "match": "itf-w15-lima-2026-lizarazo-vs-xu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lizarazo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.678991,
+     0.321009
+    ],
+    "players": [
+     "yuliana-lizarazo",
+     "annabele-xu"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:00:00Z",
     "tour": "wta"
    }
   },
