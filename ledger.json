@@ -17404,9 +17404,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-nugroho-vs-ahlawat-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1ef7da6f9b558be1b89e5d482434ba84a746fec9a092ca6e59d708e0a195d43",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
