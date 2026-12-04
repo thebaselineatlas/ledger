@@ -12874,10 +12874,10 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-ciancaglini-vs-cuellar-lorberg-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "bab4cbb478e51e92bb1956474109aabf32dc2af9b7369d845db64bdb6df24531",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m15-santa-cruz-3",
     "format": "BO3",
