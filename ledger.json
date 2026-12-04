@@ -17464,9 +17464,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-dipakbhai-kanabar-vs-yashina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f65c715c1483953b5ef20864934df850a8ea2d9650470540c84954add620003c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
