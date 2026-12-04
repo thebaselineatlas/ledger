@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 678,
+ "count": 679,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11074,9 +11074,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-pietri-vs-castagnola-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "20a3a5a466ca1819a0a3bd740560d2ed77851a58349c1e69015018b833e97288",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
@@ -12154,9 +12154,9 @@
   },
   {
    "name": "trnava-challenger-2026-karol-vs-catry-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e78c7ec8a662ed36bb5c3b0c2873d67d49d21166f6c113c41e7708ec2108a06f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -17134,9 +17134,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-borg-vs-arzhankin-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1af3efdc15095f1e42b48fc73954749da01f0bcac38f52c1f9f09cc8f351aed9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -20339,6 +20339,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-geerts-vs-raquillet-r16-r1",
+   "state": "tba-locked",
+   "sha256": "a67fd4e49f3b490d6026c8d8063e44ccbed4a116f70a5f101014b27b68f9aece",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T11:40:30Z",
+    "match": "hersonissos-5-challenger-2026-geerts-vs-raquillet-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Geerts in 2",
+    "most_likely_score": "",
+    "p": [
+     0.721371,
+     0.278629
+    ],
+    "players": [
+     "michael-geerts",
+     "leo-raquillet"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T12:20:00Z",
     "tour": "atp"
    }
   }
