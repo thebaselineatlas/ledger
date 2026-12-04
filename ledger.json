@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 658,
+ "count": 666,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11943,6 +11943,36 @@
    }
   },
   {
+   "name": "quito-2026-riera-vs-oz-qf-r1",
+   "state": "tba-locked",
+   "sha256": "4d4f24b80baba2c33bbc111f1c59065744c911bfa3625c26e9243dbeb46b0877",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "quito-2026-riera-vs-oz-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Riera in 2",
+    "most_likely_score": "",
+    "p": [
+     0.732162,
+     0.267838
+    ],
+    "players": [
+     "julia-riera",
+     "ipek-oz"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "temuco-challenger-2026-maria-zarate-vs-ribeiro-marcondes-qf-r1",
    "state": "tba-locked",
    "sha256": "da34b8a5573f31796c95dd1171c92e588d0c073bc281c5953cd3ae2aff910a42",
@@ -18573,6 +18603,36 @@
    }
   },
   {
+   "name": "temuco-challenger-2026-agustin-gomez-vs-ratti-qf-r1",
+   "state": "tba-locked",
+   "sha256": "16bd2ce108691cfa34005d5040db5ffff1d1e4a1895dbc8a41b59a8d8835ce49",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "temuco-challenger-2026-agustin-gomez-vs-ratti-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agustin Gomez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.710317,
+     0.289683
+    ],
+    "players": [
+     "federico-agustin-gomez",
+     "lucio-ratti"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-raquillet-vs-kountourakis-r32-r1",
    "state": "tba-locked",
    "sha256": "e6b254942e745262455ca4e5534db97b0921c229702a1a78e590a800ffa93507",
@@ -19203,6 +19263,66 @@
    }
   },
   {
+   "name": "itf-m15-tallahassee-fl-2026-jefferson-vs-edengren-r1",
+   "state": "tba-locked",
+   "sha256": "418f37d065d9f08858ed14ceb6ad6ea8d84c799fc21c1d4a0dd1f2e5e115797f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-tallahassee-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "itf-m15-tallahassee-fl-2026-jefferson-vs-edengren",
+    "model": "v1.1-2026-12",
+    "most_likely": "Edengren in 2",
+    "most_likely_score": "",
+    "p": [
+     0.47848,
+     0.52152
+    ],
+    "players": [
+     "henry-jefferson",
+     "kevin-edengren"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-tallahassee-fl-2026-munkhammar-vs-lien-r1",
+   "state": "tba-locked",
+   "sha256": "b88377569f8e4dd31fb640a05f704ff2bf2fa55442f252a419e908280843fb48",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-tallahassee-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "itf-m15-tallahassee-fl-2026-munkhammar-vs-lien",
+    "model": "v1.1-2026-12",
+    "most_likely": "Oscar Lien in 2",
+    "most_likely_score": "",
+    "p": [
+     0.375668,
+     0.624332
+    ],
+    "players": [
+     "patrik-munkhammar",
+     "johan-oscar-lien"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2026-george-vs-ahouda-r1",
    "state": "tba-locked",
    "sha256": "b76f4b36991c3ac0be398ab8f259ab25a19e5d38d6f6080dcec95f1677b3629d",
@@ -19563,6 +19683,36 @@
    }
   },
   {
+   "name": "itf-m15-lima-2026-pesino-vs-lopez-r1",
+   "state": "tba-locked",
+   "sha256": "dee9424e8829b5081db6d6f98a9ccb8db5023417ef1131b912c619b7deb9c8a1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "itf-m15-lima-2026-pesino-vs-lopez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lopez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.231988,
+     0.768012
+    ],
+    "players": [
+     "santiago-pesino",
+     "noah-lopez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-boca-raton-fl-4-2026-thamm-vs-bulatova-r1",
    "state": "tba-locked",
    "sha256": "987048d6e5c337d5990ba11309a66e2f9e258a75bc8804b0492a862392eb75ad",
@@ -19619,6 +19769,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2026-sousa-salazar-vs-rodriguez-r1",
+   "state": "tba-locked",
+   "sha256": "14ba664701396fb815db7b49ea26ff02eee92bf6126ee42402b17f81475de06a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "itf-w15-lima-2026-sousa-salazar-vs-rodriguez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.050878,
+     0.949122
+    ],
+    "players": [
+     "natalia-sousa-salazar",
+     "victoria-rodriguez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
     "tour": "wta"
    }
   },
@@ -19739,6 +19919,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santa-cruz-3-2026-cundom-vs-blanchar-r1",
+   "state": "tba-locked",
+   "sha256": "abd6152d4b256b5d30258dc40e509af149427fa4ac4886e0e50c63f4f82ecb67",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santa-cruz-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "itf-m15-santa-cruz-3-2026-cundom-vs-blanchar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cundom in 2",
+    "most_likely_score": "",
+    "p": [
+     0.578623,
+     0.421377
+    ],
+    "players": [
+     "julian-cundom",
+     "alex-blanchar"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santa-cruz-3-2026-gagliardo-vs-guadagno-r1",
+   "state": "tba-locked",
+   "sha256": "f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santa-cruz-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:40:18Z",
+    "match": "itf-m15-santa-cruz-3-2026-gagliardo-vs-guadagno",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gagliardo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.857674,
+     0.142326
+    ],
+    "players": [
+     "lorenzo-gagliardo",
+     "valentin-guadagno"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:30:00Z",
     "tour": "atp"
    }
   }
