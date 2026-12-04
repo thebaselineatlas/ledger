@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 709,
+ "count": 720,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -18994,9 +18994,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-zantedeschi-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "38aeee913a8939630ce40366ee45ed855bf6e2dfb2190db6f15dc330fb2b1360",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -20373,6 +20373,36 @@
    }
   },
   {
+   "name": "soma-bay-2-challenger-2026-gulin-vs-borg-sf-r1",
+   "state": "tba-locked",
+   "sha256": "930a3eb85093e4cccaea2f7818ddf44acc1416305727a4d4c15c4e9b11a46e59",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "soma-bay-2-challenger-2026-gulin-vs-borg-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gulin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.726012,
+     0.273988
+    ],
+    "players": [
+     "svyatoslav-gulin",
+     "leo-borg"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-basile-vs-sanchez-quilez-r16-r1",
    "state": "tba-graded",
    "sha256": "4d41a73ba9d53183c70732ee5c33615e07f966641f1628a87b20aff1263241b2",
@@ -20673,6 +20703,36 @@
    }
   },
   {
+   "name": "itf-w50-selva-gardena-2026-laboutkova-vs-urgesi-r1",
+   "state": "tba-locked",
+   "sha256": "4a8fd90ed756af045e05207a0237bd81b43be67dfa4a1159cafe67a1b9bd2d6e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-selva-gardena",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-w50-selva-gardena-2026-laboutkova-vs-urgesi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Urgesi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.385195,
+     0.614805
+    ],
+    "players": [
+     "aneta-laboutkova",
+     "federica-urgesi"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1",
    "state": "tba-graded",
    "sha256": "b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768",
@@ -20703,6 +20763,36 @@
    }
   },
   {
+   "name": "itf-m25-monastir-8-2026-rahmani-vs-kelm-r1",
+   "state": "tba-locked",
+   "sha256": "68f1f1acc444d58c609a523176dac5842afabc14f44bd04dd90c875dd73298c4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-8",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-m25-monastir-8-2026-rahmani-vs-kelm",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kelm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.377324,
+     0.622676
+    ],
+    "players": [
+     "kasra-rahmani",
+     "yannik-kelm"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-10-2026-tsujioka-vs-noguchi-r1",
    "state": "tba-locked",
    "sha256": "1c66ca69f461d05d4a2cc1886f3a01cad089fcaa2fc67c28d960e2b00507113b",
@@ -20729,6 +20819,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-05T07:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-10-2026-lacinova-vs-petkovic-r1",
+   "state": "tba-locked",
+   "sha256": "78ec420b5df0367a0ccb9251c9f01273834162e5a5347b13c525ddc451fa5bf9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-10",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-w15-antalya-10-2026-lacinova-vs-petkovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "A. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.501603,
+     0.498397
+    ],
+    "players": [
+     "lacinova-a",
+     "anna-petkovic"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
     "tour": "wta"
    }
   },
@@ -20849,6 +20969,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-8-2026-pereira-vs-echeverria-r1",
+   "state": "tba-locked",
+   "sha256": "8dc1f182d5044e90c7b85666eaa26cdd441a952e9713d58bed146442ee99bd3f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-8",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-m25-monastir-8-2026-pereira-vs-echeverria",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pereira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.615494,
+     0.384506
+    ],
+    "players": [
+     "tiago-pereira",
+     "john-echeverria"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
     "tour": "atp"
    }
   },
@@ -21064,9 +21214,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-papamalamis-vs-chavez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e590a10242bc8eb7e9cdceab5ead829fe192c281a31c7e5d92105d7423b52e01",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -21154,9 +21304,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-zamora-vs-dayal-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dd58e3282888743a1d2a51aa5071016325734c03f6c906fb3472a551f762f551",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -21180,6 +21330,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T18:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-melilla-2026-bojovic-vs-corvi-r1",
+   "state": "tba-locked",
+   "sha256": "1abe5f4f26e1703bf75d267d8927fd7c43f5510d705c117d22752b6c38321f66",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-melilla",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-w15-melilla-2026-bojovic-vs-corvi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bojovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.62467,
+     0.37533
+    ],
+    "players": [
+     "jana-bojovic",
+     "aurora-corvi"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "wta"
    }
   },
   {
@@ -21210,6 +21390,156 @@
     "season": 2026,
     "start_utc": "2026-12-05T08:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-islamabad-3-2026-kirkin-vs-cherie-ligniere-r1",
+   "state": "tba-locked",
+   "sha256": "5468ba0969d3a7f4ed4858a06bda227aef6c0e096496e64c7c7b0b7c09d1e7da",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-islamabad-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-m15-islamabad-3-2026-kirkin-vs-cherie-ligniere",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kirkin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.570677,
+     0.429323
+    ],
+    "players": [
+     "ergi-kirkin",
+     "edoardo-cherie-ligniere"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-islamabad-3-2026-shoaib-vs-palan-r1",
+   "state": "tba-locked",
+   "sha256": "3bbe17114580b2cca2e31a772f8740a8f7727a1a16788a600f274f6a49bb9792",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-islamabad-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-m15-islamabad-3-2026-shoaib-vs-palan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Palan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.389927,
+     0.610073
+    ],
+    "players": [
+     "muhammad-shoaib",
+     "dominik-palan"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-42-2026-batin-vs-jade-r1",
+   "state": "tba-locked",
+   "sha256": "22a3c8f06a16b09b60929162bf8a2bcf6448c5c11b755bb2ce0587fbeaa8319f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-42",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-m15-monastir-42-2026-batin-vs-jade",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jade in 2",
+    "most_likely_score": "",
+    "p": [
+     0.201225,
+     0.798775
+    ],
+    "players": [
+     "tudor-batin",
+     "daniel-jade"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-34-2026-mariani-vs-choi-r1",
+   "state": "tba-locked",
+   "sha256": "a423e13f404d9e97ae1a6e1926786bdaa95894511e421e169a7c18c260a9aac5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-34",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-w15-monastir-34-2026-mariani-vs-choi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mariani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.522048,
+     0.477952
+    ],
+    "players": [
+     "matilde-mariani",
+     "seo-yun-choi"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-34-2026-rojas-vs-marinkovic-r1",
+   "state": "tba-locked",
+   "sha256": "6bdd77dd1138910fa231710ec01c7e6424bb17895ae1121219fbd1420999788c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-34",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T21:11:58Z",
+    "match": "itf-w15-monastir-34-2026-rojas-vs-marinkovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Camila Rojas in 2",
+    "most_likely_score": "",
+    "p": [
+     0.523577,
+     0.476423
+    ],
+    "players": [
+     "sofia-camila-rojas",
+     "iva-marinkovic"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T09:00:00Z",
+    "tour": "wta"
    }
   },
   {
