@@ -18814,9 +18814,9 @@
   },
   {
    "name": "temuco-challenger-2026-agustin-gomez-vs-ratti-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "16bd2ce108691cfa34005d5040db5ffff1d1e4a1895dbc8a41b59a8d8835ce49",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
@@ -19564,9 +19564,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-jefferson-vs-edengren-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "418f37d065d9f08858ed14ceb6ad6ea8d84c799fc21c1d4a0dd1f2e5e115797f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -19594,9 +19594,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-munkhammar-vs-lien-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b88377569f8e4dd31fb640a05f704ff2bf2fa55442f252a419e908280843fb48",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -19954,9 +19954,9 @@
   },
   {
    "name": "itf-m15-lima-2026-plunger-vs-zeitune-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3ad84664eec9a40248011cfb7231e3c218f671c3dfd27f6324fdd2caa849f58b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -19984,9 +19984,9 @@
   },
   {
    "name": "itf-m15-lima-2026-pesino-vs-lopez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dee9424e8829b5081db6d6f98a9ccb8db5023417ef1131b912c619b7deb9c8a1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -20014,9 +20014,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-thamm-vs-bulatova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "987048d6e5c337d5990ba11309a66e2f9e258a75bc8804b0492a862392eb75ad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
