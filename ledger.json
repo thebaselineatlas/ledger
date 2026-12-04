@@ -16954,9 +16954,9 @@
   },
   {
    "name": "itf-m15-gwalior-2026-rejchtman-vinciguerra-vs-rathi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8aaf1f506be808863244cba42d92478332b645da7485185004bf1e7a5c8bddcd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-gwalior",
@@ -16984,9 +16984,9 @@
   },
   {
    "name": "itf-m15-gwalior-2026-djosic-vs-karthik-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e15270f3ca00d156f60e7a6048a220ab0aaf4f194c59baf0dd8effdb83db7d90",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-gwalior",
@@ -17374,9 +17374,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-laron-vs-yodpetch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5af89b58b88034ff3ac64d1c13579195ee086dde93a87ab26c7ca18ab7f92b41",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
@@ -17794,9 +17794,9 @@
   },
   {
    "name": "itf-m15-islamabad-3-2026-cherie-ligniere-vs-lutkovskii-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8ed68f7c86a320eb56826b6b97373d48c5122a6c1e8226f9eb7f6a8548e35994",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-islamabad-3",
@@ -17824,9 +17824,9 @@
   },
   {
    "name": "itf-m15-islamabad-3-2026-kirkin-vs-ivanov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "531a2377eed9fbea15e9c355709bd31e7f0e4cb5d1e977cf89e995a933951eef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-islamabad-3",
@@ -17854,9 +17854,9 @@
   },
   {
    "name": "itf-m15-islamabad-3-2026-tamm-vs-shoaib-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "79b67d7619f549af2c998f528ccdad21e6226fbfd19ae784639f5542abf8d9b9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-islamabad-3",
