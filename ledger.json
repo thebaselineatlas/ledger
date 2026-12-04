@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 685,
+ "count": 690,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -18004,9 +18004,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-camargo-lima-vs-tosetto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "19e3782f7851c6f0e054d48c7b1ccc17bce24bdfe0067ef90f4cd53946c4b8c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -19204,9 +19204,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-bertran-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2134a3a762155b4ba64655d216d9032a2c65682af6ca7197459cd7e5e95bb4a2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -19504,9 +19504,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-andre-vs-miguel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b88b3a7b419523acc48005ac57d225d9b11a7d58714d9d5fe1c001431aacd7c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -19534,9 +19534,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-timini-vs-schiessl-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "74651a3db3a65ce00559f6b0c9d508f56810ce5f38dcc148fa9d8adea07de398",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -19774,9 +19774,9 @@
   },
   {
    "name": "quito-2026-cherubini-vs-semenistaja-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7d30a1aba3084d338e17f921b9b12c823c2f587754e34dd7a97d61749a1088b0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
@@ -20044,9 +20044,9 @@
   },
   {
    "name": "itf-w15-lima-2026-moyano-vs-leslie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dde7dee31999fc9fc869169160c06149c1c70590a98d6604b07b4efbeb5fa0a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -20314,9 +20314,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-raynel-vs-bacaloni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b0c65c3ee916e20b5a870d558d0720d343a88756397b9003a9c31c863937b06",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -20434,9 +20434,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-angelini-vs-fomin-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "43d29e9ad170e8355caeb623c7359a819938a1fa026e9c7c752514f816c04065",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
@@ -20549,6 +20549,156 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-brumm-vs-pisaric-r1",
+   "state": "tba-locked",
+   "sha256": "bf10b2b4d2932df92e1e4280d8b595345d08684987618134c801198b46eab180",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T16:55:29Z",
+    "match": "itf-m15-san-diego-ca-2-2026-brumm-vs-pisaric",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pisaric in 2",
+    "most_likely_score": "",
+    "p": [
+     0.389741,
+     0.610259
+    ],
+    "players": [
+     "jacob-brumm",
+     "aleksa-pisaric"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-papamalamis-vs-chavez-r1",
+   "state": "tba-locked",
+   "sha256": "e590a10242bc8eb7e9cdceab5ead829fe192c281a31c7e5d92105d7423b52e01",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T16:55:29Z",
+    "match": "itf-m15-san-diego-ca-2-2026-papamalamis-vs-chavez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Papamalamis in 2",
+    "most_likely_score": "",
+    "p": [
+     0.804959,
+     0.195041
+    ],
+    "players": [
+     "theo-papamalamis",
+     "tito-chavez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-pieczkowski-vs-lieberman-r1",
+   "state": "tba-locked",
+   "sha256": "d1cad7461de97147b84128663eddffce9b86859bf8ec08602364e6a2049fc569",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T16:55:29Z",
+    "match": "itf-m15-san-diego-ca-2-2026-pieczkowski-vs-lieberman",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pieczkowski in 2",
+    "most_likely_score": "",
+    "p": [
+     0.853272,
+     0.146728
+    ],
+    "players": [
+     "olaf-pieczkowski",
+     "henry-lieberman"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-poertner-vs-johnson-r1",
+   "state": "tba-locked",
+   "sha256": "2ca4d5fe7a2cfd169a376d78b0164287173e93368f947a1e4698385f2da2da2c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T16:55:29Z",
+    "match": "itf-m15-san-diego-ca-2-2026-poertner-vs-johnson",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johnson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.261586,
+     0.738414
+    ],
+    "players": [
+     "lasse-poertner",
+     "andrew-johnson"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-zamora-vs-dayal-r1",
+   "state": "tba-locked",
+   "sha256": "dd58e3282888743a1d2a51aa5071016325734c03f6c906fb3472a551f762f551",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T16:55:29Z",
+    "match": "itf-m15-san-diego-ca-2-2026-zamora-vs-dayal",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zamora in 2",
+    "most_likely_score": "",
+    "p": [
+     0.733483,
+     0.266517
+    ],
+    "players": [
+     "noah-zamora",
+     "nav-dayal"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T18:00:00Z",
     "tour": "atp"
    }
   }
