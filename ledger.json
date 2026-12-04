@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 624,
+ "count": 627,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -11104,10 +11104,10 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-raquillet-vs-oliel-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "c79636159da1df641390f823b6c79392514c82de17a622984adda8fab7f4b76e",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "hersonissos-5-challenger",
     "format": "BO3",
@@ -16773,6 +16773,36 @@
    }
   },
   {
+   "name": "itf-w50-heraklion-5-2026-stoyanov-vs-pedone-r1",
+   "state": "tba-locked",
+   "sha256": "67d3f5c7c32c788de2b3c27c00ab7c86af81e850569eab0ef3934bcf5d05a987",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-heraklion-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T00:40:19Z",
+    "match": "itf-w50-heraklion-5-2026-stoyanov-vs-pedone",
+    "model": "v1.1-2026-12",
+    "most_likely": "Stoyanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.555578,
+     0.444422
+    ],
+    "players": [
+     "antonia-stoyanov",
+     "georgia-pedone"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T12:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "soma-bay-2-challenger-2026-makk-vs-oetzbach-qf-r1",
    "state": "tba-locked",
    "sha256": "40ac84cc885d8e405407b1bd0c87556d0aea60bbdc1a841d0532e42a4d1d27e1",
@@ -17223,6 +17253,36 @@
    }
   },
   {
+   "name": "itf-w50-heraklion-5-2026-nepliy-vs-martinez-cirez-r1",
+   "state": "tba-locked",
+   "sha256": "46a4dc4dc540727b785c0a656c4972c9bb4ad2d5673d3585b9128e68599bdbcb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-heraklion-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T00:40:19Z",
+    "match": "itf-w50-heraklion-5-2026-nepliy-vs-martinez-cirez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Martinez Cirez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.289839,
+     0.710161
+    ],
+    "players": [
+     "elina-nepliy",
+     "carlota-martinez-cirez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T12:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-gwalior-2026-kamath-vs-sodhi-r1",
    "state": "tba-locked",
    "sha256": "26aa5b8988a70f341d14631803b3f2fd1998e0019802116358065ec1120694c7",
@@ -17519,6 +17579,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "angers-2026-hodzic-vs-shuai-qf-r1",
+   "state": "tba-locked",
+   "sha256": "43ff36ba73675887787bf0252c1e16babd4241f3d354951038064c420c3ac81c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T00:40:19Z",
+    "match": "angers-2026-hodzic-vs-shuai-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shuai in 2",
+    "most_likely_score": "",
+    "p": [
+     0.154375,
+     0.845625
+    ],
+    "players": [
+     "mina-hodzic",
+     "zhang-shuai"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T12:30:00Z",
     "tour": "wta"
    }
   },
