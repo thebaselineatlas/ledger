@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 627,
+ "count": 631,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12934,9 +12934,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-cundom-vs-mouilleron-salvo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "590ad88fcdaf83c1ec70a310a1a7f5604a3f91ed8c6d29d4ceecfad93edeffe4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -18633,6 +18633,66 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-2026-bertran-vs-nagel-r1",
+   "state": "tba-locked",
+   "sha256": "2134a3a762155b4ba64655d216d9032a2c65682af6ca7197459cd7e5e95bb4a2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T01:55:20Z",
+    "match": "itf-m25-punta-cana-2026-bertran-vs-nagel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nagel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.229362,
+     0.770638
+    ],
+    "players": [
+     "peter-bertran",
+     "arthur-nagel"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2026-dlimi-vs-figl-r1",
+   "state": "tba-locked",
+   "sha256": "41dbdedb2f0a6b40249b875b80d43783720b41fe683d6f16f73788498c6ed82d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T01:55:20Z",
+    "match": "itf-m25-punta-cana-2026-dlimi-vs-figl",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dlimi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.773538,
+     0.226462
+    ],
+    "players": [
+     "yassine-dlimi",
+     "maximilian-figl"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-heraklion-13-2026-weightman-vs-campbell-r1",
    "state": "tba-locked",
    "sha256": "14550bcf0fe589243da49cfbe6edfe1bf187545afc0474c1b18cc2e5c1c9e1ea",
@@ -18780,6 +18840,66 @@
     "season": 2026,
     "start_utc": "2026-12-04T11:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2026-george-vs-ahouda-r1",
+   "state": "tba-locked",
+   "sha256": "b76f4b36991c3ac0be398ab8f259ab25a19e5d38d6f6080dcec95f1677b3629d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T01:55:20Z",
+    "match": "itf-m25-punta-cana-2026-george-vs-ahouda",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ahouda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.165378,
+     0.834622
+    ],
+    "players": [
+     "benjamin-thomas-george",
+     "walid-ahouda"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2026-torres-vs-chayka-r1",
+   "state": "tba-locked",
+   "sha256": "4964f722c851725293751c82ac4d50f8a2692242522233ab99de5ad69dd3333c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T01:55:20Z",
+    "match": "itf-m25-punta-cana-2026-torres-vs-chayka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bautista Torres in 2",
+    "most_likely_score": "",
+    "p": [
+     0.957515,
+     0.042485
+    ],
+    "players": [
+     "juan-bautista-torres",
+     "aleksander-chayka"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T13:30:00Z",
+    "tour": "atp"
    }
   },
   {
