@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 682,
+ "count": 684,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -17704,9 +17704,9 @@
   },
   {
    "name": "angers-2026-hodzic-vs-shuai-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "43ff36ba73675887787bf0252c1e16babd4241f3d354951038064c420c3ac81c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -18484,9 +18484,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-natal-vs-bojovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "12c9bc452f191d78af099a6c589c716c7077304b6a2a0769ab0375779d45fa75",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -18604,9 +18604,9 @@
   },
   {
    "name": "itf-m15-monastir-42-2026-thies-vs-batin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "79679a90299c4e2b61d09907330ed594e98e7c6435e4caaeda7f4d71147f50a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-42",
@@ -19414,9 +19414,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-fontenel-vs-blazkova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "10e85c23771b0f478965b5097aa374f449f3669e9de9b09d802779973a47d3f4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -19444,9 +19444,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-makarova-vs-jialin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ccbcccf27f44f81d48c5a33b0e612c58ad1287fe0beba0a23e211b1194d60c3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -20403,6 +20403,36 @@
    }
   },
   {
+   "name": "hersonissos-5-challenger-2026-angelini-vs-fomin-r16-r1",
+   "state": "tba-locked",
+   "sha256": "43d29e9ad170e8355caeb623c7359a819938a1fa026e9c7c752514f816c04065",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T14:25:25Z",
+    "match": "hersonissos-5-challenger-2026-angelini-vs-fomin-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fomin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.452505,
+     0.547495
+    ],
+    "players": [
+     "lorenzo-angelini",
+     "sergey-fomin"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T15:05:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-bilardo-vs-rottgering-r16-r1",
    "state": "tba-locked",
    "sha256": "61181e8a292e4c4db67704ac7071f93cc8ca5780c416d7c872485b57cbd88e33",
@@ -20459,6 +20489,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-dullinger-vs-geladaris-r1",
+   "state": "tba-locked",
+   "sha256": "90dbafb34bb47b9fbda2a56f73906726cd40414375c75b296059aa3e4232b657",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T14:25:25Z",
+    "match": "itf-m15-heraklion-13-2026-dullinger-vs-geladaris",
+    "model": "v1.1-2026-12",
+    "most_likely": "Geladaris in 2",
+    "most_likely_score": "",
+    "p": [
+     0.345563,
+     0.654437
+    ],
+    "players": [
+     "vincent-dullinger",
+     "odysseas-geladaris"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T15:30:00Z",
     "tour": "atp"
    }
   }
