@@ -17404,9 +17404,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-serban-vs-cvetkovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7ea6c6c4295f2183e96a9e9f86944f8152b6e4d0a65d9d3c4d7a8b8d21faf7dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
