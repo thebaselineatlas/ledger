@@ -19054,9 +19054,9 @@
   },
   {
    "name": "angers-2026-kartal-vs-burel-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "792cd3c09fbd3c7c8f94eb8690cd3687af60b48af005a0c75097490c50706dc6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
