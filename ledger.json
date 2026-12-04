@@ -12034,9 +12034,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-haita-vs-kozlov-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "660fab0ec0cc42f4fb2a0cfa532fbca8928a6cc231d0daf7c44ac699a59b2d92",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
@@ -17554,9 +17554,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-oliveira-vs-ortenblad-nogueira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "54103de9eaafdd512b916b7680f000f2b2152de6518090c30359519bf74cbe01",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
