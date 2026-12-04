@@ -17734,9 +17734,9 @@
   },
   {
    "name": "angers-2026-falkowska-vs-kostovic-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cc345365a30742253c3c44f018fb06a415fc6cded636c4d7ca6b24d24f9dc6db",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
