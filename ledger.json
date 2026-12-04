@@ -18784,9 +18784,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -19234,9 +19234,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-dlimi-vs-figl-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "41dbdedb2f0a6b40249b875b80d43783720b41fe683d6f16f73788498c6ed82d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -19294,9 +19294,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "89d2a9b8c886e15dc5a6263421b9363b8b4bca7dbc9cc9ca924fafd8ca990c04",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -19804,9 +19804,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-chang-vs-vozniak-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1ee9df5c40dbe3d64eb8a925f338391a2a2b9ec7b8109fcae486f1b0d0429131",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -19864,9 +19864,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-tanguilig-vs-sieg-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6fd475027415c5e6b0e6d5b57b72a285d5341a72152f03b6118598c98947404c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -19924,9 +19924,9 @@
   },
   {
    "name": "itf-m15-lima-2026-nannelli-vs-crivellaro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d7d1c6d64527c4166e9cfe715cb6927cd0646adecaaa27e701a8898acdf55de9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -20134,9 +20134,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-amarilla-vs-basel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1bf00bd8246a9db18e020b2cbfcffde538ebe8da97462488092684f8397df454",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -20164,9 +20164,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-biletic-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a899d2d3dc0fa369dbd3c7cdc2e6b7f236e93794a10491de85d719ecac768a98",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -20194,9 +20194,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-de-dios-vs-bini-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1b299ad08a870442ecaf85b48053b1ad33067303fb587ef16842bde3d9368d02",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -20224,9 +20224,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-bruna-vs-rocha-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0e482f6a206ed5651f137825d7796153eb071b5cfcceea283856ab7663bb1ae3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
