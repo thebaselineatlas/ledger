@@ -72,6 +72,7 @@ e20f14f67c08caea73e013f97c8b402a932d1d6e18e0f33c01dd84148139cb08  records/bogota
 734c3a0b7732af6463f8efdb78859cf706ca239916d1f4d3c723bda082479510  records/bogota-2-challenger-2026-magadan-vs-meligeni-rodrigues-alves-r16-r1.json
 ef8b5fe3bcfadebb4456409b96f339cecaa2acaeaf093f3b4112e0267a6eb3d2  records/bogota-2-challenger-2026-mena-vs-claverie-r16-r1.json
 d1c2eec0a1d1a69538f40fc036d99ac48b8a44133c0da68a3db0bf7ee0a59247  records/bogota-2-challenger-2026-mena-vs-covato-r32-r1.json
+370dd9309a382799f9878415897cfe9474c07f0a97c690c817ee37ab7ce79e4c  records/bogota-2-challenger-2026-mena-vs-david-turcanu-qf-r1.json
 576d6d365ceebd230ea3889f8969fece45ea0c93fb19ab61f217cbbbfeec129d  records/bogota-2-challenger-2026-monzon-vs-farjat-r32-r1.json
 1f36463049d40bd682b4cd1b274e7cbf67f70709a221cdb12a2b141b7874a67f  records/bogota-2-challenger-2026-nikles-vs-kozlov-r32-r1.json
 566945f4450868554451baf50ae5823cb82df37adbd5108cce3e874f02048709  records/bogota-2-challenger-2026-pablo-ficovich-vs-jarry-r32-r1.json
@@ -332,11 +333,13 @@ e8998859905e1c7c1c345a7d67c1a6ed39eec80520932d85d489511ba28bf4bd  records/itf-m2
 a8a2805b5726dd686bd153fede9e56b79a1014f0697c706ee1928676d30c7d57  records/itf-m25-monastir-8-2026-potenza-vs-lagutin-r1.json
 a46c8be440b92d31f1e436fa88c873a250d1fb46f59720a54f3ced1ccd8a4139  records/itf-m25-monastir-8-2026-sahtali-vs-rahmani-r1.json
 c04d2b401dbb05c0f0eaa130c53f527346d61d811c606d0164248a847a5cc9e7  records/itf-m25-port-st-lucie-fl-2026-bolivar-idarraga-vs-bertimon-r1.json
+89d2a9b8c886e15dc5a6263421b9363b8b4bca7dbc9cc9ca924fafd8ca990c04  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe-r1.json
 d140120a9d320c1cda96d2d408d66ded129f43e5fb133fde1f23b58e07821c22  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-segura-r1.json
 d26f5de96e73e0b4adcdf75726a0697b4794314620c6862c45ad3f864084116d  records/itf-m25-port-st-lucie-fl-2026-garcia-vs-bynoe-r1.json
 468211da39baa441ce2bcd4152b9e21d9bb163a5eda415b98d6751d28295ad24  records/itf-m25-port-st-lucie-fl-2026-johnston-vs-johns-r1.json
 b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03  records/itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-pignaton-r1.json
 950f5a5b2b19f68711e57bedc1742fac1ae591cb35a608cb281410a1c35138d2  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-almeida-r1.json
+97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1.json
 5c676518ed42f835836582fe51f99a2f1e457216668fe1175de024669741887a  records/itf-m25-port-st-lucie-fl-2026-rivadeneira-gallegos-vs-mackenzie-r1.json
 57b36cf9c849c217de5796ab774bf7de7345e8e5417acd268c18617764b6dd14  records/itf-m25-port-st-lucie-fl-2026-schlagenhauf-vs-domenc-r1.json
 c9c827fcb3e7cee56535b184547a3e6fb4f0cd9e419da3be0590b79d6fef8f6a  records/itf-m25-punta-cana-2026-bertran-vs-lynch-r1.json
@@ -417,10 +420,14 @@ a79573b9991c48d56bfcbc980cfaf0f812eba11d417e134246e447a55530862d  records/itf-w1
 a0b15ab5e3a6ad75aa215791cc1ac608c04bc2e2dc4c2f6378196e1d18331024  records/itf-w15-sharm-elsheikh-22-2026-zelinskaya-vs-visscher-r1.json
 f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-rowinska-r1.json
 1d34a5dd4e0bf3f437005ae8559871aff2709c42d6c786b2fa0f28329d713dbc  records/itf-w35-boca-raton-fl-4-2026-chang-vs-djoubri-r1.json
+1ee9df5c40dbe3d64eb8a925f338391a2a2b9ec7b8109fcae486f1b0d0429131  records/itf-w35-boca-raton-fl-4-2026-chang-vs-vozniak-r1.json
 6971ac68f2d5e6879a185fe9eaca4431180551a18e161e937f967be6a0939cc6  records/itf-w35-boca-raton-fl-4-2026-drenser-hagmann-vs-bohrer-martins-r1.json
+a5306239c858fc57771db70ee546b5c495ab401e526a79130e4bbb53145d72a0  records/itf-w35-boca-raton-fl-4-2026-hu-vs-drenser-hagmann-r1.json
 45f5d89b2f62d1a99e97dfefad916021c77ec4cf75878d1902166fe59773246d  records/itf-w35-boca-raton-fl-4-2026-lopez-vs-sieg-r1.json
 c121096dacbe760e94ba9723a05d3ce8debf28b430c3ba44d74fc855de4a3727  records/itf-w35-boca-raton-fl-4-2026-shcherbinina-vs-hu-r1.json
 9b0a6ede547987720f29d6cb74e05db60f0810ba924461e309903766037b2c24  records/itf-w35-boca-raton-fl-4-2026-tanguilig-vs-podhajecka-r1.json
+6fd475027415c5e6b0e6d5b57b72a285d5341a72152f03b6118598c98947404c  records/itf-w35-boca-raton-fl-4-2026-tanguilig-vs-sieg-r1.json
+987048d6e5c337d5990ba11309a66e2f9e258a75bc8804b0492a862392eb75ad  records/itf-w35-boca-raton-fl-4-2026-thamm-vs-bulatova-r1.json
 748ba29e6678611ee8bfff62f1060efe8b60f8bdabdcf469dcfc181eda6fe20b  records/itf-w35-boca-raton-fl-4-2026-thamm-vs-burgic-r1.json
 548e1cf702ab99a2aec2f0b5828f41e7cc1f1b87b39186f1a45fb48db1059082  records/itf-w35-boca-raton-fl-4-2026-vozniak-vs-sahdiieva-r1.json
 306ba52767e2ff691ac6b36106cf7079825fd7a3b0ccb33bc47521ff9ae40a1e  records/itf-w50-heraklion-5-2026-allen-vs-grammatikopoulou-r1.json

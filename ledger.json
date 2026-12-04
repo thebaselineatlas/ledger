@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 647,
+ "count": 654,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -18093,6 +18093,36 @@
    }
   },
   {
+   "name": "bogota-2-challenger-2026-mena-vs-david-turcanu-qf-r1",
+   "state": "tba-locked",
+   "sha256": "370dd9309a382799f9878415897cfe9474c07f0a97c690c817ee37ab7ce79e4c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "bogota-2-challenger-2026-mena-vs-david-turcanu-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mena in 2",
+    "most_likely_score": "",
+    "p": [
+     0.724667,
+     0.275333
+    ],
+    "players": [
+     "facundo-mena",
+     "radu-david-turcanu"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-lima-2026-darderi-vs-echazu-r1",
    "state": "tba-graded",
    "sha256": "e501bf4af7f2e624b0cb36a095352c353f189cfc39d0b6f593a217dfcb24d34e",
@@ -18513,6 +18543,36 @@
    }
   },
   {
+   "name": "itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1",
+   "state": "tba-locked",
+   "sha256": "97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johns in 2",
+    "most_likely_score": "",
+    "p": [
+     0.236767,
+     0.763233
+    ],
+    "players": [
+     "tristan-mccormick",
+     "garrett-johns"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-raquillet-vs-kountourakis-r32-r1",
    "state": "tba-locked",
    "sha256": "e6b254942e745262455ca4e5534db97b0921c229702a1a78e590a800ffa93507",
@@ -18899,6 +18959,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe-r1",
+   "state": "tba-locked",
+   "sha256": "89d2a9b8c886e15dc5a6263421b9363b8b4bca7dbc9cc9ca924fafd8ca990c04",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.788069,
+     0.211931
+    ],
+    "players": [
+     "ivan-gakhov",
+     "evan-bynoe"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
     "tour": "atp"
    }
   },
@@ -19293,6 +19383,96 @@
    }
   },
   {
+   "name": "itf-w35-boca-raton-fl-4-2026-chang-vs-vozniak-r1",
+   "state": "tba-locked",
+   "sha256": "1ee9df5c40dbe3d64eb8a925f338391a2a2b9ec7b8109fcae486f1b0d0429131",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-chang-vs-vozniak",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.932087,
+     0.067913
+    ],
+    "players": [
+     "hanna-chang",
+     "vozniak-k"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-boca-raton-fl-4-2026-hu-vs-drenser-hagmann-r1",
+   "state": "tba-locked",
+   "sha256": "a5306239c858fc57771db70ee546b5c495ab401e526a79130e4bbb53145d72a0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-hu-vs-drenser-hagmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.694315,
+     0.305685
+    ],
+    "players": [
+     "victoria-hu",
+     "kennedy-drenser-hagmann"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-boca-raton-fl-4-2026-tanguilig-vs-sieg-r1",
+   "state": "tba-locked",
+   "sha256": "6fd475027415c5e6b0e6d5b57b72a285d5341a72152f03b6118598c98947404c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-tanguilig-vs-sieg",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tanguilig in 2",
+    "most_likely_score": "",
+    "p": [
+     0.505711,
+     0.494289
+    ],
+    "players": [
+     "carson-tanguilig",
+     "madison-sieg"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-lima-2026-bocchi-vs-echazu-r1",
    "state": "tba-locked",
    "sha256": "b0a87a6b9ddcd66d0246e45d81344f4da7c2f2cce4928e1b4a59c47fe4b6bedb",
@@ -19380,6 +19560,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T15:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-boca-raton-fl-4-2026-thamm-vs-bulatova-r1",
+   "state": "tba-locked",
+   "sha256": "987048d6e5c337d5990ba11309a66e2f9e258a75bc8804b0492a862392eb75ad",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T04:10:20Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-thamm-vs-bulatova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Thamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.843161,
+     0.156839
+    ],
+    "players": [
+     "mariella-thamm",
+     "arina-bulatova"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T16:00:00Z",
+    "tour": "wta"
    }
   },
   {
