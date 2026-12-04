@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 677,
+ "count": 678,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -20309,6 +20309,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-raynel-vs-bacaloni-r1",
+   "state": "tba-locked",
+   "sha256": "0b0c65c3ee916e20b5a870d558d0720d343a88756397b9003a9c31c863937b06",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T10:40:22Z",
+    "match": "itf-m15-heraklion-13-2026-raynel-vs-bacaloni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Raynel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.549995,
+     0.450005
+    ],
+    "players": [
+     "amaury-raynel",
+     "andrea-bacaloni"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T12:00:00Z",
     "tour": "atp"
    }
   }
