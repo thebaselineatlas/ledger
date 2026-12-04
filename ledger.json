@@ -11134,9 +11134,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-angelini-vs-cizek-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f19877bc1236216308b32a8f16bc9d405e211242047da9adda73697342d1fda0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
@@ -11164,9 +11164,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-azoides-vs-bilardo-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "253131da03c11afeff8c7706eeedd7407839bdf8bb069c9522491b3c3712ce2f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
@@ -12064,9 +12064,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-misolic-vs-naw-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e24d194dcfc3649854a74ee0688a6a37e8435dde6fefb19f39b1faf2a70fe32b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -14764,9 +14764,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-dullinger-vs-kostka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5b4ccbbcfa6ee7899e97f37c7aaf909650dc3d156c6e86561db44a9d7cf5d0db",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -14794,9 +14794,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-longwe-smit-vs-kimhi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "061f2fc7a493582550e115b65a4acd1f60840f18ba619c648dc5324ca15d9da2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -17674,9 +17674,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-boehner-vs-lacinova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a651499c495bb9205d8e6405097b96dccac4687709160e329c9f26f1b71af4a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
@@ -18244,9 +18244,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-samir-vs-ezzat-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a79573b9991c48d56bfcbc980cfaf0f812eba11d417e134246e447a55530862d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -18424,9 +18424,9 @@
   },
   {
    "name": "itf-w50-selva-gardena-2026-esquiva-banuls-vs-urgesi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "55c7d4996d7798c16b677f6a2162337e89acd4dbc8f0d63cc3e13e5b9f6fed58",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-selva-gardena",
@@ -18664,9 +18664,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-raggi-vs-choi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eedaa4ee90cfa87a64615e1fe85b719188c5917807b883dc179b2f0f642b448b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
@@ -18694,9 +18694,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-soriano-santiago-vs-rojas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5960373c8923f782edf5f6da547daf2331b1c9c920ae54db431dd8817eea947b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
@@ -18904,9 +18904,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-manzanera-pertusa-vs-pinto-sansano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "99d9ab10c6ffbd3e8b96747a081feeb59f33c7de92b57b52dc3ac11bda83fd4b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -19024,9 +19024,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-perez-ramos-vs-hernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d8bc452cd607670a7d6195d3152a0ca50125948a3687b5ff6341b37b6b3f511",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -19114,9 +19114,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-gima-vs-sabbatini-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "33dd438c4a73022fd18ea830a20da79e0f411358fc2ac1447229aac2c0272b32",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -19684,9 +19684,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-sakellaridis-vs-bertimon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "add5d232a41542f5dd716aa8ec4d40e2d788a371d72255d4d2fae37a46098f15",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
