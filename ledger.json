@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 673,
+ "count": 675,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12003,6 +12003,36 @@
    }
   },
   {
+   "name": "bogota-2-challenger-2026-jarry-vs-meligeni-rodrigues-alves-qf-r1",
+   "state": "tba-locked",
+   "sha256": "82a908de330d407fb800bd58794d7eb03ee15edc43dbc8c4583952b32b479935",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T07:40:18Z",
+    "match": "bogota-2-challenger-2026-jarry-vs-meligeni-rodrigues-alves-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jarry in 2",
+    "most_likely_score": "",
+    "p": [
+     0.536404,
+     0.463596
+    ],
+    "players": [
+     "nicolas-jarry",
+     "felipe-meligeni-rodrigues-alves"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T19:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "soma-bay-2-challenger-2026-misolic-vs-naw-qf-r1",
    "state": "tba-locked",
    "sha256": "e24d194dcfc3649854a74ee0688a6a37e8435dde6fefb19f39b1faf2a70fe32b",
@@ -19380,6 +19410,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T11:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "temuco-challenger-2026-kicker-vs-soto-qf-r1",
+   "state": "tba-locked",
+   "sha256": "fc6a1e6032cbee5545605fa24f78d7444688ffe89f85b434be4ac51c8565a1f6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T07:40:18Z",
+    "match": "temuco-challenger-2026-kicker-vs-soto-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kicker in 2",
+    "most_likely_score": "",
+    "p": [
+     0.650588,
+     0.349412
+    ],
+    "players": [
+     "nicolas-kicker",
+     "matias-soto"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T19:30:00Z",
+    "tour": "atp"
    }
   },
   {
