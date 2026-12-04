@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 692,
+ "count": 693,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -19174,9 +19174,9 @@
   },
   {
    "name": "angers-2026-falei-vs-pridankina-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9cd8adeb4ab31bd7f63ec7c21f6a75fff145e4d304f37216f440251860a61379",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -19654,9 +19654,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-torres-vs-chayka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4964f722c851725293751c82ac4d50f8a2692242522233ab99de5ad69dd3333c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -19834,9 +19834,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-hu-vs-drenser-hagmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5306239c858fc57771db70ee546b5c495ab401e526a79130e4bbb53145d72a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -20433,6 +20433,36 @@
    }
   },
   {
+   "name": "itf-m15-gwalior-2026-karthik-vs-kamath-r1",
+   "state": "tba-locked",
+   "sha256": "1828c6a4306d565988a90b5bf949bcd898e6117980be49a27ab8489d119312a5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-gwalior",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T17:40:26Z",
+    "match": "itf-m15-gwalior-2026-karthik-vs-kamath",
+    "model": "v1.1-2026-12",
+    "most_likely": "Karthik in 2",
+    "most_likely_score": "",
+    "p": [
+     0.568407,
+     0.431593
+    ],
+    "players": [
+     "pranav-karthik",
+     "madhwin-kamath"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T05:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-gurugram-2-2026-nugroho-vs-patil-r1",
    "state": "tba-locked",
    "sha256": "a6074405f10f709f8cced2be376f2106b10cfd387ea7a2b399d57446f7e2977c",
@@ -20524,9 +20554,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-bilardo-vs-rottgering-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "61181e8a292e4c4db67704ac7071f93cc8ca5780c416d7c872485b57cbd88e33",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
