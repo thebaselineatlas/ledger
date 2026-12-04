@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 697,
+ "count": 709,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12004,9 +12004,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-jarry-vs-meligeni-rodrigues-alves-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "82a908de330d407fb800bd58794d7eb03ee15edc43dbc8c4583952b32b479935",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
@@ -18754,9 +18754,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-aboian-vs-agamenone-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b86ca953a76c5188009dfabaa9572963a61d780d049e8933ea8035a8924cfd6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
@@ -20553,6 +20553,36 @@
    }
   },
   {
+   "name": "hersonissos-5-challenger-2026-peniston-vs-krutykh-qf-r1",
+   "state": "tba-locked",
+   "sha256": "4a5ff6e0ea540828baa1c111d963e8bc32307afd287a6b143d627323858be7ec",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "hersonissos-5-challenger-2026-peniston-vs-krutykh-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Krutykh in 2",
+    "most_likely_score": "",
+    "p": [
+     0.449358,
+     0.550642
+    ],
+    "players": [
+     "ryan-peniston",
+     "oleksii-krutykh"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-bilardo-vs-rottgering-r16-r1",
    "state": "tba-graded",
    "sha256": "61181e8a292e4c4db67704ac7071f93cc8ca5780c416d7c872485b57cbd88e33",
@@ -20703,6 +20733,66 @@
    }
   },
   {
+   "name": "itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-kukasian-r1",
+   "state": "tba-locked",
+   "sha256": "6ad403f55ffa05e8cfaa134d4ba9f0d20ec8f3a988ab2617b7d4d09faf322403",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-20",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-kukasian",
+    "model": "v1.1-2026-12",
+    "most_likely": "Iakubenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.507061,
+     0.492939
+    ],
+    "players": [
+     "volodymyr-iakubenko",
+     "artur-kukasian"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-20-2026-waldner-vs-safonov-r1",
+   "state": "tba-locked",
+   "sha256": "02fcea3702270d2536d59d5ecfc74d16e881fbe00621d421a6827a149af0205b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-20",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-m15-sharm-elsheikh-20-2026-waldner-vs-safonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Safonov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.331056,
+     0.668944
+    ],
+    "players": [
+     "niklas-waldner",
+     "aristarkh-safonov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-heraklion-13-2026-dullinger-vs-geladaris-r1",
    "state": "tba-graded",
    "sha256": "90dbafb34bb47b9fbda2a56f73906726cd40414375c75b296059aa3e4232b657",
@@ -20729,6 +20819,186 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-henning-vs-sanchez-quilez-qf-r1",
+   "state": "tba-locked",
+   "sha256": "6173df0859dd0587a1dff2d879fde3464160003dd75bb48d193ee5dd394df8c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "hersonissos-5-challenger-2026-henning-vs-sanchez-quilez-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Henning in 2",
+    "most_likely_score": "",
+    "p": [
+     0.62097,
+     0.37903
+    ],
+    "players": [
+     "philip-henning",
+     "alejo-sanchez-quilez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-heraklion-5-2026-nepliy-vs-serban-r1",
+   "state": "tba-locked",
+   "sha256": "b5d14a46411554bb5aad9e0cc46f89888bb87e51f3cc71f801c1886bf787e4ac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-heraklion-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-w50-heraklion-5-2026-nepliy-vs-serban",
+    "model": "v1.1-2026-12",
+    "most_likely": "Georgiana Serban in 2",
+    "most_likely_score": "",
+    "p": [
+     0.19165,
+     0.80835
+    ],
+    "players": [
+     "elina-nepliy",
+     "raluca-georgiana-serban"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-sharm-elsheikh-22-2026-ma-vs-visscher-r1",
+   "state": "tba-locked",
+   "sha256": "ca6511b639e69f7a3a986616e8f10cfc13ddd0fb6f05e423e5e2775100323cf3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-sharm-elsheikh-22",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-w15-sharm-elsheikh-22-2026-ma-vs-visscher",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.86785,
+     0.13215
+    ],
+    "players": [
+     "connie-ma",
+     "stephanie-judith-visscher"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-samir-r1",
+   "state": "tba-locked",
+   "sha256": "ba45681badc8ea3ce2fd463fa4c44e0744d986a574a8c9cc4be9103f154b0ff9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-sharm-elsheikh-22",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-samir",
+    "model": "v1.1-2026-12",
+    "most_likely": "Perapekhina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.729473,
+     0.270527
+    ],
+    "players": [
+     "yuliya-perapekhina",
+     "sandra-samir"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-heraklion-5-2026-stoyanov-vs-matoula-r1",
+   "state": "tba-locked",
+   "sha256": "0c596853701b51ed670b5e101f5e809a8d9315d95795d2103fded1fee8a11000",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-heraklion-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-w50-heraklion-5-2026-stoyanov-vs-matoula",
+    "model": "v1.1-2026-12",
+    "most_likely": "Stoyanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.529059,
+     0.470941
+    ],
+    "players": [
+     "antonia-stoyanov",
+     "martha-matoula"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-raquillet-vs-fomin-qf-r1",
+   "state": "tba-locked",
+   "sha256": "c75d8c5975409d1d1cc86c714993aca242482e1af45e84825da83b6f7c38c738",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "hersonissos-5-challenger-2026-raquillet-vs-fomin-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fomin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.422501,
+     0.577499
+    ],
+    "players": [
+     "leo-raquillet",
+     "sergey-fomin"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
     "tour": "atp"
    }
   },
@@ -20909,6 +21179,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-xilas-vs-rottgering-qf-r1",
+   "state": "tba-locked",
+   "sha256": "bdcd77df92d792a5c89342e3df6af2f0ee30b8d5a07c26463c3f92a535479437",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "hersonissos-5-challenger-2026-xilas-vs-rottgering-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rottgering in 2",
+    "most_likely_score": "",
+    "p": [
+     0.347502,
+     0.652498
+    ],
+    "players": [
+     "ioannis-xilas",
+     "mees-rottgering"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-gima-vs-garcia-r1",
+   "state": "tba-locked",
+   "sha256": "291e7591debc4ceab091b735e0706323222d757d19213144c69f7438630bc8c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-m15-heraklion-13-2026-gima-vs-garcia",
+    "model": "v1.1-2026-12",
+    "most_likely": "2001 Garcia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.493168,
+     0.506832
+    ],
+    "players": [
+     "sebastian-gima",
+     "alejandro-2001-garcia"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-weightman-vs-bertimon-r1",
+   "state": "tba-locked",
+   "sha256": "0cc6da3ccc436e2c113097fb5e3f6b8e99d4184c9af93088a146f53889a5d862",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T20:10:30Z",
+    "match": "itf-m15-heraklion-13-2026-weightman-vs-bertimon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weightman in 2",
+    "most_likely_score": "",
+    "p": [
+     0.610469,
+     0.389531
+    ],
+    "players": [
+     "oscar-weightman",
+     "maxence-bertimon"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-05T08:00:00Z",
     "tour": "atp"
    }
   }
