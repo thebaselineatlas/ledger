@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 670,
+ "count": 672,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -18633,6 +18633,36 @@
    }
   },
   {
+   "name": "bogota-2-challenger-2026-aboian-vs-agamenone-qf-r1",
+   "state": "tba-locked",
+   "sha256": "0b86ca953a76c5188009dfabaa9572963a61d780d049e8933ea8035a8924cfd6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T05:40:18Z",
+    "match": "bogota-2-challenger-2026-aboian-vs-agamenone-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aboian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.607227,
+     0.392773
+    ],
+    "players": [
+     "valerio-aboian",
+     "franco-agamenone"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1",
    "state": "tba-locked",
    "sha256": "97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620",
@@ -18900,6 +18930,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T10:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "angers-2026-kartal-vs-burel-qf-r1",
+   "state": "tba-locked",
+   "sha256": "792cd3c09fbd3c7c8f94eb8690cd3687af60b48af005a0c75097490c50706dc6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T05:40:18Z",
+    "match": "angers-2026-kartal-vs-burel-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kartal in 2",
+    "most_likely_score": "",
+    "p": [
+     0.768052,
+     0.231948
+    ],
+    "players": [
+     "sonay-kartal",
+     "clara-burel"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:30:00Z",
+    "tour": "wta"
    }
   },
   {
