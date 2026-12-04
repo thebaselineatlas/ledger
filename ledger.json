@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 680,
+ "count": 682,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12124,9 +12124,9 @@
   },
   {
    "name": "trnava-challenger-2026-ivanov-vs-wiskandt-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e9e01dc2e4b642708531eadc47b7e21c190556a1c3e66490d54db899a1be270e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -16984,9 +16984,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-allen-vs-matoula-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3d79b9e6fd3c9a3483e011a8b1366ce09573a85a1268f0f2dfb1b3e3619396f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -17284,9 +17284,9 @@
   },
   {
    "name": "trnava-challenger-2026-young-vs-siniakov-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5bc9296b35b1229e251d6edbcd19dabd9cedd5eb94d03ced5222bfa4cd51d5ad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -17314,9 +17314,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-kelm-vs-lagutin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8ecdf5decde2e8550b887d6ee53cbe40bcba6165a42242eed97ce10bb71e1e9f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -18934,9 +18934,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-parisca-vs-munk-mesa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2753958adb615da2f75b7e932cf5d6162f3e359bbf1ca9284ac386d0b4702ce2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -18964,9 +18964,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-corvi-vs-ruan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "73e09d9da516f820a176521e870fae07b30b59ef41ea8b77fe640dc3828ab287",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -20399,6 +20399,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-bilardo-vs-rottgering-r16-r1",
+   "state": "tba-locked",
+   "sha256": "61181e8a292e4c4db67704ac7071f93cc8ca5780c416d7c872485b57cbd88e33",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T13:41:54Z",
+    "match": "hersonissos-5-challenger-2026-bilardo-vs-rottgering-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rottgering in 2",
+    "most_likely_score": "",
+    "p": [
+     0.109677,
+     0.890323
+    ],
+    "players": [
+     "jacopo-bilardo",
+     "mees-rottgering"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T14:55:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1",
+   "state": "tba-locked",
+   "sha256": "b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santa-cruz-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T13:41:54Z",
+    "match": "itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg",
+    "model": "v1.1-2026-12",
+    "most_likely": "Eduardo Cuellar Lorberg in 2",
+    "most_likely_score": "",
+    "p": [
+     0.203943,
+     0.796057
+    ],
+    "players": [
+     "de-las-casas-fantino-alberca",
+     "agustin-eduardo-cuellar-lorberg"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-04T17:30:00Z",
     "tour": "atp"
    }
   }
