@@ -16144,9 +16144,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-bulatova-vs-rowinska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -16204,9 +16204,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-lopez-vs-sieg-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "45f5d89b2f62d1a99e97dfefad916021c77ec4cf75878d1902166fe59773246d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
