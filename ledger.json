@@ -17344,9 +17344,9 @@
   },
   {
    "name": "itf-m15-gwalior-2026-kamath-vs-sodhi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "26aa5b8988a70f341d14631803b3f2fd1998e0019802116358065ec1120694c7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-gwalior",
