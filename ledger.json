@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 675,
+ "count": 677,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -12033,6 +12033,36 @@
    }
   },
   {
+   "name": "bogota-2-challenger-2026-haita-vs-kozlov-qf-r1",
+   "state": "tba-locked",
+   "sha256": "660fab0ec0cc42f4fb2a0cfa532fbca8928a6cc231d0daf7c44ac699a59b2d92",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T09:10:19Z",
+    "match": "bogota-2-challenger-2026-haita-vs-kozlov-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kozlov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.22524,
+     0.77476
+    ],
+    "players": [
+     "stefan-haita",
+     "stefan-kozlov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "soma-bay-2-challenger-2026-misolic-vs-naw-qf-r1",
    "state": "tba-locked",
    "sha256": "e24d194dcfc3649854a74ee0688a6a37e8435dde6fefb19f39b1faf2a70fe32b",
@@ -17520,6 +17550,36 @@
     "season": 2026,
     "start_utc": "2026-12-04T06:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-barueri-2026-oliveira-vs-ortenblad-nogueira-r1",
+   "state": "tba-locked",
+   "sha256": "54103de9eaafdd512b916b7680f000f2b2152de6518090c30359519bf74cbe01",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-barueri",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T09:10:19Z",
+    "match": "itf-m25-barueri-2026-oliveira-vs-ortenblad-nogueira",
+    "model": "v1.1-2026-12",
+    "most_likely": "Oliveira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.925919,
+     0.074081
+    ],
+    "players": [
+     "nicolas-oliveira",
+     "henrique-ortenblad-nogueira"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T21:00:00Z",
+    "tour": "atp"
    }
   },
   {
