@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 729,
+ "count": 730,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -20820,6 +20820,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T09:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "trnava-challenger-2026-young-vs-ivanov-sf-r1",
+   "state": "tba-locked",
+   "sha256": "43a8ae80f47eb859af175b24d4e6a24aa8c2691a6f20d01a168ed809c9505a9e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T23:41:25Z",
+    "match": "trnava-challenger-2026-young-vs-ivanov-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Young in 2",
+    "most_likely_score": "",
+    "p": [
+     0.526077,
+     0.473923
+    ],
+    "players": [
+     "gavin-young",
+     "ivan-ivanov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T11:30:00Z",
+    "tour": "atp"
    }
   },
   {
