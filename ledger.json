@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 672,
+ "count": 673,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -17639,6 +17639,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-04T12:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "angers-2026-falkowska-vs-kostovic-qf-r1",
+   "state": "tba-locked",
+   "sha256": "cc345365a30742253c3c44f018fb06a415fc6cded636c4d7ca6b24d24f9dc6db",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T07:10:19Z",
+    "match": "angers-2026-falkowska-vs-kostovic-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kostovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.259947,
+     0.740053
+    ],
+    "players": [
+     "weronika-falkowska",
+     "teodora-kostovic"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T19:00:00Z",
     "tour": "wta"
    }
   },
