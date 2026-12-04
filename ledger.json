@@ -10804,9 +10804,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-krutykh-vs-vasilev-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ea538c0b698abc2a10fa0825aa57d6455467f17deb56736f53f446d4117a09eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
@@ -12094,9 +12094,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-durasovic-vs-gulin-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "765864e8ebb22be6158bf8e3ba0d1bda45b19895a8156dd870a9ce8b75a3c06e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -16834,9 +16834,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-feldbausch-vs-wehnelt-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9c0fc318238b3c8571ada645ffd070409fafe814116bd92188d29c19a09621f6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
@@ -18844,9 +18844,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-raquillet-vs-kountourakis-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e6b254942e745262455ca4e5534db97b0921c229702a1a78e590a800ffa93507",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
