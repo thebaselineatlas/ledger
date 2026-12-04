@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 727,
+ "count": 729,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -19474,9 +19474,9 @@
   },
   {
    "name": "temuco-challenger-2026-kicker-vs-soto-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc6a1e6032cbee5545605fa24f78d7444688ffe89f85b434be4ac51c8565a1f6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
@@ -20403,6 +20403,36 @@
    }
   },
   {
+   "name": "chisinau-2-challenger-2026-faurel-vs-blancaneaux-sf-r1",
+   "state": "tba-locked",
+   "sha256": "6f3b576287ab4c0fc7c2190580c11223e9ddf5c29b3b6e4d30cea1d2474a598b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "chisinau-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:40:22Z",
+    "match": "chisinau-2-challenger-2026-faurel-vs-blancaneaux-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Faurel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.624568,
+     0.375432
+    ],
+    "players": [
+     "thomas-faurel",
+     "geoffrey-blancaneaux"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-basile-vs-sanchez-quilez-r16-r1",
    "state": "tba-graded",
    "sha256": "4d41a73ba9d53183c70732ee5c33615e07f966641f1628a87b20aff1263241b2",
@@ -20669,6 +20699,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-04T14:55:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "soma-bay-2-challenger-2026-makk-vs-misolic-sf-r1",
+   "state": "tba-locked",
+   "sha256": "53cbad203f59fb6b14409c11a2fb1ba511531c3d3516262200930393bbd57db5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:40:22Z",
+    "match": "soma-bay-2-challenger-2026-makk-vs-misolic-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Misolic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.373165,
+     0.626835
+    ],
+    "players": [
+     "peter-makk",
+     "filip-misolic"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:30:00Z",
     "tour": "atp"
    }
   },
