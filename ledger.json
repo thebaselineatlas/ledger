@@ -20344,9 +20344,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-geerts-vs-raquillet-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a67fd4e49f3b490d6026c8d8063e44ccbed4a116f70a5f101014b27b68f9aece",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
