@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 631,
+ "count": 633,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -17853,6 +17853,36 @@
    }
   },
   {
+   "name": "itf-m25-barueri-2026-camargo-lima-vs-tosetto-r1",
+   "state": "tba-locked",
+   "sha256": "19e3782f7851c6f0e054d48c7b1ccc17bce24bdfe0067ef90f4cd53946c4b8c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-barueri",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T02:10:29Z",
+    "match": "itf-m25-barueri-2026-camargo-lima-vs-tosetto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tosetto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.27435,
+     0.72565
+    ],
+    "players": [
+     "enzo-camargo-lima",
+     "rafael-tosetto"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-sharm-elsheikh-20-2026-berto-vs-waldner-r1",
    "state": "tba-locked",
    "sha256": "a17605cc12300a63ba024c5ca71f097311a74505f19debac7e97260cd2577c98",
@@ -18089,6 +18119,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-03T18:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-barueri-2026-gava-vs-zanellato-r1",
+   "state": "tba-locked",
+   "sha256": "0dc94e31ccb72fcdf8b0eb1d440f44331a93bfa1e92ec5935eec0b71da663477",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-barueri",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T02:10:29Z",
+    "match": "itf-m25-barueri-2026-gava-vs-zanellato",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zanellato in 2",
+    "most_likely_score": "",
+    "p": [
+     0.161852,
+     0.838148
+    ],
+    "players": [
+     "pietro-gava",
+     "nicolas-zanellato"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-04T14:00:00Z",
     "tour": "atp"
    }
   },
