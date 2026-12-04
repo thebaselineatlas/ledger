@@ -19264,9 +19264,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-domenc-vs-bolivar-idarraga-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "100d1eb28518349caccaeced793c8a86f328353528b58deb75eb241ea6d87587",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -20074,9 +20074,9 @@
   },
   {
    "name": "itf-w15-lima-2026-sousa-salazar-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "14ba664701396fb815db7b49ea26ff02eee92bf6126ee42402b17f81475de06a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -20104,9 +20104,9 @@
   },
   {
    "name": "itf-w15-lima-2026-lizarazo-vs-xu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bd5654002cfdfa435fcc4afeb53ebe98f66e5676264a9433000ea44acc6f41b0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -21184,9 +21184,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-brumm-vs-pisaric-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bf10b2b4d2932df92e1e4280d8b595345d08684987618134c801198b46eab180",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
@@ -21244,9 +21244,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-pieczkowski-vs-lieberman-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d1cad7461de97147b84128663eddffce9b86859bf8ec08602364e6a2049fc569",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
