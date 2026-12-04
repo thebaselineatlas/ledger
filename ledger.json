@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 690,
+ "count": 692,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -19744,9 +19744,9 @@
   },
   {
    "name": "quito-2026-pigossi-vs-vogt-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "87c690308a6637fc991815461d66e76b829e3c8a1db9ed73a39e747024617879",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
@@ -20430,6 +20430,66 @@
     "season": 2026,
     "start_utc": "2026-12-05T04:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-gurugram-2-2026-nugroho-vs-patil-r1",
+   "state": "tba-locked",
+   "sha256": "a6074405f10f709f8cced2be376f2106b10cfd387ea7a2b399d57446f7e2977c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-gurugram-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T17:10:31Z",
+    "match": "itf-w15-gurugram-2-2026-nugroho-vs-patil",
+    "model": "v1.1-2026-12",
+    "most_likely": "Madelyn Nugroho in 2",
+    "most_likely_score": "",
+    "p": [
+     0.934827,
+     0.065173
+    ],
+    "players": [
+     "priska-madelyn-nugroho",
+     "sonal-patil"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-gurugram-2-2026-yodpetch-vs-dipakbhai-kanabar-r1",
+   "state": "tba-locked",
+   "sha256": "16b7ec7d0710817a86183ea979ee503b6a11ae82db4b6fe87f1234929c99fc9c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-gurugram-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T17:10:31Z",
+    "match": "itf-w15-gurugram-2-2026-yodpetch-vs-dipakbhai-kanabar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yodpetch in 2",
+    "most_likely_score": "",
+    "p": [
+     0.562549,
+     0.437451
+    ],
+    "players": [
+     "kamonwan-yodpetch",
+     "jensi-dipakbhai-kanabar"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T05:00:00Z",
+    "tour": "wta"
    }
   },
   {
