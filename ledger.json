@@ -17104,9 +17104,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-liu-vs-brunkow-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c5b341a862e2e013acde7ce81943770b57ec20320b09ae463fb5c928330f73bb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
