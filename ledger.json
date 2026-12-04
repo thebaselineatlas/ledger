@@ -14734,9 +14734,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-bacaloni-vs-delicata-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "01311a3915716d49c8163a624de78a05dd980baa61d0fb15067146a9323cf4d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -17524,9 +17524,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-pankratova-vs-patil-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6d5c7806d4b1f47038cc3aafd47a899fddee8af9de5eee5e961c4aa13974d6f4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
@@ -17794,9 +17794,9 @@
   },
   {
    "name": "itf-m15-antalya-10-2026-behrmann-vs-miletich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4e8e7ce9da1a6c8d90b52cd9b5a9650d31fd8554cdb817e78d7731b41ba1ddcc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-10",
