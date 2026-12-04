@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 722,
+ "count": 727,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -20433,6 +20433,36 @@
    }
   },
   {
+   "name": "trnava-challenger-2026-maxted-vs-catry-sf-r1",
+   "state": "tba-locked",
+   "sha256": "6e1686e32e96153c398901440444a2f4b59f5e461f086d294c92d892d2b5cf22",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:10:24Z",
+    "match": "trnava-challenger-2026-maxted-vs-catry-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maxted in 2",
+    "most_likely_score": "",
+    "p": [
+     0.660507,
+     0.339493
+    ],
+    "players": [
+     "lui-maxted",
+     "robin-catry"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-gwalior-2026-singh-vs-rathi-r1",
    "state": "tba-locked",
    "sha256": "53cd2715749e1e13db550f31ebe1f9271a335edd249a037f3240cf450aa21474",
@@ -20850,6 +20880,66 @@
     "season": 2026,
     "start_utc": "2026-12-05T09:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-madrid-3-2026-hernandez-vs-gonzalez-galino-r1",
+   "state": "tba-locked",
+   "sha256": "656d7366feeb58ee0154f880588710bb33becd345eafc96e1e948e9f0d0e58ff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-madrid-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:10:24Z",
+    "match": "itf-m15-madrid-3-2026-hernandez-vs-gonzalez-galino",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hernandez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.829381,
+     0.170619
+    ],
+    "players": [
+     "carles-hernandez",
+     "valentin-gonzalez-galino"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-madrid-3-2026-munk-mesa-vs-manzanera-pertusa-r1",
+   "state": "tba-locked",
+   "sha256": "f5fabc074b8f4ae210b1a57cb4cf37037a539d4e70978ccc6de556f90abe1bc7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-madrid-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:10:24Z",
+    "match": "itf-m15-madrid-3-2026-munk-mesa-vs-manzanera-pertusa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Munk Mesa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.579138,
+     0.420862
+    ],
+    "players": [
+     "bernardo-munk-mesa",
+     "alejandro-manzanera-pertusa"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -21330,6 +21420,66 @@
     "season": 2026,
     "start_utc": "2026-12-04T18:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lousada-2-2026-fontenel-vs-iankovskaia-r1",
+   "state": "tba-locked",
+   "sha256": "26f73ad3b1752b48ae15c41d1563f81841844918fdf0148e3efd821605b4e337",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lousada-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:10:24Z",
+    "match": "itf-w15-lousada-2-2026-fontenel-vs-iankovskaia",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fontenel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.895067,
+     0.104933
+    ],
+    "players": [
+     "chelsea-fontenel",
+     "aleksandra-iankovskaia"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lousada-2-2026-makarova-vs-maloney-r1",
+   "state": "tba-locked",
+   "sha256": "b9636331c2278107f63f2f7fe1b44535eb8f18f57b30eb63801b48ae29ab306f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lousada-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-04T22:10:24Z",
+    "match": "itf-w15-lousada-2-2026-makarova-vs-maloney",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makarova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.721679,
+     0.278321
+    ],
+    "players": [
+     "mariia-makarova",
+     "eliz-maloney"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T10:00:00Z",
+    "tour": "wta"
    }
   },
   {
