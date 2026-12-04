@@ -17074,9 +17074,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-echeverria-vs-pankin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e6f5e4272afe754ed966ad965138e9008f5f64f27e4da368436c8e120cd07312",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -17344,9 +17344,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-nepliy-vs-martinez-cirez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "46a4dc4dc540727b785c0a656c4972c9bb4ad2d5673d3585b9128e68599bdbcb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -18574,9 +18574,9 @@
   },
   {
    "name": "itf-m15-monastir-42-2026-morais-vs-jade-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6cb6c9260ab70fcacaa21e5bfdd6afc5ba9c7f22afafe2dedca0a61684579fcb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-42",
@@ -19144,9 +19144,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-knitter-vs-garcia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9d725e3343464d7f26f875505ce43d1a987f9e21ba70bc5fc37ddad6b00b72ac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -19324,9 +19324,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-weightman-vs-campbell-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "14550bcf0fe589243da49cfbe6edfe1bf187545afc0474c1b18cc2e5c1c9e1ea",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -20374,9 +20374,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-basile-vs-sanchez-quilez-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4d41a73ba9d53183c70732ee5c33615e07f966641f1628a87b20aff1263241b2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
