@@ -18304,9 +18304,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-mackenzie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1cda1d38c1b0b8aa12d8455815c5be7aa08ef5402927a920375984239190ccc2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -18514,9 +18514,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-brancaccio-vs-yesypchuk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "370b09a5bde32a87c36c52d2f76466f58e8091e10841dad500adcb2a2d346f94",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -20254,9 +20254,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-cundom-vs-blanchar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "abd6152d4b256b5d30258dc40e509af149427fa4ac4886e0e50c63f4f82ecb67",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -20284,9 +20284,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-gagliardo-vs-guadagno-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -20674,9 +20674,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -21124,9 +21124,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-poertner-vs-johnson-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2ca4d5fe7a2cfd169a376d78b0164287173e93368f947a1e4698385f2da2da2c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
