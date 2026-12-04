@@ -12844,9 +12844,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-de-dios-vs-achurra-correa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c552c542da1d1aae5b9d65477cc983d274703ecb24d90187d81431a937dcc3fa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
@@ -16174,9 +16174,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-drenser-hagmann-vs-bohrer-martins-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6971ac68f2d5e6879a185fe9eaca4431180551a18e161e937f967be6a0939cc6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
