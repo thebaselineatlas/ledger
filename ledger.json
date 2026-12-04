@@ -17614,9 +17614,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-jankovic-vs-tsujioka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "388c42a4b2e2887cb665e72d91cf252311f56e7d9c17b7388682b09562bae6dd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
@@ -17644,9 +17644,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-noguchi-vs-trevisan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "392b6825e0d6a8ebb7424456afcd6cec0724c37a43c6a79c6fffc35e1d216540",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
@@ -17764,9 +17764,9 @@
   },
   {
    "name": "itf-m15-antalya-10-2026-basile-vs-ujvary-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1dd7635447a98423752a1f5a0e6f137daaea41cd7debd452a6d971be1f18e9c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-10",
@@ -17884,9 +17884,9 @@
   },
   {
    "name": "itf-m15-islamabad-3-2026-alkotop-vs-palan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "697f087a0173eab5ef7858aef68ad250324c3441e38a72a659ef60f39cebda86",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-islamabad-3",
@@ -18064,9 +18064,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-berto-vs-waldner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a17605cc12300a63ba024c5ca71f097311a74505f19debac7e97260cd2577c98",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -18094,9 +18094,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-brouwer-vs-iakubenko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2fb66985c12488475a49a65c1d86891704ca82f7cb6eea50824e423d8256324f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -18124,9 +18124,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-paardekooper-vs-kukasian-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d67c5ce4d05aca7bd5e0c1d08978b8d5e20e535ab4ca223a2570d1be7b9bf1da",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -18154,9 +18154,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "45d15ae533bc1ede123fdfa70280e1992b7132b201e06ee60704eb24af969bb9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -18184,9 +18184,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-ma-vs-alhussein-abdel-aziz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9bd385ebdab23c51ec39f74deea3b08ba012d32dd5dee87e13f0c93deece1265",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
