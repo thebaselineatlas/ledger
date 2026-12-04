@@ -16864,9 +16864,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-stoyanov-vs-pedone-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "67d3f5c7c32c788de2b3c27c00ab7c86af81e850569eab0ef3934bcf5d05a987",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -18364,9 +18364,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-gava-vs-zanellato-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0dc94e31ccb72fcdf8b0eb1d440f44331a93bfa1e92ec5935eec0b71da663477",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
