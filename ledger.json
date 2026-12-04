@@ -11944,9 +11944,9 @@
   },
   {
    "name": "quito-2026-riera-vs-oz-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4d4f24b80baba2c33bbc111f1c59065744c911bfa3625c26e9243dbeb46b0877",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
@@ -18274,9 +18274,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-mena-vs-david-turcanu-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "370dd9309a382799f9878415897cfe9474c07f0a97c690c817ee37ab7ce79e4c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
@@ -19714,9 +19714,9 @@
   },
   {
    "name": "quito-2026-strakhova-vs-zolotareva-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3011577144092aa9fc0972f893ea396e2250f1b2944370b98c0c310197147893",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
