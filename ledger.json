@@ -16924,9 +16924,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-pereira-vs-carboni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a4c3e05b978624b07c721c330cf6db0a706fb08aa72b0a13271d819c3f1bf9ca",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -18394,9 +18394,9 @@
   },
   {
    "name": "itf-w50-selva-gardena-2026-shymanovich-vs-laboutkova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0cdc05355a59115a246c0622c08ff6ea3f63d008bafc9beac7d6f40910ee2e5f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-selva-gardena",
