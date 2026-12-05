@@ -20554,9 +20554,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-nugroho-vs-patil-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a6074405f10f709f8cced2be376f2106b10cfd387ea7a2b399d57446f7e2977c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
