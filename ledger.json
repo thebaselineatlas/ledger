@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 734,
+ "count": 738,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -21933,6 +21933,36 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-2026-amariei-vs-rus-r1",
+   "state": "tba-locked",
+   "sha256": "905f1e5f85aae4918d19962cbdfc47b989a3b925c0fa9cbebdaad6f738c43b43",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:10:17Z",
+    "match": "itf-w50-punta-cana-2026-amariei-vs-rus",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rus in 2",
+    "most_likely_score": "",
+    "p": [
+     0.276904,
+     0.723096
+    ],
+    "players": [
+     "ilinca-dalina-amariei",
+     "arantxa-rus"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-heraklion-13-2026-geladaris-vs-ravasio-r1",
    "state": "tba-locked",
    "sha256": "4240579b5746162e1911c1b3b69e5a1a077065b6eab30e44ebdb784efc7d110b",
@@ -21993,6 +22023,36 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-2026-brancaccio-vs-zantedeschi-r1",
+   "state": "tba-locked",
+   "sha256": "fcc55707328d9e328be53afc4ee8853bfb8b536c572d8ac89de72f9aba4ec9e6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:10:17Z",
+    "match": "itf-w50-punta-cana-2026-brancaccio-vs-zantedeschi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brancaccio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.609846,
+     0.390154
+    ],
+    "players": [
+     "nuria-brancaccio",
+     "aurora-zantedeschi"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-barueri-2026-didoni-bonini-vs-oliveira-r1",
    "state": "tba-locked",
    "sha256": "98b4e33bbf20277f03e1e5430477487ad9bfa0342ff372d489206803cba6d138",
@@ -22020,6 +22080,66 @@
     "season": 2026,
     "start_utc": "2026-12-05T13:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2026-lizarazo-vs-rodriguez-r1",
+   "state": "tba-locked",
+   "sha256": "5fa91e2063d12efa32945dd65d777df728b2b9c85adb652271e90d8065aec5f0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:10:17Z",
+    "match": "itf-w15-lima-2026-lizarazo-vs-rodriguez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.383635,
+     0.616365
+    ],
+    "players": [
+     "yuliana-lizarazo",
+     "victoria-rodriguez"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2026-moyano-vs-barrera-aguirre-r1",
+   "state": "tba-locked",
+   "sha256": "969b9290572cb9cbfb3f0cab706a7a43950037861a23b43864a5b510be3a07c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:10:17Z",
+    "match": "itf-w15-lima-2026-moyano-vs-barrera-aguirre",
+    "model": "v1.1-2026-12",
+    "most_likely": "Moyano in 2",
+    "most_likely_score": "",
+    "p": [
+     0.772138,
+     0.227862
+    ],
+    "players": [
+     "luciana-moyano",
+     "isabella-barrera-aguirre"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "wta"
    }
   }
  ]
