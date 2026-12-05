@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 749,
+ "count": 751,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -21963,6 +21963,36 @@
    }
   },
   {
+   "name": "quito-2026-semenistaja-vs-zolotareva-sf-r1",
+   "state": "tba-locked",
+   "sha256": "dfab757ba457e3eab83d2649976f88b6742beda7379025b5b9fd3020bc44cee1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T05:10:18Z",
+    "match": "quito-2026-semenistaja-vs-zolotareva-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Semenistaja in 2",
+    "most_likely_score": "",
+    "p": [
+     0.662727,
+     0.337273
+    ],
+    "players": [
+     "darja-semenistaja",
+     "anastasia-zolotareva"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "temuco-challenger-2026-agustin-gomez-vs-villanueva-sf-r1",
    "state": "tba-locked",
    "sha256": "af2ac7cd1e359fe8175ce7355f7e2e41ed6545440bc69235f0de3d7702a14c2a",
@@ -22080,6 +22110,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-port-st-lucie-fl-2026-mackenzie-vs-johns-r1",
+   "state": "tba-locked",
+   "sha256": "665ba9fccf40beefa5f4daee43d7b50fbc6d00cd631ddc84bd7103b2c6732f52",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T05:10:18Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-mackenzie-vs-johns",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johns in 2",
+    "most_likely_score": "",
+    "p": [
+     0.44756,
+     0.55244
+    ],
+    "players": [
+     "jamie-mackenzie",
+     "garrett-johns"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T17:00:00Z",
+    "tour": "atp"
    }
   },
   {

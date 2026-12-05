@@ -400,6 +400,7 @@ d26f5de96e73e0b4adcdf75726a0697b4794314620c6862c45ad3f864084116d  records/itf-m2
 468211da39baa441ce2bcd4152b9e21d9bb163a5eda415b98d6751d28295ad24  records/itf-m25-port-st-lucie-fl-2026-johnston-vs-johns-r1.json
 1cda1d38c1b0b8aa12d8455815c5be7aa08ef5402927a920375984239190ccc2  records/itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-mackenzie-r1.json
 b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03  records/itf-m25-port-st-lucie-fl-2026-kuzuhara-vs-pignaton-r1.json
+665ba9fccf40beefa5f4daee43d7b50fbc6d00cd631ddc84bd7103b2c6732f52  records/itf-m25-port-st-lucie-fl-2026-mackenzie-vs-johns-r1.json
 950f5a5b2b19f68711e57bedc1742fac1ae591cb35a608cb281410a1c35138d2  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-almeida-r1.json
 97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1.json
 5c676518ed42f835836582fe51f99a2f1e457216668fe1175de024669741887a  records/itf-m25-port-st-lucie-fl-2026-rivadeneira-gallegos-vs-mackenzie-r1.json
@@ -605,6 +606,7 @@ f1db49d09644902f1896f447e34ddfc5c48b9965d2b778ca5960a17cfb774fc0  records/quito-
 72668bdb875528da9a5eb9b33e2df0cc8d4d8130a487f4f93aba221aadafa21f  records/quito-2026-riera-vs-alves-r16-r1.json
 40dd3a3497a18dbd925419d855fda2cb698091710648db90702fd496e03a122c  records/quito-2026-riera-vs-gonzalez-daniele-r32-r1.json
 4d4f24b80baba2c33bbc111f1c59065744c911bfa3625c26e9243dbeb46b0877  records/quito-2026-riera-vs-oz-qf-r1.json
+dfab757ba457e3eab83d2649976f88b6742beda7379025b5b9fd3020bc44cee1  records/quito-2026-semenistaja-vs-zolotareva-sf-r1.json
 0cdb1bf77cb50419d3ead3600c93b65f06d0ef84fedd2c0bf878e1a6e7df8809  records/quito-2026-strakhova-vs-reasco-gonzalez-r16-r1.json
 3011577144092aa9fc0972f893ea396e2250f1b2944370b98c0c310197147893  records/quito-2026-strakhova-vs-zolotareva-qf-r1.json
 e02fa83acb930c48d062c42a62dc077ea6c76a3b32479707770679c82bb5eebf  records/quito-2026-teixido-garcia-vs-alves-r32-r1.json
