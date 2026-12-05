@@ -22414,9 +22414,9 @@
   },
   {
    "name": "itf-m15-lima-2026-bocchi-vs-zeitune-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1b73fe967972279001d948fd458b6b19e880dc1255b94a26646ce7b0b1d86493",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
@@ -22444,9 +22444,9 @@
   },
   {
    "name": "itf-m15-lima-2026-lopez-vs-crivellaro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f9ab76e1aae53b255ce9f907f26a0c069c47d09035cec0ef5cbfb8d2efc6433f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
