@@ -22534,9 +22534,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-hashimoto-vs-braswell-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "de085e3c05a6d22015c5d15939436c0bfedd7a380bc8c6df728aff47513f3a32",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
