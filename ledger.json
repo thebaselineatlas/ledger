@@ -20884,9 +20884,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-rahmani-vs-kelm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "68f1f1acc444d58c609a523176dac5842afabc14f44bd04dd90c875dd73298c4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -20974,9 +20974,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-hernandez-vs-gonzalez-galino-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "656d7366feeb58ee0154f880588710bb33becd345eafc96e1e948e9f0d0e58ff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -21004,9 +21004,9 @@
   },
   {
    "name": "itf-m15-madrid-3-2026-munk-mesa-vs-manzanera-pertusa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f5fabc074b8f4ae210b1a57cb4cf37037a539d4e70978ccc6de556f90abe1bc7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-madrid-3",
@@ -21514,9 +21514,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-fontenel-vs-iankovskaia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "26f73ad3b1752b48ae15c41d1563f81841844918fdf0148e3efd821605b4e337",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
@@ -21754,9 +21754,9 @@
   },
   {
    "name": "itf-w15-monastir-34-2026-rojas-vs-marinkovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6bdd77dd1138910fa231710ec01c7e6424bb17895ae1121219fbd1420999788c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-34",
@@ -22204,9 +22204,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-raynel-vs-kimhi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f78b1ee37e305de2dfcde0d963f0af1b1276b1d1bb409816786dca5b8fe2b744",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
