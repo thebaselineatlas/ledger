@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 751,
+ "count": 752,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22230,6 +22230,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "temuco-challenger-2026-maria-zarate-vs-kicker-sf-r1",
+   "state": "tba-locked",
+   "sha256": "5814a23dabbfbd9b47c807049b9901788594a29563615eaed969aa246558a2d7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T05:40:16Z",
+    "match": "temuco-challenger-2026-maria-zarate-vs-kicker-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maria Zarate in 2",
+    "most_likely_score": "",
+    "p": [
+     0.501194,
+     0.498806
+    ],
+    "players": [
+     "carlos-maria-zarate",
+     "nicolas-kicker"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T17:30:00Z",
+    "tour": "atp"
    }
   },
   {
