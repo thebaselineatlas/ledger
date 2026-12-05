@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 768,
+ "count": 769,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22889,6 +22889,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-06T07:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-melilla-2026-vazquez-alcudia-vs-corvi-r1",
+   "state": "tba-locked",
+   "sha256": "7d9108dc65539e7f78f3290cf61997f5e8a16d194203eaba4ac26e6afe5b2f9b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-melilla",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T21:40:19Z",
+    "match": "itf-w15-melilla-2026-vazquez-alcudia-vs-corvi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Corvi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.478714,
+     0.521286
+    ],
+    "players": [
+     "carla-vazquez-alcudia",
+     "aurora-corvi"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T09:30:00Z",
     "tour": "wta"
    }
   },
