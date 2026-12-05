@@ -21544,9 +21544,9 @@
   },
   {
    "name": "itf-w15-lousada-2-2026-makarova-vs-maloney-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b9636331c2278107f63f2f7fe1b44535eb8f18f57b30eb63801b48ae29ab306f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lousada-2",
