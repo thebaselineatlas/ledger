@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 758,
+ "count": 759,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22174,9 +22174,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-geladaris-vs-ravasio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4240579b5746162e1911c1b3b69e5a1a077065b6eab30e44ebdb784efc7d110b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
@@ -22739,6 +22739,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-05T13:50:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-heraklion-13-2026-ravasio-vs-kimhi-r1",
+   "state": "tba-locked",
+   "sha256": "0a5369988696890ece95bf41c8053f824580b642839f174c6844cf2128218d6f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-heraklion-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T15:25:18Z",
+    "match": "itf-m15-heraklion-13-2026-ravasio-vs-kimhi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kimhi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.124809,
+     0.875191
+    ],
+    "players": [
+     "gilberto-ravasio",
+     "orel-kimhi"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:00:00Z",
     "tour": "atp"
    }
   }
