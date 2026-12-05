@@ -22324,9 +22324,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-meligeni-rodrigues-alves-vs-kozlov-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "acf14801c85dd8bd7eb83f8d49f0a769719edb58a82886824882f5175c3e7385",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
