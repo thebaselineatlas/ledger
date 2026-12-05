@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 757,
+ "count": 758,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -20464,9 +20464,9 @@
   },
   {
    "name": "trnava-challenger-2026-maxted-vs-catry-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6e1686e32e96153c398901440444a2f4b59f5e461f086d294c92d892d2b5cf22",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
@@ -22709,6 +22709,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "hersonissos-5-challenger-2026-rottgering-vs-fomin-sf-r1",
+   "state": "tba-locked",
+   "sha256": "93a224071929d5429ee997a7820ea5401498daa14af0d8f3766d002347b4c289",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "hersonissos-5-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T12:40:20Z",
+    "match": "hersonissos-5-challenger-2026-rottgering-vs-fomin-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rottgering in 2",
+    "most_likely_score": "",
+    "p": [
+     0.793883,
+     0.206117
+    ],
+    "players": [
+     "mees-rottgering",
+     "sergey-fomin"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T13:50:00Z",
     "tour": "atp"
    }
   }
