@@ -22264,9 +22264,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-domenc-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8490b9b8e2f3efd2df0668ac15446a0bd014b18bfbcfeb727b65608475b7027e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -22354,9 +22354,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-didoni-bonini-vs-oliveira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "98b4e33bbf20277f03e1e5430477487ad9bfa0342ff372d489206803cba6d138",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
@@ -22564,9 +22564,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-poertner-vs-brunkow-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "96eac837e05dc9285295772975b54e2efc01db8ac68299a9557e9b727e4e1797",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
