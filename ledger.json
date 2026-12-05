@@ -21334,9 +21334,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-tosetto-vs-zanellato-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "523b59e5ac28b85e9aafb6d38d3953a5d0248e3a5ad70dbea99c13b5e187e75c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
