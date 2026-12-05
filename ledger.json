@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 762,
+ "count": 765,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22384,9 +22384,9 @@
   },
   {
    "name": "angers-2026-burel-vs-kostovic-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8aaf1fa3e1a20f08a295a0cf7f3bdf7a0c8f44e9a13810d6daf4dc80e11bc3f8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -22713,6 +22713,36 @@
    }
   },
   {
+   "name": "itf-w50-heraklion-5-2026-nepliy-vs-matoula-r1",
+   "state": "tba-locked",
+   "sha256": "0f3eea37c2633b1efe4fa0e4cbc5f4f7e1fa3defc380092acec282d86facb2f7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-heraklion-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T20:10:19Z",
+    "match": "itf-w50-heraklion-5-2026-nepliy-vs-matoula",
+    "model": "v1.1-2026-12",
+    "most_likely": "Matoula in 2",
+    "most_likely_score": "",
+    "p": [
+     0.176785,
+     0.823215
+    ],
+    "players": [
+     "elina-nepliy",
+     "martha-matoula"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-gurugram-2-2026-nugroho-vs-yodpetch-r1",
    "state": "tba-locked",
    "sha256": "1ce6f03ea6423517b24611be4bcb097c1999638540f6ad85e1b48d264da4d8e4",
@@ -22769,6 +22799,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-05T13:50:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-safonov-r1",
+   "state": "tba-locked",
+   "sha256": "f8c9f5670ba69ac76e38b190b15c18728dd481f7e89985a6c8cf708cec67d05b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-20",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T20:10:19Z",
+    "match": "itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-safonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Iakubenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.589701,
+     0.410299
+    ],
+    "players": [
+     "volodymyr-iakubenko",
+     "aristarkh-safonov"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T08:00:00Z",
     "tour": "atp"
    }
   },
@@ -22830,6 +22890,36 @@
     "season": 2026,
     "start_utc": "2026-12-06T07:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-ma-r1",
+   "state": "tba-locked",
+   "sha256": "3c922e87796685d52a3263f45f4396984aae2ab1f4ae4d31039435dafdaa2576",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-sharm-elsheikh-22",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T20:10:19Z",
+    "match": "itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-ma",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.296519,
+     0.703481
+    ],
+    "players": [
+     "yuliya-perapekhina",
+     "connie-ma"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T08:00:00Z",
+    "tour": "wta"
    }
   },
   {

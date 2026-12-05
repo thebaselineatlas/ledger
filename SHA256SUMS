@@ -354,6 +354,7 @@ ca7f31a28fc6b7b721a17114a015c73faa1fe266243130619aabd4764d45e9fe  records/itf-m1
 2fb66985c12488475a49a65c1d86891704ca82f7cb6eea50824e423d8256324f  records/itf-m15-sharm-elsheikh-20-2026-brouwer-vs-iakubenko-r1.json
 4274dd8ffa86ddad293f264c171a5036b201189cb10bb475e791a81dd561661f  records/itf-m15-sharm-elsheikh-20-2026-brouwer-vs-lawlor-r1.json
 6ad403f55ffa05e8cfaa134d4ba9f0d20ec8f3a988ab2617b7d4d09faf322403  records/itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-kukasian-r1.json
+f8c9f5670ba69ac76e38b190b15c18728dd481f7e89985a6c8cf708cec67d05b  records/itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-safonov-r1.json
 48b8f9ac0e44d3ed438d85e7f1ae9482f5f4cc681abb0cb95c99934b1e44b128  records/itf-m15-sharm-elsheikh-20-2026-paardekooper-vs-fumagalli-r1.json
 d67c5ce4d05aca7bd5e0c1d08978b8d5e20e535ab4ca223a2570d1be7b9bf1da  records/itf-m15-sharm-elsheikh-20-2026-paardekooper-vs-kukasian-r1.json
 3cb139b39e072fb2637b3d7bacc38ca836eb295163af8769aea47ab99c3112a8  records/itf-m15-sharm-elsheikh-20-2026-safonov-vs-salbiev-r1.json
@@ -502,6 +503,7 @@ fe36adb83f21620b68d9ac1bf0ba252e9257298f70b92a71670fe4f472da5c58  records/itf-w1
 70ab03a9518cb7ff46c3e9869075668064e70c9e153f24dcea698af589a31ad9  records/itf-w15-sharm-elsheikh-22-2026-ma-vs-el-sayed-r1.json
 ca6511b639e69f7a3a986616e8f10cfc13ddd0fb6f05e423e5e2775100323cf3  records/itf-w15-sharm-elsheikh-22-2026-ma-vs-visscher-r1.json
 d685aaca8471ae362e82c74187930d21e41198a3edc9dbb62af142023be1c8e1  records/itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-lee-r1.json
+3c922e87796685d52a3263f45f4396984aae2ab1f4ae4d31039435dafdaa2576  records/itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-ma-r1.json
 ba45681badc8ea3ce2fd463fa4c44e0744d986a574a8c9cc4be9103f154b0ff9  records/itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-samir-r1.json
 0d56b2b65301281332da31c30354afe54a64ccb1f103d66054e5eadc34e2bca5  records/itf-w15-sharm-elsheikh-22-2026-pushkareva-vs-ezzat-r1.json
 5dae4871250f595a870df6f3249b8477d9693ed7510b4b415a72077976b1e56b  records/itf-w15-sharm-elsheikh-22-2026-samir-vs-bartone-r1.json
@@ -527,6 +529,7 @@ d3d79b9e6fd3c9a3483e011a8b1366ce09573a85a1268f0f2dfb1b3e3619396f  records/itf-w5
 9360736785b0efdecb9c0e53a349e7833e14223fb4eb176db2b08294dd9f4866  records/itf-w50-heraklion-5-2026-cvetkovic-vs-gjorcheska-r1.json
 1823ed7a2d39a7a9ae019c45f209d1d5ac34306b2675e4a5ab807d322a9866e4  records/itf-w50-heraklion-5-2026-ivanova-vs-stoyanov-r1.json
 46a4dc4dc540727b785c0a656c4972c9bb4ad2d5673d3585b9128e68599bdbcb  records/itf-w50-heraklion-5-2026-nepliy-vs-martinez-cirez-r1.json
+0f3eea37c2633b1efe4fa0e4cbc5f4f7e1fa3defc380092acec282d86facb2f7  records/itf-w50-heraklion-5-2026-nepliy-vs-matoula-r1.json
 af05708de41416359409c3d268f05bb924eabce898e0f6891607b47c89a3d8eb  records/itf-w50-heraklion-5-2026-nepliy-vs-sagmar-r1.json
 b5d14a46411554bb5aad9e0cc46f89888bb87e51f3cc71f801c1886bf787e4ac  records/itf-w50-heraklion-5-2026-nepliy-vs-serban-r1.json
 7ea6c6c4295f2183e96a9e9f86944f8152b6e4d0a65d9d3c4d7a8b8d21faf7dc  records/itf-w50-heraklion-5-2026-serban-vs-cvetkovic-r1.json
