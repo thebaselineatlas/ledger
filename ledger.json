@@ -21784,9 +21784,9 @@
   },
   {
    "name": "angers-2026-falei-vs-shuai-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "481005a9df2f1f0a05dda8273c140e39b99996771d6862ebd5589e861fff565b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -21814,9 +21814,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-torres-vs-dlimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "70feadbf00f56de8b90a86b1ef67df83458752a32a7682c8d810aa0b05f010bf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -22054,9 +22054,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-ahouda-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b6169220bd2dde10cac993ab44cb4448e9f78685245fce1d453e4758e039135b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
