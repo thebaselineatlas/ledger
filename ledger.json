@@ -22144,9 +22144,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-mackenzie-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "665ba9fccf40beefa5f4daee43d7b50fbc6d00cd631ddc84bd7103b2c6732f52",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
