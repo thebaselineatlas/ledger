@@ -235,6 +235,7 @@ ea538c0b698abc2a10fa0825aa57d6455467f17deb56736f53f446d4117a09eb  records/herson
 02928ed29da9dacedfe13a7d3567b36163a1cb144c955df989daf52474a0b391  records/hersonissos-5-challenger-2026-lopez-morillo-vs-sanchez-quilez-r32-r1.json
 12c75b2a780ef2cb8466f64d28c3cf0b78402a2acedef5a78686900d9962c8cf  records/hersonissos-5-challenger-2026-martin-vs-rottgering-r32-r1.json
 4a5ff6e0ea540828baa1c111d963e8bc32307afd287a6b143d627323858be7ec  records/hersonissos-5-challenger-2026-peniston-vs-krutykh-qf-r1.json
+d5e3e064f47a456219a3d08f1ed8954279455887578bd9da1c8d900f1ae20a49  records/hersonissos-5-challenger-2026-peniston-vs-rottgering-f-r1.json
 20a3a5a466ca1819a0a3bd740560d2ed77851a58349c1e69015018b833e97288  records/hersonissos-5-challenger-2026-pietri-vs-castagnola-r32-r1.json
 c75d8c5975409d1d1cc86c714993aca242482e1af45e84825da83b6f7c38c738  records/hersonissos-5-challenger-2026-raquillet-vs-fomin-qf-r1.json
 e6b254942e745262455ca4e5534db97b0921c229702a1a78e590a800ffa93507  records/hersonissos-5-challenger-2026-raquillet-vs-kountourakis-r32-r1.json
@@ -390,6 +391,7 @@ eed14affb329f697858aa21ca01739aa10207d28b0b5c690ebbe114e3325d931  records/itf-m2
 5df9b245e506637d9bf6e8ddf2556ecf17dd801e75f36d67defa4d6f8edc5efa  records/itf-m25-monastir-8-2026-burdet-vs-rahmani-r1.json
 dd8b6cb6641e8ed6a819a4a41138988675bad5b2e902696e694646f3f6b6dbf7  records/itf-m25-monastir-8-2026-carboni-vs-iannaccone-r1.json
 e6f5e4272afe754ed966ad965138e9008f5f64f27e4da368436c8e120cd07312  records/itf-m25-monastir-8-2026-echeverria-vs-pankin-r1.json
+ae58c6be1a5af22e35a0eeb7efed8cfa2e0bec3915525211cb13d1de00e7aa69  records/itf-m25-monastir-8-2026-echeverria-vs-rahmani-r1.json
 5733854c9c869015109d20bdd16516e289f728bfab8233fccae8082d12f92f60  records/itf-m25-monastir-8-2026-jamji-vs-pankin-r1.json
 b2080e71606d39c04075da2c2cd517f84eaba128f3bc8d2c061dba5019b33d43  records/itf-m25-monastir-8-2026-kelm-vs-blaydes-r1.json
 8ecdf5decde2e8550b887d6ee53cbe40bcba6165a42242eed97ce10bb71e1e9f  records/itf-m25-monastir-8-2026-kelm-vs-lagutin-r1.json
@@ -484,6 +486,7 @@ a96536e6e3b4263db93880773d15b02ffb54b78630d642397b4a62e639aa12e7  records/itf-w1
 a159e4ec1fb7aff513966509e3595b191e48fca2145fe6d1b768b73c27977948  records/itf-w15-monastir-34-2026-banks-vs-mansouri-r1.json
 2a4c9cc6dbf6bf5564d6d77ff2f95d39206401cf3eb54b2b0e5d772615095689  records/itf-w15-monastir-34-2026-choi-vs-sagandykova-r1.json
 a423e13f404d9e97ae1a6e1926786bdaa95894511e421e169a7c18c260a9aac5  records/itf-w15-monastir-34-2026-mariani-vs-choi-r1.json
+75125b948bf285c26a547906c236574ae03df7e6091682b02d174c697aa9056c  records/itf-w15-monastir-34-2026-mariani-vs-rojas-r1.json
 e838bc45d3467660c74a74074c40d76bf94d9acf35c0d42477fbf2c5fe131f1c  records/itf-w15-monastir-34-2026-marinkovic-vs-banks-r1.json
 975bdd4413ec6643109aedef93a2fea8e93c72ad6303c6f4111533395783054a  records/itf-w15-monastir-34-2026-marinkovic-vs-sahnoun-r1.json
 eedaa4ee90cfa87a64615e1fe85b719188c5917807b883dc179b2f0f642b448b  records/itf-w15-monastir-34-2026-raggi-vs-choi-r1.json
