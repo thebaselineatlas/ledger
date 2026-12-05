@@ -20374,9 +20374,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-gulin-vs-borg-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "930a3eb85093e4cccaea2f7818ddf44acc1416305727a4d4c15c4e9b11a46e59",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
