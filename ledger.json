@@ -20404,9 +20404,9 @@
   },
   {
    "name": "chisinau-2-challenger-2026-faurel-vs-blancaneaux-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6f3b576287ab4c0fc7c2190580c11223e9ddf5c29b3b6e4d30cea1d2474a598b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "chisinau-2-challenger",
@@ -20824,9 +20824,9 @@
   },
   {
    "name": "trnava-challenger-2026-young-vs-ivanov-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "43a8ae80f47eb859af175b24d4e6a24aa8c2691a6f20d01a168ed809c9505a9e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
