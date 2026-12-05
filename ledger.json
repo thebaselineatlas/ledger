@@ -20494,9 +20494,9 @@
   },
   {
    "name": "itf-m15-gwalior-2026-singh-vs-rathi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53cd2715749e1e13db550f31ebe1f9271a335edd249a037f3240cf450aa21474",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-gwalior",
