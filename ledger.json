@@ -21934,9 +21934,9 @@
   },
   {
    "name": "quito-2026-pigossi-vs-oz-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2fa2c537e393290a681486460e25fe3fed488d88f77ea818553893470e1749fb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
