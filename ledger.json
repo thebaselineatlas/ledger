@@ -20524,9 +20524,9 @@
   },
   {
    "name": "itf-m15-gwalior-2026-karthik-vs-kamath-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1828c6a4306d565988a90b5bf949bcd898e6117980be49a27ab8489d119312a5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-gwalior",
@@ -20734,9 +20734,9 @@
   },
   {
    "name": "itf-m15-antalya-10-2026-behrmann-vs-basile-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5c09c73873fc14a94da0d9b168b111f4cba6a8baf02413b8cc2e8d3d70b0bb8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-10",
@@ -20764,9 +20764,9 @@
   },
   {
    "name": "itf-m15-antalya-10-2026-todoran-vs-yazdani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "151f84e36ebe2e6c5aa83553fad96cac0aa42188f9b78915379c7869890dabd9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-10",
@@ -21184,9 +21184,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-nepliy-vs-serban-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b5d14a46411554bb5aad9e0cc46f89888bb87e51f3cc71f801c1886bf787e4ac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
