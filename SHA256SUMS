@@ -328,10 +328,12 @@ a899d2d3dc0fa369dbd3c7cdc2e6b7f236e93794a10491de85d719ecac768a98  records/itf-m1
 f824b1130dedf61ecab73ac5cd0640cdb988a8cfb36e0af71bbabfe3d99f3346  records/itf-m15-santa-cruz-3-2026-blanchar-vs-best-r1.json
 0e482f6a206ed5651f137825d7796153eb071b5cfcceea283856ab7663bb1ae3  records/itf-m15-santa-cruz-3-2026-bruna-vs-rocha-r1.json
 bab4cbb478e51e92bb1956474109aabf32dc2af9b7369d845db64bdb6df24531  records/itf-m15-santa-cruz-3-2026-ciancaglini-vs-cuellar-lorberg-r1.json
+34fcf1a7238d1406b71f999d97d4251ed83bc2c40b96a43d4830f15d08d751fe  records/itf-m15-santa-cruz-3-2026-cuellar-lorberg-vs-basel-r1.json
 abd6152d4b256b5d30258dc40e509af149427fa4ac4886e0e50c63f4f82ecb67  records/itf-m15-santa-cruz-3-2026-cundom-vs-blanchar-r1.json
 590ad88fcdaf83c1ec70a310a1a7f5604a3f91ed8c6d29d4ceecfad93edeffe4  records/itf-m15-santa-cruz-3-2026-cundom-vs-mouilleron-salvo-r1.json
 c552c542da1d1aae5b9d65477cc983d274703ecb24d90187d81431a937dcc3fa  records/itf-m15-santa-cruz-3-2026-de-dios-vs-achurra-correa-r1.json
 1b299ad08a870442ecaf85b48053b1ad33067303fb587ef16842bde3d9368d02  records/itf-m15-santa-cruz-3-2026-de-dios-vs-bini-r1.json
+05538546b955afa5b0d150226c2ebd346e91da99b572f8eb75eba87895e5b89e  records/itf-m15-santa-cruz-3-2026-de-krom-vs-malla-r1.json
 12813b5be8338d774fdfc88ff62f9d7cc21b8ba0310342c17a38365cfce7759b  records/itf-m15-santa-cruz-3-2026-eldin-vs-basel-r1.json
 f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m15-santa-cruz-3-2026-gagliardo-vs-guadagno-r1.json
 473d5adefbb6902058b873baac89d48e96974c548133919d3141b5e3bc4ddf07  records/itf-m15-santa-cruz-3-2026-liborio-vs-guadagno-r1.json
@@ -494,7 +496,9 @@ a79573b9991c48d56bfcbc980cfaf0f812eba11d417e134246e447a55530862d  records/itf-w1
 840ce232057ddea014727a7d2d333febba7a9dd2542d9495952e3e904d6ae6c4  records/itf-w15-sharm-elsheikh-22-2026-terentyeva-vs-perapekhina-r1.json
 a0b15ab5e3a6ad75aa215791cc1ac608c04bc2e2dc4c2f6378196e1d18331024  records/itf-w15-sharm-elsheikh-22-2026-zelinskaya-vs-visscher-r1.json
 f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-rowinska-r1.json
+04261aac13152ed87a815e0cedab4c8603b52f294f09c457de2e44d7ea8385d2  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig-r1.json
 1d34a5dd4e0bf3f437005ae8559871aff2709c42d6c786b2fa0f28329d713dbc  records/itf-w35-boca-raton-fl-4-2026-chang-vs-djoubri-r1.json
+7ea29a07755f54ce5e0bd404727022bae351d253d948fb3be9df3eb3a989b02e  records/itf-w35-boca-raton-fl-4-2026-chang-vs-hu-r1.json
 1ee9df5c40dbe3d64eb8a925f338391a2a2b9ec7b8109fcae486f1b0d0429131  records/itf-w35-boca-raton-fl-4-2026-chang-vs-vozniak-r1.json
 6971ac68f2d5e6879a185fe9eaca4431180551a18e161e937f967be6a0939cc6  records/itf-w35-boca-raton-fl-4-2026-drenser-hagmann-vs-bohrer-martins-r1.json
 a5306239c858fc57771db70ee546b5c495ab401e526a79130e4bbb53145d72a0  records/itf-w35-boca-raton-fl-4-2026-hu-vs-drenser-hagmann-r1.json
@@ -668,6 +672,7 @@ f7cd658c98ceb92b29ccc9f74606c3c14de9624388721e74b4745fe303edcdb6  records/stockh
 3359dfeff82da1f776533d1976abe7f50f0831b24e3ac7cc6839be2057f61abe  records/stockholm-2026-tirante-vs-shevchenko-qf-r1.json
 2223d40f24e118a4b2c2c0d03ed17a214d14463143baf3f3828b6b2b63dd59b0  records/temuco-challenger-2026-agustin-gomez-vs-barranco-cosano-r16-r1.json
 16bd2ce108691cfa34005d5040db5ffff1d1e4a1895dbc8a41b59a8d8835ce49  records/temuco-challenger-2026-agustin-gomez-vs-ratti-qf-r1.json
+af2ac7cd1e359fe8175ce7355f7e2e41ed6545440bc69235f0de3d7702a14c2a  records/temuco-challenger-2026-agustin-gomez-vs-villanueva-sf-r1.json
 b15f83fefbed4674a24088bc03d677d6e7dd75a5349bcb16a9c362b32ebd7cf1  records/temuco-challenger-2026-braga-vs-janvier-r32-r1.json
 3119955d5143e9a77ba00cd3ec13d875ad52bec3ccdaff68ec58833d7e7d52f0  records/temuco-challenger-2026-brown-vs-soto-r32-r1.json
 fd860c81c178d2d2215ffaace59383541eadf25bc2c81f1d3042e139fa6f6595  records/temuco-challenger-2026-dickerson-vs-fernandez-r32-r1.json

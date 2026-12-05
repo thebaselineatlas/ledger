@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 742,
+ "count": 747,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -21903,6 +21903,36 @@
    }
   },
   {
+   "name": "itf-w35-boca-raton-fl-4-2026-chang-vs-hu-r1",
+   "state": "tba-locked",
+   "sha256": "7ea29a07755f54ce5e0bd404727022bae351d253d948fb3be9df3eb3a989b02e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:10:24Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-chang-vs-hu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.706696,
+     0.293304
+    ],
+    "players": [
+     "hanna-chang",
+     "victoria-hu"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "quito-2026-pigossi-vs-oz-sf-r1",
    "state": "tba-locked",
    "sha256": "2fa2c537e393290a681486460e25fe3fed488d88f77ea818553893470e1749fb",
@@ -21929,6 +21959,66 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-05T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "temuco-challenger-2026-agustin-gomez-vs-villanueva-sf-r1",
+   "state": "tba-locked",
+   "sha256": "af2ac7cd1e359fe8175ce7355f7e2e41ed6545440bc69235f0de3d7702a14c2a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:10:25Z",
+    "match": "temuco-challenger-2026-agustin-gomez-vs-villanueva-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agustin Gomez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.631216,
+     0.368784
+    ],
+    "players": [
+     "federico-agustin-gomez",
+     "gonzalo-villanueva"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig-r1",
+   "state": "tba-locked",
+   "sha256": "04261aac13152ed87a815e0cedab4c8603b52f294f09c457de2e44d7ea8385d2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:10:24Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tanguilig in 2",
+    "most_likely_score": "",
+    "p": [
+     0.180416,
+     0.819584
+    ],
+    "players": [
+     "arina-bulatova",
+     "carson-tanguilig"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:00:00Z",
     "tour": "wta"
    }
   },
@@ -22200,6 +22290,66 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-santa-cruz-3-2026-cuellar-lorberg-vs-basel-r1",
+   "state": "tba-locked",
+   "sha256": "34fcf1a7238d1406b71f999d97d4251ed83bc2c40b96a43d4830f15d08d751fe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santa-cruz-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:10:24Z",
+    "match": "itf-m15-santa-cruz-3-2026-cuellar-lorberg-vs-basel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Eduardo Cuellar Lorberg in 2",
+    "most_likely_score": "",
+    "p": [
+     0.602803,
+     0.397197
+    ],
+    "players": [
+     "agustin-eduardo-cuellar-lorberg",
+     "valentin-basel"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santa-cruz-3-2026-de-krom-vs-malla-r1",
+   "state": "tba-locked",
+   "sha256": "05538546b955afa5b0d150226c2ebd346e91da99b572f8eb75eba87895e5b89e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santa-cruz-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:10:24Z",
+    "match": "itf-m15-santa-cruz-3-2026-de-krom-vs-malla",
+    "model": "v1.1-2026-12",
+    "most_likely": "Malla in 2",
+    "most_likely_score": "",
+    "p": [
+     0.399861,
+     0.600139
+    ],
+    "players": [
+     "michiel-de-krom",
+     "bastian-malla"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:00:00Z",
+    "tour": "atp"
    }
   },
   {
