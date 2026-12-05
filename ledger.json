@@ -20584,9 +20584,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-yodpetch-vs-dipakbhai-kanabar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "16b7ec7d0710817a86183ea979ee503b6a11ae82db4b6fe87f1234929c99fc9c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
