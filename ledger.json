@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 747,
+ "count": 749,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22230,6 +22230,66 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2026-bocchi-vs-zeitune-r1",
+   "state": "tba-locked",
+   "sha256": "1b73fe967972279001d948fd458b6b19e880dc1255b94a26646ce7b0b1d86493",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:41:18Z",
+    "match": "itf-m15-lima-2026-bocchi-vs-zeitune",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bocchi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.749036,
+     0.250964
+    ],
+    "players": [
+     "lorenzo-bocchi",
+     "gonzalo-zeitune"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2026-lopez-vs-crivellaro-r1",
+   "state": "tba-locked",
+   "sha256": "f9ab76e1aae53b255ce9f907f26a0c069c47d09035cec0ef5cbfb8d2efc6433f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T04:41:18Z",
+    "match": "itf-m15-lima-2026-lopez-vs-crivellaro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Crivellaro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.350736,
+     0.649264
+    ],
+    "players": [
+     "noah-lopez",
+     "gabriele-crivellaro"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T16:30:00Z",
+    "tour": "atp"
    }
   },
   {
