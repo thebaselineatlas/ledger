@@ -20644,9 +20644,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-peniston-vs-krutykh-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a5ff6e0ea540828baa1c111d963e8bc32307afd287a6b143d627323858be7ec",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
@@ -20704,9 +20704,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-makk-vs-misolic-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53cbad203f59fb6b14409c11a2fb1ba511531c3d3516262200930393bbd57db5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -21604,9 +21604,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-xilas-vs-rottgering-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bdcd77df92d792a5c89342e3df6af2f0ee30b8d5a07c26463c3f92a535479437",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
