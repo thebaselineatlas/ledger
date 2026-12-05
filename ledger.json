@@ -20794,9 +20794,9 @@
   },
   {
    "name": "itf-w50-selva-gardena-2026-laboutkova-vs-urgesi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a8fd90ed756af045e05207a0237bd81b43be67dfa4a1159cafe67a1b9bd2d6e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-selva-gardena",
@@ -20914,9 +20914,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-tsujioka-vs-noguchi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c66ca69f461d05d4a2cc1886f3a01cad089fcaa2fc67c28d960e2b00507113b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
@@ -21064,9 +21064,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-waldner-vs-safonov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "02fcea3702270d2536d59d5ecfc74d16e881fbe00621d421a6827a149af0205b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -21154,9 +21154,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-pereira-vs-echeverria-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8dc1f182d5044e90c7b85666eaa26cdd441a952e9713d58bed146442ee99bd3f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
@@ -21214,9 +21214,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-ma-vs-visscher-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ca6511b639e69f7a3a986616e8f10cfc13ddd0fb6f05e423e5e2775100323cf3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -21574,9 +21574,9 @@
   },
   {
    "name": "itf-w15-melilla-2026-bojovic-vs-corvi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1abe5f4f26e1703bf75d267d8927fd7c43f5510d705c117d22752b6c38321f66",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-melilla",
@@ -21694,9 +21694,9 @@
   },
   {
    "name": "itf-m15-monastir-42-2026-batin-vs-jade-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "22a3c8f06a16b09b60929162bf8a2bcf6448c5c11b755bb2ce0587fbeaa8319f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-42",
@@ -21844,9 +21844,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-gima-vs-garcia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "291e7591debc4ceab091b735e0706323222d757d19213144c69f7438630bc8c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
