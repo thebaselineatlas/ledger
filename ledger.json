@@ -21124,9 +21124,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-henning-vs-sanchez-quilez-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6173df0859dd0587a1dff2d879fde3464160003dd75bb48d193ee5dd394df8c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
