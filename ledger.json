@@ -21304,9 +21304,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-raquillet-vs-fomin-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c75d8c5975409d1d1cc86c714993aca242482e1af45e84825da83b6f7c38c738",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
