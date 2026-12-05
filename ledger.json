@@ -22114,9 +22114,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-mena-vs-aboian-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "abc7f2629092c73286b4cb1d03f2567da0c2d860f4b6992647d315b30cbbea2e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
