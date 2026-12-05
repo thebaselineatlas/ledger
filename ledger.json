@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 738,
+ "count": 740,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22140,6 +22140,66 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-tallahassee-fl-2026-jefferson-vs-andre-r1",
+   "state": "tba-locked",
+   "sha256": "6e9aa4d1ef7dea02cecac79eea1876d983c265b4a13d12f738d6975ef1560d50",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-tallahassee-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:26:18Z",
+    "match": "itf-m15-tallahassee-fl-2026-jefferson-vs-andre",
+    "model": "v1.1-2026-12",
+    "most_likely": "Andre in 2",
+    "most_likely_score": "",
+    "p": [
+     0.432741,
+     0.567259
+    ],
+    "players": [
+     "henry-jefferson",
+     "seydina-andre"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-tallahassee-fl-2026-schiessl-vs-lien-r1",
+   "state": "tba-locked",
+   "sha256": "bce053985fa82ed858bfac3f396424977782f523ba7ce2aaa1e5be271d728dd1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-tallahassee-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:26:18Z",
+    "match": "itf-m15-tallahassee-fl-2026-schiessl-vs-lien",
+    "model": "v1.1-2026-12",
+    "most_likely": "Schiessl in 2",
+    "most_likely_score": "",
+    "p": [
+     0.523345,
+     0.476655
+    ],
+    "players": [
+     "erik-schiessl",
+     "johan-oscar-lien"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:00:00Z",
+    "tour": "atp"
    }
   }
  ]
