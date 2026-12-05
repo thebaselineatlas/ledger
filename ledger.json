@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 740,
+ "count": 742,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -21903,6 +21903,36 @@
    }
   },
   {
+   "name": "quito-2026-pigossi-vs-oz-sf-r1",
+   "state": "tba-locked",
+   "sha256": "2fa2c537e393290a681486460e25fe3fed488d88f77ea818553893470e1749fb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:40:16Z",
+    "match": "quito-2026-pigossi-vs-oz-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pigossi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.501992,
+     0.498008
+    ],
+    "players": [
+     "laura-pigossi",
+     "ipek-oz"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2026-ahouda-vs-nagel-r1",
    "state": "tba-locked",
    "sha256": "b6169220bd2dde10cac993ab44cb4448e9f78685245fce1d453e4758e039135b",
@@ -22080,6 +22110,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T13:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "angers-2026-burel-vs-kostovic-sf-r1",
+   "state": "tba-locked",
+   "sha256": "8aaf1fa3e1a20f08a295a0cf7f3bdf7a0c8f44e9a13810d6daf4dc80e11bc3f8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "angers",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T03:40:16Z",
+    "match": "angers-2026-burel-vs-kostovic-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Burel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.62817,
+     0.37183
+    ],
+    "players": [
+     "clara-burel",
+     "teodora-kostovic"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T15:30:00Z",
+    "tour": "wta"
    }
   },
   {
