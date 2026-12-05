@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 752,
+ "count": 755,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22113,6 +22113,36 @@
    }
   },
   {
+   "name": "bogota-2-challenger-2026-mena-vs-aboian-sf-r1",
+   "state": "tba-locked",
+   "sha256": "abc7f2629092c73286b4cb1d03f2567da0c2d860f4b6992647d315b30cbbea2e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "bogota-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T06:10:21Z",
+    "match": "bogota-2-challenger-2026-mena-vs-aboian-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mena in 2",
+    "most_likely_score": "",
+    "p": [
+     0.514222,
+     0.485778
+    ],
+    "players": [
+     "facundo-mena",
+     "valerio-aboian"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-port-st-lucie-fl-2026-mackenzie-vs-johns-r1",
    "state": "tba-locked",
    "sha256": "665ba9fccf40beefa5f4daee43d7b50fbc6d00cd631ddc84bd7103b2c6732f52",
@@ -22230,6 +22260,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-port-st-lucie-fl-2026-domenc-vs-gakhov-r1",
+   "state": "tba-locked",
+   "sha256": "8490b9b8e2f3efd2df0668ac15446a0bd014b18bfbcfeb727b65608475b7027e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T06:10:21Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-domenc-vs-gakhov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.280752,
+     0.719248
+    ],
+    "players": [
+     "mathys-domenc",
+     "ivan-gakhov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T18:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -22440,6 +22500,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-2-2026-hashimoto-vs-braswell-r1",
+   "state": "tba-locked",
+   "sha256": "de085e3c05a6d22015c5d15939436c0bfedd7a380bc8c6df728aff47513f3a32",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T06:10:21Z",
+    "match": "itf-m15-san-diego-ca-2-2026-hashimoto-vs-braswell",
+    "model": "v1.1-2026-12",
+    "most_likely": "Braswell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.400144,
+     0.599856
+    ],
+    "players": [
+     "hugo-hashimoto",
+     "micah-braswell"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-05T18:00:00Z",
+    "tour": "atp"
    }
   },
   {
