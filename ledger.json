@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 769,
+ "count": 773,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22773,6 +22773,36 @@
    }
   },
   {
+   "name": "soma-bay-2-challenger-2026-gulin-vs-misolic-f-r1",
+   "state": "tba-locked",
+   "sha256": "96e026a4129ae2d8f2a87de1f0be9d322a5f3a397e0036a31d01a145989f0d7a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "soma-bay-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T22:11:34Z",
+    "match": "soma-bay-2-challenger-2026-gulin-vs-misolic-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Misolic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.478942,
+     0.521058
+    ],
+    "players": [
+     "svyatoslav-gulin",
+     "filip-misolic"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "hersonissos-5-challenger-2026-rottgering-vs-fomin-sf-r1",
    "state": "tba-graded",
    "sha256": "93a224071929d5429ee997a7820ea5401498daa14af0d8f3766d002347b4c289",
@@ -22953,6 +22983,66 @@
    }
   },
   {
+   "name": "trnava-challenger-2026-young-vs-maxted-f-r1",
+   "state": "tba-locked",
+   "sha256": "2ef5e10490d40d87a9858ea56c91ca4d166e635951906535c6e7874908f37074",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T22:11:34Z",
+    "match": "trnava-challenger-2026-young-vs-maxted-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maxted in 2",
+    "most_likely_score": "",
+    "p": [
+     0.410681,
+     0.589319
+    ],
+    "players": [
+     "gavin-young",
+     "lui-maxted"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-madrid-3-2026-manzanera-pertusa-vs-hernandez-r1",
+   "state": "tba-locked",
+   "sha256": "db89bbe5fd5ba1de7feb695496d16637d29c29ec2da72737bc0ff9ef7f3e6cf3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-madrid-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T22:11:34Z",
+    "match": "itf-m15-madrid-3-2026-manzanera-pertusa-vs-hernandez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hernandez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.436138,
+     0.563862
+    ],
+    "players": [
+     "alejandro-manzanera-pertusa",
+     "carles-hernandez"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-34-2026-mariani-vs-rojas-r1",
    "state": "tba-locked",
    "sha256": "75125b948bf285c26a547906c236574ae03df7e6091682b02d174c697aa9056c",
@@ -23040,6 +23130,36 @@
     "season": 2026,
     "start_utc": "2026-12-05T16:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lousada-2-2026-fontenel-vs-maloney-r1",
+   "state": "tba-locked",
+   "sha256": "7e00e66bcf7c53ffec754c0dcb73d570c68717af2a50ec24b9de70de5adfe57d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lousada-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-05T22:11:34Z",
+    "match": "itf-w15-lousada-2-2026-fontenel-vs-maloney",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maloney in 2",
+    "most_likely_score": "",
+    "p": [
+     0.496059,
+     0.503941
+    ],
+    "players": [
+     "chelsea-fontenel",
+     "eliz-maloney"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T10:00:00Z",
+    "tour": "wta"
    }
   },
   {

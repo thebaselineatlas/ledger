@@ -302,6 +302,7 @@ deb4ddeaedde40a4e79eafe2b592c0002c6627fa14d1d23cad773f1ab485f6d7  records/itf-m1
 e62684048f65ed0f8e9109a353a96d0fe1bcd7909f03d5bdc2ec6949069ba454  records/itf-m15-madrid-3-2026-gonzalez-vs-hernandez-r1.json
 656d7366feeb58ee0154f880588710bb33becd345eafc96e1e948e9f0d0e58ff  records/itf-m15-madrid-3-2026-hernandez-vs-gonzalez-galino-r1.json
 e2ad16f5ba00c6e613e405f63904917d493700331868fa31f977bf2ce4e5a8d3  records/itf-m15-madrid-3-2026-leote-prata-vs-munk-mesa-r1.json
+db89bbe5fd5ba1de7feb695496d16637d29c29ec2da72737bc0ff9ef7f3e6cf3  records/itf-m15-madrid-3-2026-manzanera-pertusa-vs-hernandez-r1.json
 99d9ab10c6ffbd3e8b96747a081feeb59f33c7de92b57b52dc3ac11bda83fd4b  records/itf-m15-madrid-3-2026-manzanera-pertusa-vs-pinto-sansano-r1.json
 f5fabc074b8f4ae210b1a57cb4cf37037a539d4e70978ccc6de556f90abe1bc7  records/itf-m15-madrid-3-2026-munk-mesa-vs-manzanera-pertusa-r1.json
 888fdb58138ebcc35d790647c71f43847981231c4d097efd15149cb90a4c8086  records/itf-m15-madrid-3-2026-parisca-vs-carrascosa-diaz-r1.json
@@ -465,6 +466,7 @@ f14a7b757abc54fa6aad57b549fcc7ff8f44038e689d0ab82139d5d4d68e3d8f  records/itf-w1
 ab2d7596888a8571db9f39d16dd179e2b693b85516bc151bc816ff36bdcfaf31  records/itf-w15-lousada-2-2026-fontenel-vs-bekker-r1.json
 10e85c23771b0f478965b5097aa374f449f3669e9de9b09d802779973a47d3f4  records/itf-w15-lousada-2-2026-fontenel-vs-blazkova-r1.json
 26f73ad3b1752b48ae15c41d1563f81841844918fdf0148e3efd821605b4e337  records/itf-w15-lousada-2-2026-fontenel-vs-iankovskaia-r1.json
+7e00e66bcf7c53ffec754c0dcb73d570c68717af2a50ec24b9de70de5adfe57d  records/itf-w15-lousada-2-2026-fontenel-vs-maloney-r1.json
 5120a424c87c432b114868423d86adcad3931f0cc0a95b434972ee75bac8906e  records/itf-w15-lousada-2-2026-iankovskaia-vs-novais-r1.json
 6ccbcccf27f44f81d48c5a33b0e612c58ad1287fe0beba0a23e211b1194d60c3  records/itf-w15-lousada-2-2026-makarova-vs-jialin-r1.json
 b9636331c2278107f63f2f7fe1b44535eb8f18f57b30eb63801b48ae29ab306f  records/itf-w15-lousada-2-2026-makarova-vs-maloney-r1.json
@@ -667,6 +669,7 @@ d5e3e495c1d1fe58e0753041231774ca94277256ae6a33e4264d011d5d57dd91  records/soma-b
 723bd5a585c1b5d1fbb9416fae710983f195e19bf93f88488a6e4902eb1ca9ef  records/soma-bay-2-challenger-2026-durasovic-vs-zakaryia-r16-r1.json
 0172cfc773c06386d308f1165d3ad8f70e4ea4da06685a48ff2d6b983cbe3887  records/soma-bay-2-challenger-2026-dzhavakian-vs-cerny-r32-r1.json
 930a3eb85093e4cccaea2f7818ddf44acc1416305727a4d4c15c4e9b11a46e59  records/soma-bay-2-challenger-2026-gulin-vs-borg-sf-r1.json
+96e026a4129ae2d8f2a87de1f0be9d322a5f3a397e0036a31d01a145989f0d7a  records/soma-bay-2-challenger-2026-gulin-vs-misolic-f-r1.json
 b4c15c758388cbfc0fc91733f81c2a754150f566a850b00dab47821e2e0e9fe9  records/soma-bay-2-challenger-2026-hussey-vs-borg-r16-r1.json
 95e32fb147c3d3e2c7ddb6dde37a6b6b4a67b44ba5121c0e1d66aba72e887811  records/soma-bay-2-challenger-2026-hussey-vs-marek-r32-r1.json
 117b78cf9a398b6a10a91aa7bce2bc28add8578b45d9e3947147a134fda8970c  records/soma-bay-2-challenger-2026-lazarov-vs-misolic-r32-r1.json
@@ -738,6 +741,7 @@ e6bd75ecd7640718e08e90a452f97f14027dfa4025ce0ece9fddd7ca48cc0b15  records/trnava
 b187d9569e74c9df7c0ba3aae9105820cb748d569d18a7327087b1f4f2f39d8f  records/trnava-challenger-2026-wiskandt-vs-chan-r16-r1.json
 64919fdf02ba737ad007235f3643a066dd27f4144212eba17c9e13e70bc068be  records/trnava-challenger-2026-wiskandt-vs-recek-r32-r1.json
 43a8ae80f47eb859af175b24d4e6a24aa8c2691a6f20d01a168ed809c9505a9e  records/trnava-challenger-2026-young-vs-ivanov-sf-r1.json
+2ef5e10490d40d87a9858ea56c91ca4d166e635951906535c6e7874908f37074  records/trnava-challenger-2026-young-vs-maxted-f-r1.json
 5bc9296b35b1229e251d6edbcd19dabd9cedd5eb94d03ced5222bfa4cd51d5ad  records/trnava-challenger-2026-young-vs-siniakov-qf-r1.json
 d981e9fcff1d4e19e324bb530b3a3ccd6e2abde276a1673138d985775fe72a07  records/wta-finals-2026-andreeva-vs-muchova-rr-r1.json
 16076afe10e4e8da00acad375f1bd67b83b9993dbf3374d8b3ba6b587c284eb1  records/wta-finals-2026-andreeva-vs-shnaider-rr-r1.json
