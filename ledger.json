@@ -21994,9 +21994,9 @@
   },
   {
    "name": "temuco-challenger-2026-agustin-gomez-vs-villanueva-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "af2ac7cd1e359fe8175ce7355f7e2e41ed6545440bc69235f0de3d7702a14c2a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
@@ -22024,9 +22024,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "04261aac13152ed87a815e0cedab4c8603b52f294f09c457de2e44d7ea8385d2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -22084,9 +22084,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-amariei-vs-rus-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "905f1e5f85aae4918d19962cbdfc47b989a3b925c0fa9cbebdaad6f738c43b43",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -22234,9 +22234,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-brancaccio-vs-zantedeschi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fcc55707328d9e328be53afc4ee8853bfb8b536c572d8ac89de72f9aba4ec9e6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
@@ -22474,9 +22474,9 @@
   },
   {
    "name": "itf-w15-lima-2026-lizarazo-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5fa91e2063d12efa32945dd65d777df728b2b9c85adb652271e90d8065aec5f0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -22684,9 +22684,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-schiessl-vs-lien-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bce053985fa82ed858bfac3f396424977782f523ba7ce2aaa1e5be271d728dd1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
