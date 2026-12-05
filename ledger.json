@@ -21904,9 +21904,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-chang-vs-hu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7ea29a07755f54ce5e0bd404727022bae351d253d948fb3be9df3eb3a989b02e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
