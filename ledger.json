@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 787,
+ "count": 790,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23314,9 +23314,9 @@
   },
   {
    "name": "angers-2026-burel-vs-falei-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "67699a660d44dd34ed73dd1495b238d78b5b323bd6c8e115af56aaacf6b46b01",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "angers",
@@ -23609,6 +23609,96 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-06T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-singh-vs-bouzige-r32-r1",
+   "state": "tba-locked",
+   "sha256": "eaf6712ae5172dd4882c0d8ba565a580b2f4fcb6439b9f80ca3ddc7cc70daf2f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T18:11:26Z",
+    "match": "nonthaburi-3-challenger-2026-singh-vs-bouzige-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bouzige in 2",
+    "most_likely_score": "",
+    "p": [
+     0.478679,
+     0.521321
+    ],
+    "players": [
+     "karan-singh",
+     "moerani-bouzige"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-malaszszak-vs-uchiyama-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a75160fdf7d890dfee3c471d6a67641cdc46aff5b91910938f0c3f4859452293",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T18:11:26Z",
+    "match": "nonthaburi-3-challenger-2026-malaszszak-vs-uchiyama-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Uchiyama in 2",
+    "most_likely_score": "",
+    "p": [
+     0.267174,
+     0.732826
+    ],
+    "players": [
+     "markus-malaszszak",
+     "yasutaka-uchiyama"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-milic-vs-strombachs-r32-r1",
+   "state": "tba-locked",
+   "sha256": "118a2110e9289bb94a5b7241911a70cfa4e3b57986847ba6be7e9a8d1ea3e6bd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T18:11:26Z",
+    "match": "nonthaburi-3-challenger-2026-milic-vs-strombachs-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.559136,
+     0.440864
+    ],
+    "players": [
+     "ognjen-milic",
+     "robert-strombachs"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T06:00:00Z",
     "tour": "atp"
    }
   }
