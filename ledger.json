@@ -23434,9 +23434,9 @@
   },
   {
    "name": "itf-m15-lima-2026-zeitune-vs-crivellaro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e60affb7d0787f9a886622ed0fdba5f50afa96c5cd10f0096dde4a58ac64607e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima",
