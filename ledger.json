@@ -23524,9 +23524,9 @@
   },
   {
    "name": "itf-w15-lima-2026-moyano-vs-lizarazo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6a2bf0b1799b44d79fea23d47e0cee6fc48a5ffaaa08c37537ba5ce23f90bde3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima",
@@ -23584,9 +23584,9 @@
   },
   {
    "name": "temuco-challenger-2026-agustin-gomez-vs-kicker-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5e3c7f62b72e0987befe76d5b2b7c8e04c9fda450b09c847886f0014c95549e1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
