@@ -23224,9 +23224,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2026-brancaccio-vs-amariei-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "73e5b8dc3d8a64fc167f9d7fcd715735b76e23eb10e542abe5267a7bdb2b4122",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana",
