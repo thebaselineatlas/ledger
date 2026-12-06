@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 780,
+ "count": 781,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -22294,9 +22294,9 @@
   },
   {
    "name": "temuco-challenger-2026-maria-zarate-vs-kicker-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5814a23dabbfbd9b47c807049b9901788594a29563615eaed969aa246558a2d7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "temuco-challenger",
@@ -23249,6 +23249,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-06T13:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-boca-raton-fl-4-2026-hu-vs-tanguilig-r1",
+   "state": "tba-locked",
+   "sha256": "00cb241a5584acad6d76f25db03f3481cca79650d988b88c59ebc752b6630565",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-boca-raton-fl-4",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T03:40:16Z",
+    "match": "itf-w35-boca-raton-fl-4-2026-hu-vs-tanguilig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tanguilig in 2",
+    "most_likely_score": "",
+    "p": [
+     0.282019,
+     0.717981
+    ],
+    "players": [
+     "victoria-hu",
+     "carson-tanguilig"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T15:30:00Z",
     "tour": "wta"
    }
   },
