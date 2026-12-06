@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 773,
+ "count": 774,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23189,6 +23189,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-06T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-barueri-2026-oliveira-vs-tosetto-r1",
+   "state": "tba-locked",
+   "sha256": "92200659f1a60aea1d8a946f4729e889bb69d92d49daea5b6f28c28ce90e1546",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-barueri",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T01:10:14Z",
+    "match": "itf-m25-barueri-2026-oliveira-vs-tosetto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Oliveira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.631713,
+     0.368287
+    ],
+    "players": [
+     "nicolas-oliveira",
+     "rafael-tosetto"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T13:00:00Z",
     "tour": "atp"
    }
   }
