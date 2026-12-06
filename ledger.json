@@ -23284,9 +23284,9 @@
   },
   {
    "name": "quito-2026-oz-vs-semenistaja-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "86f0708fb64741b317b2ee2da3707e35dee52565b454c9f83f810df451aa6644",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "quito",
