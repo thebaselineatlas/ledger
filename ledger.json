@@ -21664,9 +21664,9 @@
   },
   {
    "name": "itf-m15-islamabad-3-2026-shoaib-vs-palan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3bbe17114580b2cca2e31a772f8740a8f7727a1a16788a600f274f6a49bb9792",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-islamabad-3",
@@ -22714,9 +22714,9 @@
   },
   {
    "name": "itf-w50-heraklion-5-2026-nepliy-vs-matoula-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0f3eea37c2633b1efe4fa0e4cbc5f4f7e1fa3defc380092acec282d86facb2f7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-heraklion-5",
@@ -22834,9 +22834,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-20-2026-iakubenko-vs-safonov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f8c9f5670ba69ac76e38b190b15c18728dd481f7e89985a6c8cf708cec67d05b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-20",
@@ -22954,9 +22954,9 @@
   },
   {
    "name": "itf-m15-antalya-10-2026-behrmann-vs-yazdani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7ec6350db7000d5fc3d8219484930ef39d83b2484126c95dcdd0fcfa17a7806c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-10",
@@ -23074,9 +23074,9 @@
   },
   {
    "name": "itf-w15-sharm-elsheikh-22-2026-perapekhina-vs-ma-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3c922e87796685d52a3263f45f4396984aae2ab1f4ae4d31039435dafdaa2576",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-sharm-elsheikh-22",
@@ -23104,9 +23104,9 @@
   },
   {
    "name": "itf-m15-heraklion-13-2026-ravasio-vs-kimhi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0a5369988696890ece95bf41c8053f824580b642839f174c6844cf2128218d6f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-heraklion-13",
