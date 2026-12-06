@@ -21634,9 +21634,9 @@
   },
   {
    "name": "itf-m15-islamabad-3-2026-kirkin-vs-cherie-ligniere-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5468ba0969d3a7f4ed4858a06bda227aef6c0e096496e64c7c7b0b7c09d1e7da",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-islamabad-3",
