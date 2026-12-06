@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 776,
+ "count": 777,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23160,6 +23160,36 @@
     "season": 2026,
     "start_utc": "2026-12-06T10:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2026-torres-vs-nagel-r1",
+   "state": "tba-locked",
+   "sha256": "ac3c80a7e596a2ca68cf7a72be1d1abc8ec158792317123a28d40f5de1d3d2f7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T02:40:14Z",
+    "match": "itf-m25-punta-cana-2026-torres-vs-nagel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bautista Torres in 2",
+    "most_likely_score": "",
+    "p": [
+     0.659523,
+     0.340477
+    ],
+    "players": [
+     "juan-bautista-torres",
+     "arthur-nagel"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T14:30:00Z",
+    "tour": "atp"
    }
   },
   {
