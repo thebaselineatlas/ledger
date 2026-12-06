@@ -23194,9 +23194,9 @@
   },
   {
    "name": "hersonissos-5-challenger-2026-peniston-vs-rottgering-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d5e3e064f47a456219a3d08f1ed8954279455887578bd9da1c8d900f1ae20a49",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "hersonissos-5-challenger",
