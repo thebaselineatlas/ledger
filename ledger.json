@@ -23164,9 +23164,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2026-torres-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ac3c80a7e596a2ca68cf7a72be1d1abc8ec158792317123a28d40f5de1d3d2f7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana",
@@ -23254,9 +23254,9 @@
   },
   {
    "name": "itf-w35-boca-raton-fl-4-2026-hu-vs-tanguilig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "00cb241a5584acad6d76f25db03f3481cca79650d988b88c59ebc752b6630565",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-boca-raton-fl-4",
@@ -23344,9 +23344,9 @@
   },
   {
    "name": "itf-m15-tallahassee-fl-2026-andre-vs-schiessl-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "21a51c3e5cfb86d1c9c9a9f97e14d38df4326c3e5d46ace3b98c59b60cee876d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-tallahassee-fl",
@@ -23374,9 +23374,9 @@
   },
   {
    "name": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-mackenzie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4909a4f89c48eba723e1ace35aa0d63794fdffdbedf66158a278028bb34d1cbd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-port-st-lucie-fl",
@@ -23464,9 +23464,9 @@
   },
   {
    "name": "itf-m15-santa-cruz-3-2026-basel-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "08dbea9a763771a4f9dcfedf39e17d998525c4f621001b48ffb751ff1f4c7868",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santa-cruz-3",
