@@ -336,6 +336,7 @@ a6972edde66d7048eeb98c79529fca860733fc64ea7f05a5203b638636af0701  records/itf-m1
 dd58e3282888743a1d2a51aa5071016325734c03f6c906fb3472a551f762f551  records/itf-m15-san-diego-ca-2-2026-zamora-vs-dayal-r1.json
 b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768  records/itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1.json
 1bf00bd8246a9db18e020b2cbfcffde538ebe8da97462488092684f8397df454  records/itf-m15-santa-cruz-3-2026-amarilla-vs-basel-r1.json
+08dbea9a763771a4f9dcfedf39e17d998525c4f621001b48ffb751ff1f4c7868  records/itf-m15-santa-cruz-3-2026-basel-vs-malla-r1.json
 a899d2d3dc0fa369dbd3c7cdc2e6b7f236e93794a10491de85d719ecac768a98  records/itf-m15-santa-cruz-3-2026-biletic-vs-malla-r1.json
 f824b1130dedf61ecab73ac5cd0640cdb988a8cfb36e0af71bbabfe3d99f3346  records/itf-m15-santa-cruz-3-2026-blanchar-vs-best-r1.json
 0e482f6a206ed5651f137825d7796153eb071b5cfcceea283856ab7663bb1ae3  records/itf-m15-santa-cruz-3-2026-bruna-vs-rocha-r1.json
@@ -365,6 +366,7 @@ d67c5ce4d05aca7bd5e0c1d08978b8d5e20e535ab4ca223a2570d1be7b9bf1da  records/itf-m1
 0fb5c0faddb3b1808e5203984bb4fc80c5f7996eea0178575f93bb455ce54e1e  records/itf-m15-sharm-elsheikh-20-2026-werblinski-vs-waldner-r1.json
 b88b3a7b419523acc48005ac57d225d9b11a7d58714d9d5fe1c001431aacd7c1  records/itf-m15-tallahassee-fl-2026-andre-vs-miguel-r1.json
 ff9bcaef30f60c62ce49d9caf3dab732d50a2e7a458874ce596b5ea498d3f16b  records/itf-m15-tallahassee-fl-2026-andre-vs-rakhmatullayev-r1.json
+21a51c3e5cfb86d1c9c9a9f97e14d38df4326c3e5d46ace3b98c59b60cee876d  records/itf-m15-tallahassee-fl-2026-andre-vs-schiessl-r1.json
 518c5f44b4cabb2c47076acc38c23b8c91a5be3c27e7483a75a102d3fa92a29e  records/itf-m15-tallahassee-fl-2026-edengren-vs-kodjoed-r1.json
 faacf091cb78789c0c68c3547285e61a41dd1a01cbe5f1230c552f5735c2cdbe  records/itf-m15-tallahassee-fl-2026-hornung-vs-miguel-r1.json
 6e9aa4d1ef7dea02cecac79eea1876d983c265b4a13d12f738d6975ef1560d50  records/itf-m15-tallahassee-fl-2026-jefferson-vs-andre-r1.json
@@ -459,6 +461,7 @@ a6074405f10f709f8cced2be376f2106b10cfd387ea7a2b399d57446f7e2977c  records/itf-w1
 bd5654002cfdfa435fcc4afeb53ebe98f66e5676264a9433000ea44acc6f41b0  records/itf-w15-lima-2026-lizarazo-vs-xu-r1.json
 969b9290572cb9cbfb3f0cab706a7a43950037861a23b43864a5b510be3a07c2  records/itf-w15-lima-2026-moyano-vs-barrera-aguirre-r1.json
 dde7dee31999fc9fc869169160c06149c1c70590a98d6604b07b4efbeb5fa0a0  records/itf-w15-lima-2026-moyano-vs-leslie-r1.json
+6a2bf0b1799b44d79fea23d47e0cee6fc48a5ffaaa08c37537ba5ce23f90bde3  records/itf-w15-lima-2026-moyano-vs-lizarazo-r1.json
 eee42b5ef1be3682807406b8dbd47c2b54870f596589d1974e372a8001c211a3  records/itf-w15-lima-2026-moyano-vs-zharkikh-r1.json
 14ba664701396fb815db7b49ea26ff02eee92bf6126ee42402b17f81475de06a  records/itf-w15-lima-2026-sousa-salazar-vs-rodriguez-r1.json
 a0ee1c2ae7e09c9d1ac260ce754c27a1728bf4b62ebd0bc2f8c41dea2d8c695b  records/itf-w15-lima-2026-sousa-salazar-vs-wagner-r1.json
