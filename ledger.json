@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 774,
+ "count": 775,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23190,6 +23190,36 @@
     "season": 2026,
     "start_utc": "2026-12-06T09:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2026-brancaccio-vs-amariei-r1",
+   "state": "tba-locked",
+   "sha256": "73e5b8dc3d8a64fc167f9d7fcd715735b76e23eb10e542abe5267a7bdb2b4122",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T01:40:14Z",
+    "match": "itf-w50-punta-cana-2026-brancaccio-vs-amariei",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brancaccio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.746506,
+     0.253494
+    ],
+    "players": [
+     "nuria-brancaccio",
+     "ilinca-dalina-amariei"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T13:30:00Z",
+    "tour": "wta"
    }
   },
   {
