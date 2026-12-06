@@ -22774,9 +22774,9 @@
   },
   {
    "name": "soma-bay-2-challenger-2026-gulin-vs-misolic-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "96e026a4129ae2d8f2a87de1f0be9d322a5f3a397e0036a31d01a145989f0d7a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "soma-bay-2-challenger",
@@ -22984,9 +22984,9 @@
   },
   {
    "name": "trnava-challenger-2026-young-vs-maxted-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2ef5e10490d40d87a9858ea56c91ca4d166e635951906535c6e7874908f37074",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-challenger",
