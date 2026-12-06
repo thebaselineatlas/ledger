@@ -411,6 +411,7 @@ c04d2b401dbb05c0f0eaa130c53f527346d61d811c606d0164248a847a5cc9e7  records/itf-m2
 100d1eb28518349caccaeced793c8a86f328353528b58deb75eb241ea6d87587  records/itf-m25-port-st-lucie-fl-2026-domenc-vs-bolivar-idarraga-r1.json
 8490b9b8e2f3efd2df0668ac15446a0bd014b18bfbcfeb727b65608475b7027e  records/itf-m25-port-st-lucie-fl-2026-domenc-vs-gakhov-r1.json
 89d2a9b8c886e15dc5a6263421b9363b8b4bca7dbc9cc9ca924fafd8ca990c04  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-bynoe-r1.json
+4909a4f89c48eba723e1ace35aa0d63794fdffdbedf66158a278028bb34d1cbd  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-mackenzie-r1.json
 d140120a9d320c1cda96d2d408d66ded129f43e5fb133fde1f23b58e07821c22  records/itf-m25-port-st-lucie-fl-2026-gakhov-vs-segura-r1.json
 d26f5de96e73e0b4adcdf75726a0697b4794314620c6862c45ad3f864084116d  records/itf-m25-port-st-lucie-fl-2026-garcia-vs-bynoe-r1.json
 468211da39baa441ce2bcd4152b9e21d9bb163a5eda415b98d6751d28295ad24  records/itf-m25-port-st-lucie-fl-2026-johnston-vs-johns-r1.json
@@ -626,6 +627,7 @@ e63a668ec80b98fb99945ff2c09465dc3146bb43b8950af4c9789e44f1318d01  records/quito-
 74766f4715b9cd34189019cc43cf7c6dc7bf85d86159ae18648cc981006bc061  records/quito-2026-oz-vs-fernandez-r32-2-r1.json
 40bc27f3e376a663ae8c01f509603d7e3762d9b2f63108c5fd95573e302ad0e0  records/quito-2026-oz-vs-fernandez-r32-r1.json
 f4845e214dd542df2030ef891608b833414a13827b674a9d8d7ad94ec69b1df7  records/quito-2026-oz-vs-hercog-r16-r1.json
+86f0708fb64741b317b2ee2da3707e35dee52565b454c9f83f810df451aa6644  records/quito-2026-oz-vs-semenistaja-f-r1.json
 2fa2c537e393290a681486460e25fe3fed488d88f77ea818553893470e1749fb  records/quito-2026-pigossi-vs-oz-sf-r1.json
 87c690308a6637fc991815461d66e76b829e3c8a1db9ed73a39e747024617879  records/quito-2026-pigossi-vs-vogt-qf-r1.json
 a699bc1e7aed27640e9ad9a798503f6e892246ebdc7187a2a98ab5c0bc15259c  records/quito-2026-reasco-gonzalez-vs-osborne-r32-r1.json
@@ -703,6 +705,7 @@ f7cd658c98ceb92b29ccc9f74606c3c14de9624388721e74b4745fe303edcdb6  records/stockh
 0ea61d1ed4de97a7485595afe2127dbcc813426f9848a0c32f0cf63153310222  records/stockholm-2026-tabilo-vs-tirante-sf-r1.json
 3359dfeff82da1f776533d1976abe7f50f0831b24e3ac7cc6839be2057f61abe  records/stockholm-2026-tirante-vs-shevchenko-qf-r1.json
 2223d40f24e118a4b2c2c0d03ed17a214d14463143baf3f3828b6b2b63dd59b0  records/temuco-challenger-2026-agustin-gomez-vs-barranco-cosano-r16-r1.json
+5e3c7f62b72e0987befe76d5b2b7c8e04c9fda450b09c847886f0014c95549e1  records/temuco-challenger-2026-agustin-gomez-vs-kicker-f-r1.json
 16bd2ce108691cfa34005d5040db5ffff1d1e4a1895dbc8a41b59a8d8835ce49  records/temuco-challenger-2026-agustin-gomez-vs-ratti-qf-r1.json
 af2ac7cd1e359fe8175ce7355f7e2e41ed6545440bc69235f0de3d7702a14c2a  records/temuco-challenger-2026-agustin-gomez-vs-villanueva-sf-r1.json
 b15f83fefbed4674a24088bc03d677d6e7dd75a5349bcb16a9c362b32ebd7cf1  records/temuco-challenger-2026-braga-vs-janvier-r32-r1.json

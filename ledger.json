@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 781,
+ "count": 784,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23283,6 +23283,36 @@
    }
   },
   {
+   "name": "quito-2026-oz-vs-semenistaja-f-r1",
+   "state": "tba-locked",
+   "sha256": "86f0708fb64741b317b2ee2da3707e35dee52565b454c9f83f810df451aa6644",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "quito",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T04:10:14Z",
+    "match": "quito-2026-oz-vs-semenistaja-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Semenistaja in 2",
+    "most_likely_score": "",
+    "p": [
+     0.424934,
+     0.575066
+    ],
+    "players": [
+     "ipek-oz",
+     "darja-semenistaja"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "angers-2026-burel-vs-falei-f-r1",
    "state": "tba-locked",
    "sha256": "67699a660d44dd34ed73dd1495b238d78b5b323bd6c8e115af56aaacf6b46b01",
@@ -23339,6 +23369,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-06T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-mackenzie-r1",
+   "state": "tba-locked",
+   "sha256": "4909a4f89c48eba723e1ace35aa0d63794fdffdbedf66158a278028bb34d1cbd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-port-st-lucie-fl",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T04:10:14Z",
+    "match": "itf-m25-port-st-lucie-fl-2026-gakhov-vs-mackenzie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.528693,
+     0.471307
+    ],
+    "players": [
+     "ivan-gakhov",
+     "jamie-mackenzie"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T16:00:00Z",
     "tour": "atp"
    }
   },
@@ -23430,6 +23490,36 @@
     "season": 2026,
     "start_utc": "2026-12-06T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "temuco-challenger-2026-agustin-gomez-vs-kicker-f-r1",
+   "state": "tba-locked",
+   "sha256": "5e3c7f62b72e0987befe76d5b2b7c8e04c9fda450b09c847886f0014c95549e1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "temuco-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-06T04:10:14Z",
+    "match": "temuco-challenger-2026-agustin-gomez-vs-kicker-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agustin Gomez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.563726,
+     0.436274
+    ],
+    "players": [
+     "federico-agustin-gomez",
+     "nicolas-kicker"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-06T16:00:00Z",
+    "tour": "atp"
    }
   }
  ]
