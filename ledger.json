@@ -23404,9 +23404,9 @@
   },
   {
    "name": "bogota-2-challenger-2026-aboian-vs-kozlov-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "00f91a53461dda9a86c59615ee37f1cd7a938811112828b06f0d68f3639099c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "bogota-2-challenger",
