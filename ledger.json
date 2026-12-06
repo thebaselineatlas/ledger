@@ -22744,9 +22744,9 @@
   },
   {
    "name": "itf-w15-gurugram-2-2026-nugroho-vs-yodpetch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1ce6f03ea6423517b24611be4bcb097c1999638540f6ad85e1b48d264da4d8e4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-gurugram-2",
