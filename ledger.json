@@ -22894,9 +22894,9 @@
   },
   {
    "name": "itf-w15-antalya-10-2026-noguchi-vs-petkovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f6685829bf95049d9fba551a57cdb597a62997e9e29cd6f5fe8e8e55d4e0d2d8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-10",
