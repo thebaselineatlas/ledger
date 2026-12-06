@@ -23554,9 +23554,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-braswell-vs-poertner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4055d4da6aea893c8b7986ebc9373016eb3597a735ce20cad0cce2ee6b8f9427",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-2",
