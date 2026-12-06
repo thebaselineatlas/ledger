@@ -23494,9 +23494,9 @@
   },
   {
    "name": "itf-m25-barueri-2026-oliveira-vs-tosetto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "92200659f1a60aea1d8a946f4729e889bb69d92d49daea5b6f28c28ce90e1546",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-barueri",
