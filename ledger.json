@@ -22864,9 +22864,9 @@
   },
   {
    "name": "itf-m25-monastir-8-2026-echeverria-vs-rahmani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae58c6be1a5af22e35a0eeb7efed8cfa2e0bec3915525211cb13d1de00e7aa69",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-8",
