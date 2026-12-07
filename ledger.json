@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 829,
+ "count": 836,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23734,9 +23734,9 @@
   },
   {
    "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-david-turcanu-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "83e0642e384e618f46ac7d2083e091566e5c9c620acbaba14ea1e65c6ce6618b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -24723,6 +24723,156 @@
    }
   },
   {
+   "name": "itf-m15-antalya-11-2026-basile-vs-oktay-r1",
+   "state": "tba-locked",
+   "sha256": "bd833378b4ff1a91640456451a2193c09c989cff229758b4a190069550d62a18",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-m15-antalya-11-2026-basile-vs-oktay",
+    "model": "v1.1-2026-12",
+    "most_likely": "Basile in 2",
+    "most_likely_score": "",
+    "p": [
+     0.900836,
+     0.099164
+    ],
+    "players": [
+     "alessio-basile",
+     "ramazan-kaan-oktay"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-giotis-vs-mazza-r1",
+   "state": "tba-locked",
+   "sha256": "421c08fe9042a4d36f20680b948c8ebe2d8a6ad4b4dd184e91725c21d43b7fe5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-m15-antalya-11-2026-giotis-vs-mazza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mazza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.103119,
+     0.896881
+    ],
+    "players": [
+     "rafael-giotis",
+     "manuel-mazza"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-kucukhuseyin-vs-miletich-r1",
+   "state": "tba-locked",
+   "sha256": "09ee59d96c2b29d8e44bd3c1db973cf1b48807dca08fb8a00e448f7f8eaefd33",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-m15-antalya-11-2026-kucukhuseyin-vs-miletich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.17741,
+     0.82259
+    ],
+    "players": [
+     "cem-christopher-kucukhuseyin",
+     "iannis-miletich"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-mujakic-vs-berge-nourescu-r1",
+   "state": "tba-locked",
+   "sha256": "2770bb6f158f1a5e8dae0165baa324871a8ecca74b3612ff3a3bcab803efc0cb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-m15-antalya-11-2026-mujakic-vs-berge-nourescu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mujakic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.806802,
+     0.193198
+    ],
+    "players": [
+     "alen-mujakic",
+     "alejandro-mateo-berge-nourescu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-noce-vs-bellifemine-r1",
+   "state": "tba-locked",
+   "sha256": "ae0f2f9f3876ab726436384a8a7dbf0a7a8cb15cf2434a7c7078fa12d40688a5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-m15-antalya-11-2026-noce-vs-bellifemine",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maria Noce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.539579,
+     0.460421
+    ],
+    "players": [
+     "gabriele-maria-noce",
+     "alessandro-bellifemine"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-ianin-vs-tamm-r1",
    "state": "tba-locked",
    "sha256": "a631864794c0c55515e65e1cc80071efa150a1f79d22d09af14c11042fcad5d6",
@@ -24810,6 +24960,66 @@
     "season": 2026,
     "start_utc": "2026-12-08T05:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-simionescu-vs-bruno-r1",
+   "state": "tba-locked",
+   "sha256": "ebd87eab153fd3332e412ebb0e123391ba1f29d4642185ade0334c0142d8272a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-w15-antalya-11-2026-simionescu-vs-bruno",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ioana Simionescu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.875909,
+     0.124091
+    ],
+    "players": [
+     "diana-ioana-simionescu",
+     "valentina-abril-bruno"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-teixido-garcia-vs-coppez-r1",
+   "state": "tba-locked",
+   "sha256": "78444bd657142482e37deebe22bbadc1d3d5379b7e01295958e49cb0047bd12e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T21:10:25Z",
+    "match": "itf-w15-antalya-11-2026-teixido-garcia-vs-coppez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Coppez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.418315,
+     0.581685
+    ],
+    "players": [
+     "meritxell-teixido-garcia",
+     "kaat-coppez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "wta"
    }
   },
   {
