@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 836,
+ "count": 839,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24153,6 +24153,36 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-lanik-vs-makk-r32-r1",
+   "state": "tba-locked",
+   "sha256": "8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:10:24Z",
+    "match": "trnava-2-challenger-2026-lanik-vs-makk-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.153677,
+     0.846323
+    ],
+    "players": [
+     "tomas-lanik",
+     "peter-makk"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-hamilton-2026-ibraimi-vs-nicholls-r1",
    "state": "tba-locked",
    "sha256": "aeb591c7653b5728b4d3b8a853252bdbc41253a461815b72f2edd4658f361427",
@@ -24869,6 +24899,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-ivanov-vs-vasa-r32-r1",
+   "state": "tba-locked",
+   "sha256": "4bbec716c48336c281755c6c89a41ed8d37aefc64ff80d21cb261e27db37906a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:10:24Z",
+    "match": "trnava-2-challenger-2026-ivanov-vs-vasa-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.806607,
+     0.193393
+    ],
+    "players": [
+     "ivan-ivanov",
+     "iiro-vasa"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-ghibaudo-vs-sels-r32-r1",
+   "state": "tba-locked",
+   "sha256": "b56a8f1ef8bc914cfc2f52141b588c94bfd077ad80b9ec4bd3c667393a90f52c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:10:24Z",
+    "match": "trnava-2-challenger-2026-ghibaudo-vs-sels-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ghibaudo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.540722,
+     0.459278
+    ],
+    "players": [
+     "antoine-ghibaudo",
+     "jelle-sels"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T10:00:00Z",
     "tour": "atp"
    }
   },
