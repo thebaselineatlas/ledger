@@ -23704,9 +23704,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-delage-vs-van-herzeele-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bd951c15580753e8feef877fc98ec02adc15881422bca1211ccba9df3e570c2b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
