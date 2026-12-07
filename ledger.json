@@ -23614,9 +23614,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-singh-vs-bouzige-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eaf6712ae5172dd4882c0d8ba565a580b2f4fcb6439b9f80ca3ddc7cc70daf2f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -23674,9 +23674,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-milic-vs-strombachs-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "118a2110e9289bb94a5b7241911a70cfa4e3b57986847ba6be7e9a8d1ea3e6bd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
