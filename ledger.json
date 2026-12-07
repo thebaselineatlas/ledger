@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 827,
+ "count": 829,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24810,6 +24810,66 @@
     "season": 2026,
     "start_utc": "2026-12-08T05:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-slavikova-vs-sakellaridi-r1",
+   "state": "tba-locked",
+   "sha256": "3464fcf765ac6c7dbea28b422a5c797f170669be821b58c3ee93470000aa59e5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T20:40:18Z",
+    "match": "itf-w15-monastir-35-2026-slavikova-vs-sakellaridi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sakellaridi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.281474,
+     0.718526
+    ],
+    "players": [
+     "emma-slavikova",
+     "sapfo-sakellaridi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-soriano-santiago-vs-villet-r1",
+   "state": "tba-locked",
+   "sha256": "eff68bd940fe4964b4ecc37380e2b589d2a1ef336d5b408eb7c2fb2389b225dd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T20:40:18Z",
+    "match": "itf-w15-monastir-35-2026-soriano-santiago-vs-villet",
+    "model": "v1.1-2026-12",
+    "most_likely": "Soriano Santiago in 2",
+    "most_likely_score": "",
+    "p": [
+     0.659669,
+     0.340331
+    ],
+    "players": [
+     "marta-soriano-santiago",
+     "marie-villet"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T08:30:00Z",
+    "tour": "wta"
    }
   }
  ]
