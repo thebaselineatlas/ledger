@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 840,
+ "count": 843,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24153,6 +24153,36 @@
    }
   },
   {
+   "name": "monastir-3-challenger-2026-perez-contri-vs-echeverria-r32-r1",
+   "state": "tba-locked",
+   "sha256": "0d885ecf1fc4937ed33f3351d8da840c1a4467a8392e51f9f23a6df78e3f323d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:56:21Z",
+    "match": "monastir-3-challenger-2026-perez-contri-vs-echeverria-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Perez Contri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.562575,
+     0.437425
+    ],
+    "players": [
+     "sergi-perez-contri",
+     "john-echeverria"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T10:45:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-lanik-vs-makk-r32-r1",
    "state": "tba-locked",
    "sha256": "8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0",
@@ -24899,6 +24929,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-balshaw-vs-potenza-r32-r1",
+   "state": "tba-locked",
+   "sha256": "ace43888814041c98d890c7007265621112de27668b113d9ae72ea707812e40b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:56:21Z",
+    "match": "monastir-3-challenger-2026-balshaw-vs-potenza-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Balshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.636235,
+     0.363765
+    ],
+    "players": [
+     "felix-balshaw",
+     "luca-potenza"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T10:45:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-ovcharenko-vs-tabacco-r32-r1",
+   "state": "tba-locked",
+   "sha256": "2c8a2dd6ec0e4981d6c2621e9e30d3f2076a111c9bbc44341036c0bb33a63ed4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:56:21Z",
+    "match": "monastir-3-challenger-2026-ovcharenko-vs-tabacco-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ovcharenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.676248,
+     0.323752
+    ],
+    "players": [
+     "oleksandr-ovcharenko",
+     "fausto-tabacco"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T10:45:00Z",
     "tour": "atp"
    }
   },
