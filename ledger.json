@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 796,
+ "count": 797,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23819,6 +23819,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-willwerth-vs-pereira-r32-r1",
+   "state": "tba-locked",
+   "sha256": "b2755f6d616c144859792f4cca4f105d85127a9186ee6cc9718b004dc680c42f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T02:40:14Z",
+    "match": "monastir-3-challenger-2026-willwerth-vs-pereira-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pereira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.330015,
+     0.669985
+    ],
+    "players": [
+     "benjamin-willwerth",
+     "tiago-pereira"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T14:30:00Z",
     "tour": "atp"
    }
   },
