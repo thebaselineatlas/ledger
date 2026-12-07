@@ -23644,9 +23644,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-malaszszak-vs-uchiyama-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a75160fdf7d890dfee3c471d6a67641cdc46aff5b91910938f0c3f4859452293",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
