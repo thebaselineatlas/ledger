@@ -23944,9 +23944,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-gray-vs-karol-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bd70668c1551fcbfb579e3987f2aa5b43203da5121ea0069d26440987088f8aa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
