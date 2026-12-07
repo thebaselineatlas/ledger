@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 822,
+ "count": 825,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23914,9 +23914,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-willwerth-vs-pereira-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b2755f6d616c144859792f4cca4f105d85127a9186ee6cc9718b004dc680c42f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -24153,6 +24153,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-peliwo-vs-sornlaksup-r32-r1",
+   "state": "tba-locked",
+   "sha256": "930d73254c346f13be1b55da477bffc97c91d7e4eed56669305751d3b515bca5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T18:10:19Z",
+    "match": "nonthaburi-3-challenger-2026-peliwo-vs-sornlaksup-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Peliwo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.634171,
+     0.365829
+    ],
+    "players": [
+     "filip-peliwo",
+     "pawit-sornlaksup"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-3-challenger-2026-purcell-vs-kent-trotter-r32-r1",
    "state": "tba-locked",
    "sha256": "ab5f3b94b583b4e570e81addc9780114cfe613de1a26475b4d78dc710d68202c",
@@ -24179,6 +24209,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T04:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-d-prajwal-dev-vs-cui-r32-r1",
+   "state": "tba-locked",
+   "sha256": "815395c888aa37153f2eb1072ce9b2275c9e1d9962663319fcb8bd2f721355a2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T18:10:19Z",
+    "match": "nonthaburi-3-challenger-2026-d-prajwal-dev-vs-cui-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.201548,
+     0.798452
+    ],
+    "players": [
+     "s-d-prajwal-dev",
+     "jie-cui"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-sach-vs-hoole-r32-r1",
+   "state": "tba-locked",
+   "sha256": "d3b4c2021f99a9977e004c4517a62a82f8eda1f3e5fd50168ab03b4dfbda606c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T18:10:19Z",
+    "match": "nonthaburi-3-challenger-2026-sach-vs-hoole-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hoole in 2",
+    "most_likely_score": "",
+    "p": [
+     0.427248,
+     0.572752
+    ],
+    "players": [
+     "tai-sach",
+     "casey-hoole"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T06:00:00Z",
     "tour": "atp"
    }
   },
