@@ -533,6 +533,9 @@ dc7b62a1644b20e63ff0aa5bba8cdd27bb503c7c8e04d2bcafe7c2a4d6bbaf22  records/itf-w1
 1b6ea09c72c8c7344a27598ab48505ad3dc453ab0692d4dcaf96a1d4f94b17d8  records/itf-w15-monastir-34-2026-taraba-wallberg-vs-mariani-r1.json
 4cf49c6f6bb4a0130d126a6c974bd70ad0cee7da67b4d14b190bc73d02bd212c  records/itf-w15-monastir-34-2026-taraba-wallberg-vs-taranova-r1.json
 2bc8bffc08e8027523f3cd65369639b569c2aff626eababb79c7fea383e60d9f  records/itf-w15-monastir-34-2026-villet-vs-mariani-r1.json
+15cc04f9ab5fc644d1a99f0a89b2c6cacaec02c1fdb5205829f25dbc32feb03e  records/itf-w15-monastir-35-2026-boussaffir-vs-rojas-r1.json
+fb2f2132da3d5154ba4ff931234c7aa83f6b9b2bc7bea7df6fb7ecdb69f5d2b4  records/itf-w15-monastir-35-2026-inisan-vs-tran-r1.json
+85abd78d3de8075b67a448459360f216d0f3dcd33db276d9e442845a4de77d91  records/itf-w15-monastir-35-2026-lukosiute-vs-sahnoun-r1.json
 3464fcf765ac6c7dbea28b422a5c797f170669be821b58c3ee93470000aa59e5  records/itf-w15-monastir-35-2026-slavikova-vs-sakellaridi-r1.json
 eff68bd940fe4964b4ecc37380e2b589d2a1ef336d5b408eb7c2fb2389b225dd  records/itf-w15-monastir-35-2026-soriano-santiago-vs-villet-r1.json
 770e4828bc4b5c7da05ee78e2e5bc38f9a33807631982f035d95a2d57e0c0b34  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-sedysheva-r1.json
@@ -783,7 +786,10 @@ b56a8f1ef8bc914cfc2f52141b588c94bfd077ad80b9ec4bd3c667393a90f52c  records/trnava
 bd70668c1551fcbfb579e3987f2aa5b43203da5121ea0069d26440987088f8aa  records/trnava-2-challenger-2026-gray-vs-karol-r32-r1.json
 4bbec716c48336c281755c6c89a41ed8d37aefc64ff80d21cb261e27db37906a  records/trnava-2-challenger-2026-ivanov-vs-vasa-r32-r1.json
 a3a17b715c5824095bf6c78c15f87146d1a05cc7e256fad89fa7dcc4d511aef1  records/trnava-2-challenger-2026-jeff-planinsek-vs-siniakov-r32-r1.json
+23629660112eb879c825b1379c4ecc7432409c6f7ce0662c2353a32ce5f4a5b0  records/trnava-2-challenger-2026-krajci-vs-gengel-r32-r1.json
 8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0  records/trnava-2-challenger-2026-lanik-vs-makk-r32-r1.json
+8afe67f5d51e416ef2531323d8b943107722231de472a3e49cb7ec2f19cc05a7  records/trnava-2-challenger-2026-paldanius-vs-loge-r32-r1.json
+2e4cf81398bcb7c6606d349acf83ec4303fe0f6eb961e1f22afe27bf3c81a82c  records/trnava-2-challenger-2026-sperle-vs-brunclik-r32-r1.json
 3bc6039fc38be6f05a07958a94074fea6fd2b452e78783f44ed730409325dc44  records/trnava-challenger-2026-alberto-caniato-vs-hrazdil-r32-r1.json
 fc076d3c5f0cba76f66bdaeb93c081d52648140db05dffc26140952af3c250cb  records/trnava-challenger-2026-alberto-caniato-vs-ivanov-r16-r1.json
 a1a27a059eb8b9b338348ea1eea52085df88d398c30cb627b5c80765544feed5  records/trnava-challenger-2026-brunclik-vs-catry-r16-r1.json

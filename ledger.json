@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 843,
+ "count": 849,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23794,9 +23794,9 @@
   },
   {
    "name": "la-paz-challenger-2026-heredia-vs-sebastian-osorio-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "33c6dcc1402908686ccc1bda710b430ff2d0bc80fbb61d560d61c91ca2db3160",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -25053,6 +25053,96 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-sperle-vs-brunclik-r32-r1",
+   "state": "tba-locked",
+   "sha256": "2e4cf81398bcb7c6606d349acf83ec4303fe0f6eb961e1f22afe27bf3c81a82c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T23:40:21Z",
+    "match": "trnava-2-challenger-2026-sperle-vs-brunclik-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brunclik in 2",
+    "most_likely_score": "",
+    "p": [
+     0.276801,
+     0.723199
+    ],
+    "players": [
+     "john-sperle",
+     "petr-brunclik"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-krajci-vs-gengel-r32-r1",
+   "state": "tba-locked",
+   "sha256": "23629660112eb879c825b1379c4ecc7432409c6f7ce0662c2353a32ce5f4a5b0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T23:40:21Z",
+    "match": "trnava-2-challenger-2026-krajci-vs-gengel-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gengel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.372571,
+     0.627429
+    ],
+    "players": [
+     "michal-krajci",
+     "marek-gengel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-paldanius-vs-loge-r32-r1",
+   "state": "tba-locked",
+   "sha256": "8afe67f5d51e416ef2531323d8b943107722231de472a3e49cb7ec2f19cc05a7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T23:40:21Z",
+    "match": "trnava-2-challenger-2026-paldanius-vs-loge-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Loge in 2",
+    "most_likely_score": "",
+    "p": [
+     0.498839,
+     0.501161
+    ],
+    "players": [
+     "oskari-paldanius",
+     "jack-loge"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-ianin-vs-tamm-r1",
    "state": "tba-locked",
    "sha256": "a631864794c0c55515e65e1cc80071efa150a1f79d22d09af14c11042fcad5d6",
@@ -25259,6 +25349,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-boussaffir-vs-rojas-r1",
+   "state": "tba-locked",
+   "sha256": "15cc04f9ab5fc644d1a99f0a89b2c6cacaec02c1fdb5205829f25dbc32feb03e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T23:40:21Z",
+    "match": "itf-w15-monastir-35-2026-boussaffir-vs-rojas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Camila Rojas in 2",
+    "most_likely_score": "",
+    "p": [
+     0.04059,
+     0.95941
+    ],
+    "players": [
+     "sarah-boussaffir",
+     "sofia-camila-rojas"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-inisan-vs-tran-r1",
+   "state": "tba-locked",
+   "sha256": "fb2f2132da3d5154ba4ff931234c7aa83f6b9b2bc7bea7df6fb7ecdb69f5d2b4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T23:40:21Z",
+    "match": "itf-w15-monastir-35-2026-inisan-vs-tran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tran in 2",
+    "most_likely_score": "",
+    "p": [
+     0.343345,
+     0.656655
+    ],
+    "players": [
+     "eleejah-inisan",
+     "lian-tran"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-lukosiute-vs-sahnoun-r1",
+   "state": "tba-locked",
+   "sha256": "85abd78d3de8075b67a448459360f216d0f3dcd33db276d9e442845a4de77d91",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T23:40:21Z",
+    "match": "itf-w15-monastir-35-2026-lukosiute-vs-sahnoun",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lukosiute in 2",
+    "most_likely_score": "",
+    "p": [
+     0.905563,
+     0.094437
+    ],
+    "players": [
+     "andre-lukosiute",
+     "nour-sahnoun"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T11:30:00Z",
     "tour": "wta"
    }
   },
