@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 808,
+ "count": 813,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24003,6 +24003,66 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-moriya-vs-bax-r32-r1",
+   "state": "tba-locked",
+   "sha256": "15c4c5849e3d369739c4962fce3340af1129ea1a57e151213ddf74ae8eb0d7ca",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T15:10:23Z",
+    "match": "nonthaburi-3-challenger-2026-moriya-vs-bax-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Moriya in 2",
+    "most_likely_score": "",
+    "p": [
+     0.547952,
+     0.452048
+    ],
+    "players": [
+     "hiroki-moriya",
+     "florent-bax"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-dellavedova-vs-vales-r32-r1",
+   "state": "tba-locked",
+   "sha256": "7ee409fec5d6e4985b29919abcb5776187c68cac14a78612e9a0068a6a053edb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T15:10:23Z",
+    "match": "nonthaburi-3-challenger-2026-dellavedova-vs-vales-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dellavedova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.654267,
+     0.345733
+    ],
+    "players": [
+     "matthew-dellavedova",
+     "amit-vales"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-hamilton-2026-ibraimi-vs-nicholls-r1",
    "state": "tba-locked",
    "sha256": "aeb591c7653b5728b4d3b8a853252bdbc41253a461815b72f2edd4658f361427",
@@ -24060,6 +24120,96 @@
     "season": 2026,
     "start_utc": "2026-12-07T22:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-hansen-vs-naklo-r1",
+   "state": "tba-locked",
+   "sha256": "2eaa01d1f428fbadd63d03efc412eee33e0a56e362247b62c226e1af210101f2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-hansen-vs-naklo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.08114,
+     0.91886
+    ],
+    "players": [
+     "sarafina-olivia-hansen",
+     "thasaporn-naklo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-podgorichani-vs-vlajic-r1",
+   "state": "tba-locked",
+   "sha256": "0d86313e873f40aa34c09178ecc9756846ad5622e37cb5cf58fb292c575c6940",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-podgorichani-vs-vlajic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vlajic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.473689,
+     0.526311
+    ],
+    "players": [
+     "lidia-podgorichani",
+     "teodora-vlajic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-yuldasheva-vs-kaewka-r1",
+   "state": "tba-locked",
+   "sha256": "a5506167a59b2789ceb1b6dd7c0b557a9b9d9b77e66fbded554c878575a74be7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-yuldasheva-vs-kaewka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yuldasheva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.693821,
+     0.306179
+    ],
+    "players": [
+     "sevil-yuldasheva",
+     "chotirin-kaewka"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "wta"
    }
   },
   {
