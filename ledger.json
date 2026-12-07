@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 800,
+ "count": 802,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23999,6 +23999,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-ibraimi-vs-nicholls-r1",
+   "state": "tba-locked",
+   "sha256": "aeb591c7653b5728b4d3b8a853252bdbc41253a461815b72f2edd4658f361427",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T10:10:18Z",
+    "match": "itf-m15-hamilton-2026-ibraimi-vs-nicholls",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ibraimi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.560759,
+     0.439241
+    ],
+    "players": [
+     "ymerali-ibraimi",
+     "darcy-nicholls"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-ishikawa-vs-hamill-r1",
+   "state": "tba-locked",
+   "sha256": "53673e5345241b5fc10e505de27a31d5e6948b9e9a6bb043f1b5405528063bfb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T10:10:18Z",
+    "match": "itf-m15-hamilton-2026-ishikawa-vs-hamill",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ishikawa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.643863,
+     0.356137
+    ],
+    "players": [
+     "haruto-ishikawa",
+     "zac-hamill"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T22:00:00Z",
     "tour": "atp"
    }
   }
