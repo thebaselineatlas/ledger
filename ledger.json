@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 813,
+ "count": 815,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23824,9 +23824,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-bar-biryukov-vs-pankin-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9243eea3a9a42abec74d8b1f3df36be2d0b5013c00f000828d96b9f2022f069e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -23974,9 +23974,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-jeff-planinsek-vs-siniakov-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a3a17b715c5824095bf6c78c15f87146d1a05cc7e256fad89fa7dcc4d511aef1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -24299,6 +24299,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-jeong-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "12a19624e63a2c2c1c06b28d077b042c75c1cec81d6eb691ac10da5281e80f38",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T16:10:39Z",
+    "match": "itf-m25-singapore-2026-jeong-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jeong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.518318,
+     0.481682
+    ],
+    "players": [
+     "yeongseok-jeong",
+     "duck-hee-lee"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-ogura-vs-host-r1",
+   "state": "tba-locked",
+   "sha256": "b7362e0a9b6f0d9b9a000c658f90556b602882c52bfef1d2fe3ceb7f36e1f145",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T16:10:39Z",
+    "match": "itf-m25-singapore-2026-ogura-vs-host",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ogura in 2",
+    "most_likely_score": "",
+    "p": [
+     0.611128,
+     0.388872
+    ],
+    "players": [
+     "kousuke-ogura",
+     "ty-host"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T04:00:00Z",
     "tour": "atp"
    }
   },
