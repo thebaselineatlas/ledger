@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 805,
+ "count": 808,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24059,6 +24059,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-matsuoka-vs-mueller-r1",
+   "state": "tba-locked",
+   "sha256": "9abedd53c4d879f0302161892d5fd22f1e6d90dfc4219d5aaa671c82b5fd38ef",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T14:40:17Z",
+    "match": "itf-m25-singapore-2026-matsuoka-vs-mueller",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mueller in 2",
+    "most_likely_score": "",
+    "p": [
+     0.299703,
+     0.700297
+    ],
+    "players": [
+     "shu-matsuoka",
+     "calvin-mueller"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-taka-vs-funk-r1",
+   "state": "tba-locked",
+   "sha256": "1c762e46a7523ccf1cc2a763a25c18a518fbb2f32b07484725aeb25190fafd05",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T14:40:17Z",
+    "match": "itf-m25-singapore-2026-taka-vs-funk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Funk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.390231,
+     0.609769
+    ],
+    "players": [
+     "yua-taka",
+     "aaron-funk"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-tan-vs-wang-r1",
+   "state": "tba-locked",
+   "sha256": "b3c317aad63870f1ca4e9b96e6828bd4343c852d33368a52c1d7cdd09c002528",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T14:40:17Z",
+    "match": "itf-m25-singapore-2026-tan-vs-wang",
+    "model": "v1.1-2026-12",
+    "most_likely": "I Wang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.39878,
+     0.60122
+    ],
+    "players": [
+     "jaden-dewandaka-tan",
+     "kai-i-wang"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T02:30:00Z",
     "tour": "atp"
    }
   },
