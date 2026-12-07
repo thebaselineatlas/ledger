@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 825,
+ "count": 827,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24033,6 +24033,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-samrej-vs-castelnuovo-r32-r1",
+   "state": "tba-locked",
+   "sha256": "0d53eaea50a5ffb4f5039a3658a2f759012515bc80eacc466f6db978cfb3eb83",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T19:40:18Z",
+    "match": "nonthaburi-3-challenger-2026-samrej-vs-castelnuovo-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Samrej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.674168,
+     0.325832
+    ],
+    "players": [
+     "kasidit-samrej",
+     "luca-castelnuovo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-3-challenger-2026-dellavedova-vs-vales-r32-r1",
    "state": "tba-locked",
    "sha256": "7ee409fec5d6e4985b29919abcb5776187c68cac14a78612e9a0068a6a053edb",
@@ -24059,6 +24089,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-honda-vs-matsuda-r32-r1",
+   "state": "tba-locked",
+   "sha256": "9241c62695b5ee8de3e56cac4a9383f33d06cade273768f5735e9285a2ee8c7b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T19:40:18Z",
+    "match": "nonthaburi-3-challenger-2026-honda-vs-matsuda-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Honda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.552206,
+     0.447794
+    ],
+    "players": [
+     "naoya-honda",
+     "koki-matsuda"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T07:30:00Z",
     "tour": "atp"
    }
   },
