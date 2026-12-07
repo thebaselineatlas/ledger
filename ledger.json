@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 815,
+ "count": 819,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24063,6 +24063,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-johnson-vs-sharipov-r32-r1",
+   "state": "tba-locked",
+   "sha256": "d60d41eaee5da3157c7fd086c856a57a4caf5b52517bb08bde7bdbd20df147a0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T16:41:22Z",
+    "match": "nonthaburi-3-challenger-2026-johnson-vs-sharipov-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sharipov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.328523,
+     0.671477
+    ],
+    "players": [
+     "spencer-johnson",
+     "marat-sharipov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T04:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-hamilton-2026-ibraimi-vs-nicholls-r1",
    "state": "tba-locked",
    "sha256": "aeb591c7653b5728b4d3b8a853252bdbc41253a461815b72f2edd4658f361427",
@@ -24119,6 +24149,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-purcell-vs-kent-trotter-r32-r1",
+   "state": "tba-locked",
+   "sha256": "ab5f3b94b583b4e570e81addc9780114cfe613de1a26475b4d78dc710d68202c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T16:41:22Z",
+    "match": "nonthaburi-3-challenger-2026-purcell-vs-kent-trotter-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purcell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.712507,
+     0.287493
+    ],
+    "players": [
+     "max-purcell",
+     "james-kent-trotter"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T04:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-demin-vs-simundza-r32-r1",
+   "state": "tba-locked",
+   "sha256": "d101c9557c36fd8bf061c1b52864251ca9725a555ac253f55e7497bc2d14d3df",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T16:41:22Z",
+    "match": "nonthaburi-3-challenger-2026-demin-vs-simundza-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Demin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.653527,
+     0.346473
+    ],
+    "players": [
+     "yaroslav-demin",
+     "josip-simundza"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T04:30:00Z",
     "tour": "atp"
    }
   },
@@ -24209,6 +24299,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-matsumoto-vs-kuznetsova-r1",
+   "state": "tba-locked",
+   "sha256": "6c330b0cd67bb3c67c9bbfbf2a8c177dc39f3b3ce8940ecdd3ebd0a414012a3c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T16:41:22Z",
+    "match": "itf-w15-hua-hin-2026-matsumoto-vs-kuznetsova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Matsumoto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.646767,
+     0.353233
+    ],
+    "players": [
+     "yuka-matsumoto",
+     "ekaterina-2004-kuznetsova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T04:30:00Z",
     "tour": "wta"
    }
   },
