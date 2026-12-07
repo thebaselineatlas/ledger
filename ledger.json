@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 791,
+ "count": 796,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23729,6 +23729,156 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-bar-biryukov-vs-pankin-r32-r1",
+   "state": "tba-locked",
+   "sha256": "9243eea3a9a42abec74d8b1f3df36be2d0b5013c00f000828d96b9f2022f069e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T01:10:17Z",
+    "match": "monastir-3-challenger-2026-bar-biryukov-vs-pankin-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bar Biryukov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.541324,
+     0.458676
+    ],
+    "players": [
+     "petr-bar-biryukov",
+     "semen-pankin"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-faucon-vs-lagutin-r32-r1",
+   "state": "tba-locked",
+   "sha256": "7d93b7fcf9f5e93997a19d1e6a955daa6edaec1492e04963d317f17d86f6887b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T01:10:17Z",
+    "match": "monastir-3-challenger-2026-faucon-vs-lagutin-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lagutin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.24761,
+     0.75239
+    ],
+    "players": [
+     "romain-faucon",
+     "pavel-lagutin"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-nurlanuly-vs-berrettini-r32-r1",
+   "state": "tba-locked",
+   "sha256": "cf8ee747ed48321d4165d51d0fba0a81e2cc7681bc411f206887944015bfdcfb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T01:10:17Z",
+    "match": "monastir-3-challenger-2026-nurlanuly-vs-berrettini-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Berrettini in 2",
+    "most_likely_score": "",
+    "p": [
+     0.240641,
+     0.759359
+    ],
+    "players": [
+     "zangar-nurlanuly",
+     "jacopo-berrettini"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-gray-vs-karol-r32-r1",
+   "state": "tba-locked",
+   "sha256": "bd70668c1551fcbfb579e3987f2aa5b43203da5121ea0069d26440987088f8aa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T01:10:17Z",
+    "match": "trnava-2-challenger-2026-gray-vs-karol-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Karol in 2",
+    "most_likely_score": "",
+    "p": [
+     0.492892,
+     0.507108
+    ],
+    "players": [
+     "alastair-gray",
+     "milos-karol"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-jeff-planinsek-vs-siniakov-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a3a17b715c5824095bf6c78c15f87146d1a05cc7e256fad89fa7dcc4d511aef1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T01:10:17Z",
+    "match": "trnava-2-challenger-2026-jeff-planinsek-vs-siniakov-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Siniakov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.412541,
+     0.587459
+    ],
+    "players": [
+     "filip-jeff-planinsek",
+     "daniel-siniakov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T13:00:00Z",
     "tour": "atp"
    }
   }
