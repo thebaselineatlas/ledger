@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 839,
+ "count": 840,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23764,9 +23764,9 @@
   },
   {
    "name": "la-paz-challenger-2026-covato-vs-chepelev-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d7be6bb2e87afc7dc0acce4ecf866ed65faeca8a08d69addd18d1153f3b969a1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -25170,6 +25170,36 @@
     "season": 2026,
     "start_utc": "2026-12-08T08:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-43-2026-cocola-vs-vandermeersch-r1",
+   "state": "tba-locked",
+   "sha256": "dec444f1e108b7340c1a0e664162c996e385ac5028bc1c579cbaac287417b9d3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T22:25:20Z",
+    "match": "itf-m15-monastir-43-2026-cocola-vs-vandermeersch",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vandermeersch in 2",
+    "most_likely_score": "",
+    "p": [
+     0.443205,
+     0.556795
+    ],
+    "players": [
+     "sebastiano-cocola",
+     "cyril-vandermeersch"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T08:30:00Z",
+    "tour": "atp"
    }
   }
  ]
