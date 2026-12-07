@@ -23854,9 +23854,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-faucon-vs-lagutin-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7d93b7fcf9f5e93997a19d1e6a955daa6edaec1492e04963d317f17d86f6887b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -23884,9 +23884,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-nurlanuly-vs-berrettini-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf8ee747ed48321d4165d51d0fba0a81e2cc7681bc411f206887944015bfdcfb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
