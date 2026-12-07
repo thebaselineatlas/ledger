@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 799,
+ "count": 800,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23789,6 +23789,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-heredia-vs-sebastian-osorio-r32-r1",
+   "state": "tba-locked",
+   "sha256": "33c6dcc1402908686ccc1bda710b430ff2d0bc80fbb61d560d61c91ca2db3160",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T07:40:15Z",
+    "match": "la-paz-challenger-2026-heredia-vs-sebastian-osorio-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Heredia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.577771,
+     0.422229
+    ],
+    "players": [
+     "samuel-heredia",
+     "juan-sebastian-osorio"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-07T19:30:00Z",
     "tour": "atp"
    }
   },
