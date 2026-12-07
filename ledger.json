@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 819,
+ "count": 822,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24570,6 +24570,96 @@
     "season": 2026,
     "start_utc": "2026-12-08T01:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-ianin-vs-tamm-r1",
+   "state": "tba-locked",
+   "sha256": "a631864794c0c55515e65e1cc80071efa150a1f79d22d09af14c11042fcad5d6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T17:10:24Z",
+    "match": "itf-m25-islamabad-2026-ianin-vs-tamm",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.212323,
+     0.787677
+    ],
+    "players": [
+     "nikita-ianin",
+     "kristjan-tamm"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-murtaza-vs-butulija-r1",
+   "state": "tba-locked",
+   "sha256": "6a91770d2afda97672da623c374f0ac818a107113d5fac4bcef0b04a86701573",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T17:10:24Z",
+    "match": "itf-m25-islamabad-2026-murtaza-vs-butulija",
+    "model": "v1.1-2026-12",
+    "most_likely": "Butulija in 2",
+    "most_likely_score": "",
+    "p": [
+     0.365188,
+     0.634812
+    ],
+    "players": [
+     "muzammil-murtaza",
+     "boris-butulija"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-shirokyi-vs-qabazard-r1",
+   "state": "tba-locked",
+   "sha256": "8a2bd4b23a8ed43d45b3b10a3cc59db8d8d08997c7b1ecfb5b88979bfc96b33f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-07T17:10:24Z",
+    "match": "itf-m25-islamabad-2026-shirokyi-vs-qabazard",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shirokyi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.577937,
+     0.422063
+    ],
+    "players": [
+     "dmytro-shirokyi",
+     "essa-qabazard"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T05:00:00Z",
+    "tour": "atp"
    }
   }
  ]
