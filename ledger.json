@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 932,
+ "count": 934,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24484,9 +24484,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-perez-contri-vs-echeverria-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d885ecf1fc4937ed33f3351d8da840c1a4467a8392e51f9f23a6df78e3f323d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -25474,9 +25474,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-carboni-vs-misolic-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "39eeefd85135edfa6c06d022577d2f65856081b0e3c966e89084293c322486d6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -25684,9 +25684,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-ehrenschneider-vs-gima-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2bfd28c8b776089215e31f168c4f1e41dbfbafe950b19f4801beb01d91598737",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -26703,6 +26703,36 @@
    }
   },
   {
+   "name": "itf-m25-singapore-2026-car-vs-gogineni-r1",
+   "state": "tba-locked",
+   "sha256": "bdfc4c3a56009c2156ea66e5f7320fcce9cd771a0310f05273114edb2d838399",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T14:40:22Z",
+    "match": "itf-m25-singapore-2026-car-vs-gogineni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gogineni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.234665,
+     0.765335
+    ],
+    "players": [
+     "hugo-car",
+     "vignesh-gogineni"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-singapore-2026-marterer-vs-alam-r1",
    "state": "tba-locked",
    "sha256": "80c3b50dbe2e5734897d9186dacc5f3cccba58f704f80b0c1a4beadfc3cc9f49",
@@ -26820,6 +26850,36 @@
     "season": 2026,
     "start_utc": "2026-12-09T01:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-mu-jie-vs-tsao-r1",
+   "state": "tba-locked",
+   "sha256": "c4a2a9e989c75932d619babd8bb6ba7385ec6cbd1c0560cab6587ed5b5fd8ec8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T14:40:22Z",
+    "match": "itf-w35-singapore-2026-mu-jie-vs-tsao",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yi Tsao in 2",
+    "most_likely_score": "",
+    "p": [
+     0.284915,
+     0.715085
+    ],
+    "players": [
+     "tzeng-mu-jie",
+     "chia-yi-tsao"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T02:30:00Z",
+    "tour": "wta"
    }
   },
   {
@@ -27004,9 +27064,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2fc8d99e3490d5f742b600cd9b3096d1df7b40ae3d53a85f51c2847a081071c8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
