@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 871,
+ "count": 872,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -25769,6 +25769,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-sanders-vs-ahouda-r1",
+   "state": "tba-locked",
+   "sha256": "5da7df5425dc5e0eaf6d1562d91cc5d939a8d2d3aa86e84bec778d5776550f77",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:41:18Z",
+    "match": "itf-m25-punta-cana-2-2026-sanders-vs-ahouda",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ahouda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.118765,
+     0.881235
+    ],
+    "players": [
+     "oliver-sanders",
+     "walid-ahouda"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:30:00Z",
     "tour": "atp"
    }
   },
