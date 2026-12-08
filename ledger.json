@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 934,
+ "count": 937,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -28019,6 +28019,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-cheapchandej-vs-wu-r1",
+   "state": "tba-locked",
+   "sha256": "ef36183c7862d03121c39284f616185e380a8f2fe3dd7564929787598e3dd63d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T15:11:30Z",
+    "match": "itf-w15-hua-hin-2026-cheapchandej-vs-wu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cheapchandej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.874816,
+     0.125184
+    ],
+    "players": [
+     "patcharin-cheapchandej",
+     "ru-xi-wu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-nishimoto-vs-suvirdjonkova-r1",
+   "state": "tba-locked",
+   "sha256": "18e9102355962bfd56f4951c28815f948c11c87beedc0f62db10df4c0ac19071",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T15:11:30Z",
+    "match": "itf-w15-hua-hin-2026-nishimoto-vs-suvirdjonkova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nishimoto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.525332,
+     0.474668
+    ],
+    "players": [
+     "sera-nishimoto",
+     "darja-suvirdjonkova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-yodpetch-vs-yoshida-r1",
+   "state": "tba-locked",
+   "sha256": "6b058092168de413dcebd89f6d9785dc65f050e23a55183588de9fad232a228f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T15:11:30Z",
+    "match": "itf-w15-hua-hin-2026-yodpetch-vs-yoshida",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yodpetch in 2",
+    "most_likely_score": "",
+    "p": [
+     0.732292,
+     0.267708
+    ],
+    "players": [
+     "kamonwan-yodpetch",
+     "sara-yoshida"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T03:00:00Z",
     "tour": "wta"
    }
   }
