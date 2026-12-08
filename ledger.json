@@ -24694,9 +24694,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-podgorichani-vs-vlajic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d86313e873f40aa34c09178ecc9756846ad5622e37cb5cf58fb292c575c6940",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
