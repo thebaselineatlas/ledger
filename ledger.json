@@ -28204,9 +28204,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-castro-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "035c29e9714a51d97ba15bf245ae2080a414cac6b3dd0e1684e49684b51e4c25",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -28294,9 +28294,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-wagner-vs-tran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5312ac642230949d9c3b9964d45d8b846502db24e665f7a9a6ae4262795744de",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
