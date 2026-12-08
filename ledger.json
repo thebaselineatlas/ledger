@@ -24424,9 +24424,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-hussey-vs-bennani-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7a26bf0c9e6cebd90a51d8c1e45c1c4ed8cf8a93eec6621274e740c50d8060c4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -25204,9 +25204,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-giotis-vs-mazza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "421c08fe9042a4d36f20680b948c8ebe2d8a6ad4b4dd184e91725c21d43b7fe5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -25294,9 +25294,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-noce-vs-bellifemine-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae0f2f9f3876ab726436384a8a7dbf0a7a8cb15cf2434a7c7078fa12d40688a5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -25354,9 +25354,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-balshaw-vs-potenza-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ace43888814041c98d890c7007265621112de27668b113d9ae72ea707812e40b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -25564,9 +25564,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-sperle-vs-brunclik-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2e4cf81398bcb7c6606d349acf83ec4303fe0f6eb961e1f22afe27bf3c81a82c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -25594,9 +25594,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-krajci-vs-gengel-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "23629660112eb879c825b1379c4ecc7432409c6f7ce0662c2353a32ce5f4a5b0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -25624,9 +25624,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-paldanius-vs-loge-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8afe67f5d51e416ef2531323d8b943107722231de472a3e49cb7ec2f19cc05a7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -25834,9 +25834,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-teixido-garcia-vs-coppez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "78444bd657142482e37deebe22bbadc1d3d5379b7e01295958e49cb0047bd12e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
