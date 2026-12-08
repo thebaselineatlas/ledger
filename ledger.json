@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 861,
+ "count": 871,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -25829,6 +25829,306 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-cherubini-vs-zamburek-r1",
+   "state": "tba-locked",
+   "sha256": "ed34f2e1b7f7d12c75b64984c85cb5ee3526225c1486020446121867ee982eff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-w50-punta-cana-2-2026-cherubini-vs-zamburek",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cherubini in 2",
+    "most_likely_score": "",
+    "p": [
+     0.836434,
+     0.163566
+    ],
+    "players": [
+     "diletta-cherubini",
+     "ana-carmen-zamburek"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-mettraux-vs-amariei-r1",
+   "state": "tba-locked",
+   "sha256": "f71b2aad03412155774911a84135ff13da6395689bfb72a9dbaecd4abb3056d5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-w50-punta-cana-2-2026-mettraux-vs-amariei",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dalina Amariei in 2",
+    "most_likely_score": "",
+    "p": [
+     0.343951,
+     0.656049
+    ],
+    "players": [
+     "marie-mettraux",
+     "ilinca-dalina-amariei"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-zantedeschi-vs-vakalapudi-r1",
+   "state": "tba-locked",
+   "sha256": "5080bddc354b108f3023b7c25bd0e60f86d4535d999bda9a34bb13476f309011",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-w50-punta-cana-2-2026-zantedeschi-vs-vakalapudi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zantedeschi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.990658,
+     0.009342
+    ],
+    "players": [
+     "aurora-zantedeschi",
+     "selin-vakalapudi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-bocchi-vs-monge-r1",
+   "state": "tba-locked",
+   "sha256": "e548ee8fda01fc0a603aa92cc4ea76ab44799e0b90789098b2eec85ed656f08f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-m15-lima-2-2026-bocchi-vs-monge",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bocchi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.907869,
+     0.092131
+    ],
+    "players": [
+     "lorenzo-bocchi",
+     "vicente-monge"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-gallego-vs-rico-arias-r1",
+   "state": "tba-locked",
+   "sha256": "e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-m15-lima-2-2026-gallego-vs-rico-arias",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ignacio Gallego in 2",
+    "most_likely_score": "",
+    "p": [
+     0.73141,
+     0.26859
+    ],
+    "players": [
+     "juan-ignacio-gallego",
+     "nicolas-esteban-rico-arias"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-gurenko-vs-ramos-r1",
+   "state": "tba-locked",
+   "sha256": "7621892e80d0eeb77bf097ba738de60c50f4a10ff8687675a276eba1dde36593",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-m15-lima-2-2026-gurenko-vs-ramos",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gurenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.516264,
+     0.483736
+    ],
+    "players": [
+     "volodymyr-gurenko",
+     "vargas-ricardo-sebastian-ramos"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-nakamine-vs-nannelli-r1",
+   "state": "tba-locked",
+   "sha256": "ff17ba816d9fd4c6efd4b302e925d2daf7b75cd78c9ae033160a0f7a0ebdaee9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-m15-lima-2-2026-nakamine-vs-nannelli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nannelli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.117869,
+     0.882131
+    ],
+    "players": [
+     "luis-jose-nakamine",
+     "mattia-nannelli"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-van-noord-vs-echazu-r1",
+   "state": "tba-locked",
+   "sha256": "dffdc7715c07b1bd234562a836a18e7e96e1996c15b33528625525e189242dc0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-m15-lima-2-2026-van-noord-vs-echazu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Echazu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.203429,
+     0.796571
+    ],
+    "players": [
+     "niels-peter-van-noord",
+     "mauricio-echazu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-castro-vs-rodriguez-r1",
+   "state": "tba-locked",
+   "sha256": "035c29e9714a51d97ba15bf245ae2080a414cac6b3dd0e1684e49684b51e4c25",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-w15-lima-2-2026-castro-vs-rodriguez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.117767,
+     0.882233
+    ],
+    "players": [
+     "zunino-michela-castro",
+     "victoria-rodriguez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-hayashida-vs-barrera-aguirre-r1",
+   "state": "tba-locked",
+   "sha256": "5ef5aaff557f9b0fa0d5e2c2d8d9d1dd35cb9ebe06ee4123c9ee0c927c9c8762",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T02:10:21Z",
+    "match": "itf-w15-lima-2-2026-hayashida-vs-barrera-aguirre",
+    "model": "v1.1-2026-12",
+    "most_likely": "Barrera Aguirre in 2",
+    "most_likely_score": "",
+    "p": [
+     0.454061,
+     0.545939
+    ],
+    "players": [
+     "daianne-hayashida",
+     "isabella-barrera-aguirre"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T14:00:00Z",
     "tour": "wta"
    }
   }

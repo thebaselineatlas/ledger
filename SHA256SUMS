@@ -293,6 +293,11 @@ add5d232a41542f5dd716aa8ec4d40e2d788a371d72255d4d2fae37a46098f15  records/itf-m1
 531a2377eed9fbea15e9c355709bd31e7f0e4cb5d1e977cf89e995a933951eef  records/itf-m15-islamabad-3-2026-kirkin-vs-ivanov-r1.json
 3bbe17114580b2cca2e31a772f8740a8f7727a1a16788a600f274f6a49bb9792  records/itf-m15-islamabad-3-2026-shoaib-vs-palan-r1.json
 79b67d7619f549af2c998f528ccdad21e6226fbfd19ae784639f5542abf8d9b9  records/itf-m15-islamabad-3-2026-tamm-vs-shoaib-r1.json
+e548ee8fda01fc0a603aa92cc4ea76ab44799e0b90789098b2eec85ed656f08f  records/itf-m15-lima-2-2026-bocchi-vs-monge-r1.json
+e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79  records/itf-m15-lima-2-2026-gallego-vs-rico-arias-r1.json
+7621892e80d0eeb77bf097ba738de60c50f4a10ff8687675a276eba1dde36593  records/itf-m15-lima-2-2026-gurenko-vs-ramos-r1.json
+ff17ba816d9fd4c6efd4b302e925d2daf7b75cd78c9ae033160a0f7a0ebdaee9  records/itf-m15-lima-2-2026-nakamine-vs-nannelli-r1.json
+dffdc7715c07b1bd234562a836a18e7e96e1996c15b33528625525e189242dc0  records/itf-m15-lima-2-2026-van-noord-vs-echazu-r1.json
 b0a87a6b9ddcd66d0246e45d81344f4da7c2f2cce4928e1b4a59c47fe4b6bedb  records/itf-m15-lima-2026-bocchi-vs-echazu-r1.json
 4ebfbf7ebf96a9197ed3d0c8b6659b899de4ab2173d3a3b005e9022df980df27  records/itf-m15-lima-2026-bocchi-vs-rubini-garcia-belaunde-r1.json
 1b73fe967972279001d948fd458b6b19e880dc1255b94a26646ce7b0b1d86493  records/itf-m15-lima-2026-bocchi-vs-zeitune-r1.json
@@ -480,6 +485,8 @@ a6074405f10f709f8cced2be376f2106b10cfd387ea7a2b399d57446f7e2977c  records/itf-w1
 6c330b0cd67bb3c67c9bbfbf2a8c177dc39f3b3ce8940ecdd3ebd0a414012a3c  records/itf-w15-hua-hin-2026-matsumoto-vs-kuznetsova-r1.json
 0d86313e873f40aa34c09178ecc9756846ad5622e37cb5cf58fb292c575c6940  records/itf-w15-hua-hin-2026-podgorichani-vs-vlajic-r1.json
 a5506167a59b2789ceb1b6dd7c0b557a9b9d9b77e66fbded554c878575a74be7  records/itf-w15-hua-hin-2026-yuldasheva-vs-kaewka-r1.json
+035c29e9714a51d97ba15bf245ae2080a414cac6b3dd0e1684e49684b51e4c25  records/itf-w15-lima-2-2026-castro-vs-rodriguez-r1.json
+5ef5aaff557f9b0fa0d5e2c2d8d9d1dd35cb9ebe06ee4123c9ee0c927c9c8762  records/itf-w15-lima-2-2026-hayashida-vs-barrera-aguirre-r1.json
 833676aa08905b4f48439a834778b129b80b421f664e8cabc54a5b641cd465d2  records/itf-w15-lima-2026-barrera-aguirre-vs-hayashida-r1.json
 1e6c0d89ae76ff7630a874dcc6247e1df88e54374312f01991df6ffffba4834f  records/itf-w15-lima-2026-fajardo-vs-xu-r1.json
 0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1  records/itf-w15-lima-2026-hernandez-vs-rodriguez-r1.json
@@ -587,8 +594,11 @@ f2fc70c49eeb2754dfdc7bb9d773f4719c947b83b18110768313b9351fd02d4d  records/itf-w5
 3832860669a7da487919dabdebd258169a7d544ffed6bbf2e162830ec39d0d79  records/itf-w50-heraklion-5-2026-stankovic-vs-pedone-r1.json
 0c596853701b51ed670b5e101f5e809a8d9315d95795d2103fded1fee8a11000  records/itf-w50-heraklion-5-2026-stoyanov-vs-matoula-r1.json
 67d3f5c7c32c788de2b3c27c00ab7c86af81e850569eab0ef3934bcf5d05a987  records/itf-w50-heraklion-5-2026-stoyanov-vs-pedone-r1.json
+ed34f2e1b7f7d12c75b64984c85cb5ee3526225c1486020446121867ee982eff  records/itf-w50-punta-cana-2-2026-cherubini-vs-zamburek-r1.json
 2fc8d99e3490d5f742b600cd9b3096d1df7b40ae3d53a85f51c2847a081071c8  records/itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk-r1.json
+f71b2aad03412155774911a84135ff13da6395689bfb72a9dbaecd4abb3056d5  records/itf-w50-punta-cana-2-2026-mettraux-vs-amariei-r1.json
 3baeaed1a8c24baa5c12e8b54d0ce4a6b1382a5cb05acdad9cf87b64b7574635  records/itf-w50-punta-cana-2-2026-rouvroy-vs-brockmann-r1.json
+5080bddc354b108f3023b7c25bd0e60f86d4535d999bda9a34bb13476f309011  records/itf-w50-punta-cana-2-2026-zantedeschi-vs-vakalapudi-r1.json
 70f8159c288889cbf5d52026d11af9732326e0f74576402364e54ea6402be100  records/itf-w50-punta-cana-2026-amariei-vs-maduzzi-r1.json
 905f1e5f85aae4918d19962cbdfc47b989a3b925c0fa9cbebdaad6f738c43b43  records/itf-w50-punta-cana-2026-amariei-vs-rus-r1.json
 73e5b8dc3d8a64fc167f9d7fcd715735b76e23eb10e542abe5267a7bdb2b4122  records/itf-w50-punta-cana-2026-brancaccio-vs-amariei-r1.json
