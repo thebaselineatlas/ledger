@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 937,
+ "count": 939,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -27633,6 +27633,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-dellavedova-vs-delage-r16-r1",
+   "state": "tba-locked",
+   "sha256": "9f360b52fab78fcff2c827d180cb8b50e157dc632170150429f3b97fdac8c742",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T15:40:16Z",
+    "match": "nonthaburi-3-challenger-2026-dellavedova-vs-delage-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dellavedova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.709126,
+     0.290874
+    ],
+    "players": [
+     "matthew-dellavedova",
+     "pierre-delage"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T03:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-hamilton-2026-dong-vs-vickery-r1",
    "state": "tba-locked",
    "sha256": "41e8a87a587fc1658a44279746f9298dda2e0101783cf6983c89fac9128b1d57",
@@ -27929,6 +27959,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-uchiyama-vs-bax-r16-r1",
+   "state": "tba-locked",
+   "sha256": "b189b0b1793442f7cb2a958ad31a6dbebdf5d44becd901cb7b1cc1a709c1a31a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T15:40:16Z",
+    "match": "nonthaburi-3-challenger-2026-uchiyama-vs-bax-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Uchiyama in 2",
+    "most_likely_score": "",
+    "p": [
+     0.652604,
+     0.347396
+    ],
+    "players": [
+     "yasutaka-uchiyama",
+     "florent-bax"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T03:30:00Z",
     "tour": "atp"
    }
   },
