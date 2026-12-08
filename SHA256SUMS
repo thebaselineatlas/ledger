@@ -256,10 +256,13 @@ e6b1d11a6d2cb1a1d61a15798e57b3cfbaac1ae296d60f8a54f6fdf510a1a18a  records/itf-m1
 e7fb37e46462bb7097233fbdbf98b05bb5e009e8b362b99df077a381ece23857  records/itf-m15-antalya-10-2026-yazdani-vs-mikovic-r1.json
 5e54e09c3199a0c3bf178be16324c81ebed6d792e6c561314b1ddf24a2166b0b  records/itf-m15-antalya-10-2026-yazdani-vs-radjenovic-r1.json
 bd833378b4ff1a91640456451a2193c09c989cff229758b4a190069550d62a18  records/itf-m15-antalya-11-2026-basile-vs-oktay-r1.json
+4c850f008347922607d0630665fb5dfba4bf733f0dd5b1b41d5672d1c68fcb51  records/itf-m15-antalya-11-2026-ciavarella-vs-rispoli-r1.json
 421c08fe9042a4d36f20680b948c8ebe2d8a6ad4b4dd184e91725c21d43b7fe5  records/itf-m15-antalya-11-2026-giotis-vs-mazza-r1.json
 09ee59d96c2b29d8e44bd3c1db973cf1b48807dca08fb8a00e448f7f8eaefd33  records/itf-m15-antalya-11-2026-kucukhuseyin-vs-miletich-r1.json
 2770bb6f158f1a5e8dae0165baa324871a8ecca74b3612ff3a3bcab803efc0cb  records/itf-m15-antalya-11-2026-mujakic-vs-berge-nourescu-r1.json
 ae0f2f9f3876ab726436384a8a7dbf0a7a8cb15cf2434a7c7078fa12d40688a5  records/itf-m15-antalya-11-2026-noce-vs-bellifemine-r1.json
+c895638a0e26978e7eae0349970a31cef08eacc4e1cb9345229e726773d63f65  records/itf-m15-antalya-11-2026-shylov-vs-vavassori-r1.json
+d943182373375f1a43fd81d0082ac61a740d0045753db17c66fcee1f4630d11f  records/itf-m15-antalya-11-2026-todoran-vs-michalik-r1.json
 e15270f3ca00d156f60e7a6048a220ab0aaf4f194c59baf0dd8effdb83db7d90  records/itf-m15-gwalior-2026-djosic-vs-karthik-r1.json
 26aa5b8988a70f341d14631803b3f2fd1998e0019802116358065ec1120694c7  records/itf-m15-gwalior-2026-kamath-vs-sodhi-r1.json
 1828c6a4306d565988a90b5bf949bcd898e6117980be49a27ab8489d119312a5  records/itf-m15-gwalior-2026-karthik-vs-kamath-r1.json
@@ -517,7 +520,10 @@ f6685829bf95049d9fba551a57cdb597a62997e9e29cd6f5fe8e8e55d4e0d2d8  records/itf-w1
 9761dc8cd3d70e512f4ecf1e4f95be85dd2f3723467dc213b9c5545560faec7f  records/itf-w15-antalya-10-2026-oana-vs-petkovic-r1.json
 1c66ca69f461d05d4a2cc1886f3a01cad089fcaa2fc67c28d960e2b00507113b  records/itf-w15-antalya-10-2026-tsujioka-vs-noguchi-r1.json
 41bc704ebc01ec53c849950ed94807878a91428e52030a6d0ce02c9f9f86866c  records/itf-w15-antalya-10-2026-yoruk-vs-boehner-r1.json
+4c69280805c44c9255653c7dab8b35b982224e97772c868361d541959e96d40e  records/itf-w15-antalya-11-2026-diaz-adrover-vs-babel-r1.json
 ebd87eab153fd3332e412ebb0e123391ba1f29d4642185ade0334c0142d8272a  records/itf-w15-antalya-11-2026-simionescu-vs-bruno-r1.json
+dc091b05bd7f206a515955627cd227e03aa82bbd6d06aae7f599ec11188814fa  records/itf-w15-antalya-11-2026-soulie-vs-argyrokastriti-r1.json
+7cd31474f2a1a73fa5fee01abadf9a1de9ccdcb5d8d0ccaffe207c7f2a395e86  records/itf-w15-antalya-11-2026-stabauer-vs-hejtmanek-r1.json
 78444bd657142482e37deebe22bbadc1d3d5379b7e01295958e49cb0047bd12e  records/itf-w15-antalya-11-2026-teixido-garcia-vs-coppez-r1.json
 f65c715c1483953b5ef20864934df850a8ea2d9650470540c84954add620003c  records/itf-w15-gurugram-2-2026-dipakbhai-kanabar-vs-yashina-r1.json
 5af89b58b88034ff3ac64d1c13579195ee086dde93a87ab26c7ca18ab7f92b41  records/itf-w15-gurugram-2-2026-laron-vs-yodpetch-r1.json

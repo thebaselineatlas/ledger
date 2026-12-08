@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 969,
+ "count": 975,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29070,6 +29070,186 @@
     "season": 2026,
     "start_utc": "2026-12-09T06:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-diaz-adrover-vs-babel-r1",
+   "state": "tba-locked",
+   "sha256": "4c69280805c44c9255653c7dab8b35b982224e97772c868361d541959e96d40e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T18:40:18Z",
+    "match": "itf-w15-antalya-11-2026-diaz-adrover-vs-babel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Babel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.381778,
+     0.618222
+    ],
+    "players": [
+     "cristina-diaz-adrover",
+     "oceane-babel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-soulie-vs-argyrokastriti-r1",
+   "state": "tba-locked",
+   "sha256": "dc091b05bd7f206a515955627cd227e03aa82bbd6d06aae7f599ec11188814fa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T18:40:18Z",
+    "match": "itf-w15-antalya-11-2026-soulie-vs-argyrokastriti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Argyrokastriti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.219559,
+     0.780441
+    ],
+    "players": [
+     "alice-soulie",
+     "marianne-argyrokastriti"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-stabauer-vs-hejtmanek-r1",
+   "state": "tba-locked",
+   "sha256": "7cd31474f2a1a73fa5fee01abadf9a1de9ccdcb5d8d0ccaffe207c7f2a395e86",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T18:40:18Z",
+    "match": "itf-w15-antalya-11-2026-stabauer-vs-hejtmanek",
+    "model": "v1.1-2026-12",
+    "most_likely": "Justine Hejtmanek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.24859,
+     0.75141
+    ],
+    "players": [
+     "theresa-stabauer",
+     "amelie-justine-hejtmanek"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-ciavarella-vs-rispoli-r1",
+   "state": "tba-locked",
+   "sha256": "4c850f008347922607d0630665fb5dfba4bf733f0dd5b1b41d5672d1c68fcb51",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T18:40:18Z",
+    "match": "itf-m15-antalya-11-2026-ciavarella-vs-rispoli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rispoli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.282054,
+     0.717946
+    ],
+    "players": [
+     "niccolo-ciavarella",
+     "nicola-rispoli"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-shylov-vs-vavassori-r1",
+   "state": "tba-locked",
+   "sha256": "c895638a0e26978e7eae0349970a31cef08eacc4e1cb9345229e726773d63f65",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T18:40:18Z",
+    "match": "itf-m15-antalya-11-2026-shylov-vs-vavassori",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shylov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.648801,
+     0.351199
+    ],
+    "players": [
+     "heorhii-shylov",
+     "matteo-vavassori"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-todoran-vs-michalik-r1",
+   "state": "tba-locked",
+   "sha256": "d943182373375f1a43fd81d0082ac61a740d0045753db17c66fcee1f4630d11f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T18:40:18Z",
+    "match": "itf-m15-antalya-11-2026-todoran-vs-michalik",
+    "model": "v1.1-2026-12",
+    "most_likely": "Todoran in 2",
+    "most_likely_score": "",
+    "p": [
+     0.666683,
+     0.333317
+    ],
+    "players": [
+     "matei-todoran",
+     "radovan-michalik"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "atp"
    }
   }
  ]
