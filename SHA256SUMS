@@ -353,6 +353,7 @@ bbb6a62445272960583643d586f645602bd7a8530e13643ebfb33196d13428f6  records/itf-m1
 6cb6c9260ab70fcacaa21e5bfdd6afc5ba9c7f22afafe2dedca0a61684579fcb  records/itf-m15-monastir-42-2026-morais-vs-jade-r1.json
 79679a90299c4e2b61d09907330ed594e98e7c6435e4caaeda7f4d71147f50a0  records/itf-m15-monastir-42-2026-thies-vs-batin-r1.json
 dec444f1e108b7340c1a0e664162c996e385ac5028bc1c579cbaac287417b9d3  records/itf-m15-monastir-43-2026-cocola-vs-vandermeersch-r1.json
+54622ef506211954833bba7f7713b76b2f75fbd03a38f5b1dbe533aa6e068c27  records/itf-m15-monastir-43-2026-domingos-vs-grasso-r1.json
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
 4055d4da6aea893c8b7986ebc9373016eb3597a735ce20cad0cce2ee6b8f9427  records/itf-m15-san-diego-ca-2-2026-braswell-vs-poertner-r1.json
 bf10b2b4d2932df92e1e4280d8b595345d08684987618134c801198b46eab180  records/itf-m15-san-diego-ca-2-2026-brumm-vs-pisaric-r1.json
@@ -613,11 +614,18 @@ dc7b62a1644b20e63ff0aa5bba8cdd27bb503c7c8e04d2bcafe7c2a4d6bbaf22  records/itf-w1
 1b6ea09c72c8c7344a27598ab48505ad3dc453ab0692d4dcaf96a1d4f94b17d8  records/itf-w15-monastir-34-2026-taraba-wallberg-vs-mariani-r1.json
 4cf49c6f6bb4a0130d126a6c974bd70ad0cee7da67b4d14b190bc73d02bd212c  records/itf-w15-monastir-34-2026-taraba-wallberg-vs-taranova-r1.json
 2bc8bffc08e8027523f3cd65369639b569c2aff626eababb79c7fea383e60d9f  records/itf-w15-monastir-34-2026-villet-vs-mariani-r1.json
+cb43fe7494e18b669ee3bf654214cf4f4da46908f3e7d8d36a49e7807569fa77  records/itf-w15-monastir-35-2026-affelt-vs-barth-r1.json
+ec6865a09a78c88136e0ec44f2b074a7c57c1396dfbcd4c2f063dd2e74a68118  records/itf-w15-monastir-35-2026-belkova-vs-gasparini-r1.json
 15cc04f9ab5fc644d1a99f0a89b2c6cacaec02c1fdb5205829f25dbc32feb03e  records/itf-w15-monastir-35-2026-boussaffir-vs-rojas-r1.json
+2ec1b1dde86c03577d9cd8b0f3e57ed732774961c2265282f56d88f4bd5c0d76  records/itf-w15-monastir-35-2026-carpentier-vs-choi-r1.json
 fb2f2132da3d5154ba4ff931234c7aa83f6b9b2bc7bea7df6fb7ecdb69f5d2b4  records/itf-w15-monastir-35-2026-inisan-vs-tran-r1.json
+84ccee8d44abd84993a2527900b262da1dbb3fb2c886933f49e766f2c0428dbe  records/itf-w15-monastir-35-2026-lim-vs-dvorackova-r1.json
 85abd78d3de8075b67a448459360f216d0f3dcd33db276d9e442845a4de77d91  records/itf-w15-monastir-35-2026-lukosiute-vs-sahnoun-r1.json
+975ce2729a4c82ceae472ea86df870a83e2cf9b652ce34766391a56944f73f95  records/itf-w15-monastir-35-2026-mariani-vs-cirotte-r1.json
+873a76987ccbd980ac2a7671b17eccfb8179ef9dc3ff7ef7a97441fa0e4a9f52  records/itf-w15-monastir-35-2026-popovic-vs-husar-r1.json
 3464fcf765ac6c7dbea28b422a5c797f170669be821b58c3ee93470000aa59e5  records/itf-w15-monastir-35-2026-slavikova-vs-sakellaridi-r1.json
 eff68bd940fe4964b4ecc37380e2b589d2a1ef336d5b408eb7c2fb2389b225dd  records/itf-w15-monastir-35-2026-soriano-santiago-vs-villet-r1.json
+4f5ba3472265117f28d89c1153dfb6dc1ae1a0c4a05b823ca824412eb2982d2d  records/itf-w15-monastir-35-2026-vosloo-vs-ben-ezzedine-r1.json
 770e4828bc4b5c7da05ee78e2e5bc38f9a33807631982f035d95a2d57e0c0b34  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-sedysheva-r1.json
 45d15ae533bc1ede123fdfa70280e1992b7132b201e06ee60704eb24af969bb9  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher-r1.json
 fe36adb83f21620b68d9ac1bf0ba252e9257298f70b92a71670fe4f472da5c58  records/itf-w15-sharm-elsheikh-22-2026-ewald-vs-terentyeva-r1.json

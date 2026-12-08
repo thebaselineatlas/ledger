@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 987,
+ "count": 995,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29610,6 +29610,246 @@
     "season": 2026,
     "start_utc": "2026-12-09T08:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-affelt-vs-barth-r1",
+   "state": "tba-locked",
+   "sha256": "cb43fe7494e18b669ee3bf654214cf4f4da46908f3e7d8d36a49e7807569fa77",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-affelt-vs-barth",
+    "model": "v1.1-2026-12",
+    "most_likely": "Barth in 2",
+    "most_likely_score": "",
+    "p": [
+     0.426093,
+     0.573907
+    ],
+    "players": [
+     "nadia-affelt",
+     "annika-barth"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-belkova-vs-gasparini-r1",
+   "state": "tba-locked",
+   "sha256": "ec6865a09a78c88136e0ec44f2b074a7c57c1396dfbcd4c2f063dd2e74a68118",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-belkova-vs-gasparini",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gasparini in 2",
+    "most_likely_score": "",
+    "p": [
+     0.498803,
+     0.501197
+    ],
+    "players": [
+     "kristina-belkova",
+     "carolina-gasparini"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-carpentier-vs-choi-r1",
+   "state": "tba-locked",
+   "sha256": "2ec1b1dde86c03577d9cd8b0f3e57ed732774961c2265282f56d88f4bd5c0d76",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-carpentier-vs-choi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yun Choi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.245503,
+     0.754497
+    ],
+    "players": [
+     "ninon-carpentier",
+     "seo-yun-choi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-lim-vs-dvorackova-r1",
+   "state": "tba-locked",
+   "sha256": "84ccee8d44abd84993a2527900b262da1dbb3fb2c886933f49e766f2c0428dbe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-lim-vs-dvorackova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lim in 2",
+    "most_likely_score": "",
+    "p": [
+     0.689564,
+     0.310436
+    ],
+    "players": [
+     "alize-lim",
+     "anna-dvorackova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-mariani-vs-cirotte-r1",
+   "state": "tba-locked",
+   "sha256": "975ce2729a4c82ceae472ea86df870a83e2cf9b652ce34766391a56944f73f95",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-mariani-vs-cirotte",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mariani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.550505,
+     0.449495
+    ],
+    "players": [
+     "matilde-mariani",
+     "astrid-cirotte"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-popovic-vs-husar-r1",
+   "state": "tba-locked",
+   "sha256": "873a76987ccbd980ac2a7671b17eccfb8179ef9dc3ff7ef7a97441fa0e4a9f52",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-popovic-vs-husar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Popovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.94593,
+     0.05407
+    ],
+    "players": [
+     "karla-popovic",
+     "sara-husar"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-vosloo-vs-ben-ezzedine-r1",
+   "state": "tba-locked",
+   "sha256": "4f5ba3472265117f28d89c1153dfb6dc1ae1a0c4a05b823ca824412eb2982d2d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-vosloo-vs-ben-ezzedine",
+    "model": "v1.1-2026-12",
+    "most_likely": "Meriem Ben Ezzedine in 2",
+    "most_likely_score": "",
+    "p": [
+     0.289048,
+     0.710952
+    ],
+    "players": [
+     "abigayel-vosloo",
+     "meriem-meriem-ben-ezzedine"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-43-2026-domingos-vs-grasso-r1",
+   "state": "tba-locked",
+   "sha256": "54622ef506211954833bba7f7713b76b2f75fbd03a38f5b1dbe533aa6e068c27",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:40:17Z",
+    "match": "itf-m15-monastir-43-2026-domingos-vs-grasso",
+    "model": "v1.1-2026-12",
+    "most_likely": "Domingos in 2",
+    "most_likely_score": "",
+    "p": [
+     0.744292,
+     0.255708
+    ],
+    "players": [
+     "daniel-domingos",
+     "facundo-grasso"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:30:00Z",
+    "tour": "atp"
    }
   }
  ]
