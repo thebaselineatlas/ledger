@@ -23764,9 +23764,9 @@
   },
   {
    "name": "la-paz-challenger-2026-hernandez-vs-emanuel-ambrogi-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1d13517fe9659f8af30f470d79717428a42a699ac850b5bcf582a6621d050e6d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
