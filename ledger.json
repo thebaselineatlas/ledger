@@ -24124,9 +24124,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-dellavedova-vs-vales-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7ee409fec5d6e4985b29919abcb5776187c68cac14a78612e9a0068a6a053edb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -24664,9 +24664,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-hansen-vs-naklo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2eaa01d1f428fbadd63d03efc412eee33e0a56e362247b62c226e1af210101f2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -24784,9 +24784,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-matsuoka-vs-mueller-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9abedd53c4d879f0302161892d5fd22f1e6d90dfc4219d5aaa671c82b5fd38ef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
