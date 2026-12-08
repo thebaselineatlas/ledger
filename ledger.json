@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 913,
+ "count": 914,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23823,6 +23823,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-chopra-vs-arias-r32-r1",
+   "state": "tba-locked",
+   "sha256": "4d31ae1e3bb57825bc7e8cf2e2149a5dbc94994216a6cddd3ce91b98e6905c6b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T08:10:21Z",
+    "match": "la-paz-challenger-2026-chopra-vs-arias-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chopra in 2",
+    "most_likely_score": "",
+    "p": [
+     0.742419,
+     0.257581
+    ],
+    "players": [
+     "keshav-chopra",
+     "boris-arias"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T20:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-david-turcanu-r32-r1",
    "state": "tba-graded",
    "sha256": "83e0642e384e618f46ac7d2083e091566e5c9c620acbaba14ea1e65c6ce6618b",
@@ -24154,9 +24184,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-moriya-vs-bax-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "15c4c5849e3d369739c4962fce3340af1129ea1a57e151213ddf74ae8eb0d7ca",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -24634,9 +24664,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-purcell-vs-kent-trotter-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab5f3b94b583b4e570e81addc9780114cfe613de1a26475b4d78dc710d68202c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
