@@ -23794,9 +23794,9 @@
   },
   {
    "name": "la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "84f965207c703311701d7ec046de64ce9ff8da9e47e11ac2752ac5b273ddcb9d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -24514,9 +24514,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-kelm-vs-carballes-baena-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "42b3c0bccc89967348a85cda1fcc75520f8592d3e08f149268d24d293a889c5d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -26284,9 +26284,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-lukosiute-vs-sahnoun-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "85abd78d3de8075b67a448459360f216d0f3dcd33db276d9e442845a4de77d91",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -27784,9 +27784,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-fullana-vs-pulchartova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fbf793584b04fbcce42ce8044c0ee91fed6004907a231d323d1d5ce789d31fc4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
