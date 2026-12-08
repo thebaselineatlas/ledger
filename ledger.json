@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 849,
+ "count": 852,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24153,6 +24153,36 @@
    }
   },
   {
+   "name": "monastir-3-challenger-2026-hussey-vs-bennani-r32-r1",
+   "state": "tba-locked",
+   "sha256": "7a26bf0c9e6cebd90a51d8c1e45c1c4ed8cf8a93eec6621274e740c50d8060c4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T00:25:17Z",
+    "match": "monastir-3-challenger-2026-hussey-vs-bennani-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hussey in 2",
+    "most_likely_score": "",
+    "p": [
+     0.738242,
+     0.261758
+    ],
+    "players": [
+     "giles-hussey",
+     "karim-bennani"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T12:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "monastir-3-challenger-2026-perez-contri-vs-echeverria-r32-r1",
    "state": "tba-locked",
    "sha256": "0d885ecf1fc4937ed33f3351d8da840c1a4467a8392e51f9f23a6df78e3f323d",
@@ -24989,6 +25019,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T10:45:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-jade-vs-broska-r32-r1",
+   "state": "tba-locked",
+   "sha256": "fdeb6a33b4764b27ef6c7838c74fecbd83470c8114bc06bc97758de11a7fe9f1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T00:25:17Z",
+    "match": "monastir-3-challenger-2026-jade-vs-broska-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jade in 2",
+    "most_likely_score": "",
+    "p": [
+     0.638046,
+     0.361954
+    ],
+    "players": [
+     "daniel-jade",
+     "florian-broska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T12:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-tabacco-vs-bertrand-r32-r1",
+   "state": "tba-locked",
+   "sha256": "cea0b1c6ba35fcdc24b04a1c1f9e52ba7eac8a52df386d75b5802f254f96dd6d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T00:25:17Z",
+    "match": "monastir-3-challenger-2026-tabacco-vs-bertrand-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tabacco in 2",
+    "most_likely_score": "",
+    "p": [
+     0.682937,
+     0.317063
+    ],
+    "players": [
+     "giorgio-tabacco",
+     "robin-bertrand"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T12:15:00Z",
     "tour": "atp"
    }
   },
