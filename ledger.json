@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 925,
+ "count": 931,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26703,6 +26703,96 @@
    }
   },
   {
+   "name": "itf-m25-singapore-2026-marterer-vs-alam-r1",
+   "state": "tba-locked",
+   "sha256": "80c3b50dbe2e5734897d9186dacc5f3cccba58f704f80b0c1a4beadfc3cc9f49",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T13:40:17Z",
+    "match": "itf-m25-singapore-2026-marterer-vs-alam",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.947089,
+     0.052911
+    ],
+    "players": [
+     "maximilian-marterer",
+     "shaheed-alam"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-mehrotra-vs-chan-yeong-r1",
+   "state": "tba-locked",
+   "sha256": "80224f0004bd3422ed8abe421786436e27e55c9376420ec0b31bbd1466345ead",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T13:40:17Z",
+    "match": "itf-m25-singapore-2026-mehrotra-vs-chan-yeong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chan-Yeong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.34307,
+     0.65693
+    ],
+    "players": [
+     "arjun-mehrotra",
+     "oh-chan-yeong"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-wong-vs-park-r1",
+   "state": "tba-locked",
+   "sha256": "aef6d722cb2e5128a4782b66e114417e83307f7202cf3c55e7985aa3bba07821",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T13:40:17Z",
+    "match": "itf-m25-singapore-2026-wong-vs-park",
+    "model": "v1.1-2026-12",
+    "most_likely": "Park in 2",
+    "most_likely_score": "",
+    "p": [
+     0.102679,
+     0.897321
+    ],
+    "players": [
+     "maximus-zavier-wong",
+     "uisung-park"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1",
    "state": "tba-locked",
    "sha256": "ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74",
@@ -27693,6 +27783,66 @@
    }
   },
   {
+   "name": "itf-m15-hamilton-2026-roberts-vs-beamish-r1",
+   "state": "tba-locked",
+   "sha256": "a291753d453c421e2c9e08ab2f7e346c9e23375eea5adf911841db5c2b29e2eb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T13:40:17Z",
+    "match": "itf-m15-hamilton-2026-roberts-vs-beamish",
+    "model": "v1.1-2026-12",
+    "most_likely": "Beamish in 2",
+    "most_likely_score": "",
+    "p": [
+     0.294499,
+     0.705501
+    ],
+    "players": [
+     "harry-roberts",
+     "nick-beamish"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-werner-vs-bradshaw-r1",
+   "state": "tba-locked",
+   "sha256": "688aeb55e4f0d46efd7ce87874ee90e2692fa74576328ae8cdc7cec492f6a907",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T13:40:17Z",
+    "match": "itf-m15-hamilton-2026-werner-vs-bradshaw",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bradshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.083837,
+     0.916163
+    ],
+    "players": [
+     "elias-julian-werner",
+     "jacob-bradshaw"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hamilton-2026-lopez-vs-ohashi-r1",
    "state": "tba-locked",
    "sha256": "d5b38f2dd06f450029ac6d5c75915860091f3ecd4cd7cdf8fb795692e12180a3",
@@ -27749,6 +27899,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-muramatsu-vs-yang-r1",
+   "state": "tba-locked",
+   "sha256": "7b9c39df96deb474cd4f02c3dca7f43db005dfeb269951612902b4ca88e65599",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T13:40:17Z",
+    "match": "itf-w15-hamilton-2026-muramatsu-vs-yang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Muramatsu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.541675,
+     0.458325
+    ],
+    "players": [
+     "chihiro-muramatsu",
+     "vivian-yang"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T01:30:00Z",
     "tour": "wta"
    }
   }
