@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 910,
+ "count": 913,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23733,6 +23733,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-magadan-vs-sebastian-gomez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "5d75cf9c26606c3f893859c017367159506dbfdb310d44a2a45de4ec3ef8e8a7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:41:19Z",
+    "match": "la-paz-challenger-2026-magadan-vs-sebastian-gomez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Magadan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.681688,
+     0.318312
+    ],
+    "players": [
+     "alan-magadan",
+     "juan-sebastian-gomez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-challenger-2026-hernandez-vs-emanuel-ambrogi-r32-r1",
    "state": "tba-locked",
    "sha256": "1d13517fe9659f8af30f470d79717428a42a699ac850b5bcf582a6621d050e6d",
@@ -24964,9 +24994,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-ogura-vs-host-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b7362e0a9b6f0d9b9a000c658f90556b602882c52bfef1d2fe3ceb7f36e1f145",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -26253,6 +26283,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-brown-vs-fernandez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "c17e7c54d7db2f59b4df99e2592bfcf2e11f30e6f2d63a2389c76a1a13af8eff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:41:19Z",
+    "match": "la-paz-challenger-2026-brown-vs-fernandez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fernandez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.354546,
+     0.645454
+    ],
+    "players": [
+     "preston-brown",
+     "bruno-fernandez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-challenger-2026-farjat-vs-ganesan-r32-r1",
    "state": "tba-locked",
    "sha256": "1341bf951c4ee5dff4595d4f3f7a37e15cc7256c91b5b03d4f48d40346f1c351",
@@ -26514,6 +26574,36 @@
     "players": [
      "makar-elesin",
      "alexey-aleshchev"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-issah-vs-yilmaz-r1",
+   "state": "tba-locked",
+   "sha256": "ad97fbd638f4bee15b46d509aa9b3b1b0eef875f3e3d13e65a5691bc56756e7b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:41:19Z",
+    "match": "itf-m25-islamabad-2026-issah-vs-yilmaz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yilmaz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.15746,
+     0.84254
+    ],
+    "players": [
+     "ali-issah",
+     "kerem-yilmaz"
     ],
     "revision": 1,
     "round": "r32",
