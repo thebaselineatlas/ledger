@@ -293,6 +293,7 @@ add5d232a41542f5dd716aa8ec4d40e2d788a371d72255d4d2fae37a46098f15  records/itf-m1
 531a2377eed9fbea15e9c355709bd31e7f0e4cb5d1e977cf89e995a933951eef  records/itf-m15-islamabad-3-2026-kirkin-vs-ivanov-r1.json
 3bbe17114580b2cca2e31a772f8740a8f7727a1a16788a600f274f6a49bb9792  records/itf-m15-islamabad-3-2026-shoaib-vs-palan-r1.json
 79b67d7619f549af2c998f528ccdad21e6226fbfd19ae784639f5542abf8d9b9  records/itf-m15-islamabad-3-2026-tamm-vs-shoaib-r1.json
+c64bda75b8820cc5151c7ab4fd4ba4e525f18f2a9cd8138c21d726bdc503388c  records/itf-m15-lima-2-2026-albuquerque-dietrich-vs-rubini-garcia-belaunde-r1.json
 e548ee8fda01fc0a603aa92cc4ea76ab44799e0b90789098b2eec85ed656f08f  records/itf-m15-lima-2-2026-bocchi-vs-monge-r1.json
 e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79  records/itf-m15-lima-2-2026-gallego-vs-rico-arias-r1.json
 7621892e80d0eeb77bf097ba738de60c50f4a10ff8687675a276eba1dde36593  records/itf-m15-lima-2-2026-gurenko-vs-ramos-r1.json
@@ -443,6 +444,8 @@ b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03  records/itf-m2
 97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1.json
 5c676518ed42f835836582fe51f99a2f1e457216668fe1175de024669741887a  records/itf-m25-port-st-lucie-fl-2026-rivadeneira-gallegos-vs-mackenzie-r1.json
 57b36cf9c849c217de5796ab774bf7de7345e8e5417acd268c18617764b6dd14  records/itf-m25-port-st-lucie-fl-2026-schlagenhauf-vs-domenc-r1.json
+53f0b9df163010e2e1587af0b3a1335b8de375a7c76d21b0f1dda78e2b9074bf  records/itf-m25-punta-cana-2-2026-angeloni-vs-tazabekov-r1.json
+a17c002c45a3c5a1eae2eaee2b4af293967141e08b9712675418a3945d21161d  records/itf-m25-punta-cana-2-2026-cox-vs-rivera-r1.json
 ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74  records/itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1.json
 5da7df5425dc5e0eaf6d1562d91cc5d939a8d2d3aa86e84bec778d5776550f77  records/itf-m25-punta-cana-2-2026-sanders-vs-ahouda-r1.json
 b6169220bd2dde10cac993ab44cb4448e9f78685245fce1d453e4758e039135b  records/itf-m25-punta-cana-2026-ahouda-vs-nagel-r1.json
@@ -490,6 +493,8 @@ a6074405f10f709f8cced2be376f2106b10cfd387ea7a2b399d57446f7e2977c  records/itf-w1
 a5506167a59b2789ceb1b6dd7c0b557a9b9d9b77e66fbded554c878575a74be7  records/itf-w15-hua-hin-2026-yuldasheva-vs-kaewka-r1.json
 035c29e9714a51d97ba15bf245ae2080a414cac6b3dd0e1684e49684b51e4c25  records/itf-w15-lima-2-2026-castro-vs-rodriguez-r1.json
 5ef5aaff557f9b0fa0d5e2c2d8d9d1dd35cb9ebe06ee4123c9ee0c927c9c8762  records/itf-w15-lima-2-2026-hayashida-vs-barrera-aguirre-r1.json
+5994f40733d9bb8a71c88635d9dc816cc695edcd435c2532b5537a756c68fffe  records/itf-w15-lima-2-2026-rain-contreras-vs-gibbs-r1.json
+5312ac642230949d9c3b9964d45d8b846502db24e665f7a9a6ae4262795744de  records/itf-w15-lima-2-2026-wagner-vs-tran-r1.json
 833676aa08905b4f48439a834778b129b80b421f664e8cabc54a5b641cd465d2  records/itf-w15-lima-2026-barrera-aguirre-vs-hayashida-r1.json
 1e6c0d89ae76ff7630a874dcc6247e1df88e54374312f01991df6ffffba4834f  records/itf-w15-lima-2026-fajardo-vs-xu-r1.json
 0532127d27168ce8a72a6a68b43a24b6e81a59d66257b6f6e62fdb46740fe4c1  records/itf-w15-lima-2026-hernandez-vs-rodriguez-r1.json
@@ -598,6 +603,7 @@ f2fc70c49eeb2754dfdc7bb9d773f4719c947b83b18110768313b9351fd02d4d  records/itf-w5
 0c596853701b51ed670b5e101f5e809a8d9315d95795d2103fded1fee8a11000  records/itf-w50-heraklion-5-2026-stoyanov-vs-matoula-r1.json
 67d3f5c7c32c788de2b3c27c00ab7c86af81e850569eab0ef3934bcf5d05a987  records/itf-w50-heraklion-5-2026-stoyanov-vs-pedone-r1.json
 ed34f2e1b7f7d12c75b64984c85cb5ee3526225c1486020446121867ee982eff  records/itf-w50-punta-cana-2-2026-cherubini-vs-zamburek-r1.json
+fbf793584b04fbcce42ce8044c0ee91fed6004907a231d323d1d5ce789d31fc4  records/itf-w50-punta-cana-2-2026-fullana-vs-pulchartova-r1.json
 2fc8d99e3490d5f742b600cd9b3096d1df7b40ae3d53a85f51c2847a081071c8  records/itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk-r1.json
 f71b2aad03412155774911a84135ff13da6395689bfb72a9dbaecd4abb3056d5  records/itf-w50-punta-cana-2-2026-mettraux-vs-amariei-r1.json
 3baeaed1a8c24baa5c12e8b54d0ce4a6b1382a5cb05acdad9cf87b64b7574635  records/itf-w50-punta-cana-2-2026-rouvroy-vs-brockmann-r1.json
