@@ -437,6 +437,7 @@ ad97fbd638f4bee15b46d509aa9b3b1b0eef875f3e3d13e65a5691bc56756e7b  records/itf-m2
 b99ee869dbcd0a8e7373f0eb9871c645791c0ba1a4898133fb26716e9d80ee23  records/itf-m25-islamabad-2026-iutkin-vs-shoaib-r1.json
 8113f622fc0d662e8fedeefcc14236e3cdf848e6158b24ac180aef1e9ab909eb  records/itf-m25-islamabad-2026-ivanov-vs-alkotop-r1.json
 293684f367e4265a36eedc33f1deed6e83597e6d2238280cb99e958076555d3f  records/itf-m25-islamabad-2026-khan-vs-palan-r1.json
+933d844c1cc3bdb4f6c64767a214cf55e41c0aa88873d56211ef3955432da62c  records/itf-m25-islamabad-2026-kirkin-vs-dolzhenkov-r1.json
 6a91770d2afda97672da623c374f0ac818a107113d5fac4bcef0b04a86701573  records/itf-m25-islamabad-2026-murtaza-vs-butulija-r1.json
 8a2bd4b23a8ed43d45b3b10a3cc59db8d8d08997c7b1ecfb5b88979bfc96b33f  records/itf-m25-islamabad-2026-shirokyi-vs-qabazard-r1.json
 6003b3fdc13e0912401129307ba85987a4f39ab5233ded53664c74ec4314779e  records/itf-m25-islamabad-2026-villard-vs-qureshi-r1.json
@@ -638,6 +639,13 @@ d41e2637934f69eac3b1f8cae542e05df4ead52de44c7ee4b4b3a98e23346abb  records/itf-w3
 c4a2a9e989c75932d619babd8bb6ba7385ec6cbd1c0560cab6587ed5b5fd8ec8  records/itf-w35-singapore-2026-mu-jie-vs-tsao-r1.json
 874408251cc814aab97fddb89a61477c56d0673c04531f2768e01927651be5f1  records/itf-w35-singapore-2026-ng-vs-shao-r1.json
 889840e10c7d0a13963bbca8788c91ec599e05fca7d72f4ff45506d0f1e9acf4  records/itf-w35-singapore-2026-shimizu-vs-ito-r1.json
+e9acbfa6b8563bd6befcf79dda0e7898f820e3bccba591b77496cd230e2813ac  records/itf-w35-weston-fl-3-2026-bohrer-martins-vs-adams-r1.json
+13f1cddc7dc2b5b46f36c82692a3c35c6cf36a98f0affa41938b9a564ffc9181  records/itf-w35-weston-fl-3-2026-burgic-vs-ivanova-r1.json
+8235ea1bc0bb96a421b0b9ff06cebd4b0ae6501721ce7a53c9a8bd0e404a57a2  records/itf-w35-weston-fl-3-2026-grubor-vs-hu-r1.json
+8c82b5bf968346c16f8ed48956ab3d9dd18e02ca2c951fe0dc273aa5d6fcb9d9  records/itf-w35-weston-fl-3-2026-korpanec-davies-vs-slama-r1.json
+892ef24b8e628011608b1997b7331cb4580ff125bc5826e940c1e8afe0ef4578  records/itf-w35-weston-fl-3-2026-mcadoo-vs-gailis-r1.json
+ace109fea5c979febd2b618764d7d1d99c60f889166962ee24ed0290dd01d6a7  records/itf-w35-weston-fl-3-2026-reed-vs-hinojosa-gomez-r1.json
+c4adf509bdb40619b8ac1e13de9d7f14b83cbb0b5be0ffb997bddc1797f0d779  records/itf-w35-weston-fl-3-2026-sahdiieva-vs-mi-r1.json
 2ea5d2a3e17580e6eb48fe1a858b27cfbd31432c0f5ba360f8f593c0a11667d1  records/itf-w35-weston-fl-3-2026-thamm-vs-sieg-r1.json
 306ba52767e2ff691ac6b36106cf7079825fd7a3b0ccb33bc47521ff9ae40a1e  records/itf-w50-heraklion-5-2026-allen-vs-grammatikopoulou-r1.json
 d3d79b9e6fd3c9a3483e011a8b1366ce09573a85a1268f0f2dfb1b3e3619396f  records/itf-w50-heraklion-5-2026-allen-vs-matoula-r1.json
@@ -742,6 +750,7 @@ dfb899aebb31a3903b74d335c3a420fccee8ccbe6f2719bf8033b7cd85f6fd4d  records/monast
 cea0b1c6ba35fcdc24b04a1c1f9e52ba7eac8a52df386d75b5802f254f96dd6d  records/monastir-3-challenger-2026-tabacco-vs-bertrand-r32-r1.json
 b2755f6d616c144859792f4cca4f105d85127a9186ee6cc9718b004dc680c42f  records/monastir-3-challenger-2026-willwerth-vs-pereira-r32-r1.json
 546261a50330f8223fabbbef633b9d7f21f1a6e894fd8ca6ad68b353d8dced8f  records/monastir-3-challenger-2026-xilas-vs-martin-r32-r1.json
+1b15aac51c7b1b4a0684164af6359b5e3aa7c00d6cbac5e1765a8289dc7620a7  records/nonthaburi-3-challenger-2026-bouzige-vs-milic-r16-r1.json
 815395c888aa37153f2eb1072ce9b2275c9e1d9962663319fcb8bd2f721355a2  records/nonthaburi-3-challenger-2026-d-prajwal-dev-vs-cui-r32-r1.json
 bd951c15580753e8feef877fc98ec02adc15881422bca1211ccba9df3e570c2b  records/nonthaburi-3-challenger-2026-delage-vs-van-herzeele-r32-r1.json
 9f360b52fab78fcff2c827d180cb8b50e157dc632170150429f3b97fdac8c742  records/nonthaburi-3-challenger-2026-dellavedova-vs-delage-r16-r1.json

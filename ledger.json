@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 955,
+ "count": 964,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24813,6 +24813,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-bouzige-vs-milic-r16-r1",
+   "state": "tba-locked",
+   "sha256": "1b15aac51c7b1b4a0684164af6359b5e3aa7c00d6cbac5e1765a8289dc7620a7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "nonthaburi-3-challenger-2026-bouzige-vs-milic-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.338888,
+     0.661112
+    ],
+    "players": [
+     "moerani-bouzige",
+     "ognjen-milic"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2026-hansen-vs-naklo-r1",
    "state": "tba-graded",
    "sha256": "2eaa01d1f428fbadd63d03efc412eee33e0a56e362247b62c226e1af210101f2",
@@ -25264,9 +25294,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-mujakic-vs-berge-nourescu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2770bb6f158f1a5e8dae0165baa324871a8ecca74b3612ff3a3bcab803efc0cb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -25864,9 +25894,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-alexandrescou-vs-achurra-correa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "138092987a85a88680bf9ca4421e77566c3dd05ac50768acf662fe8de394f1aa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -26703,6 +26733,36 @@
    }
   },
   {
+   "name": "itf-m25-islamabad-2026-kirkin-vs-dolzhenkov-r1",
+   "state": "tba-locked",
+   "sha256": "933d844c1cc3bdb4f6c64767a214cf55e41c0aa88873d56211ef3955432da62c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-m25-islamabad-2026-kirkin-vs-dolzhenkov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kirkin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.927157,
+     0.072843
+    ],
+    "players": [
+     "ergi-kirkin",
+     "dmitry-dolzhenkov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-singapore-2026-bailly-vs-koizumi-r1",
    "state": "tba-locked",
    "sha256": "a11d84cc1ef1908be2cd3a040333bafea313551698f839a008a787b747775aaa",
@@ -27003,6 +27063,216 @@
    }
   },
   {
+   "name": "itf-w35-weston-fl-3-2026-bohrer-martins-vs-adams-r1",
+   "state": "tba-locked",
+   "sha256": "e9acbfa6b8563bd6befcf79dda0e7898f820e3bccba591b77496cd230e2813ac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-bohrer-martins-vs-adams",
+    "model": "v1.1-2026-12",
+    "most_likely": "Adams in 2",
+    "most_likely_score": "",
+    "p": [
+     0.400743,
+     0.599257
+    ],
+    "players": [
+     "carolina-bohrer-martins",
+     "julia-adams"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-burgic-vs-ivanova-r1",
+   "state": "tba-locked",
+   "sha256": "13f1cddc7dc2b5b46f36c82692a3c35c6cf36a98f0affa41938b9a564ffc9181",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-burgic-vs-ivanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.472621,
+     0.527379
+    ],
+    "players": [
+     "ema-burgic",
+     "dasha-ivanova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-grubor-vs-hu-r1",
+   "state": "tba-locked",
+   "sha256": "8235ea1bc0bb96a421b0b9ff06cebd4b0ae6501721ce7a53c9a8bd0e404a57a2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-grubor-vs-hu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.237181,
+     0.762819
+    ],
+    "players": [
+     "ana-grubor",
+     "victoria-hu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-slama-r1",
+   "state": "tba-locked",
+   "sha256": "8c82b5bf968346c16f8ed48956ab3d9dd18e02ca2c951fe0dc273aa5d6fcb9d9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-slama",
+    "model": "v1.1-2026-12",
+    "most_likely": "Slama in 2",
+    "most_likely_score": "",
+    "p": [
+     0.415032,
+     0.584968
+    ],
+    "players": [
+     "allegra-korpanec-davies",
+     "mia-slama"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-mcadoo-vs-gailis-r1",
+   "state": "tba-locked",
+   "sha256": "892ef24b8e628011608b1997b7331cb4580ff125bc5826e940c1e8afe0ef4578",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-mcadoo-vs-gailis",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gailis in 2",
+    "most_likely_score": "",
+    "p": [
+     0.477784,
+     0.522216
+    ],
+    "players": [
+     "rasheeda-mcadoo",
+     "rachel-gailis"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-reed-vs-hinojosa-gomez-r1",
+   "state": "tba-locked",
+   "sha256": "ace109fea5c979febd2b618764d7d1d99c60f889166962ee24ed0290dd01d6a7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-reed-vs-hinojosa-gomez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Reed in 2",
+    "most_likely_score": "",
+    "p": [
+     0.510496,
+     0.489504
+    ],
+    "players": [
+     "lexington-reed",
+     "jessica-hinojosa-gomez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-sahdiieva-vs-mi-r1",
+   "state": "tba-locked",
+   "sha256": "c4adf509bdb40619b8ac1e13de9d7f14b83cbb0b5be0ffb997bddc1797f0d779",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T17:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-sahdiieva-vs-mi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.29404,
+     0.70596
+    ],
+    "players": [
+     "anita-sahdiieva",
+     "lan-mi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1",
    "state": "tba-graded",
    "sha256": "ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74",
@@ -27034,9 +27304,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-sanders-vs-ahouda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5da7df5425dc5e0eaf6d1562d91cc5d939a8d2d3aa86e84bec778d5776550f77",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -27664,9 +27934,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-bocchi-vs-monge-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e548ee8fda01fc0a603aa92cc4ea76ab44799e0b90789098b2eec85ed656f08f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -27694,9 +27964,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-gallego-vs-rico-arias-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -27724,9 +27994,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-gurenko-vs-ramos-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7621892e80d0eeb77bf097ba738de60c50f4a10ff8687675a276eba1dde36593",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -27754,9 +28024,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-nakamine-vs-nannelli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff17ba816d9fd4c6efd4b302e925d2daf7b75cd78c9ae033160a0f7a0ebdaee9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -27784,9 +28054,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-van-noord-vs-echazu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dffdc7715c07b1bd234562a836a18e7e96e1996c15b33528625525e189242dc0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
