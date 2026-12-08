@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 953,
+ "count": 955,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -27334,9 +27334,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-cherubini-vs-zamburek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ed34f2e1b7f7d12c75b64984c85cb5ee3526225c1486020446121867ee982eff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -27364,9 +27364,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-mettraux-vs-amariei-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f71b2aad03412155774911a84135ff13da6395689bfb72a9dbaecd4abb3056d5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -27394,9 +27394,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-zantedeschi-vs-vakalapudi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5080bddc354b108f3023b7c25bd0e60f86d4535d999bda9a34bb13476f309011",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -28589,6 +28589,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-arifullina-vs-zhang-r1",
+   "state": "tba-locked",
+   "sha256": "269abd0d3963cf125630f1f1aa903264111a0b056d913a122ec4774b59ea0e9e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T16:40:19Z",
+    "match": "itf-w15-hua-hin-2026-arifullina-vs-zhang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ying in 2",
+    "most_likely_score": "",
+    "p": [
+     0.415647,
+     0.584353
+    ],
+    "players": [
+     "arina-arifullina",
+     "zhang-ying"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-jang-vs-onozawa-r1",
+   "state": "tba-locked",
+   "sha256": "2ef76967a4617b5787c772ac30d54bc8a69b3e8be0a7dbf0020e15af88b987d9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T16:40:19Z",
+    "match": "itf-w15-hua-hin-2026-jang-vs-onozawa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.574793,
+     0.425207
+    ],
+    "players": [
+     "gaeul-jang",
+     "nana-onozawa"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T04:30:00Z",
     "tour": "wta"
    }
   }
