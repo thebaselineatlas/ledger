@@ -24784,9 +24784,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-yuldasheva-vs-kaewka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5506167a59b2789ceb1b6dd7c0b557a9b9d9b77e66fbded554c878575a74be7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -24934,9 +24934,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-jeong-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "12a19624e63a2c2c1c06b28d077b042c75c1cec81d6eb691ac10da5281e80f38",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -25684,9 +25684,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-shirokyi-vs-qabazard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8a2bd4b23a8ed43d45b3b10a3cc59db8d8d08997c7b1ecfb5b88979bfc96b33f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
