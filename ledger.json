@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 852,
+ "count": 858,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24213,6 +24213,36 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-pokorny-vs-sanchez-martinez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "bf51275ac6f0f588cee0a6ee77f4b2100ecf36d13842ac2a6f85991a5d23ea81",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:10:17Z",
+    "match": "trnava-2-challenger-2026-pokorny-vs-sanchez-martinez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pokorny in 2",
+    "most_likely_score": "",
+    "p": [
+     0.586238,
+     0.413762
+    ],
+    "players": [
+     "lukas-pokorny",
+     "benito-sanchez-martinez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-lanik-vs-makk-r32-r1",
    "state": "tba-locked",
    "sha256": "8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0",
@@ -25233,6 +25263,66 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-rottoli-vs-debru-r32-r1",
+   "state": "tba-locked",
+   "sha256": "cb9f9696c70aabf0fda15b84e73ebace99ad0b1291a0949bbec099fae2fab3d5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:10:17Z",
+    "match": "trnava-2-challenger-2026-rottoli-vs-debru-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Debru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.187358,
+     0.812642
+    ],
+    "players": [
+     "lorenzo-rottoli",
+     "gabriel-debru"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-ehrenschneider-vs-gima-r32-r1",
+   "state": "tba-locked",
+   "sha256": "2bfd28c8b776089215e31f168c4f1e41dbfbafe950b19f4801beb01d91598737",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:10:17Z",
+    "match": "trnava-2-challenger-2026-ehrenschneider-vs-gima-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gima in 2",
+    "most_likely_score": "",
+    "p": [
+     0.492858,
+     0.507142
+    ],
+    "players": [
+     "nino-ehrenschneider",
+     "sebastian-gima"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-ianin-vs-tamm-r1",
    "state": "tba-locked",
    "sha256": "a631864794c0c55515e65e1cc80071efa150a1f79d22d09af14c11042fcad5d6",
@@ -25560,6 +25650,96 @@
     "season": 2026,
     "start_utc": "2026-12-08T08:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1",
+   "state": "tba-locked",
+   "sha256": "ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:10:17Z",
+    "match": "itf-m25-punta-cana-2-2026-lynch-vs-dlimi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dlimi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.12945,
+     0.87055
+    ],
+    "players": [
+     "adam-lynch",
+     "yassine-dlimi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk-r1",
+   "state": "tba-locked",
+   "sha256": "2fc8d99e3490d5f742b600cd9b3096d1df7b40ae3d53a85f51c2847a081071c8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:10:17Z",
+    "match": "itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johnson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.59158,
+     0.40842
+    ],
+    "players": [
+     "sofia-johnson",
+     "daria-yesypchuk"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-rouvroy-vs-brockmann-r1",
+   "state": "tba-locked",
+   "sha256": "3baeaed1a8c24baa5c12e8b54d0ce4a6b1382a5cb05acdad9cf87b64b7574635",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:10:17Z",
+    "match": "itf-w50-punta-cana-2-2026-rouvroy-vs-brockmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johanna Brockmann in 2",
+    "most_likely_score": "",
+    "p": [
+     0.257894,
+     0.742106
+    ],
+    "players": [
+     "margaux-rouvroy",
+     "tessa-johanna-brockmann"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:00:00Z",
+    "tour": "wta"
    }
   }
  ]

@@ -436,6 +436,7 @@ b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03  records/itf-m2
 97a2029be80c3992832d894813f913fe349b6257c9edbd08c9127fbd741d8620  records/itf-m25-port-st-lucie-fl-2026-mccormick-vs-johns-r1.json
 5c676518ed42f835836582fe51f99a2f1e457216668fe1175de024669741887a  records/itf-m25-port-st-lucie-fl-2026-rivadeneira-gallegos-vs-mackenzie-r1.json
 57b36cf9c849c217de5796ab774bf7de7345e8e5417acd268c18617764b6dd14  records/itf-m25-port-st-lucie-fl-2026-schlagenhauf-vs-domenc-r1.json
+ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74  records/itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1.json
 b6169220bd2dde10cac993ab44cb4448e9f78685245fce1d453e4758e039135b  records/itf-m25-punta-cana-2026-ahouda-vs-nagel-r1.json
 c9c827fcb3e7cee56535b184547a3e6fb4f0cd9e419da3be0590b79d6fef8f6a  records/itf-m25-punta-cana-2026-bertran-vs-lynch-r1.json
 2134a3a762155b4ba64655d216d9032a2c65682af6ca7197459cd7e5e95bb4a2  records/itf-m25-punta-cana-2026-bertran-vs-nagel-r1.json
@@ -586,6 +587,8 @@ f2fc70c49eeb2754dfdc7bb9d773f4719c947b83b18110768313b9351fd02d4d  records/itf-w5
 3832860669a7da487919dabdebd258169a7d544ffed6bbf2e162830ec39d0d79  records/itf-w50-heraklion-5-2026-stankovic-vs-pedone-r1.json
 0c596853701b51ed670b5e101f5e809a8d9315d95795d2103fded1fee8a11000  records/itf-w50-heraklion-5-2026-stoyanov-vs-matoula-r1.json
 67d3f5c7c32c788de2b3c27c00ab7c86af81e850569eab0ef3934bcf5d05a987  records/itf-w50-heraklion-5-2026-stoyanov-vs-pedone-r1.json
+2fc8d99e3490d5f742b600cd9b3096d1df7b40ae3d53a85f51c2847a081071c8  records/itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk-r1.json
+3baeaed1a8c24baa5c12e8b54d0ce4a6b1382a5cb05acdad9cf87b64b7574635  records/itf-w50-punta-cana-2-2026-rouvroy-vs-brockmann-r1.json
 70f8159c288889cbf5d52026d11af9732326e0f74576402364e54ea6402be100  records/itf-w50-punta-cana-2026-amariei-vs-maduzzi-r1.json
 905f1e5f85aae4918d19962cbdfc47b989a3b925c0fa9cbebdaad6f738c43b43  records/itf-w50-punta-cana-2026-amariei-vs-rus-r1.json
 73e5b8dc3d8a64fc167f9d7fcd715735b76e23eb10e542abe5267a7bdb2b4122  records/itf-w50-punta-cana-2026-brancaccio-vs-amariei-r1.json
@@ -785,6 +788,7 @@ d57542ae2c1468f6c730702d2529e9e552f2e15ed67c47d6cd44da112c845347  records/temuco
 b87d5e4621338baa41be9c54da8055e6df97366d5d0ce4b19de37b9036ce38b2  records/temuco-challenger-2026-torrealba-vs-ratti-r32-r1.json
 b6a6f4d7f6e45114c1290fac3b2cef0bd36adc9cdce399eb2be4abda3910deb2  records/temuco-challenger-2026-villanueva-vs-aguilar-cardozo-r32-r1.json
 e989147f372e8cfc963fa91a42129c9de8e0e9b7b29ec02e3ac4cea10d4d70d9  records/temuco-challenger-2026-villanueva-vs-janvier-r16-r1.json
+2bfd28c8b776089215e31f168c4f1e41dbfbafe950b19f4801beb01d91598737  records/trnava-2-challenger-2026-ehrenschneider-vs-gima-r32-r1.json
 b56a8f1ef8bc914cfc2f52141b588c94bfd077ad80b9ec4bd3c667393a90f52c  records/trnava-2-challenger-2026-ghibaudo-vs-sels-r32-r1.json
 bd70668c1551fcbfb579e3987f2aa5b43203da5121ea0069d26440987088f8aa  records/trnava-2-challenger-2026-gray-vs-karol-r32-r1.json
 4bbec716c48336c281755c6c89a41ed8d37aefc64ff80d21cb261e27db37906a  records/trnava-2-challenger-2026-ivanov-vs-vasa-r32-r1.json
@@ -792,6 +796,8 @@ a3a17b715c5824095bf6c78c15f87146d1a05cc7e256fad89fa7dcc4d511aef1  records/trnava
 23629660112eb879c825b1379c4ecc7432409c6f7ce0662c2353a32ce5f4a5b0  records/trnava-2-challenger-2026-krajci-vs-gengel-r32-r1.json
 8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0  records/trnava-2-challenger-2026-lanik-vs-makk-r32-r1.json
 8afe67f5d51e416ef2531323d8b943107722231de472a3e49cb7ec2f19cc05a7  records/trnava-2-challenger-2026-paldanius-vs-loge-r32-r1.json
+bf51275ac6f0f588cee0a6ee77f4b2100ecf36d13842ac2a6f85991a5d23ea81  records/trnava-2-challenger-2026-pokorny-vs-sanchez-martinez-r32-r1.json
+cb9f9696c70aabf0fda15b84e73ebace99ad0b1291a0949bbec099fae2fab3d5  records/trnava-2-challenger-2026-rottoli-vs-debru-r32-r1.json
 2e4cf81398bcb7c6606d349acf83ec4303fe0f6eb961e1f22afe27bf3c81a82c  records/trnava-2-challenger-2026-sperle-vs-brunclik-r32-r1.json
 3bc6039fc38be6f05a07958a94074fea6fd2b452e78783f44ed730409325dc44  records/trnava-challenger-2026-alberto-caniato-vs-hrazdil-r32-r1.json
 fc076d3c5f0cba76f66bdaeb93c081d52648140db05dffc26140952af3c250cb  records/trnava-challenger-2026-alberto-caniato-vs-ivanov-r16-r1.json
