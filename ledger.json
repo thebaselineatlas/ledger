@@ -24634,9 +24634,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-peliwo-vs-sornlaksup-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "930d73254c346f13be1b55da477bffc97c91d7e4eed56669305751d3b515bca5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -24754,9 +24754,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-demin-vs-simundza-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d101c9557c36fd8bf061c1b52864251ca9725a555ac253f55e7497bc2d14d3df",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
