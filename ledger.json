@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 892,
+ "count": 894,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26163,6 +26163,36 @@
    }
   },
   {
+   "name": "itf-w35-weston-fl-3-2026-thamm-vs-sieg-r1",
+   "state": "tba-locked",
+   "sha256": "2ea5d2a3e17580e6eb48fe1a858b27cfbd31432c0f5ba360f8f593c0a11667d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T05:11:22Z",
+    "match": "itf-w35-weston-fl-3-2026-thamm-vs-sieg",
+    "model": "v1.1-2026-12",
+    "most_likely": "Thamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.542017,
+     0.457983
+    ],
+    "players": [
+     "mariella-thamm",
+     "madison-sieg"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1",
    "state": "tba-locked",
    "sha256": "ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74",
@@ -26279,6 +26309,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-chayka-vs-zink-r1",
+   "state": "tba-locked",
+   "sha256": "6b294b8fac702e1a94c8ef1a5fbc797e5276523200e2239e29871ae2fa567ad9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T05:11:22Z",
+    "match": "itf-m25-punta-cana-2-2026-chayka-vs-zink",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zink in 2",
+    "most_likely_score": "",
+    "p": [
+     0.112821,
+     0.887179
+    ],
+    "players": [
+     "aleksander-chayka",
+     "tyler-zink"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T17:00:00Z",
     "tour": "atp"
    }
   },
