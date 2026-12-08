@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 875,
+ "count": 878,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24153,6 +24153,36 @@
    }
   },
   {
+   "name": "monastir-3-challenger-2026-ouakaa-vs-piatti-r32-r1",
+   "state": "tba-locked",
+   "sha256": "dfb899aebb31a3903b74d335c3a420fccee8ccbe6f2719bf8033b7cd85f6fd4d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T03:25:17Z",
+    "match": "monastir-3-challenger-2026-ouakaa-vs-piatti-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ouakaa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.720151,
+     0.279849
+    ],
+    "players": [
+     "aziz-ouakaa",
+     "rocco-piatti"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T15:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "monastir-3-challenger-2026-coulibaly-vs-ajdukovic-r32-r1",
    "state": "tba-locked",
    "sha256": "27509dc54129b4d388fe32a8d7b23996f2a86f1a2bdeb5462bc274ad9512463f",
@@ -24209,6 +24239,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T12:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-xilas-vs-martin-r32-r1",
+   "state": "tba-locked",
+   "sha256": "546261a50330f8223fabbbef633b9d7f21f1a6e894fd8ca6ad68b353d8dced8f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T03:25:17Z",
+    "match": "monastir-3-challenger-2026-xilas-vs-martin-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Xilas in 2",
+    "most_likely_score": "",
+    "p": [
+     0.934525,
+     0.065475
+    ],
+    "players": [
+     "ioannis-xilas",
+     "juan-martin"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T15:15:00Z",
     "tour": "atp"
    }
   },
@@ -24844,9 +24904,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-messerli-vs-yuan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d41e2637934f69eac3b1f8cae542e05df4ead52de44c7ee4b4b3a98e23346abb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -24874,9 +24934,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-shimizu-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "889840e10c7d0a13963bbca8788c91ec599e05fca7d72f4ff45506d0f1e9acf4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -25049,6 +25109,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-barroso-campos-vs-arnaud-bailly-r32-r1",
+   "state": "tba-locked",
+   "sha256": "4a8d631f935bc3ee6e07d82d98a607fe6dd8c2ec237d295ba365f92fd5b491a6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T03:25:17Z",
+    "match": "monastir-3-challenger-2026-barroso-campos-vs-arnaud-bailly-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Arnaud Bailly in 2",
+    "most_likely_score": "",
+    "p": [
+     0.322933,
+     0.677067
+    ],
+    "players": [
+     "alberto-barroso-campos",
+     "gilles-arnaud-bailly"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T15:15:00Z",
     "tour": "atp"
    }
   },
