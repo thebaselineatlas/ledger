@@ -24544,9 +24544,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-pokorny-vs-sanchez-martinez-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bf51275ac6f0f588cee0a6ee77f4b2100ecf36d13842ac2a6f85991a5d23ea81",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -26194,9 +26194,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-boussaffir-vs-rojas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "15cc04f9ab5fc644d1a99f0a89b2c6cacaec02c1fdb5205829f25dbc32feb03e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -26224,9 +26224,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-inisan-vs-tran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fb2f2132da3d5154ba4ff931234c7aa83f6b9b2bc7bea7df6fb7ecdb69f5d2b4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -26884,9 +26884,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -27094,9 +27094,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-rouvroy-vs-brockmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3baeaed1a8c24baa5c12e8b54d0ce4a6b1382a5cb05acdad9cf87b64b7574635",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
