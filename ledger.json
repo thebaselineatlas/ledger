@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 884,
+ "count": 885,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24424,9 +24424,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-ishikawa-vs-hamill-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53673e5345241b5fc10e505de27a31d5e6948b9e9a6bb043f1b5405528063bfb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -25890,6 +25890,36 @@
     "season": 2026,
     "start_utc": "2026-12-08T15:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-bernardes-vs-rivoli-r1",
+   "state": "tba-locked",
+   "sha256": "fc6068511e86ef9817c9a0d2b5f4ac3a7014054d53d12e2199d48cd23c4d7616",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:10:21Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-bernardes-vs-rivoli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rivoli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.091315,
+     0.908685
+    ],
+    "players": [
+     "bia-bernardes-bianca-mendonca-bernardes",
+     "pietra-rivoli"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:00:00Z",
+    "tour": "wta"
    }
   },
   {
