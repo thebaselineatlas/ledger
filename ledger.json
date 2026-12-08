@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1008,
+ "count": 1012,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29159,6 +29159,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-ifi-vs-senn-r1",
+   "state": "tba-locked",
+   "sha256": "7b751a04a747afe54e1450d723103cffc0ced3007cd74af63b69c3e50b082f03",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T21:40:17Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-ifi-vs-senn",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ifi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.589297,
+     0.410703
+    ],
+    "players": [
+     "nicolas-ifi",
+     "nicola-senn"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-mabrouk-vs-anavatan-r1",
+   "state": "tba-locked",
+   "sha256": "982bec05ebf43e91cfbd87b585eb9907cb06d141f251fc07f6f09b74db6ffb9c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T21:40:17Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-mabrouk-vs-anavatan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Anavatan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.414973,
+     0.585027
+    ],
+    "players": [
+     "karim-mabrouk",
+     "melih-anavatan"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-ibrahim-r1",
+   "state": "tba-locked",
+   "sha256": "81eb2488028c8ea1913f2176baf53846aaa7b5191cab3c658df3c2e13585d769",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T21:40:17Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-ibrahim",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purtseladze in 2",
+    "most_likely_score": "",
+    "p": [
+     0.767134,
+     0.232866
+    ],
+    "players": [
+     "saba-purtseladze",
+     "karim-ibrahim"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-weightman-vs-sciahbasi-r1",
+   "state": "tba-locked",
+   "sha256": "a028ed6d2a2ddecc41abcbd0ccce38af792acf7224c05f95150acd061f745a56",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T21:40:17Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-weightman-vs-sciahbasi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weightman in 2",
+    "most_likely_score": "",
+    "p": [
+     0.521737,
+     0.478263
+    ],
+    "players": [
+     "oscar-weightman",
+     "matteo-sciahbasi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T09:30:00Z",
     "tour": "atp"
    }
   },
