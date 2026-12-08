@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 894,
+ "count": 895,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26339,6 +26339,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-george-vs-papa-r1",
+   "state": "tba-locked",
+   "sha256": "1995131497e831674ebd6358762bb9c4e6abae561e057274a71e94a8574631d0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T05:40:16Z",
+    "match": "itf-m25-punta-cana-2-2026-george-vs-papa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Papa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.471483,
+     0.528517
+    ],
+    "players": [
+     "benjamin-thomas-george",
+     "spencer-papa"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T17:30:00Z",
     "tour": "atp"
    }
   },
