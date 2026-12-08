@@ -25234,9 +25234,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-kucukhuseyin-vs-miletich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "09ee59d96c2b29d8e44bd3c1db973cf1b48807dca08fb8a00e448f7f8eaefd33",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -25804,9 +25804,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-simionescu-vs-bruno-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ebd87eab153fd3332e412ebb0e123391ba1f29d4642185ade0334c0142d8272a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
