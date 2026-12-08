@@ -24364,9 +24364,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-ouakaa-vs-piatti-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dfb899aebb31a3903b74d335c3a420fccee8ccbe6f2719bf8033b7cd85f6fd4d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -25354,9 +25354,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-barroso-campos-vs-arnaud-bailly-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a8d631f935bc3ee6e07d82d98a607fe6dd8c2ec237d295ba365f92fd5b491a6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -26434,9 +26434,9 @@
   },
   {
    "name": "la-paz-challenger-2026-bini-vs-haita-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3401f2d374d1ae988104ec8af3e5afb56880f9b3f38fad473ef4ae11b5f654f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
