@@ -25924,9 +25924,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-de-la-pena-vs-perez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "651b81a35e14088895377cc9671346a35a235be8cba9c9cf8eaa9c875712ec46",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -28174,9 +28174,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-albuquerque-dietrich-vs-rubini-garcia-belaunde-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c64bda75b8820cc5151c7ab4fd4ba4e525f18f2a9cd8138c21d726bdc503388c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -28324,9 +28324,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-hayashida-vs-barrera-aguirre-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5ef5aaff557f9b0fa0d5e2c2d8d9d1dd35cb9ebe06ee4123c9ee0c927c9c8762",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
