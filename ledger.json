@@ -26404,9 +26404,9 @@
   },
   {
    "name": "la-paz-challenger-2026-farjat-vs-ganesan-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1341bf951c4ee5dff4595d4f3f7a37e15cc7256c91b5b03d4f48d40346f1c351",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
