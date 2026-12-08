@@ -24814,9 +24814,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-lin-vs-lim-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "98a6792fab276d6963ff9510c564cf84ef58c4488dce65f26825562a80251798",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
