@@ -27574,9 +27574,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-chayka-vs-zink-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6b294b8fac702e1a94c8ef1a5fbc797e5276523200e2239e29871ae2fa567ad9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -28534,9 +28534,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-dong-vs-vickery-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "41e8a87a587fc1658a44279746f9298dda2e0101783cf6983c89fac9128b1d57",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -28564,9 +28564,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-sik-vs-van-sambeek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "15a44bcaaf6b1d2c8a1177bcfaa0401a7b39a89cb868ec0d929d06a894ab80b7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
