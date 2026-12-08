@@ -24244,9 +24244,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-samrej-vs-castelnuovo-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d53eaea50a5ffb4f5039a3658a2f759012515bc80eacc466f6db978cfb3eb83",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -24304,9 +24304,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-honda-vs-matsuda-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9241c62695b5ee8de3e56cac4a9383f33d06cade273768f5735e9285a2ee8c7b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -24574,9 +24574,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-lanik-vs-makk-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -24754,9 +24754,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-sach-vs-hoole-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3b4c2021f99a9977e004c4517a62a82f8eda1f3e5fd50168ab03b4dfbda606c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -25504,9 +25504,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-ivanov-vs-vasa-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4bbec716c48336c281755c6c89a41ed8d37aefc64ff80d21cb261e27db37906a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -25534,9 +25534,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-ghibaudo-vs-sels-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b56a8f1ef8bc914cfc2f52141b588c94bfd077ad80b9ec4bd3c667393a90f52c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
