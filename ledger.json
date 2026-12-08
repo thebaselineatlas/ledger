@@ -25444,9 +25444,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-tabacco-vs-bertrand-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cea0b1c6ba35fcdc24b04a1c1f9e52ba7eac8a52df386d75b5802f254f96dd6d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
