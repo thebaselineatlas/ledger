@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 918,
+ "count": 922,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24724,9 +24724,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-d-prajwal-dev-vs-cui-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "815395c888aa37153f2eb1072ce9b2275c9e1d9962663319fcb8bd2f721355a2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -27540,6 +27540,126 @@
     "season": 2026,
     "start_utc": "2026-12-08T21:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-karigyo-vs-loutit-r1",
+   "state": "tba-locked",
+   "sha256": "a8d289a7257433cdb08304ded96090a1449a948aa6759d5c5e5ed76cfb7c73c7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T10:11:29Z",
+    "match": "itf-m15-hamilton-2026-karigyo-vs-loutit",
+    "model": "v1.1-2026-12",
+    "most_likely": "Loutit in 2",
+    "most_likely_score": "",
+    "p": [
+     0.172512,
+     0.827488
+    ],
+    "players": [
+     "toshiki-karigyo",
+     "jack-loutit"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-sands-vs-jones-r1",
+   "state": "tba-locked",
+   "sha256": "cc8448c5fb8869af4d3c0446224c892aaf63f21e1b63eb8e46d57e5128ff6214",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T10:11:29Z",
+    "match": "itf-m15-hamilton-2026-sands-vs-jones",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.159633,
+     0.840367
+    ],
+    "players": [
+     "zachary-sands",
+     "hayden-jones"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-lopez-vs-ohashi-r1",
+   "state": "tba-locked",
+   "sha256": "d5b38f2dd06f450029ac6d5c75915860091f3ecd4cd7cdf8fb795692e12180a3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T10:11:29Z",
+    "match": "itf-w15-hamilton-2026-lopez-vs-ohashi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ohashi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.219066,
+     0.780934
+    ],
+    "players": [
+     "eva-lopez",
+     "remika-ohashi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-osafune-vs-das-r1",
+   "state": "tba-locked",
+   "sha256": "bc08bbb5f31b7a87bdf9b27868b9cf6aa9768fc1177d575c496616c2657b481c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T10:11:29Z",
+    "match": "itf-w15-hamilton-2026-osafune-vs-das",
+    "model": "v1.1-2026-12",
+    "most_likely": "Das in 2",
+    "most_likely_score": "",
+    "p": [
+     0.107547,
+     0.892453
+    ],
+    "players": [
+     "kanako-osafune",
+     "aishi-das"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T22:00:00Z",
+    "tour": "wta"
    }
   }
  ]
