@@ -24004,9 +24004,9 @@
   },
   {
    "name": "la-paz-challenger-2026-aboian-vs-dellien-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1392baadf7913f8d41685339501ab26163ca9ab325edd62438d89dc1df23ff89",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -26344,9 +26344,9 @@
   },
   {
    "name": "la-paz-challenger-2026-voelzke-vs-hollender-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "caa282f813a690d669b385f58341a4b4c7708d01f5895c756f27bb35dddc723c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -27514,9 +27514,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-george-vs-papa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1995131497e831674ebd6358762bb9c4e6abae561e057274a71e94a8574631d0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
