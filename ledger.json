@@ -24454,9 +24454,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-xilas-vs-martin-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "546261a50330f8223fabbbef633b9d7f21f1a6e894fd8ca6ad68b353d8dced8f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -25444,9 +25444,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-jade-vs-broska-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fdeb6a33b4764b27ef6c7838c74fecbd83470c8114bc06bc97758de11a7fe9f1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -26584,9 +26584,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-thamm-vs-sieg-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2ea5d2a3e17580e6eb48fe1a858b27cfbd31432c0f5ba360f8f593c0a11667d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -27454,9 +27454,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-cox-vs-rivera-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a17c002c45a3c5a1eae2eaee2b4af293967141e08b9712675418a3945d21161d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -28354,9 +28354,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-rain-contreras-vs-gibbs-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5994f40733d9bb8a71c88635d9dc816cc695edcd435c2532b5537a756c68fffe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
