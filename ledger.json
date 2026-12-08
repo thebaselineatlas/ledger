@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 885,
+ "count": 892,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23733,6 +23733,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32-r1",
+   "state": "tba-locked",
+   "sha256": "84f965207c703311701d7ec046de64ce9ff8da9e47e11ac2752ac5b273ddcb9d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cardoso Alves in 2",
+    "most_likely_score": "",
+    "p": [
+     0.244461,
+     0.755539
+    ],
+    "players": [
+     "federico-zeballos",
+     "mateus-cardoso-alves"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-david-turcanu-r32-r1",
    "state": "tba-graded",
    "sha256": "83e0642e384e618f46ac7d2083e091566e5c9c620acbaba14ea1e65c6ce6618b",
@@ -23789,6 +23819,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-07T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-dickerson-vs-agamenone-r32-r1",
+   "state": "tba-locked",
+   "sha256": "808be0d5e440ff0a4bf35e04c76e6e7d5212580a6f39f72f5552f563599a4c2a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "la-paz-challenger-2026-dickerson-vs-agamenone-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agamenone in 2",
+    "most_likely_score": "",
+    "p": [
+     0.220565,
+     0.779435
+    ],
+    "players": [
+     "ryan-dickerson",
+     "franco-agamenone"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
     "tour": "atp"
    }
   },
@@ -24754,9 +24814,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-taka-vs-funk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c762e46a7523ccf1cc2a763a25c18a518fbb2f32b07484725aeb25190fafd05",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -24784,9 +24844,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-tan-vs-wang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b3c317aad63870f1ca4e9b96e6828bd4343c852d33368a52c1d7cdd09c002528",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -25713,6 +25773,126 @@
    }
   },
   {
+   "name": "itf-m15-santiago-2026-becerra-otarola-vs-beckles-r1",
+   "state": "tba-locked",
+   "sha256": "37ffacd1474d9c324b1021b20088d46563cc04e82881a254bce822added0b8cf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "itf-m15-santiago-2026-becerra-otarola-vs-beckles",
+    "model": "v1.1-2026-12",
+    "most_likely": "Antonio Becerra Otarola in 2",
+    "most_likely_score": "",
+    "p": [
+     0.506159,
+     0.493841
+    ],
+    "players": [
+     "ignacio-antonio-becerra-otarola",
+     "dillon-beckles"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-fernandez-flores-vs-garcia-longo-r1",
+   "state": "tba-locked",
+   "sha256": "7f4ea4632fea15d9b448ed93120b4c2d10573d42a2b8d222d67af0bda8979a1f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "itf-m15-santiago-2026-fernandez-flores-vs-garcia-longo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fernandez Flores in 2",
+    "most_likely_score": "",
+    "p": [
+     0.80791,
+     0.19209
+    ],
+    "players": [
+     "diego-fernandez-flores",
+     "nicolas-garcia-longo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-ferrari-vs-zapp-r1",
+   "state": "tba-locked",
+   "sha256": "2058e4f3e7be7a2c7358f999bb39762efecd681eb716f7642db83a6dc6bfa730",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "itf-m15-santiago-2026-ferrari-vs-zapp",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ferrari in 2",
+    "most_likely_score": "",
+    "p": [
+     0.599482,
+     0.400518
+    ],
+    "players": [
+     "francesco-ferrari",
+     "logan-zapp"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-salazar-vs-branchetti-r1",
+   "state": "tba-locked",
+   "sha256": "2d3ff22ca0f2389981e941d6572248df6130596f27a64f3105e5c86115e7a416",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "itf-m15-santiago-2026-salazar-vs-branchetti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Branchetti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.2397,
+     0.7603
+    ],
+    "players": [
+     "amador-salazar",
+     "giovanni-branchetti"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-35-2026-slavikova-vs-sakellaridi-r1",
    "state": "tba-locked",
    "sha256": "3464fcf765ac6c7dbea28b422a5c797f170669be821b58c3ee93470000aa59e5",
@@ -25889,6 +26069,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-bini-vs-haita-r32-r1",
+   "state": "tba-locked",
+   "sha256": "d3401f2d374d1ae988104ec8af3e5afb56880f9b3f38fad473ef4ae11b5f654f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T04:40:17Z",
+    "match": "la-paz-challenger-2026-bini-vs-haita-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Haita in 2",
+    "most_likely_score": "",
+    "p": [
+     0.293679,
+     0.706321
+    ],
+    "players": [
+     "victor-bini",
+     "stefan-haita"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T16:30:00Z",
     "tour": "atp"
    }
   },
