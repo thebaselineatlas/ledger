@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 975,
+ "count": 987,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29073,6 +29073,96 @@
    }
   },
   {
+   "name": "itf-m15-sharm-elsheikh-21-2026-aunion-vs-torcq-r1",
+   "state": "tba-locked",
+   "sha256": "df07c6ddec89bd5c3c8b961290ac4c624974c68fd4fabe7fb1fe435b2d91a0ce",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-aunion-vs-torcq",
+    "model": "v1.1-2026-12",
+    "most_likely": "Torcq in 2",
+    "most_likely_score": "",
+    "p": [
+     0.478473,
+     0.521527
+    ],
+    "players": [
+     "pablo-aunion",
+     "benoit-torcq"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-bieldiugin-vs-turker-r1",
+   "state": "tba-locked",
+   "sha256": "351064406987b180c6c68411d26cbd8b166d15622e74dfb5589d572fe6c9569a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-bieldiugin-vs-turker",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naci Turker in 2",
+    "most_likely_score": "",
+    "p": [
+     0.457718,
+     0.542282
+    ],
+    "players": [
+     "tymur-bieldiugin",
+     "mert-naci-turker"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-zakaria-vs-werblinski-r1",
+   "state": "tba-locked",
+   "sha256": "ac0248807a4f3512be869fb0a11c1ec9ea2feb44874b8f89955d47722f50345f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-zakaria-vs-werblinski",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zakaria in 2",
+    "most_likely_score": "",
+    "p": [
+     0.950181,
+     0.049819
+    ],
+    "players": [
+     "faria-zakaria",
+     "jan-werblinski"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-11-2026-diaz-adrover-vs-babel-r1",
    "state": "tba-locked",
    "sha256": "4c69280805c44c9255653c7dab8b35b982224e97772c868361d541959e96d40e",
@@ -29159,6 +29249,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-yoruk-vs-valente-r1",
+   "state": "tba-locked",
+   "sha256": "faa4056711bdea3e33ed2c2fe551b1c018b96cedd24404808a64e8e249d14cab",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-w15-antalya-11-2026-yoruk-vs-valente",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoruk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.729912,
+     0.270088
+    ],
+    "players": [
+     "ilay-yoruk",
+     "denise-valente"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
     "tour": "wta"
    }
   },
@@ -29250,6 +29370,246 @@
     "season": 2026,
     "start_utc": "2026-12-09T06:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-andreescu-vs-spadola-r1",
+   "state": "tba-locked",
+   "sha256": "b22ea73f148bcc2dd8e109e7c924bed45f69c20e0fa49d33193b4b302eb441cb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-antalya-11-2026-andreescu-vs-spadola",
+    "model": "v1.1-2026-12",
+    "most_likely": "Adrian Andreescu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.777707,
+     0.222293
+    ],
+    "players": [
+     "stefan-adrian-andreescu",
+     "alessandro-spadola"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-hausberger-vs-verbeek-r1",
+   "state": "tba-locked",
+   "sha256": "d1755cf46995074430b405c9baa6f7a0e470fee2ec1f17d84ccff3cb7ec69129",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-antalya-11-2026-hausberger-vs-verbeek",
+    "model": "v1.1-2026-12",
+    "most_likely": "Verbeek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.391229,
+     0.608771
+    ],
+    "players": [
+     "gregor-hausberger",
+     "daniel-verbeek"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-jianu-vs-ujvary-r1",
+   "state": "tba-locked",
+   "sha256": "20d74bef79adf3555fa0c8fbd6025e93223a83f1f9f8297c2006dd2fe61215f6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-antalya-11-2026-jianu-vs-ujvary",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.824949,
+     0.175051
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "matthias-ujvary"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-pennaforti-vs-yazdani-r1",
+   "state": "tba-locked",
+   "sha256": "0d031dfa170f9114c0e8412c50af3c124f322050d03f514c0248c6c0c654cf90",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-m15-antalya-11-2026-pennaforti-vs-yazdani",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yazdani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.42088,
+     0.57912
+    ],
+    "players": [
+     "gabriele-pennaforti",
+     "ali-yazdani"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-claeys-vs-alhussein-abdel-aziz-r1",
+   "state": "tba-locked",
+   "sha256": "8b1de2fcc88fa9b26157c5406799505ad867dbf8691e0253165004e65a14e22f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-claeys-vs-alhussein-abdel-aziz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alhussein Abdel Aziz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.278495,
+     0.721505
+    ],
+    "players": [
+     "lisa-claeys",
+     "lamis-alhussein-abdel-aziz"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-ezzat-vs-perapekhina-r1",
+   "state": "tba-locked",
+   "sha256": "4ac70577bfb7f8580b819c7475b63e6111245eb3f3ea28e44763030c4941be92",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-ezzat-vs-perapekhina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Perapekhina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.197091,
+     0.802909
+    ],
+    "players": [
+     "yasmin-ezzat",
+     "yuliya-perapekhina"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-snigireva-r1",
+   "state": "tba-locked",
+   "sha256": "96dc8f519af16fcd42db013aaadb4f5e14ea5df1d368030876fb3552247761fa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-snigireva",
+    "model": "v1.1-2026-12",
+    "most_likely": "2001 Kuzmova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.76139,
+     0.23861
+    ],
+    "players": [
+     "katarina-2001-kuzmova",
+     "anna-snigireva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-szczerek-vs-rutlauka-r1",
+   "state": "tba-locked",
+   "sha256": "befa4891436d839cd4419b7fcf978535b3dcc408dcd72b1cc30f9919816ebdbe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T20:11:21Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-szczerek-vs-rutlauka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rutlauka in 2",
+    "most_likely_score": "",
+    "p": [
+     0.09004,
+     0.90996
+    ],
+    "players": [
+     "julia-szczerek",
+     "sabine-rutlauka"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T08:00:00Z",
+    "tour": "wta"
    }
   }
  ]
