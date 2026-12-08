@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 903,
+ "count": 910,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24814,9 +24814,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-matsumoto-vs-kuznetsova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6c330b0cd67bb3c67c9bbfbf2a8c177dc39f3b3ce8940ecdd3ebd0a414012a3c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -25624,9 +25624,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-ianin-vs-tamm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a631864794c0c55515e65e1cc80071efa150a1f79d22d09af14c11042fcad5d6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -26013,6 +26013,36 @@
    }
   },
   {
+   "name": "itf-m25-islamabad-2026-villard-vs-qureshi-r1",
+   "state": "tba-locked",
+   "sha256": "6003b3fdc13e0912401129307ba85987a4f39ab5233ded53664c74ec4314779e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-villard-vs-qureshi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Villard in 2",
+    "most_likely_score": "",
+    "p": [
+     0.743026,
+     0.256974
+    ],
+    "players": [
+     "niels-villard",
+     "ahmad-nael-qureshi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-35-2026-slavikova-vs-sakellaridi-r1",
    "state": "tba-locked",
    "sha256": "3464fcf765ac6c7dbea28b422a5c797f170669be821b58c3ee93470000aa59e5",
@@ -26160,6 +26190,36 @@
     "season": 2026,
     "start_utc": "2026-12-08T11:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-vishenchuk-vishenko-vs-hamza-reguig-r1",
+   "state": "tba-locked",
+   "sha256": "b6dbf1e52ed4ed746ce57803128e711b4c4bf65fe1a4f797edfa8f1f65d5fdd3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-vishenchuk-vishenko-vs-hamza-reguig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hamza Reguig in 2",
+    "most_likely_score": "",
+    "p": [
+     0.133217,
+     0.866783
+    ],
+    "players": [
+     "denis-vishenchuk-vishenko",
+     "samir-hamza-reguig"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -26313,6 +26373,66 @@
    }
   },
   {
+   "name": "itf-m25-islamabad-2026-iutkin-vs-shoaib-r1",
+   "state": "tba-locked",
+   "sha256": "b99ee869dbcd0a8e7373f0eb9871c645791c0ba1a4898133fb26716e9d80ee23",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-iutkin-vs-shoaib",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shoaib in 2",
+    "most_likely_score": "",
+    "p": [
+     0.2256,
+     0.7744
+    ],
+    "players": [
+     "ivan-iutkin",
+     "muhammad-shoaib"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-khan-vs-palan-r1",
+   "state": "tba-locked",
+   "sha256": "293684f367e4265a36eedc33f1deed6e83597e6d2238280cb99e958076555d3f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-khan-vs-palan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Palan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.362804,
+     0.637196
+    ],
+    "players": [
+     "aqeel-khan",
+     "dominik-palan"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-weston-fl-3-2026-thamm-vs-sieg-r1",
    "state": "tba-locked",
    "sha256": "2ea5d2a3e17580e6eb48fe1a858b27cfbd31432c0f5ba360f8f593c0a11667d1",
@@ -26340,6 +26460,96 @@
     "season": 2026,
     "start_utc": "2026-12-08T17:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-duran-vs-arcon-r1",
+   "state": "tba-locked",
+   "sha256": "ffb53bd91e46903193576bfb45f49edb4113e2ccb7d55dcc281d9bf904f8d51e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-duran-vs-arcon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Arcon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.378901,
+     0.621099
+    ],
+    "players": [
+     "cemil-tugra-duran",
+     "adrian-arcon"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-elesin-vs-aleshchev-r1",
+   "state": "tba-locked",
+   "sha256": "dafaf0e3ee94ab85e8605a5f75da34e71ed66f6e6e77b51887ad02a4833e3b8a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-elesin-vs-aleshchev",
+    "model": "v1.1-2026-12",
+    "most_likely": "Elesin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.566625,
+     0.433375
+    ],
+    "players": [
+     "makar-elesin",
+     "alexey-aleshchev"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-ivanov-vs-alkotop-r1",
+   "state": "tba-locked",
+   "sha256": "8113f622fc0d662e8fedeefcc14236e3cdf848e6158b24ac180aef1e9ab909eb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T07:10:27Z",
+    "match": "itf-m25-islamabad-2026-ivanov-vs-alkotop",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alkotop in 2",
+    "most_likely_score": "",
+    "p": [
+     0.448036,
+     0.551964
+    ],
+    "players": [
+     "saveliy-ivanov",
+     "mohammad-alkotop"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T19:00:00Z",
+    "tour": "atp"
    }
   },
   {
