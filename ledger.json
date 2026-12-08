@@ -25714,9 +25714,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-murtaza-vs-butulija-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6a91770d2afda97672da623c374f0ac818a107113d5fac4bcef0b04a86701573",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
