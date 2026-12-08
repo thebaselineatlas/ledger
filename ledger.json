@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 858,
+ "count": 861,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -24153,6 +24153,36 @@
    }
   },
   {
+   "name": "monastir-3-challenger-2026-coulibaly-vs-ajdukovic-r32-r1",
+   "state": "tba-locked",
+   "sha256": "27509dc54129b4d388fe32a8d7b23996f2a86f1a2bdeb5462bc274ad9512463f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:55:15Z",
+    "match": "monastir-3-challenger-2026-coulibaly-vs-ajdukovic-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ajdukovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.432241,
+     0.567759
+    ],
+    "players": [
+     "eliakim-coulibaly",
+     "duje-ajdukovic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:45:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "monastir-3-challenger-2026-hussey-vs-bennani-r32-r1",
    "state": "tba-locked",
    "sha256": "7a26bf0c9e6cebd90a51d8c1e45c1c4ed8cf8a93eec6621274e740c50d8060c4",
@@ -24209,6 +24239,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T10:45:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-kelm-vs-carballes-baena-r32-r1",
+   "state": "tba-locked",
+   "sha256": "42b3c0bccc89967348a85cda1fcc75520f8592d3e08f149268d24d293a889c5d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:55:15Z",
+    "match": "monastir-3-challenger-2026-kelm-vs-carballes-baena-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carballes Baena in 2",
+    "most_likely_score": "",
+    "p": [
+     0.257974,
+     0.742026
+    ],
+    "players": [
+     "yannik-kelm",
+     "roberto-carballes-baena"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:45:00Z",
     "tour": "atp"
    }
   },
@@ -25109,6 +25169,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-08T12:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-carboni-vs-misolic-r32-r1",
+   "state": "tba-locked",
+   "sha256": "39eeefd85135edfa6c06d022577d2f65856081b0e3c966e89084293c322486d6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T01:55:15Z",
+    "match": "monastir-3-challenger-2026-carboni-vs-misolic-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Misolic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.378987,
+     0.621013
+    ],
+    "players": [
+     "lorenzo-carboni",
+     "filip-misolic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-08T13:45:00Z",
     "tour": "atp"
    }
   },
