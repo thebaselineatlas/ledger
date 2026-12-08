@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1032,
+ "count": 1035,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -30359,6 +30359,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-reguer-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "3575753c605e0feb01435eea80fef18cef1628e2abf7ec89c66d11358eed320d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T23:10:24Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-reguer-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milovanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.164946,
+     0.835054
+    ],
+    "players": [
+     "alyssa-reguer",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-terentyeva-vs-martianova-r1",
+   "state": "tba-locked",
+   "sha256": "9c33a8c0f74de76ee86f0c8b0fde87a158386f75f251627f9c4563f317f2d97e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T23:10:24Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-terentyeva-vs-martianova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Terentyeva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.797232,
+     0.202768
+    ],
+    "players": [
+     "alisa-terentyeva",
+     "sofia-martianova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-kujovic-vs-ziatdinova-r1",
+   "state": "tba-locked",
+   "sha256": "9007e0f58bd60a7055952e89b4955377eb94c415209aefd49d1c9e1f310daf07",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-08T23:10:24Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-kujovic-vs-ziatdinova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kujovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.503466,
+     0.496534
+    ],
+    "players": [
+     "katarina-kujovic",
+     "alisa-ziatdinova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T11:00:00Z",
     "tour": "wta"
    }
   },
