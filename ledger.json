@@ -23944,9 +23944,9 @@
   },
   {
    "name": "la-paz-challenger-2026-dickerson-vs-agamenone-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "808be0d5e440ff0a4bf35e04c76e6e7d5212580a6f39f72f5552f563599a4c2a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -25954,9 +25954,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-becerra-otarola-vs-beckles-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "37ffacd1474d9c324b1021b20088d46563cc04e82881a254bce822added0b8cf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -25984,9 +25984,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-fernandez-flores-vs-garcia-longo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7f4ea4632fea15d9b448ed93120b4c2d10573d42a2b8d222d67af0bda8979a1f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -26014,9 +26014,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-ferrari-vs-zapp-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2058e4f3e7be7a2c7358f999bb39762efecd681eb716f7642db83a6dc6bfa730",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -26044,9 +26044,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-salazar-vs-branchetti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2d3ff22ca0f2389981e941d6572248df6130596f27a64f3105e5c86115e7a416",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -26464,9 +26464,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-bernardes-vs-rivoli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc6068511e86ef9817c9a0d2b5f4ac3a7014054d53d12e2199d48cd23c4d7616",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -27424,9 +27424,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-angeloni-vs-tazabekov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53f0b9df163010e2e1587af0b3a1335b8de375a7c76d21b0f1dda78e2b9074bf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
