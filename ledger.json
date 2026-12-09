@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1104,
+ "count": 1109,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -33120,6 +33120,156 @@
     "season": 2026,
     "start_utc": "2026-12-09T19:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-kosaka-vs-tse-r1",
+   "state": "tba-locked",
+   "sha256": "32da092f5243ed9ec2bee6164ed5723a7e8fb14d1a63a9366c4258e63d4ff76c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T09:10:24Z",
+    "match": "itf-w15-hamilton-2026-kosaka-vs-tse",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tse in 2",
+    "most_likely_score": "",
+    "p": [
+     0.441197,
+     0.558803
+    ],
+    "players": [
+     "rira-kosaka",
+     "elyse-tse"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-mckenzie-vs-das-r1",
+   "state": "tba-locked",
+   "sha256": "3b0fa2397d7535c27adf5844754ee4c27315f5f2f83919ee369cc9d4bfaa5195",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T09:10:24Z",
+    "match": "itf-w15-hamilton-2026-mckenzie-vs-das",
+    "model": "v1.1-2026-12",
+    "most_likely": "Das in 2",
+    "most_likely_score": "",
+    "p": [
+     0.179417,
+     0.820583
+    ],
+    "players": [
+     "naomi-mckenzie",
+     "aishi-das"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-ohashi-vs-simes-r1",
+   "state": "tba-locked",
+   "sha256": "9e1b5e950450c4896dba435f9fadd68cc134e6099bb46722843f7fccf1f1a480",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T09:10:24Z",
+    "match": "itf-w15-hamilton-2026-ohashi-vs-simes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Simes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.314787,
+     0.685213
+    ],
+    "players": [
+     "remika-ohashi",
+     "ashleigh-simes"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-brown-vs-ishikawa-r1",
+   "state": "tba-locked",
+   "sha256": "133ebab3d6f431281feffe8e96743e67bd27dc2654722043ff188839c4f547d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T09:10:24Z",
+    "match": "itf-m15-hamilton-2026-brown-vs-ishikawa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brown in 2",
+    "most_likely_score": "",
+    "p": [
+     0.796322,
+     0.203678
+    ],
+    "players": [
+     "oscar-brown",
+     "haruto-ishikawa"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-loutit-vs-falck-r1",
+   "state": "tba-locked",
+   "sha256": "c3c6ec2813020b8a0f48612df2b1d492e065535b0daf6037d4ed118bbcedc642",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T09:10:24Z",
+    "match": "itf-m15-hamilton-2026-loutit-vs-falck",
+    "model": "v1.1-2026-12",
+    "most_likely": "Loutit in 2",
+    "most_likely_score": "",
+    "p": [
+     0.647096,
+     0.352904
+    ],
+    "players": [
+     "jack-loutit",
+     "reece-falck"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "atp"
    }
   }
  ]
