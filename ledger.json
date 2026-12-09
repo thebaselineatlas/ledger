@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1062,
+ "count": 1066,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -28744,9 +28744,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-ishikawa-vs-falck-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "45a8188db6ea35b1888f296bf90ab6925df10c0944fceb554674c3c53bdcd488",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -28924,9 +28924,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-osafune-vs-das-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bc08bbb5f31b7a87bdf9b27868b9cf6aa9768fc1177d575c496616c2657b481c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -31653,6 +31653,66 @@
    }
   },
   {
+   "name": "itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto-r1",
+   "state": "tba-locked",
+   "sha256": "34e7c313a0a5e4ae9e57e3319a14fd3285d87efc0652be21ee966217cefac2f8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:40:17Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Candiotto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.170158,
+     0.829842
+    ],
+    "players": [
+     "ana-victoria-gobbi-monllau",
+     "ana-candiotto"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-reichel-r1",
+   "state": "tba-locked",
+   "sha256": "4c2815684025f3fec167efa3b2d62532dac3eb451c5b74625e771e420da06a09",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:40:17Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-reichel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ailin Larraya Guidi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.701081,
+     0.298919
+    ],
+    "players": [
+     "sol-ailin-larraya-guidi",
+     "alicia-reichel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-43-2026-domingos-vs-grasso-r1",
    "state": "tba-locked",
    "sha256": "54622ef506211954833bba7f7713b76b2f75fbd03a38f5b1dbe533aa6e068c27",
@@ -31680,6 +31740,36 @@
     "season": 2026,
     "start_utc": "2026-12-09T08:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-higuita-barraza-vs-guapindaia-soares-r1",
+   "state": "tba-locked",
+   "sha256": "962e871ff800d0cfa3a3f4ab3cb39f2737ff06b147ff0650c64aa8e077ac762a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:40:17Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-higuita-barraza-vs-guapindaia-soares",
+    "model": "v1.1-2026-12",
+    "most_likely": "Guapindaia Soares in 2",
+    "most_likely_score": "",
+    "p": [
+     0.318937,
+     0.681063
+    ],
+    "players": [
+     "mariana-isabel-higuita-barraza",
+     "gabriela-guapindaia-soares"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:30:00Z",
+    "tour": "wta"
    }
   },
   {
@@ -31829,6 +31919,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-benoit-vs-alujas-r1",
+   "state": "tba-locked",
+   "sha256": "ab4dee366c6e98a9c38a5e3a99c56e88c57738988b9cb747a732f94ab94c9d7b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:40:17Z",
+    "match": "itf-m15-santiago-2026-benoit-vs-alujas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alujas in 2",
+    "most_likely_score": "",
+    "p": [
+     0.444262,
+     0.555738
+    ],
+    "players": [
+     "joaquin-benoit",
+     "rodrigo-alujas"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:30:00Z",
     "tour": "atp"
    }
   },

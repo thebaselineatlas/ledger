@@ -408,6 +408,7 @@ f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m1
 2b449a9b6cddada28abaf5cc1ad023ac990e346010c68e71efd98f2201c34781  records/itf-m15-santa-cruz-3-2026-lora-vs-malla-r1.json
 138092987a85a88680bf9ca4421e77566c3dd05ac50768acf662fe8de394f1aa  records/itf-m15-santiago-2026-alexandrescou-vs-achurra-correa-r1.json
 37ffacd1474d9c324b1021b20088d46563cc04e82881a254bce822added0b8cf  records/itf-m15-santiago-2026-becerra-otarola-vs-beckles-r1.json
+ab4dee366c6e98a9c38a5e3a99c56e88c57738988b9cb747a732f94ab94c9d7b  records/itf-m15-santiago-2026-benoit-vs-alujas-r1.json
 651b81a35e14088895377cc9671346a35a235be8cba9c9cf8eaa9c875712ec46  records/itf-m15-santiago-2026-de-la-pena-vs-perez-r1.json
 7f4ea4632fea15d9b448ed93120b4c2d10573d42a2b8d222d67af0bda8979a1f  records/itf-m15-santiago-2026-fernandez-flores-vs-garcia-longo-r1.json
 2058e4f3e7be7a2c7358f999bb39762efecd681eb716f7642db83a6dc6bfa730  records/itf-m15-santiago-2026-ferrari-vs-zapp-r1.json
@@ -634,6 +635,9 @@ cb006fbd006a158840d044d5fd18238fadefa9e2f944f8899b335941a9953aeb  records/itf-w1
 a96536e6e3b4263db93880773d15b02ffb54b78630d642397b4a62e639aa12e7  records/itf-w15-melilla-2026-schaedel-vs-teixido-garcia-r1.json
 7d9108dc65539e7f78f3290cf61997f5e8a16d194203eaba4ac26e6afe5b2f9b  records/itf-w15-melilla-2026-vazquez-alcudia-vs-corvi-r1.json
 fc6068511e86ef9817c9a0d2b5f4ac3a7014054d53d12e2199d48cd23c4d7616  records/itf-w15-mogi-das-cruzes-2026-bernardes-vs-rivoli-r1.json
+34e7c313a0a5e4ae9e57e3319a14fd3285d87efc0652be21ee966217cefac2f8  records/itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto-r1.json
+962e871ff800d0cfa3a3f4ab3cb39f2737ff06b147ff0650c64aa8e077ac762a  records/itf-w15-mogi-das-cruzes-2026-higuita-barraza-vs-guapindaia-soares-r1.json
+4c2815684025f3fec167efa3b2d62532dac3eb451c5b74625e771e420da06a09  records/itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-reichel-r1.json
 8df1a90a7835307c98e3a3010b4a7cf322305d54e6e1b34d1496b6a4d6f08e48  records/itf-w15-mogi-das-cruzes-2026-mediorreal-arias-vs-kawano-cho-r1.json
 a159e4ec1fb7aff513966509e3595b191e48fca2145fe6d1b768b73c27977948  records/itf-w15-monastir-34-2026-banks-vs-mansouri-r1.json
 2a4c9cc6dbf6bf5564d6d77ff2f95d39206401cf3eb54b2b0e5d772615095689  records/itf-w15-monastir-34-2026-choi-vs-sagandykova-r1.json
