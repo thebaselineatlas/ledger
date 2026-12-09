@@ -30844,9 +30844,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-kucikova-vs-sedysheva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c9f6eb17cda7c9081ed7f29a42057c2f1f0aa269d6973c8f8c6f5a9274c7b1bc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -32284,9 +32284,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-benoit-vs-alujas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab4dee366c6e98a9c38a5e3a99c56e88c57738988b9cb747a732f94ab94c9d7b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -33004,9 +33004,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-ngounoue-vs-kleege-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "86f60e14e380c8ffb4cbaa6e0966db4c77b6f53ef1a7b2a96fdcc6c5a167baae",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33304,9 +33304,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-chang-vs-fetecau-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "625c73fc742a5ac4ca9ab0dace88023bea29893078004f9e398b68c6b874db07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -33334,9 +33334,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-teixido-garcia-vs-el-jardi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b65825a1e9f164a6bcf5297184ff54bc9599515931057d11b9c45e468f0ce121",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
