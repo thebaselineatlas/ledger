@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1080,
+ "count": 1087,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -31803,6 +31803,66 @@
    }
   },
   {
+   "name": "itf-w15-mogi-das-cruzes-2026-lopes-vs-melleiro-r1",
+   "state": "tba-locked",
+   "sha256": "ec163d7baa11fec5c1cdba4ab06a21ff8adb0a2ac9b51c5d46476a4982f6ec45",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-lopes-vs-melleiro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fernanda Lopes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.570226,
+     0.429774
+    ],
+    "players": [
+     "maria-fernanda-lopes",
+     "ibiraba-melleiro-junior-catarina-melleiro"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-nahmias-melo-rodrigues-vs-soto-neira-r1",
+   "state": "tba-locked",
+   "sha256": "984e399adfe15aa6e1da878f82a0487378a3895471ee5b78839d8a904cc30559",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-nahmias-melo-rodrigues-vs-soto-neira",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nahmias Melo Rodrigues in 2",
+    "most_likely_score": "",
+    "p": [
+     0.692451,
+     0.307549
+    ],
+    "players": [
+     "beatriz-nahmias-melo-rodrigues",
+     "agustina-soto-neira"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-43-2026-domingos-vs-grasso-r1",
    "state": "tba-locked",
    "sha256": "54622ef506211954833bba7f7713b76b2f75fbd03a38f5b1dbe533aa6e068c27",
@@ -32223,6 +32283,36 @@
    }
   },
   {
+   "name": "itf-m15-lima-2-2026-medus-vs-bobo-r1",
+   "state": "tba-locked",
+   "sha256": "24d6d125f698a55b7a85bc049254a9effeecba939d76d59c9adf167234d2c1ed",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-m15-lima-2-2026-medus-vs-bobo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bobo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.414947,
+     0.585053
+    ],
+    "players": [
+     "andres-medus",
+     "dakotah-bobo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-lima-2-2026-moyano-vs-hernandez-r1",
    "state": "tba-locked",
    "sha256": "d0ca8390c5ed0d55b554464a98d444466fa56cf960a48d3a1d5e060a88d643ee",
@@ -32339,6 +32429,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-balciunas-vs-dean-r1",
+   "state": "tba-locked",
+   "sha256": "d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-m15-san-diego-ca-3-2026-balciunas-vs-dean",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dean in 2",
+    "most_likely_score": "",
+    "p": [
+     0.230742,
+     0.769258
+    ],
+    "players": [
+     "manvydas-balciunas",
+     "theodore-dean"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-o-connell-vs-kobierski-r1",
+   "state": "tba-locked",
+   "sha256": "29c978dbdf85730ca994e026ec503535b07f4e1e95533c09a9060bc445e364b2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-m15-san-diego-ca-3-2026-o-connell-vs-kobierski",
+    "model": "v1.1-2026-12",
+    "most_likely": "O'Connell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.66704,
+     0.33296
+    ],
+    "players": [
+     "benjamin-o-connell",
+     "jan-kobierski"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-rolland-vs-niedner-r1",
+   "state": "tba-locked",
+   "sha256": "505b2af91ca4de58da296d68f022d03f07c7e7cc33a794e412ca5d425f909a72",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-m15-san-diego-ca-3-2026-rolland-vs-niedner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rolland in 2",
+    "most_likely_score": "",
+    "p": [
+     0.52618,
+     0.47382
+    ],
+    "players": [
+     "dominique-rolland",
+     "neo-niedner"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon-r1",
+   "state": "tba-locked",
+   "sha256": "437e5336d4036621d59a87c6f72d9cc5473b81fe7bf2855b7b2f247062e240f0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:40:18Z",
+    "match": "itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon",
+    "model": "v1.1-2026-12",
+    "most_likely": "McKennon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.440791,
+     0.559209
+    ],
+    "players": [
+     "emon-van-loben-sels",
+     "maxwell-mckennon"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:30:00Z",
     "tour": "atp"
    }
   },

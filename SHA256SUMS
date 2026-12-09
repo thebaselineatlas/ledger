@@ -320,6 +320,7 @@ e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79  records/itf-m1
 7621892e80d0eeb77bf097ba738de60c50f4a10ff8687675a276eba1dde36593  records/itf-m15-lima-2-2026-gurenko-vs-ramos-r1.json
 301c23bdf85cdd36a01a15acad4c5047d45ad3c515dd53398aa1365cfeb5442e  records/itf-m15-lima-2-2026-kapasi-vs-zeitune-r1.json
 1e05bc774c6ce5bd8e53cc0765558ab9796303068dac42a0f021e1d03c51393e  records/itf-m15-lima-2-2026-lopez-vs-trujillo-hernandez-r1.json
+24d6d125f698a55b7a85bc049254a9effeecba939d76d59c9adf167234d2c1ed  records/itf-m15-lima-2-2026-medus-vs-bobo-r1.json
 ff17ba816d9fd4c6efd4b302e925d2daf7b75cd78c9ae033160a0f7a0ebdaee9  records/itf-m15-lima-2-2026-nakamine-vs-nannelli-r1.json
 dffdc7715c07b1bd234562a836a18e7e96e1996c15b33528625525e189242dc0  records/itf-m15-lima-2-2026-van-noord-vs-echazu-r1.json
 b0a87a6b9ddcd66d0246e45d81344f4da7c2f2cce4928e1b4a59c47fe4b6bedb  records/itf-m15-lima-2026-bocchi-vs-echazu-r1.json
@@ -389,12 +390,16 @@ d1cad7461de97147b84128663eddffce9b86859bf8ec08602364e6a2049fc569  records/itf-m1
 2ca4d5fe7a2cfd169a376d78b0164287173e93368f947a1e4698385f2da2da2c  records/itf-m15-san-diego-ca-2-2026-poertner-vs-johnson-r1.json
 a6972edde66d7048eeb98c79529fca860733fc64ea7f05a5203b638636af0701  records/itf-m15-san-diego-ca-2-2026-zamora-vs-baena-r1.json
 dd58e3282888743a1d2a51aa5071016325734c03f6c906fb3472a551f762f551  records/itf-m15-san-diego-ca-2-2026-zamora-vs-dayal-r1.json
+d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37  records/itf-m15-san-diego-ca-3-2026-balciunas-vs-dean-r1.json
 34ba57b2f0687323363fec73d019e745b32438b0b0c1e8fae751546ed39da461  records/itf-m15-san-diego-ca-3-2026-dinev-vs-zamora-r1.json
 362f324a4894dcc8a0e96208b5bf73f7281019732d60bbedc06b08bac807589d  records/itf-m15-san-diego-ca-3-2026-hashimoto-vs-brumm-r1.json
 2cd734da52ba28f767c6a963de532c77ba8959ba8da9bf4272918061ce5b9d76  records/itf-m15-san-diego-ca-3-2026-hayen-vs-marysko-r1.json
 623d92f369eba4c3e4e8eb15c93833c0c20713f4d03b3d0d68855d1996acdb7e  records/itf-m15-san-diego-ca-3-2026-johnson-vs-fellows-r1.json
 fde72542f39123189957e5aac880d8e1f76fdcbd79056f044ee2a8e05e965418  records/itf-m15-san-diego-ca-3-2026-latak-vs-exsted-r1.json
 86f60e14e380c8ffb4cbaa6e0966db4c77b6f53ef1a7b2a96fdcc6c5a167baae  records/itf-m15-san-diego-ca-3-2026-ngounoue-vs-kleege-r1.json
+29c978dbdf85730ca994e026ec503535b07f4e1e95533c09a9060bc445e364b2  records/itf-m15-san-diego-ca-3-2026-o-connell-vs-kobierski-r1.json
+505b2af91ca4de58da296d68f022d03f07c7e7cc33a794e412ca5d425f909a72  records/itf-m15-san-diego-ca-3-2026-rolland-vs-niedner-r1.json
+437e5336d4036621d59a87c6f72d9cc5473b81fe7bf2855b7b2f247062e240f0  records/itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon-r1.json
 b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768  records/itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1.json
 1bf00bd8246a9db18e020b2cbfcffde538ebe8da97462488092684f8397df454  records/itf-m15-santa-cruz-3-2026-amarilla-vs-basel-r1.json
 08dbea9a763771a4f9dcfedf39e17d998525c4f621001b48ffb751ff1f4c7868  records/itf-m15-santa-cruz-3-2026-basel-vs-malla-r1.json
@@ -645,7 +650,9 @@ fc6068511e86ef9817c9a0d2b5f4ac3a7014054d53d12e2199d48cd23c4d7616  records/itf-w1
 34e7c313a0a5e4ae9e57e3319a14fd3285d87efc0652be21ee966217cefac2f8  records/itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto-r1.json
 962e871ff800d0cfa3a3f4ab3cb39f2737ff06b147ff0650c64aa8e077ac762a  records/itf-w15-mogi-das-cruzes-2026-higuita-barraza-vs-guapindaia-soares-r1.json
 4c2815684025f3fec167efa3b2d62532dac3eb451c5b74625e771e420da06a09  records/itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-reichel-r1.json
+ec163d7baa11fec5c1cdba4ab06a21ff8adb0a2ac9b51c5d46476a4982f6ec45  records/itf-w15-mogi-das-cruzes-2026-lopes-vs-melleiro-r1.json
 8df1a90a7835307c98e3a3010b4a7cf322305d54e6e1b34d1496b6a4d6f08e48  records/itf-w15-mogi-das-cruzes-2026-mediorreal-arias-vs-kawano-cho-r1.json
+984e399adfe15aa6e1da878f82a0487378a3895471ee5b78839d8a904cc30559  records/itf-w15-mogi-das-cruzes-2026-nahmias-melo-rodrigues-vs-soto-neira-r1.json
 a159e4ec1fb7aff513966509e3595b191e48fca2145fe6d1b768b73c27977948  records/itf-w15-monastir-34-2026-banks-vs-mansouri-r1.json
 2a4c9cc6dbf6bf5564d6d77ff2f95d39206401cf3eb54b2b0e5d772615095689  records/itf-w15-monastir-34-2026-choi-vs-sagandykova-r1.json
 a423e13f404d9e97ae1a6e1926786bdaa95894511e421e169a7c18c260a9aac5  records/itf-w15-monastir-34-2026-mariani-vs-choi-r1.json
