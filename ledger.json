@@ -27244,9 +27244,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-bohrer-martins-vs-adams-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e9acbfa6b8563bd6befcf79dda0e7898f820e3bccba591b77496cd230e2813ac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -32434,9 +32434,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-medus-vs-bobo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "24d6d125f698a55b7a85bc049254a9effeecba939d76d59c9adf167234d2c1ed",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -33034,9 +33034,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-balciunas-vs-dean-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33124,9 +33124,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "437e5336d4036621d59a87c6f72d9cc5473b81fe7bf2855b7b2f247062e240f0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33394,9 +33394,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-price-vs-dorner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "29c3ae717270b8e6145acc6fbd92a447c69b4bda335d7eee00b72731e74408e7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
