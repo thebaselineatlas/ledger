@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1123,
+ "count": 1126,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -30004,9 +30004,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-balshaw-vs-tabacco-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "23b6900ddec47b76a73140d89a4ce26d9c75ac334516fb909ccdb588a912f2a7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -32643,6 +32643,36 @@
    }
   },
   {
+   "name": "itf-m25-singapore-2026-jeong-vs-funk-r1",
+   "state": "tba-locked",
+   "sha256": "ee922b9c593cc05da136b097d5461409a4bbcce39a7d0d75c71dd35eedda9ac8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T14:10:20Z",
+    "match": "itf-m25-singapore-2026-jeong-vs-funk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Funk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.350752,
+     0.649248
+    ],
+    "players": [
+     "yeongseok-jeong",
+     "aaron-funk"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-singapore-2026-ogura-vs-wang-r1",
    "state": "tba-locked",
    "sha256": "e6e85697c652e03d300e2c45280d66c40d4391c0f9bcb9a38e7942572fdff932",
@@ -33689,6 +33719,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-shao-vs-zolotareva-r1",
+   "state": "tba-locked",
+   "sha256": "3c2d3eda3d41be1ad26fc174a9c720c4e14028a337f35f56a34106b087557dcc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T14:10:20Z",
+    "match": "itf-w35-singapore-2026-shao-vs-zolotareva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zolotareva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.260423,
+     0.739577
+    ],
+    "players": [
+     "yushan-shao",
+     "rada-zolotareva-neu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-lu-vs-im-r1",
+   "state": "tba-locked",
+   "sha256": "5974323bfde7e3946ae1f94404fe195a74c83c88f74aa0a969de723513fb8285",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T14:10:20Z",
+    "match": "itf-w35-singapore-2026-lu-vs-im",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jing Lu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.880969,
+     0.119031
+    ],
+    "players": [
+     "jia-jing-lu",
+     "heerae-im"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T02:00:00Z",
     "tour": "wta"
    }
   }
