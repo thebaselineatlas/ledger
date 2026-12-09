@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1110,
+ "count": 1116,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -27184,9 +27184,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-sema-vs-zolotareva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f6942679c0de93b01f9f2286d46e22bead0e9012fd39edc371861935e91de895",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -29134,9 +29134,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-ha-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e192008533549ff299cfe5305301d814ba0338ae8ff8507df7b3d5cd44895a22",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -29404,9 +29404,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-bieldiugin-vs-turker-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "351064406987b180c6c68411d26cbd8b166d15622e74dfb5589d572fe6c9569a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -29434,9 +29434,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-zakaria-vs-werblinski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ac0248807a4f3512be869fb0a11c1ec9ea2feb44874b8f89955d47722f50345f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -29794,9 +29794,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-soulie-vs-argyrokastriti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dc091b05bd7f206a515955627cd227e03aa82bbd6d06aae7f599ec11188814fa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -29854,9 +29854,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-yoruk-vs-valente-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "faa4056711bdea3e33ed2c2fe551b1c018b96cedd24404808a64e8e249d14cab",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -30364,9 +30364,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-claeys-vs-alhussein-abdel-aziz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8b1de2fcc88fa9b26157c5406799505ad867dbf8691e0253165004e65a14e22f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -30394,9 +30394,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-ezzat-vs-perapekhina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4ac70577bfb7f8580b819c7475b63e6111245eb3f3ea28e44763030c4941be92",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -33213,6 +33213,36 @@
    }
   },
   {
+   "name": "itf-w15-hamilton-2026-nakashima-vs-zhang-r1",
+   "state": "tba-locked",
+   "sha256": "ec61af43380d7e114cdb4f54d75c09644f895ee961ab11a51d15bb1729105fff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T10:10:21Z",
+    "match": "itf-w15-hamilton-2026-nakashima-vs-zhang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zhang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.113313,
+     0.886687
+    ],
+    "players": [
+     "miyu-nakashima",
+     "junhan-zhang"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-hamilton-2026-brown-vs-ishikawa-r1",
    "state": "tba-locked",
    "sha256": "133ebab3d6f431281feffe8e96743e67bd27dc2654722043ff188839c4f547d1",
@@ -33269,6 +33299,156 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-atkinson-vs-jones-r1",
+   "state": "tba-locked",
+   "sha256": "f00f82e35355f62d0228235ede24659affd240906a2ffdf475f1543a24b27b0c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T10:10:21Z",
+    "match": "itf-m15-hamilton-2026-atkinson-vs-jones",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.118264,
+     0.881736
+    ],
+    "players": [
+     "cody-atkinson",
+     "hayden-jones"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-baker-vs-milburn-r1",
+   "state": "tba-locked",
+   "sha256": "185b0f79038550a3c8575f8192d376609c044ff398883fda33f97b78020fb6f2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T10:10:21Z",
+    "match": "itf-m15-hamilton-2026-baker-vs-milburn",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milburn in 2",
+    "most_likely_score": "",
+    "p": [
+     0.394601,
+     0.605399
+    ],
+    "players": [
+     "nikolas-baker",
+     "kai-milburn"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-dong-vs-beamish-r1",
+   "state": "tba-locked",
+   "sha256": "8072aeac181709efcc02295c3152ef67b255272d1735165a2df472dd27e9ddfb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T10:10:21Z",
+    "match": "itf-m15-hamilton-2026-dong-vs-beamish",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.790769,
+     0.209231
+    ],
+    "players": [
+     "chen-dong",
+     "nick-beamish"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-pugh-vs-van-sambeek-r1",
+   "state": "tba-locked",
+   "sha256": "254a18e113bf0911d99e79d7efe3c645678eb0061cdbcf073c94664fdafc105c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T10:10:21Z",
+    "match": "itf-m15-hamilton-2026-pugh-vs-van-sambeek",
+    "model": "v1.1-2026-12",
+    "most_likely": "Van Sambeek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.239902,
+     0.760098
+    ],
+    "players": [
+     "harry-pugh",
+     "fons-van-sambeek"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-nicholls-vs-bradshaw-r1",
+   "state": "tba-locked",
+   "sha256": "9943f34bb982f890485888e32f7eb0090d86034ba2d2ae71d00603c6c8d00255",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T10:10:21Z",
+    "match": "itf-m15-hamilton-2026-nicholls-vs-bradshaw",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bradshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.265648,
+     0.734352
+    ],
+    "players": [
+     "darcy-nicholls",
+     "jacob-bradshaw"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T22:00:00Z",
     "tour": "atp"
    }
   },
