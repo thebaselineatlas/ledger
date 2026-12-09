@@ -258,6 +258,7 @@ e7fb37e46462bb7097233fbdbf98b05bb5e009e8b362b99df077a381ece23857  records/itf-m1
 5e54e09c3199a0c3bf178be16324c81ebed6d792e6c561314b1ddf24a2166b0b  records/itf-m15-antalya-10-2026-yazdani-vs-radjenovic-r1.json
 b22ea73f148bcc2dd8e109e7c924bed45f69c20e0fa49d33193b4b302eb441cb  records/itf-m15-antalya-11-2026-andreescu-vs-spadola-r1.json
 bd833378b4ff1a91640456451a2193c09c989cff229758b4a190069550d62a18  records/itf-m15-antalya-11-2026-basile-vs-oktay-r1.json
+42b1791b44c806f865493d8f020fbf655848537af1ad8e95eddfd93fb0178b7b  records/itf-m15-antalya-11-2026-bellifemine-vs-todoran-r1.json
 4c850f008347922607d0630665fb5dfba4bf733f0dd5b1b41d5672d1c68fcb51  records/itf-m15-antalya-11-2026-ciavarella-vs-rispoli-r1.json
 421c08fe9042a4d36f20680b948c8ebe2d8a6ad4b4dd184e91725c21d43b7fe5  records/itf-m15-antalya-11-2026-giotis-vs-mazza-r1.json
 d1755cf46995074430b405c9baa6f7a0e470fee2ec1f17d84ccff3cb7ec69129  records/itf-m15-antalya-11-2026-hausberger-vs-verbeek-r1.json
@@ -267,8 +268,12 @@ d82cbf338bc219df16edc85e10d4bfebb78106550ff65d739fd0bc308b039cce  records/itf-m1
 2770bb6f158f1a5e8dae0165baa324871a8ecca74b3612ff3a3bcab803efc0cb  records/itf-m15-antalya-11-2026-mujakic-vs-berge-nourescu-r1.json
 ae0f2f9f3876ab726436384a8a7dbf0a7a8cb15cf2434a7c7078fa12d40688a5  records/itf-m15-antalya-11-2026-noce-vs-bellifemine-r1.json
 0d031dfa170f9114c0e8412c50af3c124f322050d03f514c0248c6c0c654cf90  records/itf-m15-antalya-11-2026-pennaforti-vs-yazdani-r1.json
+9425eb92ec44f7bf35a5f748ba051133e6409d21e9ab8a23a6d6d454d0965a7d  records/itf-m15-antalya-11-2026-rispoli-vs-madaras-r1.json
 c895638a0e26978e7eae0349970a31cef08eacc4e1cb9345229e726773d63f65  records/itf-m15-antalya-11-2026-shylov-vs-vavassori-r1.json
+7f549b228cff39bba13d1a257c9934e2c2655ed38f1752fff091839147144ca4  records/itf-m15-antalya-11-2026-spadola-vs-hausberger-r1.json
 d943182373375f1a43fd81d0082ac61a740d0045753db17c66fcee1f4630d11f  records/itf-m15-antalya-11-2026-todoran-vs-michalik-r1.json
+d231addc4c24f52dc7d95fee0f81fb061ae8ece2f3640f423b0019a8e6464ef2  records/itf-m15-antalya-11-2026-ujvary-vs-basile-r1.json
+93199af005274be473c4fcedab947cb325406658cd2298e16db1916dc92b459f  records/itf-m15-antalya-11-2026-vavassori-vs-miletich-r1.json
 d32a4b2d109604c99c1ff20aa4c4bf32aeba957e5226ff038614078dd5934639  records/itf-m15-antalya-11-2026-wagner-vs-vanta-r1.json
 e15270f3ca00d156f60e7a6048a220ab0aaf4f194c59baf0dd8effdb83db7d90  records/itf-m15-gwalior-2026-djosic-vs-karthik-r1.json
 26aa5b8988a70f341d14631803b3f2fd1998e0019802116358065ec1120694c7  records/itf-m15-gwalior-2026-kamath-vs-sodhi-r1.json
@@ -601,9 +606,11 @@ f6685829bf95049d9fba551a57cdb597a62997e9e29cd6f5fe8e8e55d4e0d2d8  records/itf-w1
 1c66ca69f461d05d4a2cc1886f3a01cad089fcaa2fc67c28d960e2b00507113b  records/itf-w15-antalya-10-2026-tsujioka-vs-noguchi-r1.json
 41bc704ebc01ec53c849950ed94807878a91428e52030a6d0ce02c9f9f86866c  records/itf-w15-antalya-10-2026-yoruk-vs-boehner-r1.json
 4c69280805c44c9255653c7dab8b35b982224e97772c868361d541959e96d40e  records/itf-w15-antalya-11-2026-diaz-adrover-vs-babel-r1.json
+59dd6b22de28a9916c085d7a339e3dc17a35a3f88dfb99af15f73a3f939d9905  records/itf-w15-antalya-11-2026-ivanova-vs-argyrokastriti-r1.json
 a379c279291f63428a35a64181da268bf64d041081a0b6f7ef2f9a43e6e34c7d  records/itf-w15-antalya-11-2026-krastenova-vs-atay-r1.json
 d6935791d33aaec941b3f1bdec80da456d8eb6fdd722b5863a2e25898740c6ac  records/itf-w15-antalya-11-2026-marino-vs-balan-r1.json
 ebd87eab153fd3332e412ebb0e123391ba1f29d4642185ade0334c0142d8272a  records/itf-w15-antalya-11-2026-simionescu-vs-bruno-r1.json
+704b59543fb546acd834c253bc45cf4baa8a9760205ceb16ff301e519d98974c  records/itf-w15-antalya-11-2026-simionescu-vs-tsujioka-r1.json
 dc091b05bd7f206a515955627cd227e03aa82bbd6d06aae7f599ec11188814fa  records/itf-w15-antalya-11-2026-soulie-vs-argyrokastriti-r1.json
 7cd31474f2a1a73fa5fee01abadf9a1de9ccdcb5d8d0ccaffe207c7f2a395e86  records/itf-w15-antalya-11-2026-stabauer-vs-hejtmanek-r1.json
 78444bd657142482e37deebe22bbadc1d3d5379b7e01295958e49cb0047bd12e  records/itf-w15-antalya-11-2026-teixido-garcia-vs-coppez-r1.json

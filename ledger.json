@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1153,
+ "count": 1160,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -34563,6 +34563,156 @@
    }
   },
   {
+   "name": "itf-m15-antalya-11-2026-bellifemine-vs-todoran-r1",
+   "state": "tba-locked",
+   "sha256": "42b1791b44c806f865493d8f020fbf655848537af1ad8e95eddfd93fb0178b7b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-m15-antalya-11-2026-bellifemine-vs-todoran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Todoran in 2",
+    "most_likely_score": "",
+    "p": [
+     0.47744,
+     0.52256
+    ],
+    "players": [
+     "alessandro-bellifemine",
+     "matei-todoran"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-rispoli-vs-madaras-r1",
+   "state": "tba-locked",
+   "sha256": "9425eb92ec44f7bf35a5f748ba051133e6409d21e9ab8a23a6d6d454d0965a7d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-m15-antalya-11-2026-rispoli-vs-madaras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nicolae Madaras in 2",
+    "most_likely_score": "",
+    "p": [
+     0.252021,
+     0.747979
+    ],
+    "players": [
+     "nicola-rispoli",
+     "dragos-nicolae-madaras"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-spadola-vs-hausberger-r1",
+   "state": "tba-locked",
+   "sha256": "7f549b228cff39bba13d1a257c9934e2c2655ed38f1752fff091839147144ca4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-m15-antalya-11-2026-spadola-vs-hausberger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Spadola in 2",
+    "most_likely_score": "",
+    "p": [
+     0.580583,
+     0.419417
+    ],
+    "players": [
+     "alessandro-spadola",
+     "gregor-hausberger"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-ujvary-vs-basile-r1",
+   "state": "tba-locked",
+   "sha256": "d231addc4c24f52dc7d95fee0f81fb061ae8ece2f3640f423b0019a8e6464ef2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-m15-antalya-11-2026-ujvary-vs-basile",
+    "model": "v1.1-2026-12",
+    "most_likely": "Basile in 2",
+    "most_likely_score": "",
+    "p": [
+     0.487604,
+     0.512396
+    ],
+    "players": [
+     "matthias-ujvary",
+     "alessio-basile"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-vavassori-vs-miletich-r1",
+   "state": "tba-locked",
+   "sha256": "93199af005274be473c4fcedab947cb325406658cd2298e16db1916dc92b459f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-m15-antalya-11-2026-vavassori-vs-miletich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.325375,
+     0.674625
+    ],
+    "players": [
+     "matteo-vavassori",
+     "iannis-miletich"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "copenhagen-challenger-2026-moller-vs-wallin-r32-r1",
    "state": "tba-graded",
    "sha256": "460e73f113484c1dcf6c848f6cdb3d3cb9da6ec7874d8bdafb8b8619ea1dbdc4",
@@ -34590,6 +34740,66 @@
     "season": 2026,
     "start_utc": "2026-12-09T16:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-ivanova-vs-argyrokastriti-r1",
+   "state": "tba-locked",
+   "sha256": "59dd6b22de28a9916c085d7a339e3dc17a35a3f88dfb99af15f73a3f939d9905",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-w15-antalya-11-2026-ivanova-vs-argyrokastriti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Argyrokastriti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.3128,
+     0.6872
+    ],
+    "players": [
+     "briyana-ivanova",
+     "marianne-argyrokastriti"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-simionescu-vs-tsujioka-r1",
+   "state": "tba-locked",
+   "sha256": "704b59543fb546acd834c253bc45cf4baa8a9760205ceb16ff301e519d98974c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T19:10:26Z",
+    "match": "itf-w15-antalya-11-2026-simionescu-vs-tsujioka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ioana Simionescu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.685491,
+     0.314509
+    ],
+    "players": [
+     "diana-ioana-simionescu",
+     "shiho-tsujioka"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "wta"
    }
   }
  ]
