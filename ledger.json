@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1207,
+ "count": 1210,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -34623,6 +34623,36 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-wiskandt-vs-ehrenschneider-r16-r1",
+   "state": "tba-locked",
+   "sha256": "66342ef561e01bf130dc922726dadb509fba72ff30d0020d0cb1fb4eece02b70",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T23:41:34Z",
+    "match": "trnava-2-challenger-2026-wiskandt-vs-ehrenschneider-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wiskandt in 2",
+    "most_likely_score": "",
+    "p": [
+     0.665785,
+     0.334215
+    ],
+    "players": [
+     "max-wiskandt",
+     "nino-ehrenschneider"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-sharm-elsheikh-3-2026-bartone-vs-alhussein-abdel-aziz-r1",
    "state": "tba-locked",
    "sha256": "870cdd91feac3a7e3afe29292d49a24a03f2c37db3ddef607b58be5926c5db67",
@@ -34650,6 +34680,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T08:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-pokorny-vs-recek-r16-r1",
+   "state": "tba-locked",
+   "sha256": "c4eef978374ea80a1cbfd0b2e8fdaf3fceb3838f0b7073df899106b1693af6fe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T23:41:33Z",
+    "match": "trnava-2-challenger-2026-pokorny-vs-recek-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pokorny in 2",
+    "most_likely_score": "",
+    "p": [
+     0.605673,
+     0.394327
+    ],
+    "players": [
+     "lukas-pokorny",
+     "dominik-recek"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T11:30:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -34979,6 +35039,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-monday-vs-holmgren-r16-r1",
+   "state": "tba-locked",
+   "sha256": "4d34bd0565a774f20c1fcd63a8691c059773b39e4ccdb138141067911183d3c6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T23:41:34Z",
+    "match": "copenhagen-challenger-2026-monday-vs-holmgren-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Holmgren in 2",
+    "most_likely_score": "",
+    "p": [
+     0.446184,
+     0.553816
+    ],
+    "players": [
+     "johannus-monday",
+     "august-holmgren"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T11:30:00Z",
     "tour": "atp"
    }
   },
