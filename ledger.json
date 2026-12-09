@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1109,
+ "count": 1110,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26164,9 +26164,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-villard-vs-qureshi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6003b3fdc13e0912401129307ba85987a4f39ab5233ded53664c74ec4314779e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -26734,9 +26734,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-elesin-vs-aleshchev-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dafaf0e3ee94ab85e8605a5f75da34e71ed66f6e6e77b51887ad02a4833e3b8a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -27154,9 +27154,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-sato-vs-kitahara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a14463a7d0e7b858c79d1b568f3536a82d119dc5f52e5c3da1897fe55e4a007e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -29164,9 +29164,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-hoedt-vs-lan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b183187d5f30b30c8d87bb57b1060fd308529aeb96c5645ba17782ec06d1d29c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -30064,9 +30064,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-shylov-vs-vavassori-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c895638a0e26978e7eae0349970a31cef08eacc4e1cb9345229e726773d63f65",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -33269,6 +33269,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-kolninov-vs-safonov-r1",
+   "state": "tba-locked",
+   "sha256": "7aa548269b8be1b1509c4c3ef058e59dad5fd0b997dbc4707be02727e650a3d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T09:25:21Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-kolninov-vs-safonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Safonov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.084337,
+     0.915663
+    ],
+    "players": [
+     "oleg-kolninov",
+     "aristarkh-safonov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T12:00:00Z",
     "tour": "atp"
    }
   }
