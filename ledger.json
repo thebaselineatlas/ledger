@@ -28294,9 +28294,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-dinev-vs-zamora-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "34ba57b2f0687323363fec73d019e745b32438b0b0c1e8fae751546ed39da461",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -28624,9 +28624,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-karigyo-vs-loutit-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a8d289a7257433cdb08304ded96090a1449a948aa6759d5c5e5ed76cfb7c73c7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -28654,9 +28654,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-sands-vs-jones-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cc8448c5fb8869af4d3c0446224c892aaf63f21e1b63eb8e46d57e5128ff6214",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -28864,9 +28864,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-lopez-vs-ohashi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d5b38f2dd06f450029ac6d5c75915860091f3ecd4cd7cdf8fb795692e12180a3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
