@@ -27424,9 +27424,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-sahdiieva-vs-mi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c4adf509bdb40619b8ac1e13de9d7f14b83cbb0b5be0ffb997bddc1797f0d779",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -29794,9 +29794,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-waldner-vs-el-feky-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "05fcc82850bb1144b4435d6e64bb0939c0221d72caa134c0c66176bb2da779ae",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -30844,9 +30844,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-rothensteiner-vs-ma-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0746bd77a3f77c4f1c353078e5b0fcf8eaaef48a382e5df9d14bf0d5d37c87b2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -31624,9 +31624,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-livet-novkirichka-vs-nidunjianzan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "05d37eb258a1c676651db0449c84689e7d50bd9b80d6e253e112d68883e5867b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -31744,9 +31744,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-jeran-vs-pontjodikromo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ea360036a298651b3890d4d6fc6a203afec11853892d2622abb137d0e92e90e0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -32284,9 +32284,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-crivellaro-vs-barreiros-reyes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7a8803a0bf3d904593b4961f7a6d3def63c2a451d68bcdf4d7bcb231bf84ac35",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
