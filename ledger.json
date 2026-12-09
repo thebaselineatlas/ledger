@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1206,
+ "count": 1207,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32494,9 +32494,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-darderi-vs-plunger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "acb07c764eb06f19f2ae8d99b905c6de2336487aaaac50412c7035c383ad8816",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -32614,9 +32614,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-gabriel-vs-madrid-rocca-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2b211716c97d311fcb1d12b1cfd933bfd19bc5f6fcc044d058547fd78e37587d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -32674,9 +32674,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-fernandez-vs-zharkikh-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d2d1e280ed0e9f8d4499faf3dd77c540a3a11413f02cf6a9ef91ebd8e6576f87",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -33124,9 +33124,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-rolland-vs-niedner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "505b2af91ca4de58da296d68f022d03f07c7e7cc33a794e412ca5d425f909a72",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33184,9 +33184,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-almeida-vs-siekanowicz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c1f6f7fbe7694cdc2194c5325ee00f2be041e9264c7e569795798a1c522a220",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33394,9 +33394,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-moreno-vs-matushkina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "816c81582b93f39e1ee301b7ccc37a37ab9f2ebb0e49f7bfb1a1285fd5fd528e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -34949,6 +34949,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-kravchenko-vs-deckers-r16-r1",
+   "state": "tba-locked",
+   "sha256": "343d8b5a1b3abee02c78efcaa84a1b550b046c87f8d716b4608b2fb691850a3b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T23:10:21Z",
+    "match": "copenhagen-challenger-2026-kravchenko-vs-deckers-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kravchenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.529329,
+     0.470671
+    ],
+    "players": [
+     "georgii-kravchenko",
+     "alec-deckers"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T11:00:00Z",
     "tour": "atp"
    }
   },
