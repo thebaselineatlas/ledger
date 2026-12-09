@@ -27664,9 +27664,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-fabre-vs-baker-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "75ef045d2c1039d4e00bf54952588018b0742849bfc46f279780e2c06d47cf35",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -27934,9 +27934,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f2ac0b21623225a7d1641ff22ce7b0cfceb6de09e96916bbdd788f9ddf484adf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -30754,9 +30754,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-reguer-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3575753c605e0feb01435eea80fef18cef1628e2abf7ec89c66d11358eed320d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -32404,9 +32404,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-kapasi-vs-zeitune-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "301c23bdf85cdd36a01a15acad4c5047d45ad3c515dd53398aa1365cfeb5442e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -32524,9 +32524,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-moyano-vs-hernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d0ca8390c5ed0d55b554464a98d444466fa56cf960a48d3a1d5e060a88d643ee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -32944,9 +32944,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-johnson-vs-fellows-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "623d92f369eba4c3e4e8eb15c93833c0c20713f4d03b3d0d68855d1996acdb7e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
