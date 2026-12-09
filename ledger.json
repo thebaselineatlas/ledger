@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1049,
+ "count": 1057,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29163,6 +29163,36 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-ivanov-vs-makk-r16-r1",
+   "state": "tba-locked",
+   "sha256": "507502e2908a8d97bc09383dc4602556ff498496375163374f5881d074981a0f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "trnava-2-challenger-2026-ivanov-vs-makk-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.496238,
+     0.503762
+    ],
+    "players": [
+     "ivan-ivanov",
+     "peter-makk"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-karol-vs-ghibaudo-r16-r1",
    "state": "tba-locked",
    "sha256": "6d9e0d1322a349a108fc0c2536a61ad79314de0f5f245515711350338e73b3c8",
@@ -29249,6 +29279,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "trnava-2-challenger-2026-brunclik-vs-krajci-r16-r1",
+   "state": "tba-locked",
+   "sha256": "160b0d79e0c7d97d5155f6477dfa9660e0eece5bd9f1ffe21e96fd00cfe30389",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "trnava-2-challenger-2026-brunclik-vs-krajci-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brunclik in 2",
+    "most_likely_score": "",
+    "p": [
+     0.67558,
+     0.32442
+    ],
+    "players": [
+     "petr-brunclik",
+     "michal-krajci"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
     "tour": "atp"
    }
   },
@@ -31383,6 +31443,96 @@
    }
   },
   {
+   "name": "itf-m15-monastir-43-2026-jeran-vs-pontjodikromo-r1",
+   "state": "tba-locked",
+   "sha256": "ea360036a298651b3890d4d6fc6a203afec11853892d2622abb137d0e92e90e0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "itf-m15-monastir-43-2026-jeran-vs-pontjodikromo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pontjodikromo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.374484,
+     0.625516
+    ],
+    "players": [
+     "aljaz-jeran",
+     "sidane-pontjodikromo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-43-2026-retelj-vs-riu-r1",
+   "state": "tba-locked",
+   "sha256": "ae263b4e1aba6bac5d7f8942bc967e0c2537bd541fca5376f807be8fe23d5cdf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "itf-m15-monastir-43-2026-retelj-vs-riu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Riu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.375972,
+     0.624028
+    ],
+    "players": [
+     "marko-retelj",
+     "martin-riu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-mediorreal-arias-vs-kawano-cho-r1",
+   "state": "tba-locked",
+   "sha256": "8df1a90a7835307c98e3a3010b4a7cf322305d54e6e1b34d1496b6a4d6f08e48",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-mediorreal-arias-vs-kawano-cho",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mediorreal Arias in 2",
+    "most_likely_score": "",
+    "p": [
+     0.831463,
+     0.168537
+    ],
+    "players": [
+     "valentina-mediorreal-arias",
+     "gabriela-kawano-cho"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-43-2026-domingos-vs-grasso-r1",
    "state": "tba-locked",
    "sha256": "54622ef506211954833bba7f7713b76b2f75fbd03a38f5b1dbe533aa6e068c27",
@@ -31469,6 +31619,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-giamichelle-vs-torrealba-r1",
+   "state": "tba-locked",
+   "sha256": "e4d9f7979ecb139d1f7bb6d936ac4a391bf64fb8f196c8b5f6f3e0a416ec8c1b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "itf-m15-santiago-2026-giamichelle-vs-torrealba",
+    "model": "v1.1-2026-12",
+    "most_likely": "Giamichelle in 2",
+    "most_likely_score": "",
+    "p": [
+     0.524537,
+     0.475463
+    ],
+    "players": [
+     "santiago-giamichelle",
+     "benjamin-torrealba"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-leon-macchiavello-vs-valente-r1",
+   "state": "tba-locked",
+   "sha256": "8393a3eaaa941bdfe6c2b9ea9b60a17bfdcbe0c338c9e5d1dbdbd0679e0c4a24",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "itf-m15-santiago-2026-leon-macchiavello-vs-valente",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valente in 2",
+    "most_likely_score": "",
+    "p": [
+     0.239235,
+     0.760765
+    ],
+    "players": [
+     "joaquin-leon-macchiavello",
+     "rocco-valente"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-monferrer-vs-guadagno-r1",
+   "state": "tba-locked",
+   "sha256": "d85a8c47c5cfe8f3955cc318421b01f8e815b4d7402118238f6f7e38eb63cbef",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T01:11:21Z",
+    "match": "itf-m15-santiago-2026-monferrer-vs-guadagno",
+    "model": "v1.1-2026-12",
+    "most_likely": "Guadagno in 2",
+    "most_likely_score": "",
+    "p": [
+     0.490182,
+     0.509818
+    ],
+    "players": [
+     "ezequiel-monferrer",
+     "valentin-guadagno"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T13:00:00Z",
     "tour": "atp"
    }
   }
