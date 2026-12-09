@@ -26644,9 +26644,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-berrettini-vs-lagutin-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c2e876db03c18ae741c64a507bc26a8081f7c42656fe9ccf102760a5551ed1a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -29284,9 +29284,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-siniakov-vs-paldanius-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d064a7b61c50e957733c0ed634a99612a37ac4b2e28da834d8cf45c632133237",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -30334,9 +30334,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-bertrand-vs-pereira-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "670d88f18d927d6daf4b3ce931ae092e16eebff34bba3b60ca735beccb40bbd5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
