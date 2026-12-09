@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1147,
+ "count": 1149,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29253,6 +29253,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-honda-vs-cui-r16-r1",
+   "state": "tba-locked",
+   "sha256": "6bd9661cddeaee7c0cb1adc293c26c1d3bda807d8efe399110fffbfaddff7940",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T17:40:23Z",
+    "match": "nonthaburi-3-challenger-2026-honda-vs-cui-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.425689,
+     0.574311
+    ],
+    "players": [
+     "naoya-honda",
+     "jie-cui"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T05:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-ivanov-vs-makk-r16-r1",
    "state": "tba-graded",
    "sha256": "507502e2908a8d97bc09383dc4602556ff498496375163374f5881d074981a0f",
@@ -29374,9 +29404,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-brunclik-vs-krajci-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "160b0d79e0c7d97d5155f6477dfa9660e0eece5bd9f1ffe21e96fd00cfe30389",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -30634,9 +30664,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-ricci-vs-daems-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b3aa0ee5a228bb98e1bd6797b5144074475865bcf46f26d5464aa25b0322bd62",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -30874,9 +30904,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-taraba-wallberg-vs-ewald-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3371b1bc1948ec69dfdd83f2eccf4d2612873fe6ac60a82dff61eabfb07247f3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -31234,9 +31264,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-langlais-vs-luciano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "98fa740809e705cd0f68574f8d68f965fc0161c9c8b4326d37b1dba1d4ae0eca",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -31294,9 +31324,9 @@
   },
   {
    "name": "la-paz-challenger-2026-pablo-ficovich-vs-bini-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c4e99b430a30f0b29981ebdd364684d6e1283d2a3aba8336fce45e2e690f9b9a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -31774,9 +31804,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-retelj-vs-riu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae263b4e1aba6bac5d7f8942bc967e0c2537bd541fca5376f807be8fe23d5cdf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -32670,6 +32700,36 @@
     "season": 2026,
     "start_utc": "2026-12-09T18:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-samrej-vs-hoole-r16-r1",
+   "state": "tba-locked",
+   "sha256": "d0cc472219d547205611c88d415b882306b1b23ba2f89bc7a6ce222d2dff2daf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T17:40:23Z",
+    "match": "nonthaburi-3-challenger-2026-samrej-vs-hoole-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Samrej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.686039,
+     0.313961
+    ],
+    "players": [
+     "kasidit-samrej",
+     "casey-hoole"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T05:30:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -34384,9 +34444,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-moller-vs-wallin-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "460e73f113484c1dcf6c848f6cdb3d3cb9da6ec7874d8bdafb8b8619ea1dbdc4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
