@@ -28624,10 +28624,10 @@
   },
   {
    "name": "itf-m15-hamilton-2026-visaya-vs-baker-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "5721a7fa0037ede2e569cc91bb844d7d2f773c9a7bc417f2dd2fdc4391624a58",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m15-hamilton",
     "format": "BO3",
