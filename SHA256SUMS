@@ -392,6 +392,8 @@ d1cad7461de97147b84128663eddffce9b86859bf8ec08602364e6a2049fc569  records/itf-m1
 2ca4d5fe7a2cfd169a376d78b0164287173e93368f947a1e4698385f2da2da2c  records/itf-m15-san-diego-ca-2-2026-poertner-vs-johnson-r1.json
 a6972edde66d7048eeb98c79529fca860733fc64ea7f05a5203b638636af0701  records/itf-m15-san-diego-ca-2-2026-zamora-vs-baena-r1.json
 dd58e3282888743a1d2a51aa5071016325734c03f6c906fb3472a551f762f551  records/itf-m15-san-diego-ca-2-2026-zamora-vs-dayal-r1.json
+8c1f6f7fbe7694cdc2194c5325ee00f2be041e9264c7e569795798a1c522a220  records/itf-m15-san-diego-ca-3-2026-almeida-vs-siekanowicz-r1.json
+cbdd1702f248773143c38d636360773e038015ff15579a8bc3bac9704f2ce49f  records/itf-m15-san-diego-ca-3-2026-baena-vs-braswell-r1.json
 d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37  records/itf-m15-san-diego-ca-3-2026-balciunas-vs-dean-r1.json
 34ba57b2f0687323363fec73d019e745b32438b0b0c1e8fae751546ed39da461  records/itf-m15-san-diego-ca-3-2026-dinev-vs-zamora-r1.json
 362f324a4894dcc8a0e96208b5bf73f7281019732d60bbedc06b08bac807589d  records/itf-m15-san-diego-ca-3-2026-hashimoto-vs-brumm-r1.json
@@ -400,7 +402,9 @@ d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37  records/itf-m1
 fde72542f39123189957e5aac880d8e1f76fdcbd79056f044ee2a8e05e965418  records/itf-m15-san-diego-ca-3-2026-latak-vs-exsted-r1.json
 86f60e14e380c8ffb4cbaa6e0966db4c77b6f53ef1a7b2a96fdcc6c5a167baae  records/itf-m15-san-diego-ca-3-2026-ngounoue-vs-kleege-r1.json
 29c978dbdf85730ca994e026ec503535b07f4e1e95533c09a9060bc445e364b2  records/itf-m15-san-diego-ca-3-2026-o-connell-vs-kobierski-r1.json
+5811a79adfcf78b6b6abb275e8d81a1efb9037ead142161f09ce6e7f7889c7c1  records/itf-m15-san-diego-ca-3-2026-pieczkowski-vs-chlodnicki-r1.json
 505b2af91ca4de58da296d68f022d03f07c7e7cc33a794e412ca5d425f909a72  records/itf-m15-san-diego-ca-3-2026-rolland-vs-niedner-r1.json
+5a4e1cdc174355361f84e69e0181490ef6b9838e8963bede3702bbc530e1462f  records/itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-liu-r1.json
 437e5336d4036621d59a87c6f72d9cc5473b81fe7bf2855b7b2f247062e240f0  records/itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon-r1.json
 b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768  records/itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1.json
 1bf00bd8246a9db18e020b2cbfcffde538ebe8da97462488092684f8397df454  records/itf-m15-santa-cruz-3-2026-amarilla-vs-basel-r1.json
@@ -752,6 +756,8 @@ e9acbfa6b8563bd6befcf79dda0e7898f820e3bccba591b77496cd230e2813ac  records/itf-w3
 8235ea1bc0bb96a421b0b9ff06cebd4b0ae6501721ce7a53c9a8bd0e404a57a2  records/itf-w35-weston-fl-3-2026-grubor-vs-hu-r1.json
 8c82b5bf968346c16f8ed48956ab3d9dd18e02ca2c951fe0dc273aa5d6fcb9d9  records/itf-w35-weston-fl-3-2026-korpanec-davies-vs-slama-r1.json
 892ef24b8e628011608b1997b7331cb4580ff125bc5826e940c1e8afe0ef4578  records/itf-w35-weston-fl-3-2026-mcadoo-vs-gailis-r1.json
+816c81582b93f39e1ee301b7ccc37a37ab9f2ebb0e49f7bfb1a1285fd5fd528e  records/itf-w35-weston-fl-3-2026-moreno-vs-matushkina-r1.json
+29c3ae717270b8e6145acc6fbd92a447c69b4bda335d7eee00b72731e74408e7  records/itf-w35-weston-fl-3-2026-price-vs-dorner-r1.json
 ace109fea5c979febd2b618764d7d1d99c60f889166962ee24ed0290dd01d6a7  records/itf-w35-weston-fl-3-2026-reed-vs-hinojosa-gomez-r1.json
 c4adf509bdb40619b8ac1e13de9d7f14b83cbb0b5be0ffb997bddc1797f0d779  records/itf-w35-weston-fl-3-2026-sahdiieva-vs-mi-r1.json
 b65825a1e9f164a6bcf5297184ff54bc9599515931057d11b9c45e468f0ce121  records/itf-w35-weston-fl-3-2026-teixido-garcia-vs-el-jardi-r1.json
