@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1046,
+ "count": 1049,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -28324,9 +28324,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-hashimoto-vs-brumm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "362f324a4894dcc8a0e96208b5bf73f7281019732d60bbedc06b08bac807589d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -28354,9 +28354,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-hayen-vs-marysko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2cd734da52ba28f767c6a963de532c77ba8959ba8da9bf4272918061ce5b9d76",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -29579,6 +29579,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-hooper-vs-beckley-r1",
+   "state": "tba-locked",
+   "sha256": "2784364349174180fa51f3317f3c5c302eec051b2b4b799f4a8ce41370124de7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T00:10:18Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-hooper-vs-beckley",
+    "model": "v1.1-2026-12",
+    "most_likely": "Beckley in 2",
+    "most_likely_score": "",
+    "p": [
+     0.176052,
+     0.823948
+    ],
+    "players": [
+     "luke-hooper",
+     "alec-beckley"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-lawlor-vs-safonov-r1",
+   "state": "tba-locked",
+   "sha256": "decbca665183d9b1e21d20c2bcf5ba052664bae80109af9d1330bbeb7f507246",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T00:10:18Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-lawlor-vs-safonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Safonov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.263951,
+     0.736049
+    ],
+    "players": [
+     "rhys-lawlor",
+     "aristarkh-safonov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-waldner-vs-el-feky-r1",
+   "state": "tba-locked",
+   "sha256": "05fcc82850bb1144b4435d6e64bb0939c0221d72caa134c0c66176bb2da779ae",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T00:10:18Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-waldner-vs-el-feky",
+    "model": "v1.1-2026-12",
+    "most_likely": "Waldner in 2",
+    "most_likely_score": "",
+    "p": [
+     0.717791,
+     0.282209
+    ],
+    "players": [
+     "niklas-waldner",
+     "gawad-el-feky"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T12:00:00Z",
     "tour": "atp"
    }
   },
