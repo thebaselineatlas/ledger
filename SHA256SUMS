@@ -572,6 +572,7 @@ dd2e138445f527bf415629e2658846bc0c3db1a68d735fef395c1064156def9c  records/itf-m2
 ee922b9c593cc05da136b097d5461409a4bbcce39a7d0d75c71dd35eedda9ac8  records/itf-m25-singapore-2026-jeong-vs-funk-r1.json
 12a19624e63a2c2c1c06b28d077b042c75c1cec81d6eb691ac10da5281e80f38  records/itf-m25-singapore-2026-jeong-vs-lee-r1.json
 80c3b50dbe2e5734897d9186dacc5f3cccba58f704f80b0c1a4beadfc3cc9f49  records/itf-m25-singapore-2026-marterer-vs-alam-r1.json
+687ecc726a6a79fab32b47e1b7a110464c7160aec0a197725fc050ee25d8952f  records/itf-m25-singapore-2026-marterer-vs-park-r1.json
 9abedd53c4d879f0302161892d5fd22f1e6d90dfc4219d5aaa671c82b5fd38ef  records/itf-m25-singapore-2026-matsuoka-vs-mueller-r1.json
 80224f0004bd3422ed8abe421786436e27e55c9376420ec0b31bbd1466345ead  records/itf-m25-singapore-2026-mehrotra-vs-chan-yeong-r1.json
 b7362e0a9b6f0d9b9a000c658f90556b602882c52bfef1d2fe3ceb7f36e1f145  records/itf-m25-singapore-2026-ogura-vs-host-r1.json
@@ -627,9 +628,12 @@ b183187d5f30b30c8d87bb57b1060fd308529aeb96c5645ba17782ec06d1d29c  records/itf-w1
 2ef76967a4617b5787c772ac30d54bc8a69b3e8be0a7dbf0020e15af88b987d9  records/itf-w15-hua-hin-2026-jang-vs-onozawa-r1.json
 8dbff6e5708d28832c3c4bfca823c9ab7bb7a4c5f05b51b91adc0178158ee7dc  records/itf-w15-hua-hin-2026-lan-vs-lin-r1.json
 6c330b0cd67bb3c67c9bbfbf2a8c177dc39f3b3ce8940ecdd3ebd0a414012a3c  records/itf-w15-hua-hin-2026-matsumoto-vs-kuznetsova-r1.json
+00a444494b074c6c6b5c4dd59b7f5b6b6edc4d840df3bca6d12f0ea47534c837  records/itf-w15-hua-hin-2026-matsumoto-vs-lee-r1.json
 ec448c676010687b0b1d17dca38e0ea1ca0fa6f7506aeb927560e377cc80245e  records/itf-w15-hua-hin-2026-nishimoto-vs-naklo-r1.json
 18e9102355962bfd56f4951c28815f948c11c87beedc0f62db10df4c0ac19071  records/itf-w15-hua-hin-2026-nishimoto-vs-suvirdjonkova-r1.json
+0972282e2aed144abf0960dfe43261025a6948a953109b39e8548c0018701fc5  records/itf-w15-hua-hin-2026-podgorichani-vs-chanta-r1.json
 0d86313e873f40aa34c09178ecc9756846ad5622e37cb5cf58fb292c575c6940  records/itf-w15-hua-hin-2026-podgorichani-vs-vlajic-r1.json
+a2a7233a0260174768850ce7645c82abc300bdf6f279d0db3524565ea1128c8d  records/itf-w15-hua-hin-2026-varaksina-vs-lee-r1.json
 21f1b47a47415c0b1eeda76720207e286adb040391d64291bc81989e890fffb6  records/itf-w15-hua-hin-2026-wang-vs-onozawa-r1.json
 6b058092168de413dcebd89f6d9785dc65f050e23a55183588de9fad232a228f  records/itf-w15-hua-hin-2026-yodpetch-vs-yoshida-r1.json
 8c9b3576705ffbbd4cfb7ee55c66598d6d0300919c32732bfa066ed7400c8998  records/itf-w15-hua-hin-2026-yoshida-vs-kaewka-r1.json
@@ -769,8 +773,10 @@ befa4891436d839cd4419b7fcf978535b3dcc408dcd72b1cc30f9919816ebdbe  records/itf-w3
 6cd6bbe9613e76ce01acaed82587d8f2a35cc1f69336e967026ad96e03852ad7  records/itf-w35-sharm-elsheikh-3-2026-visscher-vs-vladson-r1.json
 fdfcb7ea1c836599bef071ede0ae67a54b6c7333ce3ad9f88b5d95bde27027d3  records/itf-w35-sharm-elsheikh-3-2026-zelinskaya-vs-zanolini-r1.json
 2e3c985e1d4e74d70ea0f60534443d1c932d04216b7d06f1ddd3f2be77860199  records/itf-w35-singapore-2026-aikawa-vs-hong-r1.json
+42019ec2edb73056eff75e060b8ded6f00e22d9b11ef9c265e31394a7fde85bb  records/itf-w35-singapore-2026-apisah-vs-ito-r1.json
 70187c6f47635a98092fc6139a1bac2dae68733ca549698659da45836c1d00f5  records/itf-w35-singapore-2026-chua-vs-arakawa-r1.json
 98a6792fab276d6963ff9510c564cf84ef58c4488dce65f26825562a80251798  records/itf-w35-singapore-2026-lin-vs-lim-r1.json
+538f6087ab393c10b9582cd827279f7f6d9941cca4edce51ef42893dfe5680eb  records/itf-w35-singapore-2026-lin-vs-mio-r1.json
 5974323bfde7e3946ae1f94404fe195a74c83c88f74aa0a969de723513fb8285  records/itf-w35-singapore-2026-lu-vs-im-r1.json
 d41e2637934f69eac3b1f8cae542e05df4ead52de44c7ee4b4b3a98e23346abb  records/itf-w35-singapore-2026-messerli-vs-yuan-r1.json
 c4a2a9e989c75932d619babd8bb6ba7385ec6cbd1c0560cab6587ed5b5fd8ec8  records/itf-w35-singapore-2026-mu-jie-vs-tsao-r1.json
@@ -780,6 +786,7 @@ a14463a7d0e7b858c79d1b568f3536a82d119dc5f52e5c3da1897fe55e4a007e  records/itf-w3
 4af88b7611d45e8cbc9a3957cac798f83adda03b8a6267f97871e5cb818db229  records/itf-w35-singapore-2026-sato-vs-tsao-r1.json
 f6942679c0de93b01f9f2286d46e22bead0e9012fd39edc371861935e91de895  records/itf-w35-singapore-2026-sema-vs-zolotareva-r1.json
 3c2d3eda3d41be1ad26fc174a9c720c4e14028a337f35f56a34106b087557dcc  records/itf-w35-singapore-2026-shao-vs-zolotareva-r1.json
+8aa30269572b3254514c45b02b6cb194c94116cb85d2d27ad34100015ad0ca6f  records/itf-w35-singapore-2026-shek-vs-arakawa-r1.json
 889840e10c7d0a13963bbca8788c91ec599e05fca7d72f4ff45506d0f1e9acf4  records/itf-w35-singapore-2026-shimizu-vs-ito-r1.json
 cd98ae6cd4e8d2dbc37b6a4332d3641aa2bd5c2ac265581e43c338361d0bd5bc  records/itf-w35-singapore-2026-subasic-vs-im-r1.json
 de4a44633cdab5e6a3db51e0a10e86ca5b4ce0f1a7fe6600eaf1c3c9089a26e5  records/itf-w35-singapore-2026-sun-vs-yuan-r1.json

@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1137,
+ "count": 1144,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32793,6 +32793,66 @@
    }
   },
   {
+   "name": "itf-w35-singapore-2026-apisah-vs-ito-r1",
+   "state": "tba-locked",
+   "sha256": "42019ec2edb73056eff75e060b8ded6f00e22d9b11ef9c265e31394a7fde85bb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-w35-singapore-2026-apisah-vs-ito",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.190855,
+     0.809145
+    ],
+    "players": [
+     "violet-apisah",
+     "aoi-ito"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-lin-vs-mio-r1",
+   "state": "tba-locked",
+   "sha256": "538f6087ab393c10b9582cd827279f7f6d9941cca4edce51ef42893dfe5680eb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-w35-singapore-2026-lin-vs-mio",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jun Lin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.7915,
+     0.2085
+    ],
+    "players": [
+     "yu-jun-lin",
+     "mushika-mio"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-singapore-2026-sun-vs-yuan-r1",
    "state": "tba-locked",
    "sha256": "de4a44633cdab5e6a3db51e0a10e86ca5b4ce0f1a7fe6600eaf1c3c9089a26e5",
@@ -33149,6 +33209,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-marterer-vs-park-r1",
+   "state": "tba-locked",
+   "sha256": "687ecc726a6a79fab32b47e1b7a110464c7160aec0a197725fc050ee25d8952f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-m25-singapore-2026-marterer-vs-park",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.881988,
+     0.118012
+    ],
+    "players": [
+     "maximilian-marterer",
+     "uisung-park"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
     "tour": "atp"
    }
   },
@@ -33783,6 +33873,36 @@
    }
   },
   {
+   "name": "itf-w35-singapore-2026-shek-vs-arakawa-r1",
+   "state": "tba-locked",
+   "sha256": "8aa30269572b3254514c45b02b6cb194c94116cb85d2d27ad34100015ad0ca6f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-w35-singapore-2026-shek-vs-arakawa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ying Shek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.648915,
+     0.351085
+    ],
+    "players": [
+     "cheuk-ying-shek",
+     "haruna-arakawa"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-singapore-2026-naito-vs-aikawa-r1",
    "state": "tba-locked",
    "sha256": "7584043f88d89522e3c72fa907c31abca1ebcea0fb99ef6674e4c6bbc296f883",
@@ -34023,6 +34143,66 @@
    }
   },
   {
+   "name": "itf-w15-hua-hin-2026-podgorichani-vs-chanta-r1",
+   "state": "tba-locked",
+   "sha256": "0972282e2aed144abf0960dfe43261025a6948a953109b39e8548c0018701fc5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-w15-hua-hin-2026-podgorichani-vs-chanta",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chanta in 2",
+    "most_likely_score": "",
+    "p": [
+     0.228664,
+     0.771336
+    ],
+    "players": [
+     "lidia-podgorichani",
+     "aunchisa-chanta"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-varaksina-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "a2a7233a0260174768850ce7645c82abc300bdf6f279d0db3524565ea1128c8d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-w15-hua-hin-2026-varaksina-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seo Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.23837,
+     0.76163
+    ],
+    "players": [
+     "arina-varaksina",
+     "gyeong-seo-lee"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2026-wang-vs-onozawa-r1",
    "state": "tba-locked",
    "sha256": "21f1b47a47415c0b1eeda76720207e286adb040391d64291bc81989e890fffb6",
@@ -34049,6 +34229,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-matsumoto-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "00a444494b074c6c6b5c4dd59b7f5b6b6edc4d840df3bca6d12f0ea47534c837",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T16:40:19Z",
+    "match": "itf-w15-hua-hin-2026-matsumoto-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Eun Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.326286,
+     0.673714
+    ],
+    "players": [
+     "yuka-matsumoto",
+     "ji-eun-lee"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T04:30:00Z",
     "tour": "wta"
    }
   },
