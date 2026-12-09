@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1072,
+ "count": 1075,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32070,6 +32070,96 @@
     "season": 2026,
     "start_utc": "2026-12-09T15:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-alvarado-berrospi-vs-connel-r1",
+   "state": "tba-locked",
+   "sha256": "39648e7b25451fcd3b77f74fccfe25b5fad3d6626e61fd6a9fd69e69f9ae50cf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:41:21Z",
+    "match": "itf-m15-lima-2-2026-alvarado-berrospi-vs-connel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Connel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.21202,
+     0.78798
+    ],
+    "players": [
+     "alberto-odiseo-alvarado-berrospi",
+     "james-connel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-kapasi-vs-zeitune-r1",
+   "state": "tba-locked",
+   "sha256": "301c23bdf85cdd36a01a15acad4c5047d45ad3c515dd53398aa1365cfeb5442e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:41:21Z",
+    "match": "itf-m15-lima-2-2026-kapasi-vs-zeitune",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zeitune in 2",
+    "most_likely_score": "",
+    "p": [
+     0.28466,
+     0.71534
+    ],
+    "players": [
+     "kabeer-kapasi",
+     "gonzalo-zeitune"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-moyano-vs-hernandez-r1",
+   "state": "tba-locked",
+   "sha256": "d0ca8390c5ed0d55b554464a98d444466fa56cf960a48d3a1d5e060a88d643ee",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:41:21Z",
+    "match": "itf-w15-lima-2-2026-moyano-vs-hernandez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Moyano in 2",
+    "most_likely_score": "",
+    "p": [
+     0.883525,
+     0.116475
+    ],
+    "players": [
+     "luciana-moyano",
+     "miranda-judith-hernandez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:30:00Z",
+    "tour": "wta"
    }
   },
   {
