@@ -29884,9 +29884,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-krastenova-vs-atay-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a379c279291f63428a35a64181da268bf64d041081a0b6f7ef2f9a43e6e34c7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -30484,9 +30484,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-samir-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c98bedbe5aabbd79cfbc5ef92ac4c3fd11285a841af5bcfc75b3f92bee5fd8a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -31114,9 +31114,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-mansouri-vs-bertacchi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "55e26a7599a6709750c2dcc3a6820ae4dd67c56c9acc0f14c20beb6fceb93ec4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -31144,9 +31144,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-milic-vs-lew-yan-foon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "968bb80b5b80a44a1f0122a676ea925965bd26082c28c223d270aeb7b47de963",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -31444,9 +31444,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-raynel-vs-jones-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7db130d05aaf2fc1d1d02aa0446812fa8696d181307e38b35a1f94a506991236",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -31534,9 +31534,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-gatoto-vs-jamji-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "76a2ac3280192c73bcc5944dd2035ce7a929ca22b6aa07f3c921b1d5454fdf34",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -31624,9 +31624,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-radu-vs-heinrich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d1bcc978fbc774cc690986cef11880f24ec9766f38bc1498c163c1772d67f9f4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
