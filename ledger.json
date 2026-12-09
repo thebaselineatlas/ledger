@@ -33214,9 +33214,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-baena-vs-braswell-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cbdd1702f248773143c38d636360773e038015ff15579a8bc3bac9704f2ce49f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33244,9 +33244,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-pieczkowski-vs-chlodnicki-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5811a79adfcf78b6b6abb275e8d81a1efb9037ead142161f09ce6e7f7889c7c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33484,9 +33484,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-preston-vs-djoubri-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "08d2f3f1b5f66a4273da865252ab8aa1c88153fd245e7e4bf2edb3029d237211",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -33514,9 +33514,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-kosaka-vs-tse-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "32da092f5243ed9ec2bee6164ed5723a7e8fb14d1a63a9366c4258e63d4ff76c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -33574,9 +33574,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-ohashi-vs-simes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9e1b5e950450c4896dba435f9fadd68cc134e6099bb46722843f7fccf1f1a480",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
