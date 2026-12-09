@@ -28054,9 +28054,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-maduzzi-vs-berlanga-bandera-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b706f5e16d60ec2106ba81ca627c63e522df0b27875469fcdfef7e098a9a47ca",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -30634,9 +30634,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-visscher-vs-vladson-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6cd6bbe9613e76ce01acaed82587d8f2a35cc1f69336e967026ad96e03852ad7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -30694,9 +30694,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-terentyeva-vs-martianova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9c33a8c0f74de76ee86f0c8b0fde87a158386f75f251627f9c4563f317f2d97e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -31504,9 +31504,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-corbinais-vs-dugardin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b2b75dddf36287c7ff55174fc500bf6884a16b0190020981384c64999d8e6df3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -31744,9 +31744,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-mediorreal-arias-vs-kawano-cho-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8df1a90a7835307c98e3a3010b4a7cf322305d54e6e1b34d1496b6a4d6f08e48",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -32134,9 +32134,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-leon-macchiavello-vs-valente-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8393a3eaaa941bdfe6c2b9ea9b60a17bfdcbe0c338c9e5d1dbdbd0679e0c4a24",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -33754,9 +33754,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-kolninov-vs-safonov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7aa548269b8be1b1509c4c3ef058e59dad5fd0b997dbc4707be02727e650a3d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
