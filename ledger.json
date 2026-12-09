@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1075,
+ "count": 1080,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -23914,10 +23914,10 @@
   },
   {
    "name": "la-paz-challenger-2026-jarry-vs-claverie-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "98738a6f0677cab0baa1205153bdc18e15bf480c7492901c86308809aff80e9e",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "la-paz-challenger",
     "format": "BO3",
@@ -30303,6 +30303,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-da-silva-vs-covato-r16-r1",
+   "state": "tba-locked",
+   "sha256": "0d0bc2f9cdb25282eaf482037e5d2ba2a3b07887ddb36ddb70518cc088f0bd5d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:10:18Z",
+    "match": "la-paz-challenger-2026-da-silva-vs-covato-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Covato in 2",
+    "most_likely_score": "",
+    "p": [
+     0.422348,
+     0.577652
+    ],
+    "players": [
+     "lucas-da-silva",
+     "matteo-covato"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "monastir-3-challenger-2026-bertrand-vs-pereira-r16-r1",
    "state": "tba-locked",
    "sha256": "670d88f18d927d6daf4b3ce931ae092e16eebff34bba3b60ca735beccb40bbd5",
@@ -31173,6 +31203,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-pablo-ficovich-vs-bini-r16-r1",
+   "state": "tba-locked",
+   "sha256": "c4e99b430a30f0b29981ebdd364684d6e1283d2a3aba8336fce45e2e690f9b9a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:10:18Z",
+    "match": "la-paz-challenger-2026-pablo-ficovich-vs-bini-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pablo Ficovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.779365,
+     0.220635
+    ],
+    "players": [
+     "juan-pablo-ficovich",
+     "victor-bini"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "monastir-3-challenger-2026-ajdukovic-vs-ouakaa-r16-r1",
    "state": "tba-locked",
    "sha256": "1f075a7f2d5f39ff62484e55246a975d001f18a4dc6bbc031aba6fd4a0a7c116",
@@ -31199,6 +31259,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-sebastian-osorio-vs-agamenone-r16-r1",
+   "state": "tba-locked",
+   "sha256": "41275c3eaca6a77ba1f71d862b9ed728e75f35fe8c4f14130ef4b081652e331e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:10:18Z",
+    "match": "la-paz-challenger-2026-sebastian-osorio-vs-agamenone-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agamenone in 2",
+    "most_likely_score": "",
+    "p": [
+     0.270761,
+     0.729239
+    ],
+    "players": [
+     "juan-sebastian-osorio",
+     "franco-agamenone"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:00:00Z",
     "tour": "atp"
    }
   },
@@ -32250,6 +32340,66 @@
     "season": 2026,
     "start_utc": "2026-12-09T15:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-chang-vs-fetecau-r1",
+   "state": "tba-locked",
+   "sha256": "625c73fc742a5ac4ca9ab0dace88023bea29893078004f9e398b68c6b874db07",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:10:18Z",
+    "match": "itf-w35-weston-fl-3-2026-chang-vs-fetecau",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.824726,
+     0.175274
+    ],
+    "players": [
+     "hanna-chang",
+     "irina-fetecau"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-teixido-garcia-vs-el-jardi-r1",
+   "state": "tba-locked",
+   "sha256": "b65825a1e9f164a6bcf5297184ff54bc9599515931057d11b9c45e468f0ce121",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T04:10:18Z",
+    "match": "itf-w35-weston-fl-3-2026-teixido-garcia-vs-el-jardi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aran Teixido Garcia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.844631,
+     0.155369
+    ],
+    "players": [
+     "maria-aran-teixido-garcia",
+     "diae-el-jardi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T16:00:00Z",
+    "tour": "wta"
    }
   }
  ]
