@@ -314,6 +314,7 @@ add5d232a41542f5dd716aa8ec4d40e2d788a371d72255d4d2fae37a46098f15  records/itf-m1
 79b67d7619f549af2c998f528ccdad21e6226fbfd19ae784639f5542abf8d9b9  records/itf-m15-islamabad-3-2026-tamm-vs-shoaib-r1.json
 c64bda75b8820cc5151c7ab4fd4ba4e525f18f2a9cd8138c21d726bdc503388c  records/itf-m15-lima-2-2026-albuquerque-dietrich-vs-rubini-garcia-belaunde-r1.json
 e548ee8fda01fc0a603aa92cc4ea76ab44799e0b90789098b2eec85ed656f08f  records/itf-m15-lima-2-2026-bocchi-vs-monge-r1.json
+7a8803a0bf3d904593b4961f7a6d3def63c2a451d68bcdf4d7bcb231bf84ac35  records/itf-m15-lima-2-2026-crivellaro-vs-barreiros-reyes-r1.json
 e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79  records/itf-m15-lima-2-2026-gallego-vs-rico-arias-r1.json
 7621892e80d0eeb77bf097ba738de60c50f4a10ff8687675a276eba1dde36593  records/itf-m15-lima-2-2026-gurenko-vs-ramos-r1.json
 ff17ba816d9fd4c6efd4b302e925d2daf7b75cd78c9ae033160a0f7a0ebdaee9  records/itf-m15-lima-2-2026-nakamine-vs-nannelli-r1.json
@@ -517,6 +518,7 @@ b038f0882f64ac9bc4f4663eda311ae97d20e691d2b08711a83680935141ca03  records/itf-m2
 6b294b8fac702e1a94c8ef1a5fbc797e5276523200e2239e29871ae2fa567ad9  records/itf-m25-punta-cana-2-2026-chayka-vs-zink-r1.json
 a17c002c45a3c5a1eae2eaee2b4af293967141e08b9712675418a3945d21161d  records/itf-m25-punta-cana-2-2026-cox-vs-rivera-r1.json
 75ef045d2c1039d4e00bf54952588018b0742849bfc46f279780e2c06d47cf35  records/itf-m25-punta-cana-2-2026-fabre-vs-baker-r1.json
+c040b97658e2e73327897a149967d06f8890003e1a5abe0976912d19ff72439a  records/itf-m25-punta-cana-2-2026-gakhov-vs-munoz-r1.json
 1995131497e831674ebd6358762bb9c4e6abae561e057274a71e94a8574631d0  records/itf-m25-punta-cana-2-2026-george-vs-papa-r1.json
 ff48fd9025b54bbd14f78056488e435d9552763abb07018b808ec116f40eec74  records/itf-m25-punta-cana-2-2026-lynch-vs-dlimi-r1.json
 5da7df5425dc5e0eaf6d1562d91cc5d939a8d2d3aa86e84bec778d5776550f77  records/itf-m25-punta-cana-2-2026-sanders-vs-ahouda-r1.json
@@ -696,13 +698,16 @@ c121096dacbe760e94ba9723a05d3ce8debf28b430c3ba44d74fc855de4a3727  records/itf-w3
 548e1cf702ab99a2aec2f0b5828f41e7cc1f1b87b39186f1a45fb48db1059082  records/itf-w35-boca-raton-fl-4-2026-vozniak-vs-sahdiieva-r1.json
 8b1de2fcc88fa9b26157c5406799505ad867dbf8691e0253165004e65a14e22f  records/itf-w35-sharm-elsheikh-3-2026-claeys-vs-alhussein-abdel-aziz-r1.json
 4ac70577bfb7f8580b819c7475b63e6111245eb3f3ea28e44763030c4941be92  records/itf-w35-sharm-elsheikh-3-2026-ezzat-vs-perapekhina-r1.json
+c9f6eb17cda7c9081ed7f29a42057c2f1f0aa269d6973c8f8c6f5a9274c7b1bc  records/itf-w35-sharm-elsheikh-3-2026-kucikova-vs-sedysheva-r1.json
 9007e0f58bd60a7055952e89b4955377eb94c415209aefd49d1c9e1f310daf07  records/itf-w35-sharm-elsheikh-3-2026-kujovic-vs-ziatdinova-r1.json
 96dc8f519af16fcd42db013aaadb4f5e14ea5df1d368030876fb3552247761fa  records/itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-snigireva-r1.json
 8444721dfac424c3213bb8aed2f31b3ee9eeed88b8a3d72ad3635a482bcc7806  records/itf-w35-sharm-elsheikh-3-2026-miron-vs-bartone-r1.json
 3575753c605e0feb01435eea80fef18cef1628e2abf7ec89c66d11358eed320d  records/itf-w35-sharm-elsheikh-3-2026-reguer-vs-milovanova-r1.json
 b3aa0ee5a228bb98e1bd6797b5144074475865bcf46f26d5464aa25b0322bd62  records/itf-w35-sharm-elsheikh-3-2026-ricci-vs-daems-r1.json
+0746bd77a3f77c4f1c353078e5b0fcf8eaaef48a382e5df9d14bf0d5d37c87b2  records/itf-w35-sharm-elsheikh-3-2026-rothensteiner-vs-ma-r1.json
 c98bedbe5aabbd79cfbc5ef92ac4c3fd11285a841af5bcfc75b3f92bee5fd8a8  records/itf-w35-sharm-elsheikh-3-2026-samir-vs-lee-r1.json
 befa4891436d839cd4419b7fcf978535b3dcc408dcd72b1cc30f9919816ebdbe  records/itf-w35-sharm-elsheikh-3-2026-szczerek-vs-rutlauka-r1.json
+3371b1bc1948ec69dfdd83f2eccf4d2612873fe6ac60a82dff61eabfb07247f3  records/itf-w35-sharm-elsheikh-3-2026-taraba-wallberg-vs-ewald-r1.json
 9c33a8c0f74de76ee86f0c8b0fde87a158386f75f251627f9c4563f317f2d97e  records/itf-w35-sharm-elsheikh-3-2026-terentyeva-vs-martianova-r1.json
 9e2623e9b9e88cb5a325794157c511d94e1f8294df1edb7eb4a8c715b5237a5b  records/itf-w35-sharm-elsheikh-3-2026-tupitsyna-vs-kartseva-r1.json
 6cd6bbe9613e76ce01acaed82587d8f2a35cc1f69336e967026ad96e03852ad7  records/itf-w35-sharm-elsheikh-3-2026-visscher-vs-vladson-r1.json

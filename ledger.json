@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1057,
+ "count": 1062,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -27693,6 +27693,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-2-2026-gakhov-vs-munoz-r1",
+   "state": "tba-locked",
+   "sha256": "c040b97658e2e73327897a149967d06f8890003e1a5abe0976912d19ff72439a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:10:36Z",
+    "match": "itf-m25-punta-cana-2-2026-gakhov-vs-munoz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.986044,
+     0.013956
+    ],
+    "players": [
+     "ivan-gakhov",
+     "enmanuel-munoz"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2-2026-torres-vs-bertran-r1",
    "state": "tba-locked",
    "sha256": "281de6701dd3d69aa71549316e562ef337d3f18be48adb250e30dae5fc12f14e",
@@ -30693,6 +30723,96 @@
    }
   },
   {
+   "name": "itf-w35-sharm-elsheikh-3-2026-kucikova-vs-sedysheva-r1",
+   "state": "tba-locked",
+   "sha256": "c9f6eb17cda7c9081ed7f29a42057c2f1f0aa269d6973c8f8c6f5a9274c7b1bc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:10:36Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-kucikova-vs-sedysheva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sedysheva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.266128,
+     0.733872
+    ],
+    "players": [
+     "kiara-nina-kucikova",
+     "anna-sedysheva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-rothensteiner-vs-ma-r1",
+   "state": "tba-locked",
+   "sha256": "0746bd77a3f77c4f1c353078e5b0fcf8eaaef48a382e5df9d14bf0d5d37c87b2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:10:36Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-rothensteiner-vs-ma",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.020713,
+     0.979287
+    ],
+    "players": [
+     "liel-rothensteiner",
+     "connie-ma"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-taraba-wallberg-vs-ewald-r1",
+   "state": "tba-locked",
+   "sha256": "3371b1bc1948ec69dfdd83f2eccf4d2612873fe6ac60a82dff61eabfb07247f3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:10:36Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-taraba-wallberg-vs-ewald",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ewald in 2",
+    "most_likely_score": "",
+    "p": [
+     0.436567,
+     0.563433
+    ],
+    "players": [
+     "nellie-taraba-wallberg",
+     "weronika-ewald"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-mchugh-vs-rottoli-r16-r1",
    "state": "tba-locked",
    "sha256": "dce1aa83d7dfe6a01b063d6c70b9354ece145ba396cd21c01451d2fb6bad174e",
@@ -31709,6 +31829,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-crivellaro-vs-barreiros-reyes-r1",
+   "state": "tba-locked",
+   "sha256": "7a8803a0bf3d904593b4961f7a6d3def63c2a451d68bcdf4d7bcb231bf84ac35",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T02:10:36Z",
+    "match": "itf-m15-lima-2-2026-crivellaro-vs-barreiros-reyes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Crivellaro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.802947,
+     0.197053
+    ],
+    "players": [
+     "gabriele-crivellaro",
+     "mateo-barreiros-reyes"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T14:00:00Z",
     "tour": "atp"
    }
   }
