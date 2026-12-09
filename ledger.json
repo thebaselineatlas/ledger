@@ -26854,9 +26854,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-bailly-vs-koizumi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a11d84cc1ef1908be2cd3a040333bafea313551698f839a008a787b747775aaa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -27094,9 +27094,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-mu-jie-vs-tsao-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c4a2a9e989c75932d619babd8bb6ba7385ec6cbd1c0560cab6587ed5b5fd8ec8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
