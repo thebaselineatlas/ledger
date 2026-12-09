@@ -29254,9 +29254,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-obradovic-vs-borisiouk-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b576145c2dd520dc9edd4e7a60ed5711ce076aed418db06013a047a98e02c5f4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
