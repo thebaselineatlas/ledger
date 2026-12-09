@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1193,
+ "count": 1194,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32494,9 +32494,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-de-camargo-silva-vs-carballo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "84142a00b1ee818e741e781721474ffd6d87f47c70adcbaa2fa088c76a71481a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -32674,9 +32674,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-xu-vs-leslie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1ea1bd0a433502601c37a1473e0eebdc13d1b82db2f1daa060570df6442ab571",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -35759,6 +35759,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-chang-vs-hu-r1",
+   "state": "tba-locked",
+   "sha256": "2c7100ffc322fb18cf5a92bdd69cee958f81feeccd95e3bde31c10f84095fb62",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T21:55:21Z",
+    "match": "itf-w35-weston-fl-3-2026-chang-vs-hu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.684018,
+     0.315982
+    ],
+    "players": [
+     "hanna-chang",
+     "victoria-hu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T00:00:00Z",
     "tour": "wta"
    }
   },
