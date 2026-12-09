@@ -26344,9 +26344,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-vishenchuk-vishenko-vs-hamza-reguig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b6dbf1e52ed4ed746ce57803128e711b4c4bf65fe1a4f797edfa8f1f65d5fdd3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -26794,9 +26794,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-ivanov-vs-alkotop-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8113f622fc0d662e8fedeefcc14236e3cdf848e6158b24ac180aef1e9ab909eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -27034,9 +27034,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-aikawa-vs-hong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2e3c985e1d4e74d70ea0f60534443d1c932d04216b7d06f1ddd3f2be77860199",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -27124,9 +27124,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-ng-vs-shao-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "874408251cc814aab97fddb89a61477c56d0673c04531f2768e01927651be5f1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -29824,9 +29824,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-stabauer-vs-hejtmanek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7cd31474f2a1a73fa5fee01abadf9a1de9ccdcb5d8d0ccaffe207c7f2a395e86",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -30034,9 +30034,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-ciavarella-vs-rispoli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4c850f008347922607d0630665fb5dfba4bf733f0dd5b1b41d5672d1c68fcb51",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -30094,9 +30094,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-todoran-vs-michalik-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d943182373375f1a43fd81d0082ac61a740d0045753db17c66fcee1f4630d11f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
