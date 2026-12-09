@@ -29764,9 +29764,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-diaz-adrover-vs-babel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4c69280805c44c9255653c7dab8b35b982224e97772c868361d541959e96d40e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
