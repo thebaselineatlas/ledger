@@ -28804,9 +28804,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-roberts-vs-beamish-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a291753d453c421e2c9e08ab2f7e346c9e23375eea5adf911841db5c2b29e2eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
