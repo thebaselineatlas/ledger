@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1102,
+ "count": 1104,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26554,9 +26554,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-iutkin-vs-shoaib-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b99ee869dbcd0a8e7373f0eb9871c645791c0ba1a4898133fb26716e9d80ee23",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -26824,9 +26824,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-kirkin-vs-dolzhenkov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "933d844c1cc3bdb4f6c64767a214cf55e41c0aa88873d56211ef3955432da62c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -27064,9 +27064,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-chua-vs-arakawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "70187c6f47635a98092fc6139a1bac2dae68733ca549698659da45836c1d00f5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -29074,9 +29074,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-arifullina-vs-zhang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "269abd0d3963cf125630f1f1aa903264111a0b056d913a122ec4774b59ea0e9e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -33059,6 +33059,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T18:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-mulville-vs-evtimova-r1",
+   "state": "tba-locked",
+   "sha256": "0574d1765bb8f3e47abac4d885b5758e505146db667ad18627a9f766da77f2dd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T07:40:17Z",
+    "match": "itf-w35-weston-fl-3-2026-mulville-vs-evtimova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mulville in 2",
+    "most_likely_score": "",
+    "p": [
+     0.785198,
+     0.214802
+    ],
+    "players": [
+     "victoria-mulville",
+     "dia-evtimova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T19:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-preston-vs-djoubri-r1",
+   "state": "tba-locked",
+   "sha256": "08d2f3f1b5f66a4273da865252ab8aa1c88153fd245e7e4bf2edb3029d237211",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T07:40:17Z",
+    "match": "itf-w35-weston-fl-3-2026-preston-vs-djoubri",
+    "model": "v1.1-2026-12",
+    "most_likely": "Preston in 2",
+    "most_likely_score": "",
+    "p": [
+     0.723678,
+     0.276322
+    ],
+    "players": [
+     "janae-preston",
+     "salma-djoubri"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T19:30:00Z",
     "tour": "wta"
    }
   }
