@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1149,
+ "count": 1150,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -27274,9 +27274,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-burgic-vs-ivanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "13f1cddc7dc2b5b46f36c82692a3c35c6cf36a98f0affa41938b9a564ffc9181",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -27334,9 +27334,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-slama-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c82b5bf968346c16f8ed48956ab3d9dd18e02ca2c951fe0dc273aa5d6fcb9d9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -27364,9 +27364,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-mcadoo-vs-gailis-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "892ef24b8e628011608b1997b7331cb4580ff125bc5826e940c1e8afe0ef4578",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -27694,9 +27694,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-gakhov-vs-munoz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c040b97658e2e73327897a149967d06f8890003e1a5abe0976912d19ff72439a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -28084,9 +28084,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-martinez-cirez-vs-vaissaud-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e4b7b4d2fc955161f7c8add3358763fdae83402b828b6a311d69af160d489fb2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -28114,9 +28114,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-scott-vs-strakhova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c69f148739ff5252f23771e04e1e1ab92c5deaa8cfef9d4b2db9161246f1302e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -31384,9 +31384,9 @@
   },
   {
    "name": "la-paz-challenger-2026-sebastian-osorio-vs-agamenone-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "41275c3eaca6a77ba1f71d862b9ed728e75f35fe8c4f14130ef4b081652e331e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -31864,9 +31864,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "34e7c313a0a5e4ae9e57e3319a14fd3285d87efc0652be21ee966217cefac2f8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -31894,9 +31894,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-reichel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4c2815684025f3fec167efa3b2d62532dac3eb451c5b74625e771e420da06a09",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -32044,9 +32044,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-higuita-barraza-vs-guapindaia-soares-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "962e871ff800d0cfa3a3f4ab3cb39f2737ff06b147ff0650c64aa8e077ac762a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -32344,9 +32344,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-lopez-vs-trujillo-hernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1e05bc774c6ce5bd8e53cc0765558ab9796303068dac42a0f021e1d03c51393e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -34350,6 +34350,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T04:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-cherie-ligniere-vs-duran-r1",
+   "state": "tba-locked",
+   "sha256": "db9fbefcf8ff9ac90b22d77b85bb1c3d54f720e7273cf1b5aed01c7d7d49ad68",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T18:10:42Z",
+    "match": "itf-m25-islamabad-2026-cherie-ligniere-vs-duran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cherie Ligniere in 2",
+    "most_likely_score": "",
+    "p": [
+     0.947419,
+     0.052581
+    ],
+    "players": [
+     "edoardo-cherie-ligniere",
+     "cemil-tugra-duran"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T06:00:00Z",
+    "tour": "atp"
    }
   },
   {
