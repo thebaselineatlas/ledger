@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1160,
+ "count": 1172,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -27994,9 +27994,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-garcia-vs-rus-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a016e6e4f15914117d66322026e04d757a669449a5eeb973ff3b810e0c6d994a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -32374,9 +32374,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-alvarado-berrospi-vs-connel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "39648e7b25451fcd3b77f74fccfe25b5fad3d6626e61fd6a9fd69e69f9ae50cf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -32974,9 +32974,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-latak-vs-exsted-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fde72542f39123189957e5aac880d8e1f76fdcbd79056f044ee2a8e05e965418",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -34473,6 +34473,36 @@
    }
   },
   {
+   "name": "itf-w35-sharm-elsheikh-3-2026-perapekhina-vs-zanolini-r1",
+   "state": "tba-locked",
+   "sha256": "c95158a17048905c4c8899a93f61d5f350eb9f4304cb6c72c223025661148eeb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:23Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-perapekhina-vs-zanolini",
+    "model": "v1.1-2026-12",
+    "most_likely": "Perapekhina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.819598,
+     0.180402
+    ],
+    "players": [
+     "yuliya-perapekhina",
+     "camilla-zanolini"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2026-wang-vs-onozawa-r1",
    "state": "tba-locked",
    "sha256": "21f1b47a47415c0b1eeda76720207e286adb040391d64291bc81989e890fffb6",
@@ -34559,6 +34589,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-bartone-vs-alhussein-abdel-aziz-r1",
+   "state": "tba-locked",
+   "sha256": "870cdd91feac3a7e3afe29292d49a24a03f2c37db3ddef607b58be5926c5db67",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:23Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-bartone-vs-alhussein-abdel-aziz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alhussein Abdel Aziz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.441961,
+     0.558039
+    ],
+    "players": [
+     "kamilla-bartone",
+     "lamis-alhussein-abdel-aziz"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
     "tour": "wta"
    }
   },
@@ -34799,6 +34859,306 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-terentyeva-r1",
+   "state": "tba-locked",
+   "sha256": "6b0291ac62733a144ebdc860e4107dd7fcdd231e6d9b2b12bb2942bd1af3796f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:23Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-terentyeva",
+    "model": "v1.1-2026-12",
+    "most_likely": "2001 Kuzmova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.793475,
+     0.206525
+    ],
+    "players": [
+     "katarina-2001-kuzmova",
+     "alisa-terentyeva"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-vladson-vs-rutlauka-r1",
+   "state": "tba-locked",
+   "sha256": "68b0100799655001288802c8be950a8d9937deb44866e903e60ae45bc90d92bf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:23Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-vladson-vs-rutlauka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vladson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.740121,
+     0.259879
+    ],
+    "players": [
+     "laima-vladson",
+     "sabine-rutlauka"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-waldner-r1",
+   "state": "tba-locked",
+   "sha256": "70488366c5d1f4de15f6f2cb418af50ec638e738f036fbeb4085330ef9039231",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-waldner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purtseladze in 2",
+    "most_likely_score": "",
+    "p": [
+     0.758131,
+     0.241869
+    ],
+    "players": [
+     "saba-purtseladze",
+     "niklas-waldner"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-safonov-vs-beckley-r1",
+   "state": "tba-locked",
+   "sha256": "5ee5c0f7d2fc484b1b48dae38f6b28e57e14eb53a0500eb0d2a267085e19722c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-safonov-vs-beckley",
+    "model": "v1.1-2026-12",
+    "most_likely": "Safonov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.514098,
+     0.485902
+    ],
+    "players": [
+     "aristarkh-safonov",
+     "alec-beckley"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-schlossmann-vs-dzhavakian-r1",
+   "state": "tba-locked",
+   "sha256": "bb456f10b75991cf8c0423a035e604c790a0bfedb1e97cceda2d9665c1fa6c55",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-schlossmann-vs-dzhavakian",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dzhavakian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.427781,
+     0.572219
+    ],
+    "players": [
+     "frederic-schlossmann",
+     "yurii-dzhavakian"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-sciahbasi-vs-senn-r1",
+   "state": "tba-locked",
+   "sha256": "a3060ad984ad43e24ea21a5dd7bac2ede9854e42862eb1696461df7f8b600cfa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-sciahbasi-vs-senn",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sciahbasi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.717355,
+     0.282645
+    ],
+    "players": [
+     "matteo-sciahbasi",
+     "nicola-senn"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-ma-vs-ewald-r1",
+   "state": "tba-locked",
+   "sha256": "fca68c2ce1a32f680f4f4d0e752c22ada0e0b9589a1446ef96fae3410f964b61",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-ma-vs-ewald",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.762924,
+     0.237076
+    ],
+    "players": [
+     "connie-ma",
+     "weronika-ewald"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-mi-r1",
+   "state": "tba-locked",
+   "sha256": "aa1b0a53e3619811d8f33096541b45585947d57b7aa1c273ce8073d52d5d7959",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-mi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.319958,
+     0.680042
+    ],
+    "players": [
+     "allegra-korpanec-davies",
+     "lan-mi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T00:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-ricci-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "1dde378c27ae1846b5cf449e455345ffa23a8e536a52b75de485072029131f83",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-ricci-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ricci in 2",
+    "most_likely_score": "",
+    "p": [
+     0.534184,
+     0.465816
+    ],
+    "players": [
+     "beatrice-ricci",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-samir-vs-sedysheva-r1",
+   "state": "tba-locked",
+   "sha256": "0b697d75f14e9d5246219b81617677f9e1f741e832d23ae0753e83f256d4fb12",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T20:10:22Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-samir-vs-sedysheva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Samir in 2",
+    "most_likely_score": "",
+    "p": [
+     0.788268,
+     0.211732
+    ],
+    "players": [
+     "sandra-samir",
+     "anna-sedysheva"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T08:00:00Z",
     "tour": "wta"
    }
   }
