@@ -26974,9 +26974,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-weber-vs-thadpong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "103c5c5cae89babe51630870a5a49fe3da448ebbf02a74b8380ac2822b0f7cd0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
