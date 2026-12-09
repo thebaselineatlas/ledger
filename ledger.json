@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1087,
+ "count": 1092,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32313,6 +32313,66 @@
    }
   },
   {
+   "name": "itf-m15-lima-2-2026-darderi-vs-plunger-r1",
+   "state": "tba-locked",
+   "sha256": "acb07c764eb06f19f2ae8d99b905c6de2336487aaaac50412c7035c383ad8816",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:10:18Z",
+    "match": "itf-m15-lima-2-2026-darderi-vs-plunger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Plunger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.17554,
+     0.82446
+    ],
+    "players": [
+     "vito-antonio-darderi",
+     "manuel-plunger"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-de-camargo-silva-vs-carballo-r1",
+   "state": "tba-locked",
+   "sha256": "84142a00b1ee818e741e781721474ffd6d87f47c70adcbaa2fa088c76a71481a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:10:18Z",
+    "match": "itf-m15-lima-2-2026-de-camargo-silva-vs-carballo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carballo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.44736,
+     0.55264
+    ],
+    "players": [
+     "de-camargo-silva-a",
+     "mateo-carballo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-lima-2-2026-moyano-vs-hernandez-r1",
    "state": "tba-locked",
    "sha256": "d0ca8390c5ed0d55b554464a98d444466fa56cf960a48d3a1d5e060a88d643ee",
@@ -32339,6 +32399,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-catanzarite-vs-sfilio-r1",
+   "state": "tba-locked",
+   "sha256": "6e84adb094b052d6cb3a3903bd192e4e0df9c3db028ba0bc491b8f65ac2da8ff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:10:18Z",
+    "match": "itf-w15-lima-2-2026-catanzarite-vs-sfilio",
+    "model": "v1.1-2026-12",
+    "most_likely": "Catanzarite in 2",
+    "most_likely_score": "",
+    "p": [
+     0.913259,
+     0.086741
+    ],
+    "players": [
+     "ava-catanzarite",
+     "tania-sfilio"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-gabriel-vs-madrid-rocca-r1",
+   "state": "tba-locked",
+   "sha256": "2b211716c97d311fcb1d12b1cfd933bfd19bc5f6fcc044d058547fd78e37587d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:10:18Z",
+    "match": "itf-w15-lima-2-2026-gabriel-vs-madrid-rocca",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gabriel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.90317,
+     0.09683
+    ],
+    "players": [
+     "anais-gabriel",
+     "maria-sofia-madrid-rocca"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-sousa-salazar-vs-el-aouni-r1",
+   "state": "tba-locked",
+   "sha256": "bda9c26163549eba421dd3e237f147c94e8fcfbd94b25d1e3f45eb51b21d8663",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:10:18Z",
+    "match": "itf-w15-lima-2-2026-sousa-salazar-vs-el-aouni",
+    "model": "v1.1-2026-12",
+    "most_likely": "El Aouni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.081389,
+     0.918611
+    ],
+    "players": [
+     "natalia-sousa-salazar",
+     "aya-el-aouni"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:00:00Z",
     "tour": "wta"
    }
   },
