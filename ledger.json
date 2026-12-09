@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1100,
+ "count": 1102,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32549,6 +32549,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-fernandez-vs-zharkikh-r1",
+   "state": "tba-locked",
+   "sha256": "d2d1e280ed0e9f8d4499faf3dd77c540a3a11413f02cf6a9ef91ebd8e6576f87",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T06:40:30Z",
+    "match": "itf-w15-lima-2-2026-fernandez-vs-zharkikh",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jolie Fernandez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.562515,
+     0.437485
+    ],
+    "players": [
+     "bianca-jolie-fernandez",
+     "mariya-zharkikh"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T18:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-xu-vs-leslie-r1",
+   "state": "tba-locked",
+   "sha256": "1ea1bd0a433502601c37a1473e0eebdc13d1b82db2f1daa060570df6442ab571",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T06:40:30Z",
+    "match": "itf-w15-lima-2-2026-xu-vs-leslie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Xu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.580393,
+     0.419607
+    ],
+    "players": [
+     "annabele-xu",
+     "gabrielle-leslie"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T18:30:00Z",
     "tour": "wta"
    }
   },
