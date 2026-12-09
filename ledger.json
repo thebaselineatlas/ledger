@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1144,
+ "count": 1147,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -33813,6 +33813,36 @@
    }
   },
   {
+   "name": "itf-m25-islamabad-2026-qabazard-vs-yilmaz-r1",
+   "state": "tba-locked",
+   "sha256": "7c61a5b76a751bc819fffbfdc7a5b6f6413fdd80783c43d18809e34da45b9b7e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T17:10:19Z",
+    "match": "itf-m25-islamabad-2026-qabazard-vs-yilmaz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yilmaz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.260009,
+     0.739991
+    ],
+    "players": [
+     "essa-qabazard",
+     "kerem-yilmaz"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-singapore-2026-bailly-vs-gogineni-r1",
    "state": "tba-locked",
    "sha256": "4a828c8e3cb42bd8c60476ac2a8002d012d5b7f6b8e2beb146f8e09219e2bf3d",
@@ -33873,6 +33903,36 @@
    }
   },
   {
+   "name": "itf-m25-islamabad-2026-kirkin-vs-murtaza-r1",
+   "state": "tba-locked",
+   "sha256": "fc9c653727ea12ffd6352c355f205d249c38b6e295c4940f1ee0b0e05d392358",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T17:10:19Z",
+    "match": "itf-m25-islamabad-2026-kirkin-vs-murtaza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kirkin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.930851,
+     0.069149
+    ],
+    "players": [
+     "ergi-kirkin",
+     "muzammil-murtaza"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-singapore-2026-shek-vs-arakawa-r1",
    "state": "tba-locked",
    "sha256": "8aa30269572b3254514c45b02b6cb194c94116cb85d2d27ad34100015ad0ca6f",
@@ -33930,6 +33990,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T02:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-tamm-vs-asaba-r1",
+   "state": "tba-locked",
+   "sha256": "cd64644b868c2c8a33914b7f1937ad4d96bce158f4d431b3ab56e9e1d592637d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T17:10:19Z",
+    "match": "itf-m25-islamabad-2026-tamm-vs-asaba",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.831902,
+     0.168098
+    ],
+    "players": [
+     "kristjan-tamm",
+     "abraham-asaba"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T05:00:00Z",
+    "tour": "atp"
    }
   },
   {
