@@ -24574,9 +24574,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-wiskandt-vs-ursu-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1a5c490ffe335c653a5a462b351435bb1db1ff2fcab2c4ad32e69ed52caae537",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -30544,9 +30544,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-miron-vs-bartone-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8444721dfac424c3213bb8aed2f31b3ee9eeed88b8a3d72ad3635a482bcc7806",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
