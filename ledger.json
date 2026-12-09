@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1126,
+ "count": 1129,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -29224,9 +29224,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-karol-vs-ghibaudo-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6d9e0d1322a349a108fc0c2536a61ad79314de0f5f245515711350338e73b3c8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -32643,6 +32643,36 @@
    }
   },
   {
+   "name": "itf-m25-singapore-2026-chang-vs-matsuoka-r1",
+   "state": "tba-locked",
+   "sha256": "dd2e138445f527bf415629e2658846bc0c3db1a68d735fef395c1064156def9c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T14:40:24Z",
+    "match": "itf-m25-singapore-2026-chang-vs-matsuoka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.689547,
+     0.310453
+    ],
+    "players": [
+     "alexander-chang",
+     "shu-matsuoka"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-singapore-2026-jeong-vs-funk-r1",
    "state": "tba-locked",
    "sha256": "ee922b9c593cc05da136b097d5461409a4bbcce39a7d0d75c71dd35eedda9ac8",
@@ -33633,6 +33663,36 @@
    }
   },
   {
+   "name": "itf-m25-singapore-2026-bailly-vs-gogineni-r1",
+   "state": "tba-locked",
+   "sha256": "4a828c8e3cb42bd8c60476ac2a8002d012d5b7f6b8e2beb146f8e09219e2bf3d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T14:40:24Z",
+    "match": "itf-m25-singapore-2026-bailly-vs-gogineni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gogineni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.391177,
+     0.608823
+    ],
+    "players": [
+     "pierre-yves-bailly",
+     "vignesh-gogineni"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hamilton-2026-lahey-vs-muramatsu-r1",
    "state": "tba-locked",
    "sha256": "16f10c6c671c8963ea9a6242203d7239b4a8e1c637de44777d0bbca57161e911",
@@ -33659,6 +33719,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T23:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-naito-vs-aikawa-r1",
+   "state": "tba-locked",
+   "sha256": "7584043f88d89522e3c72fa907c31abca1ebcea0fb99ef6674e4c6bbc296f883",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T14:40:24Z",
+    "match": "itf-w35-singapore-2026-naito-vs-aikawa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.73446,
+     0.26554
+    ],
+    "players": [
+     "yuki-naito",
+     "mayuka-aikawa"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T02:30:00Z",
     "tour": "wta"
    }
   },
