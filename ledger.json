@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1092,
+ "count": 1094,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26884,9 +26884,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-car-vs-gogineni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bdfc4c3a56009c2156ea66e5f7320fcce9cd771a0310f05273114edb2d838399",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -28534,9 +28534,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-dellavedova-vs-delage-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9f360b52fab78fcff2c827d180cb8b50e157dc632170150429f3b97fdac8c742",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -28834,9 +28834,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-werner-vs-bradshaw-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "688aeb55e4f0d46efd7ce87874ee90e2692fa74576328ae8cdc7cec492f6a907",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -28864,9 +28864,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-uchiyama-vs-bax-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b189b0b1793442f7cb2a958ad31a6dbebdf5d44becd901cb7b1cc1a709c1a31a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -28954,9 +28954,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-muramatsu-vs-yang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7b9c39df96deb474cd4f02c3dca7f43db005dfeb269951612902b4ca88e65599",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -29044,9 +29044,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-yodpetch-vs-yoshida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6b058092168de413dcebd89f6d9785dc65f050e23a55183588de9fad232a228f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -30843,6 +30843,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-ganesan-r16-r1",
+   "state": "tba-locked",
+   "sha256": "b6b6d88f0422427cde54d2983814c886035aa48fb2aaa19553f0f57e0d7da55a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:40:22Z",
+    "match": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-ganesan-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carlos Alvarez Valdes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.734966,
+     0.265034
+    ],
+    "players": [
+     "luis-carlos-alvarez-valdes",
+     "adhithya-ganesan"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-mchugh-vs-rottoli-r16-r1",
    "state": "tba-locked",
    "sha256": "dce1aa83d7dfe6a01b063d6c70b9354ece145ba396cd21c01451d2fb6bad174e",
@@ -31859,6 +31889,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-melato-vs-de-mattos-silva-r1",
+   "state": "tba-locked",
+   "sha256": "1f62ad79f93c16338f602fb0a645c99912019e95c6c6bb78b3fb9155e2cf5684",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T05:40:22Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-melato-vs-de-mattos-silva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Melato in 2",
+    "most_likely_score": "",
+    "p": [
+     0.673307,
+     0.326693
+    ],
+    "players": [
+     "bruna-melato",
+     "isabela-de-mattos-silva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T17:30:00Z",
     "tour": "wta"
    }
   },
