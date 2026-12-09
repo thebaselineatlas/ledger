@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1205,
+ "count": 1206,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32644,9 +32644,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-sousa-salazar-vs-el-aouni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bda9c26163549eba421dd3e237f147c94e8fcfbd94b25d1e3f45eb51b21d8663",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -36149,6 +36149,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-burgic-vs-bohrer-martins-r1",
+   "state": "tba-locked",
+   "sha256": "2cd050b87ba0705001c8afa4f84ccb87fdc693c8fc3c5bd38e264cc69483ea1c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T22:26:27Z",
+    "match": "itf-w35-weston-fl-3-2026-burgic-vs-bohrer-martins",
+    "model": "v1.1-2026-12",
+    "most_likely": "Burgic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.542008,
+     0.457992
+    ],
+    "players": [
+     "ema-burgic",
+     "carolina-bohrer-martins"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T00:00:00Z",
     "tour": "wta"
    }
   }
