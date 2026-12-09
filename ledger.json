@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1066,
+ "count": 1072,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -26914,9 +26914,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-marterer-vs-alam-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "80c3b50dbe2e5734897d9186dacc5f3cccba58f704f80b0c1a4beadfc3cc9f49",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -26944,9 +26944,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-mehrotra-vs-chan-yeong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "80224f0004bd3422ed8abe421786436e27e55c9376420ec0b31bbd1466345ead",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -27004,9 +27004,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-wong-vs-park-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aef6d722cb2e5128a4782b66e114417e83307f7202cf3c55e7985aa3bba07821",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -28714,9 +28714,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-brown-vs-shearer-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "71f833306e1667b3af911c812b3452245d9b96e6cae958af70c32dbb5b56a2ed",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -31833,6 +31833,66 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-chopra-vs-emanuel-ambrogi-r16-r1",
+   "state": "tba-locked",
+   "sha256": "3b163ac5e5de185bd77096d1b8c10d5444907755cbf178bc7f941b60eca0b3a9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:10:25Z",
+    "match": "la-paz-challenger-2026-chopra-vs-emanuel-ambrogi-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Emanuel Ambrogi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.303706,
+     0.696294
+    ],
+    "players": [
+     "keshav-chopra",
+     "luciano-emanuel-ambrogi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-aboian-vs-fernandez-r16-r1",
+   "state": "tba-locked",
+   "sha256": "b75c99c585f14225f9593de05f345f2bb076a89873e5616e0bbed51486a3bb38",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:10:25Z",
+    "match": "la-paz-challenger-2026-aboian-vs-fernandez-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aboian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.874941,
+     0.125059
+    ],
+    "players": [
+     "valerio-aboian",
+     "bruno-fernandez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-santiago-2026-giamichelle-vs-torrealba-r1",
    "state": "tba-locked",
    "sha256": "e4d9f7979ecb139d1f7bb6d936ac4a391bf64fb8f196c8b5f6f3e0a416ec8c1b",
@@ -31979,6 +32039,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-09T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-lopez-vs-trujillo-hernandez-r1",
+   "state": "tba-locked",
+   "sha256": "1e05bc774c6ce5bd8e53cc0765558ab9796303068dac42a0f021e1d03c51393e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:10:25Z",
+    "match": "itf-m15-lima-2-2026-lopez-vs-trujillo-hernandez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lopez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.922066,
+     0.077934
+    ],
+    "players": [
+     "noah-lopez",
+     "juan-esteban-trujillo-hernandez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-johnson-vs-fellows-r1",
+   "state": "tba-locked",
+   "sha256": "623d92f369eba4c3e4e8eb15c93833c0c20713f4d03b3d0d68855d1996acdb7e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:10:25Z",
+    "match": "itf-m15-san-diego-ca-3-2026-johnson-vs-fellows",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johnson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.796844,
+     0.203156
+    ],
+    "players": [
+     "andrew-johnson",
+     "jake-fellows"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-latak-vs-exsted-r1",
+   "state": "tba-locked",
+   "sha256": "fde72542f39123189957e5aac880d8e1f76fdcbd79056f044ee2a8e05e965418",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:10:25Z",
+    "match": "itf-m15-san-diego-ca-3-2026-latak-vs-exsted",
+    "model": "v1.1-2026-12",
+    "most_likely": "Exsted in 2",
+    "most_likely_score": "",
+    "p": [
+     0.27296,
+     0.72704
+    ],
+    "players": [
+     "marcel-latak",
+     "maxwell-exsted"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-ngounoue-vs-kleege-r1",
+   "state": "tba-locked",
+   "sha256": "86f60e14e380c8ffb4cbaa6e0966db4c77b6f53ef1a7b2a96fdcc6c5a167baae",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-09T03:10:25Z",
+    "match": "itf-m15-san-diego-ca-3-2026-ngounoue-vs-kleege",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aubriel Ngounoue in 2",
+    "most_likely_score": "",
+    "p": [
+     0.79803,
+     0.20197
+    ],
+    "players": [
+     "carel-aubriel-ngounoue",
+     "william-kleege"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-09T15:00:00Z",
     "tour": "atp"
    }
   }
