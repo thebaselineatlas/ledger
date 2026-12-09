@@ -23734,9 +23734,9 @@
   },
   {
    "name": "la-paz-challenger-2026-magadan-vs-sebastian-gomez-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5d75cf9c26606c3f893859c017367159506dbfdb310d44a2a45de4ec3ef8e8a7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -27634,9 +27634,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-bianchi-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8fd7c64fca568a3730f4d99c68eb8792db9dcb65f3318b105aaffc0ded398c95",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -27724,9 +27724,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-torres-vs-bertran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "281de6701dd3d69aa71549316e562ef337d3f18be48adb250e30dae5fc12f14e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -30814,9 +30814,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-kujovic-vs-ziatdinova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9007e0f58bd60a7055952e89b4955377eb94c415209aefd49d1c9e1f310daf07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -31954,9 +31954,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-nahmias-melo-rodrigues-vs-soto-neira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "984e399adfe15aa6e1da878f82a0487378a3895471ee5b78839d8a904cc30559",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -31984,9 +31984,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-melato-vs-de-mattos-silva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1f62ad79f93c16338f602fb0a645c99912019e95c6c6bb78b3fb9155e2cf5684",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -32554,9 +32554,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-catanzarite-vs-sfilio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6e84adb094b052d6cb3a3903bd192e4e0df9c3db028ba0bc491b8f65ac2da8ff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
