@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1269,
+ "count": 1270,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -14044,7 +14044,7 @@
   },
   {
    "name": "itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135",
    "grade": "graded",
    "void": "",
@@ -33184,7 +33184,7 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-o-connell-vs-kobierski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "29c978dbdf85730ca994e026ec503535b07f4e1e95533c09a9060bc445e364b2",
    "grade": "graded",
    "void": "",
@@ -37980,6 +37980,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T17:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-stevens-vs-das-r1",
+   "state": "tba-locked",
+   "sha256": "e9e60a581f9aaaaff55f1aefb9968a8b38c3e513f753a4dc70eae09e665aaa5e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T10:10:17Z",
+    "match": "itf-w15-hamilton-2026-stevens-vs-das",
+    "model": "v1.1-2026-12",
+    "most_likely": "Das in 2",
+    "most_likely_score": "",
+    "p": [
+     0.266503,
+     0.733497
+    ],
+    "players": [
+     "amy-stevens",
+     "aishi-das"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-10T22:00:00Z",
+    "tour": "wta"
    }
   },
   {
