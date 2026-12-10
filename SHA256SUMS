@@ -352,6 +352,7 @@ e4f794b3aa1d7cfc0f4bf26d8b751dd899d8fa7a968139f9ddec858b89b87f79  records/itf-m1
 dc460ddb3ba82cf6c73f751f6962781f4eb0e8dbc2601d57f8a8f5f7101dfa9e  records/itf-m15-lima-2-2026-lopez-vs-monges-r1.json
 1e05bc774c6ce5bd8e53cc0765558ab9796303068dac42a0f021e1d03c51393e  records/itf-m15-lima-2-2026-lopez-vs-trujillo-hernandez-r1.json
 24d6d125f698a55b7a85bc049254a9effeecba939d76d59c9adf167234d2c1ed  records/itf-m15-lima-2-2026-medus-vs-bobo-r1.json
+431e3a74ae29550a12dcbe8a9ae0361971c048d5eb9ec38b26bfafaf6c465011  records/itf-m15-lima-2-2026-medus-vs-kohlmann-r1.json
 ff17ba816d9fd4c6efd4b302e925d2daf7b75cd78c9ae033160a0f7a0ebdaee9  records/itf-m15-lima-2-2026-nakamine-vs-nannelli-r1.json
 dffdc7715c07b1bd234562a836a18e7e96e1996c15b33528625525e189242dc0  records/itf-m15-lima-2-2026-van-noord-vs-echazu-r1.json
 eb3ab11488f60356c40e266f2cdaa68916893dbb0c7fd337c370d558f2681244  records/itf-m15-lima-2-2026-zeitune-vs-connel-r1.json
@@ -470,6 +471,7 @@ f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m1
 473d5adefbb6902058b873baac89d48e96974c548133919d3141b5e3bc4ddf07  records/itf-m15-santa-cruz-3-2026-liborio-vs-guadagno-r1.json
 2b449a9b6cddada28abaf5cc1ad023ac990e346010c68e71efd98f2201c34781  records/itf-m15-santa-cruz-3-2026-lora-vs-malla-r1.json
 138092987a85a88680bf9ca4421e77566c3dd05ac50768acf662fe8de394f1aa  records/itf-m15-santiago-2026-alexandrescou-vs-achurra-correa-r1.json
+f585d71061dd92ea13d9855a6c11a90a8d3fdc08da39e8194d7c6b1260c2785c  records/itf-m15-santiago-2026-alexandrescou-vs-st-hilaire-r1.json
 37ffacd1474d9c324b1021b20088d46563cc04e82881a254bce822added0b8cf  records/itf-m15-santiago-2026-becerra-otarola-vs-beckles-r1.json
 dbd00ce3a0bf7fc773c735e1f5d9bbae2eb5a5de8e3b73e9193ff98b7e96b6e4  records/itf-m15-santiago-2026-becerra-otarola-vs-valente-r1.json
 ab4dee366c6e98a9c38a5e3a99c56e88c57738988b9cb747a732f94ab94c9d7b  records/itf-m15-santiago-2026-benoit-vs-alujas-r1.json

@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1270,
+ "count": 1272,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -38099,6 +38099,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-10T21:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-medus-vs-kohlmann-r1",
+   "state": "tba-locked",
+   "sha256": "431e3a74ae29550a12dcbe8a9ae0361971c048d5eb9ec38b26bfafaf6c465011",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T12:11:43Z",
+    "match": "itf-m15-lima-2-2026-medus-vs-kohlmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kohlmann in 2",
+    "most_likely_score": "",
+    "p": [
+     0.3242,
+     0.6758
+    ],
+    "players": [
+     "andres-medus",
+     "enzo-kohlmann"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-alexandrescou-vs-st-hilaire-r1",
+   "state": "tba-locked",
+   "sha256": "f585d71061dd92ea13d9855a6c11a90a8d3fdc08da39e8194d7c6b1260c2785c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T12:11:43Z",
+    "match": "itf-m15-santiago-2026-alexandrescou-vs-st-hilaire",
+    "model": "v1.1-2026-12",
+    "most_likely": "Theodor Alexandrescou in 2",
+    "most_likely_score": "",
+    "p": [
+     0.739835,
+     0.260165
+    ],
+    "players": [
+     "yannick-theodor-alexandrescou",
+     "maxime-st-hilaire"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
     "tour": "atp"
    }
   }
