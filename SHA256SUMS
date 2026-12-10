@@ -412,6 +412,7 @@ d3995c8cbab72672789db466a6c610a3aa29df0bfbaca0d9964a0918c01027ef  records/itf-m1
 2c4e2319c5569276378541484bcc7837c696570f64b5ca024be1e7509a57de5d  records/itf-m15-monastir-43-2026-heinrich-vs-van-wyk-r1.json
 ea360036a298651b3890d4d6fc6a203afec11853892d2622abb137d0e92e90e0  records/itf-m15-monastir-43-2026-jeran-vs-pontjodikromo-r1.json
 4a271f43b48135fc20c1c53297dc5300a2b80e39b0426c28514f3fc0e34c0edd  records/itf-m15-monastir-43-2026-jeran-vs-retelj-r1.json
+93e48c7fd8039f281f2b14a6fb6e050b8d272905026b2e1cdb10777c0c3831c8  records/itf-m15-monastir-43-2026-jeran-vs-vandermeersch-r1.json
 0e8bfd36393a820d51807988bc133652f58fc6c5a7bd4def28b610072819bfff  records/itf-m15-monastir-43-2026-livet-novkirichka-vs-domingos-r1.json
 05d37eb258a1c676651db0449c84689e7d50bd9b80d6e253e112d68883e5867b  records/itf-m15-monastir-43-2026-livet-novkirichka-vs-nidunjianzan-r1.json
 3d86f5c859c4784aa6f1028731efb4730d6a56906b80fb8012873b9ecc67cbad  records/itf-m15-monastir-43-2026-marques-vs-elamin-r1.json
@@ -420,6 +421,7 @@ d1bcc978fbc774cc690986cef11880f24ec9766f38bc1498c163c1772d67f9f4  records/itf-m1
 7db130d05aaf2fc1d1d02aa0446812fa8696d181307e38b35a1f94a506991236  records/itf-m15-monastir-43-2026-raynel-vs-jones-r1.json
 ae263b4e1aba6bac5d7f8942bc967e0c2537bd541fca5376f807be8fe23d5cdf  records/itf-m15-monastir-43-2026-retelj-vs-riu-r1.json
 b53b59f09258adb690f7932f059c39827e055fcb4b92d3daad19801b5af2092b  records/itf-m15-monastir-43-2026-shah-vs-makhlouf-r1.json
+769fd2d39aac3463ff62b078e8587a7fc94734e842d162f5f784c83fcd0b7d2e  records/itf-m15-monastir-43-2026-tepmahc-vs-dugardin-r1.json
 de70483f86e3e0277e8645326b90ef9db7b4fb034806954e933d0dcca786578e  records/itf-m15-monastir-43-2026-tepmahc-vs-gonzalez-galino-r1.json
 b88f4abd989f39aca689379d841c8a2a3a89c50ccbc6eaf4449d6e014a0c7842  records/itf-m15-monastir-43-2026-tepmahc-vs-thies-r1.json
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
@@ -1053,6 +1055,7 @@ b9af1bddf08964d6a3fb528c5e5a9c7ca026936035499eaf5cecb72ecd7462c8  records/monast
 b2a99556ce08c3aa96d7a4877598250eda492878dd82b544fddf5d7567acd5b2  records/monastir-2-challenger-2026-vives-marcos-vs-debru-qf-r1.json
 1f075a7f2d5f39ff62484e55246a975d001f18a4dc6bbc031aba6fd4a0a7c116  records/monastir-3-challenger-2026-ajdukovic-vs-ouakaa-r16-r1.json
 ebef10e923c186c5e4c41083cf97985ce6433a5ebe586695644235e45f740c14  records/monastir-3-challenger-2026-arnaud-bailly-vs-broska-r16-r1.json
+efd4f5476599372e0e8019663deb41ddf2a04089c0bc587981f4a3a02aad4a8f  records/monastir-3-challenger-2026-balshaw-vs-pereira-qf-r1.json
 ace43888814041c98d890c7007265621112de27668b113d9ae72ea707812e40b  records/monastir-3-challenger-2026-balshaw-vs-potenza-r32-r1.json
 23b6900ddec47b76a73140d89a4ce26d9c75ac334516fb909ccdb588a912f2a7  records/monastir-3-challenger-2026-balshaw-vs-tabacco-r16-r1.json
 9243eea3a9a42abec74d8b1f3df36be2d0b5013c00f000828d96b9f2022f069e  records/monastir-3-challenger-2026-bar-biryukov-vs-pankin-r32-r1.json
@@ -1068,6 +1071,7 @@ fdeb6a33b4764b27ef6c7838c74fecbd83470c8114bc06bc97758de11a7fe9f1  records/monast
 42b3c0bccc89967348a85cda1fcc75520f8592d3e08f149268d24d293a889c5d  records/monastir-3-challenger-2026-kelm-vs-carballes-baena-r32-r1.json
 a71d4b4561383a5442e2891e361e7c517c106cae23d2f0a7757023246a4e98e2  records/monastir-3-challenger-2026-martin-vs-carballes-baena-r16-r1.json
 cf8ee747ed48321d4165d51d0fba0a81e2cc7681bc411f206887944015bfdcfb  records/monastir-3-challenger-2026-nurlanuly-vs-berrettini-r32-r1.json
+eb0c842f479d8a6dfcb42a0f89923f1b6783bb65999fee98952c8ce5ba2b800f  records/monastir-3-challenger-2026-ouakaa-vs-carballes-baena-qf-r1.json
 dfb899aebb31a3903b74d335c3a420fccee8ccbe6f2719bf8033b7cd85f6fd4d  records/monastir-3-challenger-2026-ouakaa-vs-piatti-r32-r1.json
 2c8a2dd6ec0e4981d6c2621e9e30d3f2076a111c9bbc44341036c0bb33a63ed4  records/monastir-3-challenger-2026-ovcharenko-vs-tabacco-r32-r1.json
 afe9ff51f42b008f905b679b85cfbbef4afc178169581bc04e1816581d6a48ed  records/monastir-3-challenger-2026-pankin-vs-perez-contri-r16-r1.json
@@ -1233,10 +1237,12 @@ e989147f372e8cfc963fa91a42129c9de8e0e9b7b29ec02e3ac4cea10d4d70d9  records/temuco
 2bfd28c8b776089215e31f168c4f1e41dbfbafe950b19f4801beb01d91598737  records/trnava-2-challenger-2026-ehrenschneider-vs-gima-r32-r1.json
 b56a8f1ef8bc914cfc2f52141b588c94bfd077ad80b9ec4bd3c667393a90f52c  records/trnava-2-challenger-2026-ghibaudo-vs-sels-r32-r1.json
 bd70668c1551fcbfb579e3987f2aa5b43203da5121ea0069d26440987088f8aa  records/trnava-2-challenger-2026-gray-vs-karol-r32-r1.json
+7dc59eac1231ef60ebc6bb55ee415d4727b625eba5179ce396b209e7aaa4fe58  records/trnava-2-challenger-2026-ivanov-vs-brunclik-qf-r1.json
 507502e2908a8d97bc09383dc4602556ff498496375163374f5881d074981a0f  records/trnava-2-challenger-2026-ivanov-vs-makk-r16-r1.json
 4bbec716c48336c281755c6c89a41ed8d37aefc64ff80d21cb261e27db37906a  records/trnava-2-challenger-2026-ivanov-vs-vasa-r32-r1.json
 a3a17b715c5824095bf6c78c15f87146d1a05cc7e256fad89fa7dcc4d511aef1  records/trnava-2-challenger-2026-jeff-planinsek-vs-siniakov-r32-r1.json
 6d9e0d1322a349a108fc0c2536a61ad79314de0f5f245515711350338e73b3c8  records/trnava-2-challenger-2026-karol-vs-ghibaudo-r16-r1.json
+862bf9d3e48eea14e9c9f761ea0ee40f01d2af23a0b0dce83630b7e3206012a0  records/trnava-2-challenger-2026-karol-vs-paldanius-qf-r1.json
 23629660112eb879c825b1379c4ecc7432409c6f7ce0662c2353a32ce5f4a5b0  records/trnava-2-challenger-2026-krajci-vs-gengel-r32-r1.json
 8f98a2489a8bae4b908aab5c91745d4626b39b641301d411b88f1d273f58fae0  records/trnava-2-challenger-2026-lanik-vs-makk-r32-r1.json
 f6073b4583f354066e4df7bc1942ea433f48d243ee532fc502f83e4bcc2999fe  records/trnava-2-challenger-2026-maxted-vs-borisiouk-r16-r1.json
