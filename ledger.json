@@ -35164,9 +35164,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-kravchenko-vs-deckers-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "343d8b5a1b3abee02c78efcaa84a1b550b046c87f8d716b4608b2fb691850a3b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
