@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1253,
+ "count": 1259,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -37383,6 +37383,96 @@
    }
   },
   {
+   "name": "itf-m15-lima-2-2026-carballo-vs-plunger-r1",
+   "state": "tba-locked",
+   "sha256": "f0107f48b15ac789a31e154fd5d2088fa079a9d287ebea2c90d71f0c03bb646b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T04:41:18Z",
+    "match": "itf-m15-lima-2-2026-carballo-vs-plunger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Plunger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.089353,
+     0.910647
+    ],
+    "players": [
+     "mateo-carballo",
+     "manuel-plunger"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-gurenko-vs-nakamine-r1",
+   "state": "tba-locked",
+   "sha256": "7cedea3701acd887d1d859494dc58b032c8ce373b98f295e649771b16c3cd431",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T04:41:18Z",
+    "match": "itf-m15-lima-2-2026-gurenko-vs-nakamine",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jose Nakamine in 2",
+    "most_likely_score": "",
+    "p": [
+     0.366143,
+     0.633857
+    ],
+    "players": [
+     "volodymyr-gurenko",
+     "luis-jose-nakamine"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-zeitune-vs-connel-r1",
+   "state": "tba-locked",
+   "sha256": "eb3ab11488f60356c40e266f2cdaa68916893dbb0c7fd337c370d558f2681244",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T04:41:18Z",
+    "match": "itf-m15-lima-2-2026-zeitune-vs-connel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Connel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.467142,
+     0.532858
+    ],
+    "players": [
+     "gonzalo-zeitune",
+     "james-connel"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-lima-2-2026-fajardo-vs-barrera-aguirre-r1",
    "state": "tba-locked",
    "sha256": "6ab053772243d9db330bb412d0b65330ff10ac8ca07f5df1602e57b358489db8",
@@ -37469,6 +37559,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-catanzarite-vs-gabriel-r1",
+   "state": "tba-locked",
+   "sha256": "cfb181943ff4381c85e391851f6f72e8d9534473705f0ac386b663519f8202a8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T04:41:18Z",
+    "match": "itf-w15-lima-2-2026-catanzarite-vs-gabriel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gabriel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.300365,
+     0.699635
+    ],
+    "players": [
+     "ava-catanzarite",
+     "anais-gabriel"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-moyano-vs-luna-r1",
+   "state": "tba-locked",
+   "sha256": "ab7eb33edfa3088add73220a5a707072c222c5bc05cf1744dffae3ee927be6fb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T04:41:18Z",
+    "match": "itf-w15-lima-2-2026-moyano-vs-luna",
+    "model": "v1.1-2026-12",
+    "most_likely": "Moyano in 2",
+    "most_likely_score": "",
+    "p": [
+     0.866013,
+     0.133987
+    ],
+    "players": [
+     "luciana-moyano",
+     "luciana-luna"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-mcadoo-vs-hinojosa-gomez-r1",
+   "state": "tba-locked",
+   "sha256": "b813fab1cc4b01fc94778d124d25291150048adbae9ee19846b518fbf5405923",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T04:41:18Z",
+    "match": "itf-w35-weston-fl-3-2026-mcadoo-vs-hinojosa-gomez",
+    "model": "v1.1-2026-12",
+    "most_likely": "McAdoo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.709592,
+     0.290408
+    ],
+    "players": [
+     "rasheeda-mcadoo",
+     "jessica-hinojosa-gomez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T16:30:00Z",
     "tour": "wta"
    }
   },
