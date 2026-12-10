@@ -29254,9 +29254,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-honda-vs-cui-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6bd9661cddeaee7c0cb1adc293c26c1d3bda807d8efe399110fffbfaddff7940",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -34804,9 +34804,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-bellifemine-vs-todoran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "42b1791b44c806f865493d8f020fbf655848537af1ad8e95eddfd93fb0178b7b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -35434,9 +35434,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-teixido-garcia-vs-krastenova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5cfb013294b8b22a13bdc59a370c851fa94879fd0ed67eadfb12b3dda77a7e2e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -35614,9 +35614,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-waldner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "70488366c5d1f4de15f6f2cb418af50ec638e738f036fbeb4085330ef9039231",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -35644,9 +35644,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-safonov-vs-beckley-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5ee5c0f7d2fc484b1b48dae38f6b28e57e14eb53a0500eb0d2a267085e19722c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
