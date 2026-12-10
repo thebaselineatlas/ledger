@@ -27394,9 +27394,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-reed-vs-hinojosa-gomez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ace109fea5c979febd2b618764d7d1d99c60f889166962ee24ed0290dd01d6a7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
