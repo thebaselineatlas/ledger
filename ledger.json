@@ -37534,9 +37534,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-gurenko-vs-nakamine-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7cedea3701acd887d1d859494dc58b032c8ce373b98f295e649771b16c3cd431",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -37564,9 +37564,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-zeitune-vs-connel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eb3ab11488f60356c40e266f2cdaa68916893dbb0c7fd337c370d558f2681244",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
