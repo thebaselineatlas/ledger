@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1210,
+ "count": 1220,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32763,6 +32763,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-2-2026-rivera-vs-zink-r1",
+   "state": "tba-locked",
+   "sha256": "dba5fe5fa143712d733a71f46f234677e6c0dc112c140ef72f1f9b9646c810a1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-m25-punta-cana-2-2026-rivera-vs-zink",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zink in 2",
+    "most_likely_score": "",
+    "p": [
+     0.144968,
+     0.855032
+    ],
+    "players": [
+     "leyton-rivera",
+     "tyler-zink"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-singapore-2026-abd-hazli-vs-rifqi-fitriadi-r1",
    "state": "tba-locked",
    "sha256": "984d79b96279280466d0576b1c95d16770c41dceafdce9e017beaa834fbbfe56",
@@ -32969,6 +32999,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-zantedeschi-vs-bartashevich-r1",
+   "state": "tba-locked",
+   "sha256": "2e915e9aadcca1bfcd72a065165c1e86feaab768dd2cb06e108837d5789d2cdd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-w50-punta-cana-2-2026-zantedeschi-vs-bartashevich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zantedeschi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.804025,
+     0.195975
+    ],
+    "players": [
+     "aurora-zantedeschi",
+     "yaroslava-bartashevich"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
     "tour": "wta"
    }
   },
@@ -33454,9 +33514,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-mulville-vs-evtimova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0574d1765bb8f3e47abac4d885b5758e505146db667ad18627a9f766da77f2dd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -33544,9 +33604,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-mckenzie-vs-das-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3b0fa2397d7535c27adf5844754ee4c27315f5f2f83919ee369cc9d4bfaa5195",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -33694,9 +33754,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-brown-vs-ishikawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "133ebab3d6f431281feffe8e96743e67bd27dc2654722043ff188839c4f547d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -33724,9 +33784,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-loutit-vs-falck-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c3c6ec2813020b8a0f48612df2b1d492e065535b0daf6037d4ed118bbcedc642",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -34983,6 +35043,36 @@
    }
   },
   {
+   "name": "rio-de-janeiro-challenger-2026-orlov-vs-barranco-cosano-r16-r1",
+   "state": "tba-locked",
+   "sha256": "7d0bbfaa740acc1b48af9377972f086c5bf10b34f58c76d362fc2a244a4ba22d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "rio-de-janeiro-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "rio-de-janeiro-challenger-2026-orlov-vs-barranco-cosano-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Barranco Cosano in 2",
+    "most_likely_score": "",
+    "p": [
+     0.312491,
+     0.687509
+    ],
+    "players": [
+     "vladyslav-orlov",
+     "javier-barranco-cosano"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "copenhagen-challenger-2026-moller-vs-wallin-r32-r1",
    "state": "tba-graded",
    "sha256": "460e73f113484c1dcf6c848f6cdb3d3cb9da6ec7874d8bdafb8b8619ea1dbdc4",
@@ -35373,6 +35463,36 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-2-2026-niemeier-vs-rouvroy-r1",
+   "state": "tba-locked",
+   "sha256": "360bc66d9c2a4236e89b7591c5b452ab657b71e6c2a8c512d92bc87fd3a73fbe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-w50-punta-cana-2-2026-niemeier-vs-rouvroy",
+    "model": "v1.1-2026-12",
+    "most_likely": "Niemeier in 2",
+    "most_likely_score": "",
+    "p": [
+     0.525119,
+     0.474881
+    ],
+    "players": [
+     "jule-niemeier",
+     "margaux-rouvroy"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-waldner-r1",
    "state": "tba-locked",
    "sha256": "70488366c5d1f4de15f6f2cb418af50ec638e738f036fbeb4085330ef9039231",
@@ -35670,6 +35790,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T00:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-gakhov-vs-tazabekov-r1",
+   "state": "tba-locked",
+   "sha256": "07a23cd99bea3d89a87c419af6d51a02101528f85d786fbcccf6d2ce9483d561",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-m25-punta-cana-2-2026-gakhov-vs-tazabekov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.920663,
+     0.079337
+    ],
+    "players": [
+     "ivan-gakhov",
+     "daniel-tazabekov"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -36243,6 +36393,126 @@
    }
   },
   {
+   "name": "itf-m15-santiago-2026-becerra-otarola-vs-valente-r1",
+   "state": "tba-locked",
+   "sha256": "dbd00ce3a0bf7fc773c735e1f5d9bbae2eb5a5de8e3b73e9193ff98b7e96b6e4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-m15-santiago-2026-becerra-otarola-vs-valente",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valente in 2",
+    "most_likely_score": "",
+    "p": [
+     0.375573,
+     0.624427
+    ],
+    "players": [
+     "ignacio-antonio-becerra-otarola",
+     "rocco-valente"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-dreycopp-vs-giamichelle-r1",
+   "state": "tba-locked",
+   "sha256": "c554c2e7e43261584b1ef01995acebd0c7e572a6b74403bb9deb611d0ff6ed40",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-m15-santiago-2026-dreycopp-vs-giamichelle",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dreycopp in 2",
+    "most_likely_score": "",
+    "p": [
+     0.646727,
+     0.353273
+    ],
+    "players": [
+     "ivan-dreycopp",
+     "santiago-giamichelle"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-re-vs-garay-r1",
+   "state": "tba-locked",
+   "sha256": "f3232cdb248202e6587dc718f3aed85ea4d761e4597de5c4444943d09cb3be12",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-m15-santiago-2026-re-vs-garay",
+    "model": "v1.1-2026-12",
+    "most_likely": "Re in 2",
+    "most_likely_score": "",
+    "p": [
+     0.6495,
+     0.3505
+    ],
+    "players": [
+     "tomas-re",
+     "valentin-garay"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-zapp-vs-branchetti-r1",
+   "state": "tba-locked",
+   "sha256": "f1da61458a9d396b1ab8b8af87b1ccd8f26d9a70c73674b7736d3cd3f5ff9b70",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-m15-santiago-2026-zapp-vs-branchetti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Branchetti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.472597,
+     0.527403
+    ],
+    "players": [
+     "logan-zapp",
+     "giovanni-branchetti"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-sharm-elsheikh-3-2026-tupitsyna-vs-ziatdinova-r1",
    "state": "tba-locked",
    "sha256": "2eb928d351d78c5d879e32b6fbb6a4dd0046f57e0b67d71a82b46e393a2973c2",
@@ -36299,6 +36569,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T00:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-schincariol-delatorre-barbosa-r1",
+   "state": "tba-locked",
+   "sha256": "220b257da09ef3d9e994bfdb153e6640d3205ca7168641c1f415d73085ae0185",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T01:10:20Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-tona-vs-schincariol-delatorre-barbosa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tona in 2",
+    "most_likely_score": "",
+    "p": [
+     0.886596,
+     0.113404
+    ],
+    "players": [
+     "miriana-tona",
+     "giovana-schincariol-delatorre-barbosa"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T13:00:00Z",
     "tour": "wta"
    }
   }
