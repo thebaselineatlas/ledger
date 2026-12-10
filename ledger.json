@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1267,
+ "count": 1269,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -38009,6 +38009,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-10T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-beamish-vs-bradshaw-r1",
+   "state": "tba-locked",
+   "sha256": "e4a57934bdf0ae07b89c3eef00df631c89f74da7188d70e0e7febd545bbcf6d7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T09:41:21Z",
+    "match": "itf-m15-hamilton-2026-beamish-vs-bradshaw",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bradshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.144528,
+     0.855472
+    ],
+    "players": [
+     "nick-beamish",
+     "jacob-bradshaw"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-10T21:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-brown-vs-loutit-r1",
+   "state": "tba-locked",
+   "sha256": "0f1886e659df7f3f98bacadf71a01694e24344153dfa9242376104d8e29cd1ff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T09:41:21Z",
+    "match": "itf-m15-hamilton-2026-brown-vs-loutit",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brown in 2",
+    "most_likely_score": "",
+    "p": [
+     0.559201,
+     0.440799
+    ],
+    "players": [
+     "oscar-brown",
+     "jack-loutit"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-10T21:30:00Z",
     "tour": "atp"
    }
   }
