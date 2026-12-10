@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1284,
+ "count": 1285,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -35584,9 +35584,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-niemeier-vs-rouvroy-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "360bc66d9c2a4236e89b7591c5b452ab657b71e6c2a8c512d92bc87fd3a73fbe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -36064,9 +36064,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-gakhov-vs-tazabekov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "07a23cd99bea3d89a87c419af6d51a02101528f85d786fbcccf6d2ce9483d561",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -36724,9 +36724,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-becerra-otarola-vs-valente-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dbd00ce3a0bf7fc773c735e1f5d9bbae2eb5a5de8e3b73e9193ff98b7e96b6e4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -38520,6 +38520,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T13:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-melleiro-vs-hrda-r1",
+   "state": "tba-locked",
+   "sha256": "c215e06434efebd5ff0559daef1f88eaab84feb8ddd5dd61c5a1ccdc27db99d4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:25:20Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-melleiro-vs-hrda",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hrda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.284363,
+     0.715637
+    ],
+    "players": [
+     "ibiraba-melleiro-junior-catarina-melleiro",
+     "luisa-hrda"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:00:00Z",
+    "tour": "wta"
    }
   }
  ]
