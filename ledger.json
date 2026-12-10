@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1266,
+ "count": 1267,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32884,9 +32884,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-jeong-vs-funk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ee922b9c593cc05da136b097d5461409a4bbcce39a7d0d75c71dd35eedda9ac8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -34864,9 +34864,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-spadola-vs-hausberger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7f549b228cff39bba13d1a257c9934e2c2655ed38f1752fff091839147144ca4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -34894,9 +34894,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-ujvary-vs-basile-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d231addc4c24f52dc7d95fee0f81fb061ae8ece2f3640f423b0019a8e6464ef2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -34924,9 +34924,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-vavassori-vs-miletich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "93199af005274be473c4fcedab947cb325406658cd2298e16db1916dc92b459f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -35284,9 +35284,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-ivanova-vs-argyrokastriti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "59dd6b22de28a9916c085d7a339e3dc17a35a3f88dfb99af15f73a3f939d9905",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -37979,6 +37979,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-hamilton-2026-baker-vs-atkinson-r1",
+   "state": "tba-locked",
+   "sha256": "72d6772e89bb1ecb0b09e9b5b0656a7c43a8ed2f299b20f03c6c4c749e421666",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T09:10:35Z",
+    "match": "itf-m15-hamilton-2026-baker-vs-atkinson",
+    "model": "v1.1-2026-12",
+    "most_likely": "Atkinson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.497992,
+     0.502008
+    ],
+    "players": [
+     "nikolas-baker",
+     "cody-atkinson"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-10T21:00:00Z",
     "tour": "atp"
    }
   }
