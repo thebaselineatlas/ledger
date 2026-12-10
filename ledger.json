@@ -35194,9 +35194,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-monday-vs-holmgren-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4d34bd0565a774f20c1fcd63a8691c059773b39e4ccdb138141067911183d3c6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
