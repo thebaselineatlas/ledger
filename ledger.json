@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1287,
+ "count": 1288,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -32104,9 +32104,9 @@
   },
   {
    "name": "la-paz-challenger-2026-hollender-vs-cardoso-alves-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "30c387b839fe158ad1a82c252170b8be5a1f376ed2caaee3f05b7f58a85ebe30",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -38129,6 +38129,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-purcell-vs-peliwo-qf-r1",
+   "state": "tba-locked",
+   "sha256": "04ef74374bb1f4dd0fb7299792904e74b1df6345713057751bb78a4b577eb9be",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T17:40:19Z",
+    "match": "nonthaburi-3-challenger-2026-purcell-vs-peliwo-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purcell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.857755,
+     0.142245
+    ],
+    "players": [
+     "max-purcell",
+     "filip-peliwo"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T05:30:00Z",
     "tour": "atp"
    }
   },
