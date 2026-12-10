@@ -36364,9 +36364,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-maduzzi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0a02ae67bc903a624bd5d486d231210f4e376cee40487535fb573df151ebca10",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -37054,9 +37054,9 @@
   },
   {
    "name": "la-paz-challenger-2026-sebastian-gomez-vs-de-dios-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1d6999fd345d697a65c7482288189a50b280c4ee497fd4a643e8f7438a9d281f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -37084,9 +37084,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-burgic-vs-bohrer-martins-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2cd050b87ba0705001c8afa4f84ccb87fdc693c8fc3c5bd38e264cc69483ea1c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -37774,9 +37774,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-almeida-vs-exsted-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "85c63528255d9c79faaf8e02eb06e1628be046a57a32748977b258f1714eb48e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -37834,9 +37834,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-niedner-vs-balciunas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b21d3067c9d943e14eaca9b088664b08fd9e777cb86595a3b43ce775e5462bb2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
