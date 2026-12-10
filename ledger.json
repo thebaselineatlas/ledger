@@ -32854,9 +32854,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-chang-vs-matsuoka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dd2e138445f527bf415629e2658846bc0c3db1a68d735fef395c1064156def9c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
