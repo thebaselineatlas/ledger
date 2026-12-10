@@ -32944,9 +32944,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-apisah-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "42019ec2edb73056eff75e060b8ded6f00e22d9b11ef9c265e31394a7fde85bb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -34324,9 +34324,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-shao-vs-zolotareva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3c2d3eda3d41be1ad26fc174a9c720c4e14028a337f35f56a34106b087557dcc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -34834,9 +34834,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-rispoli-vs-madaras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9425eb92ec44f7bf35a5f748ba051133e6409d21e9ab8a23a6d6d454d0965a7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
