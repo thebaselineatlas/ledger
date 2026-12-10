@@ -32224,9 +32224,9 @@
   },
   {
    "name": "la-paz-challenger-2026-aboian-vs-fernandez-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b75c99c585f14225f9593de05f345f2bb076a89873e5616e0bbed51486a3bb38",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -34804,9 +34804,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-pokorny-vs-recek-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c4eef978374ea80a1cbfd0b2e8fdaf3fceb3838f0b7073df899106b1693af6fe",
-   "grade": "needs_review",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -35914,9 +35914,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-moller-vs-pieczonka-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d7c164a932bc745d4ce985e172eb7c529113cf9c1bcd5e68760860559d3bd1d4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
@@ -36064,9 +36064,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-baker-vs-dlimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cd46bd1a4c91becdf4e46e5ddee59beb6d90f5428da5b20dd3942eca3df2dc5f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -37474,9 +37474,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-lopez-vs-monges-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dc460ddb3ba82cf6c73f751f6962781f4eb0e8dbc2601d57f8a8f5f7101dfa9e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
