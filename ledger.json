@@ -32884,9 +32884,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-ogura-vs-wang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e6e85697c652e03d300e2c45280d66c40d4391c0f9bcb9a38e7942572fdff932",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -32974,9 +32974,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-sun-vs-yuan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "de4a44633cdab5e6a3db51e0a10e86ca5b4ce0f1a7fe6600eaf1c3c9089a26e5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
