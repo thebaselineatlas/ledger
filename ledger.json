@@ -31384,9 +31384,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-ajdukovic-vs-ouakaa-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1f075a7f2d5f39ff62484e55246a975d001f18a4dc6bbc031aba6fd4a0a7c116",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -35044,9 +35044,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-maxted-vs-borisiouk-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f6073b4583f354066e4df7bc1942ea433f48d243ee532fc502f83e4bcc2999fe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -35224,9 +35224,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-teodor-pieleanu-vs-miyoshi-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ec176a7282584bdeab7cdcaf91a0fd2ce9efab3db117790a1848854857c491ee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
