@@ -32194,9 +32194,9 @@
   },
   {
    "name": "la-paz-challenger-2026-chopra-vs-emanuel-ambrogi-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3b163ac5e5de185bd77096d1b8c10d5444907755cbf178bc7f941b60eca0b3a9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -35104,9 +35104,9 @@
   },
   {
    "name": "rio-de-janeiro-challenger-2026-agustin-gomez-vs-gagliardo-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "abb8e2853dfbb45631edeeed653b587b2e5b8d531f0def26f983308ed210de86",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "rio-de-janeiro-challenger",
@@ -35584,9 +35584,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-mettraux-vs-egorova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c33ca74e354cde7a65e3b715eb7f8569f1a59c542f7603ff9b835d6c65999446",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
