@@ -33814,9 +33814,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-atkinson-vs-jones-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f00f82e35355f62d0228235ede24659affd240906a2ffdf475f1543a24b27b0c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -33934,9 +33934,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-nicholls-vs-bradshaw-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9943f34bb982f890485888e32f7eb0090d86034ba2d2ae71d00603c6c8d00255",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
