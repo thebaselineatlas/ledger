@@ -35284,9 +35284,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-weis-vs-ahouda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ddc4b0337c7ab3d0264fbe9918ebce97c51ada5407df45b78176b9ef73c9cfe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -35974,9 +35974,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-mi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aa1b0a53e3619811d8f33096541b45585947d57b7aa1c273ce8073d52d5d7959",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -36034,9 +36034,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-vaissaud-vs-berecoechea-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3148f17a74f465b10b42f90ac2065ec49cf7c8461644eabee2a03b26e41f0085",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -36934,9 +36934,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-guadagno-vs-fernandez-flores-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "149cab4b7508bef6e8a77e592a567ad194c8558c558abd4fd7b5d0a4b9d5c905",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -37234,9 +37234,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-mediorreal-arias-vs-higuita-barraza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7d2adb1882a571ff68fd3e0c9f12f2ee3a494495736526ce669ed90971d575ba",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -37324,9 +37324,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-jauffret-vs-thamm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f822e00412db80d63c49ab126659b1b7fb0675f461bafaa5a3b167dbcaf2676b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -37354,9 +37354,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-preston-vs-mulville-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4e125e0f1ace36ee8ad486c6f1e5698d672188fedd0d4c6407134605352a63f5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
