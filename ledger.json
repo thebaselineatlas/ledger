@@ -32794,9 +32794,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-abd-hazli-vs-rifqi-fitriadi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "984d79b96279280466d0576b1c95d16770c41dceafdce9e017beaa834fbbfe56",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -33724,9 +33724,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-weber-vs-suksumrarn-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e4a4c5156011f9d370a1f77eb4fab00633b7f97db67a2be40a9e859745997db0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
