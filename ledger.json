@@ -36724,9 +36724,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-zamburek-vs-rus-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8b7216431474be9d8cb148d5aa7cde2333e47d15352a75471d676a6507e71117",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -37144,9 +37144,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-matushkina-vs-price-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ea9aa0e67b97cfb9678ca7c08b7d40e1ac07cf4717ef5135f6d2cc87b0aafef3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
