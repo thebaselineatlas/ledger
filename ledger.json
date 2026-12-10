@@ -33364,9 +33364,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-liu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5a4e1cdc174355361f84e69e0181490ef6b9838e8963bede3702bbc530e1462f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -33934,9 +33934,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-pugh-vs-van-sambeek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "254a18e113bf0911d99e79d7efe3c645678eb0061cdbcf073c94664fdafc105c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -34294,9 +34294,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-sato-vs-tsao-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4af88b7611d45e8cbc9a3957cac798f83adda03b8a6267f97871e5cb818db229",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -34474,9 +34474,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-yoshida-vs-kaewka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c9b3576705ffbbd4cfb7ee55c66598d6d0300919c32732bfa066ed7400c8998",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
