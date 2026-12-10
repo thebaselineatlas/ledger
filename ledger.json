@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1288,
+ "count": 1294,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -36874,9 +36874,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-correa-beguerie-vs-alujas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dcb79ab8be0e33c6d330c9e412ecb46df5a45b98d8432f71e13e2b74ec91b4dd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -36904,9 +36904,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-de-la-pena-vs-gschwendtner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8d2bb4cac882ba58159e63e5bbf3bd8abf28c60fcb488287bd25d65320275ee9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -36964,9 +36964,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-tavarez-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9086fd97e98205866ace39d403641a619d3fe529e824843a182db9b434834b67",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -37114,9 +37114,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-figl-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a0d5ccd49ba3140630fbeb8bece01642dcc27374345b486f6f5a175dba0c65d7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -37414,9 +37414,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-bocchi-vs-echazu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8fc9b0f38bd0ffa1ff935fe7c528031b6cea15e99bf4ceecf91aea3f84526748",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -37444,9 +37444,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-crivellaro-vs-pesino-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "866e07c7067635cd0f6b84ab6fb3e4f0ef3b177008c5ab12c4b6071603ef7432",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -37504,9 +37504,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-carballo-vs-plunger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f0107f48b15ac789a31e154fd5d2088fa079a9d287ebea2c90d71f0c03bb646b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -37594,9 +37594,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-fajardo-vs-barrera-aguirre-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ab053772243d9db330bb412d0b65330ff10ac8ca07f5df1602e57b358489db8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -37654,9 +37654,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-xu-vs-fernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d66c1493fb8f7f645ac9a1c7864cb818965bfa1dd4bb394e61d43dc15fef1f51",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -38613,6 +38613,126 @@
    }
   },
   {
+   "name": "itf-m15-antalya-11-2026-misasi-vs-mazza-r1",
+   "state": "tba-locked",
+   "sha256": "9982122726ab5bf28be27dac83dc115210bf9917bf57cb7d86fbf554e33e2e40",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T19:10:21Z",
+    "match": "itf-m15-antalya-11-2026-misasi-vs-mazza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mazza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.230437,
+     0.769563
+    ],
+    "players": [
+     "giannicola-misasi",
+     "manuel-mazza"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-spadola-vs-miletich-r1",
+   "state": "tba-locked",
+   "sha256": "3f2c1c0f7e7dc8c40c98756c5e3a64ccc5ff0746cf06d8ed73c26f05e494f582",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T19:10:21Z",
+    "match": "itf-m15-antalya-11-2026-spadola-vs-miletich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.312172,
+     0.687828
+    ],
+    "players": [
+     "alessandro-spadola",
+     "iannis-miletich"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-todoran-vs-rispoli-r1",
+   "state": "tba-locked",
+   "sha256": "a62381fce355b3bd9378adcee8f2dbb7705c8c43917c7c97f451d2e08d8730e7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T19:10:21Z",
+    "match": "itf-m15-antalya-11-2026-todoran-vs-rispoli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rispoli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.460213,
+     0.539787
+    ],
+    "players": [
+     "matei-todoran",
+     "nicola-rispoli"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-ujvary-vs-pennaforti-r1",
+   "state": "tba-locked",
+   "sha256": "3531b4897d3239c497cac1f41b80e80ab0aeac11085f8adb0152d3382e2962fb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T19:10:21Z",
+    "match": "itf-m15-antalya-11-2026-ujvary-vs-pennaforti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pennaforti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.469127,
+     0.530873
+    ],
+    "players": [
+     "matthias-ujvary",
+     "gabriele-pennaforti"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2026-melleiro-vs-hrda-r1",
    "state": "tba-locked",
    "sha256": "c215e06434efebd5ff0559daef1f88eaab84feb8ddd5dd61c5a1ccdc27db99d4",
@@ -38639,6 +38759,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-simionescu-vs-trevisan-r1",
+   "state": "tba-locked",
+   "sha256": "64c1609811a3491b05db00a4b2ab2e8511bbee5e3f6e913fa04b11fec4ade6eb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T19:10:21Z",
+    "match": "itf-w15-antalya-11-2026-simionescu-vs-trevisan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ioana Simionescu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.518104,
+     0.481896
+    ],
+    "players": [
+     "diana-ioana-simionescu",
+     "federica-trevisan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-teixido-garcia-vs-argyrokastriti-r1",
+   "state": "tba-locked",
+   "sha256": "971811938d8eff18c00a719c03c9f8fea65087c51560b7eb2e5fca9becc24382",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T19:10:21Z",
+    "match": "itf-w15-antalya-11-2026-teixido-garcia-vs-argyrokastriti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Argyrokastriti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.217952,
+     0.782048
+    ],
+    "players": [
+     "meritxell-teixido-garcia",
+     "marianne-argyrokastriti"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T07:00:00Z",
     "tour": "wta"
    }
   }
