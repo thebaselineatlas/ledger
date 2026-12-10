@@ -32974,9 +32974,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-lin-vs-mio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "538f6087ab393c10b9582cd827279f7f6d9941cca4edce51ef42893dfe5680eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -34024,9 +34024,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-bailly-vs-gogineni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a828c8e3cb42bd8c60476ac2a8002d012d5b7f6b8e2beb146f8e09219e2bf3d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -34144,9 +34144,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-naito-vs-aikawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7584043f88d89522e3c72fa907c31abca1ebcea0fb99ef6674e4c6bbc296f883",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -34414,9 +34414,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-lan-vs-lin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8dbff6e5708d28832c3c4bfca823c9ab7bb7a4c5f05b51b91adc0178158ee7dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -34444,9 +34444,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-nishimoto-vs-naklo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ec448c676010687b0b1d17dca38e0ea1ca0fa6f7506aeb927560e377cc80245e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -34624,9 +34624,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-wang-vs-onozawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "21f1b47a47415c0b1eeda76720207e286adb040391d64291bc81989e890fffb6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
