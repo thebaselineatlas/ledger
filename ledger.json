@@ -29464,9 +29464,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-bennani-vs-carboni-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9e25f711401791d3b41e546363e992f1004816d084943490489ae59c55ab6fa8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -34744,9 +34744,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-bartone-vs-alhussein-abdel-aziz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "870cdd91feac3a7e3afe29292d49a24a03f2c37db3ddef607b58be5926c5db67",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -34984,9 +34984,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-mujakic-vs-mazza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e7c9473f5d0ad37cce363b681d7f36e17db3c9153f9b0885a9e4ab20f1585b47",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -35014,9 +35014,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-wagner-vs-pennaforti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "adf3cd9ae2efd3ede03081b00d2f9aa92252c1e83f82e51a897596f9db8de7c7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -35314,9 +35314,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-simionescu-vs-tsujioka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "704b59543fb546acd834c253bc45cf4baa8a9760205ceb16ff301e519d98974c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -35404,9 +35404,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-popa-vs-odorizzi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "34c22e0b00695650de3326e27b98026a64638056e935c0fa2d28443c1b60135e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -35464,9 +35464,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-yoruk-vs-cirpanli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b2455f4ab47765bfe413c2ebceb0bbcc2203f420ed696e9476f30ca22661666a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -35824,9 +35824,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-zakaria-vs-aunion-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "75fa30acfb68e6a2a67c5c1429d66c9650368e688a96694b90afd9f0ce89a0af",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -36214,9 +36214,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-popovic-vs-dvorackova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d1720a332f05c9433fbaaf9c151d502536df1a6338ad1989d5a6dd0c5a2e726d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -36394,9 +36394,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-gatoto-vs-makhlouf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "170c1e87a86aa62141ef05da8fcea98c3205d57054b42d834ed50eea49718f02",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
