@@ -37024,9 +37024,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-torres-vs-george-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "42433ed6285169f62a69ec3da1f7409fa2f63ab5ee66f3b74e4bb8b4f1c16a24",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -38014,9 +38014,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-fellows-vs-marysko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "334e2e45399a25460b9eb0b758f421760aee4ff5fd401d1519b406efbdc2a948",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
