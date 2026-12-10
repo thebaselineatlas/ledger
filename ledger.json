@@ -29014,9 +29014,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-demin-vs-purcell-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3171fd51417e42dc891f537e465cf7e52c062b281d55fd84eefed4f6ad5e2c97",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
