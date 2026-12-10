@@ -37774,9 +37774,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-catanzarite-vs-gabriel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cfb181943ff4381c85e391851f6f72e8d9534473705f0ac386b663519f8202a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -37984,9 +37984,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-braswell-vs-van-loben-sels-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9bf5d3f5faac4989331547a839a9818bcfd53c76d89f024416962008e9834adb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
