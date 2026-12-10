@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1276,
+ "count": 1277,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -31954,9 +31954,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-lopes-vs-melleiro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ec163d7baa11fec5c1cdba4ab06a21ff8adb0a2ac9b51c5d46476a4982f6ec45",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -32794,9 +32794,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-rivera-vs-zink-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dba5fe5fa143712d733a71f46f234677e6c0dc112c140ef72f1f9b9646c810a1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -36304,9 +36304,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-soriano-santiago-vs-mariani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "12cd594cef982f30e92c1c7f13565e33b7e04652bcef56c88335dec4789167b1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -36754,9 +36754,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-dreycopp-vs-giamichelle-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c554c2e7e43261584b1ef01995acebd0c7e572a6b74403bb9deb611d0ff6ed40",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -37144,9 +37144,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-schincariol-delatorre-barbosa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "220b257da09ef3d9e994bfdb153e6640d3205ca7168641c1f415d73085ae0185",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -38160,6 +38160,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T21:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-shek-vs-zolotareva-r1",
+   "state": "tba-locked",
+   "sha256": "3c14d1db5a52c87913d83974fbd20060eca19237f61432b1d4a6dd70c38b81a4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T14:41:23Z",
+    "match": "itf-w35-singapore-2026-shek-vs-zolotareva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zolotareva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.207297,
+     0.792703
+    ],
+    "players": [
+     "cheuk-ying-shek",
+     "rada-zolotareva-neu"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T02:30:00Z",
+    "tour": "wta"
    }
   },
   {
