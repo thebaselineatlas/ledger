@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1285,
+ "count": 1287,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -33034,9 +33034,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-zantedeschi-vs-bartashevich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2e915e9aadcca1bfcd72a065165c1e86feaab768dd2cb06e108837d5789d2cdd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -33959,6 +33959,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-09T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-dellavedova-vs-milic-qf-r1",
+   "state": "tba-locked",
+   "sha256": "05b620c58c3e05c93d6276080078d0467d18308cff2b65725ae7fb53e24d1bb3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T16:10:19Z",
+    "match": "nonthaburi-3-challenger-2026-dellavedova-vs-milic-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.490758,
+     0.509242
+    ],
+    "players": [
+     "matthew-dellavedova",
+     "ognjen-milic"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T04:00:00Z",
     "tour": "atp"
    }
   },
@@ -35914,9 +35944,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-ma-vs-ewald-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fca68c2ce1a32f680f4f4d0e752c22ada0e0b9589a1446ef96fae3410f964b61",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -35974,9 +36004,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-fullana-vs-strakhova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ddbb3d0de2baee5badff10a0e475d8349ebad7854b6630e820f6edda6b1aed21",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -37174,9 +37204,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-soares-vs-rivoli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7928a7d081a7ebc702f3552f184ae037902db9052ad2de862df4a6acb468e9ef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -37354,9 +37384,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-gallego-vs-rubini-garcia-belaunde-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0acfb3da3a279870b5a4ef74d38b91ff0651f2b0014cabbffa89c963d9382d96",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -37594,9 +37624,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-vogt-vs-rain-contreras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "84c6a790524f43c92b873e6404674151fc1f9805b4e264a6e035ae4fae98464d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -38343,6 +38373,36 @@
    }
   },
   {
+   "name": "nonthaburi-3-challenger-2026-hoole-vs-cui-qf-r1",
+   "state": "tba-locked",
+   "sha256": "b2231fd4621565d2590cd2838c12fa86265f82951f1793001bea48d60d333a07",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T16:10:19Z",
+    "match": "nonthaburi-3-challenger-2026-hoole-vs-cui-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.365478,
+     0.634522
+    ],
+    "players": [
+     "casey-hoole",
+     "jie-cui"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2026-cheapchandej-vs-lee-r1",
    "state": "tba-locked",
    "sha256": "5c9c6522ee4d7e0f2be237985c8f2621364f87806c65724445fafb8b27f785fd",
@@ -38494,9 +38554,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-alexandrescou-vs-st-hilaire-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f585d71061dd92ea13d9855a6c11a90a8d3fdc08da39e8194d7c6b1260c2785c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
