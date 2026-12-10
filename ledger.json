@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1302,
+ "count": 1309,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -39003,6 +39003,66 @@
    }
   },
   {
+   "name": "itf-m15-monastir-43-2026-bouchelaghem-vs-makhlouf-r1",
+   "state": "tba-locked",
+   "sha256": "20a31d0dc376a79cdbf036b6cf712e2f85569ddd6416d4b280214a3d1a12bdd4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-m15-monastir-43-2026-bouchelaghem-vs-makhlouf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bouchelaghem in 2",
+    "most_likely_score": "",
+    "p": [
+     0.728938,
+     0.271062
+    ],
+    "players": [
+     "cesar-bouchelaghem",
+     "nazim-makhlouf"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-43-2026-domingos-vs-van-wyk-r1",
+   "state": "tba-locked",
+   "sha256": "986e117b05eb2f8096a64606e49c69b6452df280f6f74b0768dd3bafe6933818",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-m15-monastir-43-2026-domingos-vs-van-wyk",
+    "model": "v1.1-2026-12",
+    "most_likely": "van Wyk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.365851,
+     0.634149
+    ],
+    "players": [
+     "daniel-domingos",
+     "kris-van-wyk"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-11-2026-simionescu-vs-trevisan-r1",
    "state": "tba-locked",
    "sha256": "64c1609811a3491b05db00a4b2ab2e8511bbee5e3f6e913fa04b11fec4ade6eb",
@@ -39059,6 +39119,156 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-yoruk-vs-balan-r1",
+   "state": "tba-locked",
+   "sha256": "6432656498678ca5836ee112239fca5b76d1df905d863fc40ff69fe9b68823d5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-w15-antalya-11-2026-yoruk-vs-balan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoruk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.520594,
+     0.479406
+    ],
+    "players": [
+     "ilay-yoruk",
+     "sara-victoria-balan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-bertacchi-vs-lew-yan-foon-r1",
+   "state": "tba-locked",
+   "sha256": "8f686448a0348d7cc566cf08509ac65b0ee0a62157eb9a71438a7900b2a1fd71",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-w15-monastir-35-2026-bertacchi-vs-lew-yan-foon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lew Yan Foon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.236129,
+     0.763871
+    ],
+    "players": [
+     "anastasia-bertacchi",
+     "astrid-lew-yan-foon"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-dvorackova-vs-inisan-r1",
+   "state": "tba-locked",
+   "sha256": "5e6f157d73b4d5ef47224465a6eaa00d510c0bfc801b44d50983890acae08bc3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-w15-monastir-35-2026-dvorackova-vs-inisan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Inisan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.334055,
+     0.665945
+    ],
+    "players": [
+     "anna-dvorackova",
+     "eleejah-inisan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-pascual-montalvo-vs-langlais-r1",
+   "state": "tba-locked",
+   "sha256": "dcdcc9ff854e28f7e1b3a2a5be31eff26bb6058ff8c835edb7aee1334a7983b6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-w15-monastir-35-2026-pascual-montalvo-vs-langlais",
+    "model": "v1.1-2026-12",
+    "most_likely": "Langlais in 2",
+    "most_likely_score": "",
+    "p": [
+     0.368245,
+     0.631755
+    ],
+    "players": [
+     "isabel-pascual-montalvo",
+     "cindy-langlais"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-gasparini-vs-soriano-santiago-r1",
+   "state": "tba-locked",
+   "sha256": "f88d816b7d2982d603e85251fa4a45ae34664b9b12ebdbd6df8050a05886756d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T20:40:18Z",
+    "match": "itf-w15-monastir-35-2026-gasparini-vs-soriano-santiago",
+    "model": "v1.1-2026-12",
+    "most_likely": "Soriano Santiago in 2",
+    "most_likely_score": "",
+    "p": [
+     0.220904,
+     0.779096
+    ],
+    "players": [
+     "carolina-gasparini",
+     "marta-soriano-santiago"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T08:30:00Z",
     "tour": "wta"
    }
   }
