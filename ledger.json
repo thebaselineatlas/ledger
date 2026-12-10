@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1272,
+ "count": 1276,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -36544,9 +36544,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-dugardin-vs-raynel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3995c8cbab72672789db466a6c610a3aa29df0bfbaca0d9964a0918c01027ef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -36574,9 +36574,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-jeran-vs-retelj-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a271f43b48135fc20c1c53297dc5300a2b80e39b0426c28514f3fc0e34c0edd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -37953,6 +37953,36 @@
    }
   },
   {
+   "name": "itf-m25-singapore-2026-ogura-vs-rifqi-fitriadi-r1",
+   "state": "tba-locked",
+   "sha256": "69c44d8f437e9edd981b419eaae066bc78a5cf36928cec61c22347d8803d06da",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T14:10:18Z",
+    "match": "itf-m25-singapore-2026-ogura-vs-rifqi-fitriadi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rifqi Fitriadi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.297944,
+     0.702056
+    ],
+    "players": [
+     "kousuke-ogura",
+     "m-rifqi-fitriadi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-pieczkowski-r1",
    "state": "tba-locked",
    "sha256": "61ecb6573d6680c810225b97d3eac606308b4c9f02bf967eab4063a09e4c95ef",
@@ -37980,6 +38010,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T17:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-lu-vs-yuan-r1",
+   "state": "tba-locked",
+   "sha256": "90dac14b25a31b7ba7f83786f59cb23b334fbc5889842f1f1e20209e3b505ec9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T14:10:18Z",
+    "match": "itf-w35-singapore-2026-lu-vs-yuan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jing Lu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.543546,
+     0.456454
+    ],
+    "players": [
+     "jia-jing-lu",
+     "chengyiyi-yuan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T02:00:00Z",
+    "tour": "wta"
    }
   },
   {
@@ -38099,6 +38159,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-10T21:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-sato-vs-ito-r1",
+   "state": "tba-locked",
+   "sha256": "f42e246bc309f39b905c3bbc652130a4da551bb31ac8d7ae2c5ec27cf9366f4e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T14:10:18Z",
+    "match": "itf-w35-singapore-2026-sato-vs-ito",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.258917,
+     0.741083
+    ],
+    "players": [
+     "naho-sato",
+     "aoi-ito"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-chan-yeong-vs-funk-r1",
+   "state": "tba-locked",
+   "sha256": "0c061bc370a8416b8e1dd58e794d9f4006390d20b616e108dd7bae755eee779b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T14:10:18Z",
+    "match": "itf-m25-singapore-2026-chan-yeong-vs-funk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chan-Yeong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.556669,
+     0.443331
+    ],
+    "players": [
+     "oh-chan-yeong",
+     "aaron-funk"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T02:00:00Z",
     "tour": "atp"
    }
   },
