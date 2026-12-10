@@ -35884,9 +35884,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-johnson-vs-gatica-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4738d79502fea227bb556231295476212b9fea555b0065a444f63ea295df66cf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -36814,9 +36814,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-re-vs-garay-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f3232cdb248202e6587dc718f3aed85ea4d761e4597de5c4444943d09cb3be12",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -36844,9 +36844,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-zapp-vs-branchetti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1da61458a9d396b1ab8b8af87b1ccd8f26d9a70c73674b7736d3cd3f5ff9b70",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -37264,9 +37264,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-nahmias-melo-rodrigues-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "65debaea95136fe63306530326fa3ad10c51e5d529c79e7029d5ef9f80ebca59",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -38524,9 +38524,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-medus-vs-kohlmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "431e3a74ae29550a12dcbe8a9ae0361971c048d5eb9ec38b26bfafaf6c465011",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
