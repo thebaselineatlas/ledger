@@ -431,7 +431,9 @@ dd58e3282888743a1d2a51aa5071016325734c03f6c906fb3472a551f762f551  records/itf-m1
 8c1f6f7fbe7694cdc2194c5325ee00f2be041e9264c7e569795798a1c522a220  records/itf-m15-san-diego-ca-3-2026-almeida-vs-siekanowicz-r1.json
 cbdd1702f248773143c38d636360773e038015ff15579a8bc3bac9704f2ce49f  records/itf-m15-san-diego-ca-3-2026-baena-vs-braswell-r1.json
 d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37  records/itf-m15-san-diego-ca-3-2026-balciunas-vs-dean-r1.json
+9bf5d3f5faac4989331547a839a9818bcfd53c76d89f024416962008e9834adb  records/itf-m15-san-diego-ca-3-2026-braswell-vs-van-loben-sels-r1.json
 34ba57b2f0687323363fec73d019e745b32438b0b0c1e8fae751546ed39da461  records/itf-m15-san-diego-ca-3-2026-dinev-vs-zamora-r1.json
+334e2e45399a25460b9eb0b758f421760aee4ff5fd401d1519b406efbdc2a948  records/itf-m15-san-diego-ca-3-2026-fellows-vs-marysko-r1.json
 362f324a4894dcc8a0e96208b5bf73f7281019732d60bbedc06b08bac807589d  records/itf-m15-san-diego-ca-3-2026-hashimoto-vs-brumm-r1.json
 2cd734da52ba28f767c6a963de532c77ba8959ba8da9bf4272918061ce5b9d76  records/itf-m15-san-diego-ca-3-2026-hayen-vs-marysko-r1.json
 623d92f369eba4c3e4e8eb15c93833c0c20713f4d03b3d0d68855d1996acdb7e  records/itf-m15-san-diego-ca-3-2026-johnson-vs-fellows-r1.json
@@ -445,6 +447,7 @@ b21d3067c9d943e14eaca9b088664b08fd9e777cb86595a3b43ce775e5462bb2  records/itf-m1
 505b2af91ca4de58da296d68f022d03f07c7e7cc33a794e412ca5d425f909a72  records/itf-m15-san-diego-ca-3-2026-rolland-vs-niedner-r1.json
 5a4e1cdc174355361f84e69e0181490ef6b9838e8963bede3702bbc530e1462f  records/itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-liu-r1.json
 61ecb6573d6680c810225b97d3eac606308b4c9f02bf967eab4063a09e4c95ef  records/itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-pieczkowski-r1.json
+b560bf8c04d9987939cd199c6c148c7bd70fc199288ced01eb62670d4e9ea8f8  records/itf-m15-san-diego-ca-3-2026-seggerman-vs-hashimoto-r1.json
 437e5336d4036621d59a87c6f72d9cc5473b81fe7bf2855b7b2f247062e240f0  records/itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon-r1.json
 b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768  records/itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1.json
 1bf00bd8246a9db18e020b2cbfcffde538ebe8da97462488092684f8397df454  records/itf-m15-santa-cruz-3-2026-amarilla-vs-basel-r1.json
@@ -609,6 +612,7 @@ dba5fe5fa143712d733a71f46f234677e6c0dc112c140ef72f1f9b9646c810a1  records/itf-m2
 5da7df5425dc5e0eaf6d1562d91cc5d939a8d2d3aa86e84bec778d5776550f77  records/itf-m25-punta-cana-2-2026-sanders-vs-ahouda-r1.json
 9086fd97e98205866ace39d403641a619d3fe529e824843a182db9b434834b67  records/itf-m25-punta-cana-2-2026-tavarez-vs-nagel-r1.json
 281de6701dd3d69aa71549316e562ef337d3f18be48adb250e30dae5fc12f14e  records/itf-m25-punta-cana-2-2026-torres-vs-bertran-r1.json
+42433ed6285169f62a69ec3da1f7409fa2f63ab5ee66f3b74e4bb8b4f1c16a24  records/itf-m25-punta-cana-2-2026-torres-vs-george-r1.json
 6ddc4b0337c7ab3d0264fbe9918ebce97c51ada5407df45b78176b9ef73c9cfe  records/itf-m25-punta-cana-2-2026-weis-vs-ahouda-r1.json
 b6169220bd2dde10cac993ab44cb4448e9f78685245fce1d453e4758e039135b  records/itf-m25-punta-cana-2026-ahouda-vs-nagel-r1.json
 c9c827fcb3e7cee56535b184547a3e6fb4f0cd9e419da3be0590b79d6fef8f6a  records/itf-m25-punta-cana-2026-bertran-vs-lynch-r1.json
@@ -980,6 +984,7 @@ d7be6bb2e87afc7dc0acce4ecf866ed65faeca8a08d69addd18d1153f3b969a1  records/la-paz
 98738a6f0677cab0baa1205153bdc18e15bf480c7492901c86308809aff80e9e  records/la-paz-challenger-2026-jarry-vs-claverie-r32-r1.json
 5d75cf9c26606c3f893859c017367159506dbfdb310d44a2a45de4ec3ef8e8a7  records/la-paz-challenger-2026-magadan-vs-sebastian-gomez-r32-r1.json
 c4e99b430a30f0b29981ebdd364684d6e1283d2a3aba8336fce45e2e690f9b9a  records/la-paz-challenger-2026-pablo-ficovich-vs-bini-r16-r1.json
+1d6999fd345d697a65c7482288189a50b280c4ee497fd4a643e8f7438a9d281f  records/la-paz-challenger-2026-sebastian-gomez-vs-de-dios-r16-r1.json
 41275c3eaca6a77ba1f71d862b9ed728e75f35fe8c4f14130ef4b081652e331e  records/la-paz-challenger-2026-sebastian-osorio-vs-agamenone-r16-r1.json
 caa282f813a690d669b385f58341a4b4c7708d01f5895c756f27bb35dddc723c  records/la-paz-challenger-2026-voelzke-vs-hollender-r32-r1.json
 84f965207c703311701d7ec046de64ce9ff8da9e47e11ac2752ac5b273ddcb9d  records/la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32-r1.json

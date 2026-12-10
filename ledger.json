@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1261,
+ "count": 1266,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -36963,6 +36963,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-2-2026-torres-vs-george-r1",
+   "state": "tba-locked",
+   "sha256": "42433ed6285169f62a69ec3da1f7409fa2f63ab5ee66f3b74e4bb8b4f1c16a24",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:40:16Z",
+    "match": "itf-m25-punta-cana-2-2026-torres-vs-george",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bautista Torres in 2",
+    "most_likely_score": "",
+    "p": [
+     0.951946,
+     0.048054
+    ],
+    "players": [
+     "juan-bautista-torres",
+     "benjamin-thomas-george"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-sharm-elsheikh-3-2026-tupitsyna-vs-ziatdinova-r1",
    "state": "tba-locked",
    "sha256": "2eb928d351d78c5d879e32b6fbb6a4dd0046f57e0b67d71a82b46e393a2973c2",
@@ -36990,6 +37020,36 @@
     "season": 2026,
     "start_utc": "2026-12-10T08:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-sebastian-gomez-vs-de-dios-r16-r1",
+   "state": "tba-locked",
+   "sha256": "1d6999fd345d697a65c7482288189a50b280c4ee497fd4a643e8f7438a9d281f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:40:16Z",
+    "match": "la-paz-challenger-2026-sebastian-gomez-vs-de-dios-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sebastian Gomez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.729193,
+     0.270807
+    ],
+    "players": [
+     "juan-sebastian-gomez",
+     "felipe-de-dios"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:30:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -37799,6 +37859,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-braswell-vs-van-loben-sels-r1",
+   "state": "tba-locked",
+   "sha256": "9bf5d3f5faac4989331547a839a9818bcfd53c76d89f024416962008e9834adb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:40:16Z",
+    "match": "itf-m15-san-diego-ca-3-2026-braswell-vs-van-loben-sels",
+    "model": "v1.1-2026-12",
+    "most_likely": "Braswell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.785048,
+     0.214952
+    ],
+    "players": [
+     "micah-braswell",
+     "emon-van-loben-sels"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-fellows-vs-marysko-r1",
+   "state": "tba-locked",
+   "sha256": "334e2e45399a25460b9eb0b758f421760aee4ff5fd401d1519b406efbdc2a948",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:40:16Z",
+    "match": "itf-m15-san-diego-ca-3-2026-fellows-vs-marysko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marysko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.347372,
+     0.652628
+    ],
+    "players": [
+     "jake-fellows",
+     "vincent-marysko"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-seggerman-vs-hashimoto-r1",
+   "state": "tba-locked",
+   "sha256": "b560bf8c04d9987939cd199c6c148c7bd70fc199288ced01eb62670d4e9ea8f8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:40:16Z",
+    "match": "itf-m15-san-diego-ca-3-2026-seggerman-vs-hashimoto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seggerman in 2",
+    "most_likely_score": "",
+    "p": [
+     0.771294,
+     0.228706
+    ],
+    "players": [
+     "ryan-seggerman",
+     "hugo-hashimoto"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:30:00Z",
     "tour": "atp"
    }
   },
