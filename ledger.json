@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1277,
+ "count": 1284,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -34714,9 +34714,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-wiskandt-vs-ehrenschneider-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "66342ef561e01bf130dc922726dadb509fba72ff30d0020d0cb1fb4eece02b70",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -35104,9 +35104,9 @@
   },
   {
    "name": "rio-de-janeiro-challenger-2026-orlov-vs-barranco-cosano-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7d0bbfaa740acc1b48af9377972f086c5bf10b34f58c76d362fc2a244a4ba22d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "rio-de-janeiro-challenger",
@@ -38043,6 +38043,96 @@
    }
   },
   {
+   "name": "itf-w35-singapore-2026-naito-vs-lin-r1",
+   "state": "tba-locked",
+   "sha256": "ffd0a610b88519b08669b605ef1189522f4ae836f9e2c78eb753e0805efe811a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-w35-singapore-2026-naito-vs-lin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jun Lin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.47785,
+     0.52215
+    ],
+    "players": [
+     "yuki-naito",
+     "yu-jun-lin"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-weber-vs-matsuoka-r1",
+   "state": "tba-locked",
+   "sha256": "3dae3e32f3aeb3e4dc072ded54880bd8e458fc18a1628431c6dc7856609c6b48",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-m25-singapore-2026-weber-vs-matsuoka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.783167,
+     0.216833
+    ],
+    "players": [
+     "arthur-weber",
+     "shu-matsuoka"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-marterer-vs-bailly-r1",
+   "state": "tba-locked",
+   "sha256": "d9e30e4d8c68b516945b7612755f79eb49285f894725f418736ddad6c4a43ec5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-m25-singapore-2026-marterer-vs-bailly",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.827287,
+     0.172713
+    ],
+    "players": [
+     "maximilian-marterer",
+     "pierre-yves-bailly"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hamilton-2026-stevens-vs-das-r1",
    "state": "tba-locked",
    "sha256": "e9e60a581f9aaaaff55f1aefb9968a8b38c3e513f753a4dc70eae09e665aaa5e",
@@ -38250,6 +38340,126 @@
     "season": 2026,
     "start_utc": "2026-12-11T02:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-cheapchandej-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "5c9c6522ee4d7e0f2be237985c8f2621364f87806c65724445fafb8b27f785fd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-cheapchandej-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cheapchandej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.821913,
+     0.178087
+    ],
+    "players": [
+     "patcharin-cheapchandej",
+     "ji-eun-lee"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-lin-vs-naklo-r1",
+   "state": "tba-locked",
+   "sha256": "d58ef4b7af9938f267abd1d0c0abf9d91c53bd3266e3663918fdcd1fef547f37",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-lin-vs-naklo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.167066,
+     0.832934
+    ],
+    "players": [
+     "fang-an-lin",
+     "thasaporn-naklo"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-wang-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "f1f76d2a0ef58737b4ded4ffcb4eb8ccd3f0ecff32ac03845bef640b2802c4ae",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-wang-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.617152,
+     0.382848
+    ],
+    "players": [
+     "jiaqi-wang",
+     "gyeong-seo-lee"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-yoshida-vs-chanta-r1",
+   "state": "tba-locked",
+   "sha256": "18fe528aeb84c24da91bd28654d2ad48a8f31e979b27d7e18bf187de4d74c3c9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T15:10:23Z",
+    "match": "itf-w15-hua-hin-2026-yoshida-vs-chanta",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chanta in 2",
+    "most_likely_score": "",
+    "p": [
+     0.434642,
+     0.565358
+    ],
+    "players": [
+     "sara-yoshida",
+     "aunchisa-chanta"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T03:00:00Z",
+    "tour": "wta"
    }
   },
   {
