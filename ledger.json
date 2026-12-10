@@ -35704,9 +35704,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-sciahbasi-vs-senn-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a3060ad984ad43e24ea21a5dd7bac2ede9854e42862eb1696461df7f8b600cfa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -36424,9 +36424,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-heinrich-vs-van-wyk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2c4e2319c5569276378541484bcc7837c696570f64b5ca024be1e7509a57de5d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
