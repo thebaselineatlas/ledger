@@ -32764,9 +32764,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-samrej-vs-hoole-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d0cc472219d547205611c88d415b882306b1b23ba2f89bc7a6ce222d2dff2daf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -33394,9 +33394,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-marterer-vs-park-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "687ecc726a6a79fab32b47e1b7a110464c7160aec0a197725fc050ee25d8952f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -34114,9 +34114,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-shek-vs-arakawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8aa30269572b3254514c45b02b6cb194c94116cb85d2d27ad34100015ad0ca6f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -34504,9 +34504,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-podgorichani-vs-chanta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0972282e2aed144abf0960dfe43261025a6948a953109b39e8548c0018701fc5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
