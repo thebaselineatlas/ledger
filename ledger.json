@@ -36694,9 +36694,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-chang-vs-hu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2c7100ffc322fb18cf5a92bdd69cee958f81feeccd95e3bde31c10f84095fb62",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -37714,9 +37714,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-moyano-vs-luna-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab7eb33edfa3088add73220a5a707072c222c5bc05cf1744dffae3ee927be6fb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -37744,9 +37744,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-mcadoo-vs-hinojosa-gomez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b813fab1cc4b01fc94778d124d25291150048adbae9ee19846b518fbf5405923",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -37804,9 +37804,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-ngounoue-vs-zamora-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe876e1a2ef6cc4ed2e183045ee034be15ceb8ff74ee32859ae604c27c1f7318",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -37864,9 +37864,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-o-connell-vs-brunkow-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "382f394e6bd7a7bd9dce0be17c5b8657621880bf5ab3da737396a82472a8a00d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
