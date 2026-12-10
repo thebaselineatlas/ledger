@@ -36634,9 +36634,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-samir-vs-sedysheva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b697d75f14e9d5246219b81617677f9e1f741e832d23ae0753e83f256d4fb12",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
