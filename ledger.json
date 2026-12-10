@@ -34534,9 +34534,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-varaksina-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a2a7233a0260174768850ce7645c82abc300bdf6f279d0db3524565ea1128c8d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -34654,9 +34654,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-matsumoto-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "00a444494b074c6c6b5c4dd59b7f5b6b6edc4d840df3bca6d12f0ea47534c837",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
