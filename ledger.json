@@ -28984,9 +28984,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-peliwo-vs-sharipov-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9c6f2468183d25888f223d60296d21966e5a9d6ecab0234de178dbe86d4ea646",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
