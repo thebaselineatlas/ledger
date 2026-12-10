@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1259,
+ "count": 1261,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -37203,6 +37203,36 @@
    }
   },
   {
+   "name": "itf-w15-mogi-das-cruzes-2026-melato-vs-konishi-silva-r1",
+   "state": "tba-locked",
+   "sha256": "585ca777192f9ee717af8f9865bb3fe47761f4756544de9a94b3013a44615324",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:10:18Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-melato-vs-konishi-silva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Silva J. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.311228,
+     0.688772
+    ],
+    "players": [
+     "bruna-melato",
+     "konishi-silva-j"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-weston-fl-3-2026-jauffret-vs-thamm-r1",
    "state": "tba-locked",
    "sha256": "f822e00412db80d63c49ab126659b1b7fb0675f461bafaa5a3b167dbcaf2676b",
@@ -37769,6 +37799,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-10T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-pieczkowski-r1",
+   "state": "tba-locked",
+   "sha256": "61ecb6573d6680c810225b97d3eac606308b4c9f02bf967eab4063a09e4c95ef",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-10T05:10:18Z",
+    "match": "itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-pieczkowski",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pieczkowski in 2",
+    "most_likely_score": "",
+    "p": [
+     0.468072,
+     0.531928
+    ],
+    "players": [
+     "alan-fernando-rubio-fierros",
+     "olaf-pieczkowski"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-10T17:00:00Z",
     "tour": "atp"
    }
   }
