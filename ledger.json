@@ -34594,9 +34594,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-perapekhina-vs-zanolini-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c95158a17048905c4c8899a93f61d5f350eb9f4304cb6c72c223025661148eeb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -35494,9 +35494,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-terentyeva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6b0291ac62733a144ebdc860e4107dd7fcdd231e6d9b2b12bb2942bd1af3796f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -35524,9 +35524,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-vladson-vs-rutlauka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "68b0100799655001288802c8be950a8d9937deb44866e903e60ae45bc90d92bf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -35674,9 +35674,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-schlossmann-vs-dzhavakian-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bb456f10b75991cf8c0423a035e604c790a0bfedb1e97cceda2d9665c1fa6c55",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -36124,9 +36124,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-inisan-vs-sakellaridi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0807e61c6506af1f46c5fe179af455e84d25cf0751c95e35638683d94694be2e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -36184,9 +36184,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-pascual-montalvo-vs-barth-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ef1e7741fae6b5da634ecbc135ccb16ec373fb1def9feb8e62c720b10d47fc13",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
