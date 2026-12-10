@@ -29824,10 +29824,10 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-lawlor-vs-safonov-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "decbca665183d9b1e21d20c2bcf5ba052664bae80109af9d1330bbeb7f507246",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
     "format": "BO3",
