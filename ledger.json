@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1321,
+ "count": 1325,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -39630,6 +39630,126 @@
     "season": 2026,
     "start_utc": "2026-12-11T08:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-garcia-vidal-vs-rivoli-r1",
+   "state": "tba-locked",
+   "sha256": "7a1fdf9e2619c6abc2fb4bd4a26ff0e3153f62fd3023f191cec80fa7b2fb431b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T01:10:18Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-garcia-vidal-vs-rivoli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rivoli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.455774,
+     0.544226
+    ],
+    "players": [
+     "garcia-vidal-l",
+     "pietra-rivoli"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-alexandrescou-vs-gschwendtner-r1",
+   "state": "tba-locked",
+   "sha256": "ced058d08474fd3462b2778a237386b22805c353257261a79492c4841d18f3ba",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T01:10:18Z",
+    "match": "itf-m15-santiago-2026-alexandrescou-vs-gschwendtner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Theodor Alexandrescou in 2",
+    "most_likely_score": "",
+    "p": [
+     0.72239,
+     0.27761
+    ],
+    "players": [
+     "yannick-theodor-alexandrescou",
+     "jeremy-gschwendtner"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-fernandez-flores-vs-alujas-r1",
+   "state": "tba-locked",
+   "sha256": "74ac9b09773f002d9465ef6e8374530a210523a0626ea3390cb658612ce0f5eb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T01:10:18Z",
+    "match": "itf-m15-santiago-2026-fernandez-flores-vs-alujas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fernandez Flores in 2",
+    "most_likely_score": "",
+    "p": [
+     0.575246,
+     0.424754
+    ],
+    "players": [
+     "diego-fernandez-flores",
+     "rodrigo-alujas"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-garay-vs-valente-r1",
+   "state": "tba-locked",
+   "sha256": "c21b330347b2170971b0dbc26fa289b14f74cadb0cfc371dc4be3c0294c79358",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T01:10:18Z",
+    "match": "itf-m15-santiago-2026-garay-vs-valente",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valente in 2",
+    "most_likely_score": "",
+    "p": [
+     0.283067,
+     0.716933
+    ],
+    "players": [
+     "valentin-garay",
+     "rocco-valente"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T13:00:00Z",
+    "tour": "atp"
    }
   }
  ]

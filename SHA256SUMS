@@ -481,6 +481,7 @@ f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m1
 473d5adefbb6902058b873baac89d48e96974c548133919d3141b5e3bc4ddf07  records/itf-m15-santa-cruz-3-2026-liborio-vs-guadagno-r1.json
 2b449a9b6cddada28abaf5cc1ad023ac990e346010c68e71efd98f2201c34781  records/itf-m15-santa-cruz-3-2026-lora-vs-malla-r1.json
 138092987a85a88680bf9ca4421e77566c3dd05ac50768acf662fe8de394f1aa  records/itf-m15-santiago-2026-alexandrescou-vs-achurra-correa-r1.json
+ced058d08474fd3462b2778a237386b22805c353257261a79492c4841d18f3ba  records/itf-m15-santiago-2026-alexandrescou-vs-gschwendtner-r1.json
 f585d71061dd92ea13d9855a6c11a90a8d3fdc08da39e8194d7c6b1260c2785c  records/itf-m15-santiago-2026-alexandrescou-vs-st-hilaire-r1.json
 37ffacd1474d9c324b1021b20088d46563cc04e82881a254bce822added0b8cf  records/itf-m15-santiago-2026-becerra-otarola-vs-beckles-r1.json
 dbd00ce3a0bf7fc773c735e1f5d9bbae2eb5a5de8e3b73e9193ff98b7e96b6e4  records/itf-m15-santiago-2026-becerra-otarola-vs-valente-r1.json
@@ -489,8 +490,10 @@ dcb79ab8be0e33c6d330c9e412ecb46df5a45b98d8432f71e13e2b74ec91b4dd  records/itf-m1
 8d2bb4cac882ba58159e63e5bbf3bd8abf28c60fcb488287bd25d65320275ee9  records/itf-m15-santiago-2026-de-la-pena-vs-gschwendtner-r1.json
 651b81a35e14088895377cc9671346a35a235be8cba9c9cf8eaa9c875712ec46  records/itf-m15-santiago-2026-de-la-pena-vs-perez-r1.json
 c554c2e7e43261584b1ef01995acebd0c7e572a6b74403bb9deb611d0ff6ed40  records/itf-m15-santiago-2026-dreycopp-vs-giamichelle-r1.json
+74ac9b09773f002d9465ef6e8374530a210523a0626ea3390cb658612ce0f5eb  records/itf-m15-santiago-2026-fernandez-flores-vs-alujas-r1.json
 7f4ea4632fea15d9b448ed93120b4c2d10573d42a2b8d222d67af0bda8979a1f  records/itf-m15-santiago-2026-fernandez-flores-vs-garcia-longo-r1.json
 2058e4f3e7be7a2c7358f999bb39762efecd681eb716f7642db83a6dc6bfa730  records/itf-m15-santiago-2026-ferrari-vs-zapp-r1.json
+c21b330347b2170971b0dbc26fa289b14f74cadb0cfc371dc4be3c0294c79358  records/itf-m15-santiago-2026-garay-vs-valente-r1.json
 e4d9f7979ecb139d1f7bb6d936ac4a391bf64fb8f196c8b5f6f3e0a416ec8c1b  records/itf-m15-santiago-2026-giamichelle-vs-torrealba-r1.json
 149cab4b7508bef6e8a77e592a567ad194c8558c558abd4fd7b5d0a4b9d5c905  records/itf-m15-santiago-2026-guadagno-vs-fernandez-flores-r1.json
 8393a3eaaa941bdfe6c2b9ea9b60a17bfdcbe0c338c9e5d1dbdbd0679e0c4a24  records/itf-m15-santiago-2026-leon-macchiavello-vs-valente-r1.json
@@ -795,6 +798,7 @@ cb006fbd006a158840d044d5fd18238fadefa9e2f944f8899b335941a9953aeb  records/itf-w1
 a96536e6e3b4263db93880773d15b02ffb54b78630d642397b4a62e639aa12e7  records/itf-w15-melilla-2026-schaedel-vs-teixido-garcia-r1.json
 7d9108dc65539e7f78f3290cf61997f5e8a16d194203eaba4ac26e6afe5b2f9b  records/itf-w15-melilla-2026-vazquez-alcudia-vs-corvi-r1.json
 fc6068511e86ef9817c9a0d2b5f4ac3a7014054d53d12e2199d48cd23c4d7616  records/itf-w15-mogi-das-cruzes-2026-bernardes-vs-rivoli-r1.json
+7a1fdf9e2619c6abc2fb4bd4a26ff0e3153f62fd3023f191cec80fa7b2fb431b  records/itf-w15-mogi-das-cruzes-2026-garcia-vidal-vs-rivoli-r1.json
 34e7c313a0a5e4ae9e57e3319a14fd3285d87efc0652be21ee966217cefac2f8  records/itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto-r1.json
 962e871ff800d0cfa3a3f4ab3cb39f2737ff06b147ff0650c64aa8e077ac762a  records/itf-w15-mogi-das-cruzes-2026-higuita-barraza-vs-guapindaia-soares-r1.json
 4c2815684025f3fec167efa3b2d62532dac3eb451c5b74625e771e420da06a09  records/itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-reichel-r1.json
