@@ -39694,9 +39694,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-bertacchi-vs-lew-yan-foon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8f686448a0348d7cc566cf08509ac65b0ee0a62157eb9a71438a7900b2a1fd71",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
