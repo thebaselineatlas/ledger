@@ -34234,9 +34234,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-alkotop-vs-villard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "96530b0d082179b908193bffdb48d377484836061dae83d4ec7f93b1eb583fc4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -34594,9 +34594,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-cherie-ligniere-vs-duran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "db9fbefcf8ff9ac90b22d77b85bb1c3d54f720e7273cf1b5aed01c7d7d49ad68",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -34864,9 +34864,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-balshaw-vs-pereira-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "efd4f5476599372e0e8019663deb41ddf2a04089c0bc587981f4a3a02aad4a8f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -39514,9 +39514,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-domingos-vs-van-wyk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "986e117b05eb2f8096a64606e49c69b6452df280f6f74b0768dd3bafe6933818",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -39574,9 +39574,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-tepmahc-vs-dugardin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "769fd2d39aac3463ff62b078e8587a7fc94734e842d162f5f784c83fcd0b7d2e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
