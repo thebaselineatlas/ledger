@@ -36124,9 +36124,9 @@
   },
   {
    "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-agamenone-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "46b1f7d34818d60b00cb9bcf64537fe9ae22cc043e5627b3b6f856fabe100a33",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -37474,9 +37474,9 @@
   },
   {
    "name": "rio-de-janeiro-challenger-2026-rodriguez-taverna-vs-villanueva-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a891f436f14640fe2fe6545177fda583fee486a8636f20c814a014c3ee963965",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "rio-de-janeiro-challenger",
@@ -39844,9 +39844,9 @@
   },
   {
    "name": "rio-de-janeiro-challenger-2026-agustin-gomez-vs-barranco-cosano-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d7f05f74a4938de6d1ab4d60b1cb9fb31fdeab81f0523d0c31443bf2467172aa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "rio-de-janeiro-challenger",
@@ -39904,9 +39904,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-gatica-vs-egorova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf899a5d12d9a079d0c5cb4b6814efd1e3e5a42d8677145836a6e49e1c0c253f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -40024,9 +40024,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-moller-vs-cazaux-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c961999124b7659027f1e3cd9b83aef1476a1b0f5b7546b033e13a218f3f2411",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
@@ -40054,9 +40054,9 @@
   },
   {
    "name": "la-paz-challenger-2026-de-dios-vs-emanuel-ambrogi-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a05bc5e603bb53f91c488713d750c08da4848e3acf5c7f686d2f2017083513a1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -40114,9 +40114,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aaf4d36cbc3a184ea92e182e93a18559d67c9da3e83509522723b5ab49dac492",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -40204,9 +40204,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-rouvroy-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "32f19dd096e24987d940f99186dd91467e455f605311156e1155e56590b4e16c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -40444,9 +40444,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-rubini-garcia-belaunde-vs-kohlmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3e487b487eb1b9b29c7a1dfea2325f0199bfe4a452610c91fb83b23723cdfa9c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
