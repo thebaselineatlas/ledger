@@ -34084,9 +34084,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-lahey-vs-muramatsu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "16f10c6c671c8963ea9a6242203d7239b4a8e1c637de44777d0bbca57161e911",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
