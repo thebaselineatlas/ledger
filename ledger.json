@@ -39784,9 +39784,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-preston-vs-thamm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6d2665a822878cd27b56624e0f9264a8146a9be419365629aca639fdf46b7511",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -40624,9 +40624,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-moyano-vs-el-aouni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "36f04106c359353e1b0f10103fbc446c93e36b50f17fc71e91966f0f7c7161a1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
