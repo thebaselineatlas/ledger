@@ -37534,9 +37534,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-ivanov-vs-brunclik-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7dc59eac1231ef60ebc6bb55ee415d4727b625eba5179ce396b209e7aaa4fe58",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -37564,9 +37564,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-karol-vs-paldanius-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "862bf9d3e48eea14e9c9f761ea0ee40f01d2af23a0b0dce83630b7e3206012a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -38884,9 +38884,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-ouakaa-vs-carballes-baena-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eb0c842f479d8a6dfcb42a0f89923f1b6783bb65999fee98952c8ce5ba2b800f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -39754,9 +39754,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-pascual-montalvo-vs-langlais-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dcdcc9ff854e28f7e1b3a2a5be31eff26bb6058ff8c835edb7aee1334a7983b6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
