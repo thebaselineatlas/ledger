@@ -38164,9 +38164,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-ogura-vs-rifqi-fitriadi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "69c44d8f437e9edd981b419eaae066bc78a5cf36928cec61c22347d8803d06da",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -38524,9 +38524,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-sato-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f42e246bc309f39b905c3bbc652130a4da551bb31ac8d7ae2c5ec27cf9366f4e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
