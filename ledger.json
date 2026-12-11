@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1332,
+ "count": 1334,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -39843,6 +39843,36 @@
    }
   },
   {
+   "name": "itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-candiotto-r1",
+   "state": "tba-locked",
+   "sha256": "aaf4d36cbc3a184ea92e182e93a18559d67c9da3e83509522723b5ab49dac492",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T02:40:17Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-larraya-guidi-vs-candiotto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Candiotto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.382103,
+     0.617897
+    ],
+    "players": [
+     "sol-ailin-larraya-guidi",
+     "ana-candiotto"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-santiago-2026-alexandrescou-vs-gschwendtner-r1",
    "state": "tba-locked",
    "sha256": "ced058d08474fd3462b2778a237386b22805c353257261a79492c4841d18f3ba",
@@ -39929,6 +39959,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-zapp-vs-dreycopp-r1",
+   "state": "tba-locked",
+   "sha256": "02d7a1ce367c14d8d0da92d0323ccb6e87a5548fa0d869aa25f9d717839e99a3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T02:40:17Z",
+    "match": "itf-m15-santiago-2026-zapp-vs-dreycopp",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dreycopp in 2",
+    "most_likely_score": "",
+    "p": [
+     0.332029,
+     0.667971
+    ],
+    "players": [
+     "logan-zapp",
+     "ivan-dreycopp"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T14:30:00Z",
     "tour": "atp"
    }
   },
