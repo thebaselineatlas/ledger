@@ -34204,9 +34204,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-aleshchev-vs-iutkin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4db2696bc38ad502a3a33ffe9ce91a617248af384b07970d40f433ba572cf841",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -34384,9 +34384,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-kunitsyn-vs-palan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9e7dc640a20234c6f1e36e1943b2bafb8e80262cacfee630e67408d7b9f97fed",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -38794,9 +38794,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-perapekhina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c16c030d99931d745b738cd7633d86b1f57a92c2e6e04c13e5243bf41e18246",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -39304,9 +39304,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-senn-vs-dzhavakian-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "321138397f6d3baef16b3ae0bfce7f868de91bc5c7fa12bc3c946561e3e296b4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
