@@ -39934,9 +39934,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-ahouda-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c2b2445f5011a6c4a345b5dff0f2dec5b10e8a725cc2b72c7255d791faa9446",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -39964,9 +39964,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-mashtakov-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5fd580400826dad02a31f0e874f61a30b888fc7198e643de53537692310e8e6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -40264,9 +40264,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-alexandrescou-vs-gschwendtner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ced058d08474fd3462b2778a237386b22805c353257261a79492c4841d18f3ba",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -40294,9 +40294,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-fernandez-flores-vs-alujas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "74ac9b09773f002d9465ef6e8374530a210523a0626ea3390cb658612ce0f5eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -40324,9 +40324,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-garay-vs-valente-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c21b330347b2170971b0dbc26fa289b14f74cadb0cfc371dc4be3c0294c79358",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -40414,9 +40414,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-lopez-vs-plunger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "795ab1bf92ec2c223e91aab4a562ee58e50e9e2662b9f9cb53810c11151a977c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -40474,9 +40474,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-bocchi-vs-nakamine-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6e2088bc08c3be13cc51ece52a6169a1cd8acf17646bc0840ef5a01be640e65b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -40564,9 +40564,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-xu-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5828de470e923a136c9677018f578e076332e0b2de016c84120fb7d4f5b607bb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
