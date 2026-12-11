@@ -33964,9 +33964,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-dellavedova-vs-milic-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "05b620c58c3e05c93d6276080078d0467d18308cff2b65725ae7fb53e24d1bb3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -38644,9 +38644,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-hoole-vs-cui-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b2231fd4621565d2590cd2838c12fa86265f82951f1793001bea48d60d333a07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
