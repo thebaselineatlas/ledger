@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1359,
+ "count": 1361,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -34024,9 +34024,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-qabazard-vs-yilmaz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c61a5b76a751bc819fffbfdc7a5b6f6413fdd80783c43d18809e34da45b9b7e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -34114,9 +34114,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-kirkin-vs-murtaza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc9c653727ea12ffd6352c355f205d249c38b6e295c4940f1ee0b0e05d392358",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -34264,9 +34264,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-tamm-vs-asaba-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cd64644b868c2c8a33914b7f1937ad4d96bce158f4d431b3ab56e9e1d592637d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
@@ -40770,6 +40770,66 @@
     "season": 2026,
     "start_utc": "2026-12-11T17:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-lahey-vs-tse-r1",
+   "state": "tba-locked",
+   "sha256": "776b6d268c9ac4a62f2cf85dd6992791881cc66aeaecf042a1f77f695f0aa364",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T09:10:17Z",
+    "match": "itf-w15-hamilton-2026-lahey-vs-tse",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lahey in 2",
+    "most_likely_score": "",
+    "p": [
+     0.847142,
+     0.152858
+    ],
+    "players": [
+     "ashley-lahey",
+     "elyse-tse"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T21:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-nishimura-vs-simes-r1",
+   "state": "tba-locked",
+   "sha256": "e4e68b40b3e59642d9e9b9b8a7887774cbd3f57190e8e96a10fcc24afe5c79c3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T09:10:17Z",
+    "match": "itf-w15-hamilton-2026-nishimura-vs-simes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nishimura in 2",
+    "most_likely_score": "",
+    "p": [
+     0.638392,
+     0.361608
+    ],
+    "players": [
+     "kayo-nishimura",
+     "ashleigh-simes"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T21:00:00Z",
+    "tour": "wta"
    }
   }
  ]
