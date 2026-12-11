@@ -40354,9 +40354,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-zapp-vs-dreycopp-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "02d7a1ce367c14d8d0da92d0323ccb6e87a5548fa0d869aa25f9d717839e99a3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
@@ -40594,9 +40594,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-gabriel-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c309f6b2510abe40fc2caa1f2d66a17174d9ab0be01a320f8e60bcfadbdc5c9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -40684,9 +40684,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-pieczkowski-vs-van-loben-sels-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a6c5adb8697151663927699734318888ffc0dc52a67789b0055811e535f29457",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -40744,9 +40744,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-seggerman-vs-almeida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "13b4e58e58a37bd44c3041577e8499a7db6ab21a2eda077dc731119db390d1a5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
