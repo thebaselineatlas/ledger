@@ -38524,9 +38524,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-shek-vs-zolotareva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3c14d1db5a52c87913d83974fbd20060eca19237f61432b1d4a6dd70c38b81a4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -38584,9 +38584,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-chan-yeong-vs-funk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0c061bc370a8416b8e1dd58e794d9f4006390d20b616e108dd7bae755eee779b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -38644,9 +38644,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-cheapchandej-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5c9c6522ee4d7e0f2be237985c8f2621364f87806c65724445fafb8b27f785fd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -38674,9 +38674,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-lin-vs-naklo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d58ef4b7af9938f267abd1d0c0abf9d91c53bd3266e3663918fdcd1fef547f37",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -38704,9 +38704,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-wang-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1f76d2a0ef58737b4ded4ffcb4eb8ccd3f0ecff32ac03845bef640b2802c4ae",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
@@ -38734,9 +38734,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-yoshida-vs-chanta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "18fe528aeb84c24da91bd28654d2ad48a8f31e979b27d7e18bf187de4d74c3c9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
