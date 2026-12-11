@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1367,
+ "count": 1368,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -39214,9 +39214,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-gakhov-vs-rivera-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "48c8ac6779b38b230726b104633e009e2c9a3b6c3bcd747a29ddfbe81cdca8a6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -39424,9 +39424,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-bartashevich-vs-fullana-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "58b123198f69869832dfa8a58edb90c8830ea7b44232f7798a5604a7198ad56f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -40800,6 +40800,36 @@
     "season": 2026,
     "start_utc": "2026-12-12T02:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "nonthaburi-3-challenger-2026-dellavedova-vs-hoole-sf-r1",
+   "state": "tba-locked",
+   "sha256": "c49a8a90b0b5ffbeb22f4e486c8eed16efa302af55705015e216829ec3c6f0ad",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T16:10:18Z",
+    "match": "nonthaburi-3-challenger-2026-dellavedova-vs-hoole-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dellavedova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.558832,
+     0.441168
+    ],
+    "players": [
+     "matthew-dellavedova",
+     "casey-hoole"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T04:00:00Z",
+    "tour": "atp"
    }
   },
   {
