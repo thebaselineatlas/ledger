@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1334,
+ "count": 1343,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -39813,6 +39813,66 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-2-2026-gatica-vs-egorova-r1",
+   "state": "tba-locked",
+   "sha256": "cf899a5d12d9a079d0c5cb4b6814efd1e3e5a42d8677145836a6e49e1c0c253f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-w50-punta-cana-2-2026-gatica-vs-egorova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Egorova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.380413,
+     0.619587
+    ],
+    "players": [
+     "barbara-gatica",
+     "daria-egorova-neu"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-mashtakov-vs-johns-r1",
+   "state": "tba-locked",
+   "sha256": "a5fd580400826dad02a31f0e874f61a30b888fc7198e643de53537692310e8e6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-m25-punta-cana-2-2026-mashtakov-vs-johns",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johns in 2",
+    "most_likely_score": "",
+    "p": [
+     0.423214,
+     0.576786
+    ],
+    "players": [
+     "nikita-mashtakov",
+     "garrett-johns"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2026-garcia-vidal-vs-rivoli-r1",
    "state": "tba-locked",
    "sha256": "7a1fdf9e2619c6abc2fb4bd4a26ff0e3153f62fd3023f191cec80fa7b2fb431b",
@@ -39869,6 +39929,96 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-hu-vs-matushkina-r1",
+   "state": "tba-locked",
+   "sha256": "fcc156b8e5a36a81671b9f4cf5a7019c176944fbb787f3a9462dec4dfa54c19f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-w35-weston-fl-3-2026-hu-vs-matushkina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.755171,
+     0.244829
+    ],
+    "players": [
+     "victoria-hu",
+     "kira-matushkina"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-rouvroy-r1",
+   "state": "tba-locked",
+   "sha256": "32f19dd096e24987d940f99186dd91467e455f605311156e1155e56590b4e16c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-w50-punta-cana-2-2026-brancaccio-vs-rouvroy",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brancaccio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.729249,
+     0.270751
+    ],
+    "players": [
+     "nuria-brancaccio",
+     "margaux-rouvroy"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-weston-fl-3-2026-teixido-garcia-vs-burgic-r1",
+   "state": "tba-locked",
+   "sha256": "04d8bd52d2b884c3000c4a6f64d6ee687a4a62b09d687dc742cbdb572eb81659",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-w35-weston-fl-3-2026-teixido-garcia-vs-burgic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aran Teixido Garcia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.693804,
+     0.306196
+    ],
+    "players": [
+     "maria-aran-teixido-garcia",
+     "ema-burgic"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
     "tour": "wta"
    }
   },
@@ -40020,6 +40170,126 @@
     "season": 2026,
     "start_utc": "2026-12-11T14:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-lopez-vs-plunger-r1",
+   "state": "tba-locked",
+   "sha256": "795ab1bf92ec2c223e91aab4a562ee58e50e9e2662b9f9cb53810c11151a977c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-m15-lima-2-2026-lopez-vs-plunger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Plunger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.446119,
+     0.553881
+    ],
+    "players": [
+     "noah-lopez",
+     "manuel-plunger"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-rubini-garcia-belaunde-vs-kohlmann-r1",
+   "state": "tba-locked",
+   "sha256": "3e487b487eb1b9b29c7a1dfea2325f0199bfe4a452610c91fb83b23723cdfa9c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-m15-lima-2-2026-rubini-garcia-belaunde-vs-kohlmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kohlmann in 2",
+    "most_likely_score": "",
+    "p": [
+     0.248281,
+     0.751719
+    ],
+    "players": [
+     "alessandro-rubini-garcia-belaunde",
+     "enzo-kohlmann"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-vogt-vs-fajardo-r1",
+   "state": "tba-locked",
+   "sha256": "6132cbc8da380f27d6332aec6492013102f172ad15215d91e3bf357c5eb53589",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-w15-lima-2-2026-vogt-vs-fajardo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vogt in 2",
+    "most_likely_score": "",
+    "p": [
+     0.832765,
+     0.167235
+    ],
+    "players": [
+     "marie-vogt",
+     "silvana-fajardo"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-xu-vs-rodriguez-r1",
+   "state": "tba-locked",
+   "sha256": "5828de470e923a136c9677018f578e076332e0b2de016c84120fb7d4f5b607bb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T03:11:19Z",
+    "match": "itf-w15-lima-2-2026-xu-vs-rodriguez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.286337,
+     0.713663
+    ],
+    "players": [
+     "annabele-xu",
+     "victoria-rodriguez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "wta"
    }
   }
  ]
