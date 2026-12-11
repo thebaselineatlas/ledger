@@ -38374,9 +38374,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-purcell-vs-peliwo-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "04ef74374bb1f4dd0fb7299792904e74b1df6345713057751bb78a4b577eb9be",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
