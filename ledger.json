@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1364,
+ "count": 1366,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -40919,6 +40919,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T21:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-lee-vs-cheapchandej-r1",
+   "state": "tba-locked",
+   "sha256": "ae6047c64c15e6da51ebb51ae12786c7d3413b0be53da2fa6111eb94503f606c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T15:10:17Z",
+    "match": "itf-w15-hua-hin-2026-lee-vs-cheapchandej",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cheapchandej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.257572,
+     0.742428
+    ],
+    "players": [
+     "gyeong-seo-lee",
+     "patcharin-cheapchandej"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-yoshida-vs-naklo-r1",
+   "state": "tba-locked",
+   "sha256": "f3a6737ba5c16bb1767588f2e5511f9267a4afb6e3bf7b5881011514d20697e0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T15:10:17Z",
+    "match": "itf-w15-hua-hin-2026-yoshida-vs-naklo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.297475,
+     0.702525
+    ],
+    "players": [
+     "sara-yoshida",
+     "thasaporn-naklo"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T03:00:00Z",
     "tour": "wta"
    }
   }
