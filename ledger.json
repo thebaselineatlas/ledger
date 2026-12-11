@@ -33724,9 +33724,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-nishimura-vs-beck-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "606e8f19efec0ed36d8f2d0145abdbbbee1856acdea8fe7264c791ee07dfdec7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -38074,9 +38074,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-seggerman-vs-hashimoto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b560bf8c04d9987939cd199c6c148c7bd70fc199288ced01eb62670d4e9ea8f8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -38134,9 +38134,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-pieczkowski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "61ecb6573d6680c810225b97d3eac606308b4c9f02bf967eab4063a09e4c95ef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
