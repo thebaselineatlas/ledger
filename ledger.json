@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1361,
+ "count": 1364,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -37384,9 +37384,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-melato-vs-konishi-silva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "585ca777192f9ee717af8f9865bb3fe47761f4756544de9a94b3013a44615324",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -39034,9 +39034,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-maxted-vs-pokorny-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fba9891e9ee276b7afcf32d5c3c9f1b1dbc1604d5f5c6f2dc407ef4703e70adf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -39184,9 +39184,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-ujvary-vs-pennaforti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3531b4897d3239c497cac1f41b80e80ab0aeac11085f8adb0152d3382e2962fb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -40769,6 +40769,96 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-singapore-2026-zolotareva-vs-ito-r1",
+   "state": "tba-locked",
+   "sha256": "6c1268b8ef10612dbbe3c41dbf157a4f5e1ef93131c772ad11388e4699abf757",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T14:10:21Z",
+    "match": "itf-w35-singapore-2026-zolotareva-vs-ito",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.435299,
+     0.564701
+    ],
+    "players": [
+     "rada-zolotareva-neu",
+     "aoi-ito"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-bailly-vs-ogura-r1",
+   "state": "tba-locked",
+   "sha256": "0b966430fdf688c82206622c8b12a5780fcb77db96c994d509caaef6fbb83213",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T14:10:21Z",
+    "match": "itf-m25-singapore-2026-bailly-vs-ogura",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yves Bailly in 2",
+    "most_likely_score": "",
+    "p": [
+     0.706197,
+     0.293803
+    ],
+    "players": [
+     "pierre-yves-bailly",
+     "kousuke-ogura"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-singapore-2026-weber-vs-chan-yeong-r1",
+   "state": "tba-locked",
+   "sha256": "3baa38775e501a52afbd6387e87620de5894d2be4cd5d57113a8a86419d92ae2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-singapore",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T14:10:21Z",
+    "match": "itf-m25-singapore-2026-weber-vs-chan-yeong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.718256,
+     0.281744
+    ],
+    "players": [
+     "arthur-weber",
+     "oh-chan-yeong"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T02:00:00Z",
     "tour": "atp"
    }
   },
