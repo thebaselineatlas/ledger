@@ -38404,9 +38404,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-marterer-vs-bailly-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d9e30e4d8c68b516945b7612755f79eb49285f894725f418736ddad6c4a43ec5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
