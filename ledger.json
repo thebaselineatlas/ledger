@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1320,
+ "count": 1321,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -38850,6 +38850,36 @@
     "season": 2026,
     "start_utc": "2026-12-11T08:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-kravchenko-vs-rincon-qf-r1",
+   "state": "tba-locked",
+   "sha256": "8c97662faf9b77db2f7db7d4df9729196eb3a38d109559c5ad3761319b7c3380",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T00:10:18Z",
+    "match": "copenhagen-challenger-2026-kravchenko-vs-rincon-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rincon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.267809,
+     0.732191
+    ],
+    "players": [
+     "georgii-kravchenko",
+     "daniel-rincon"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T12:00:00Z",
+    "tour": "atp"
    }
   },
   {
