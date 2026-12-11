@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1380,
+ "count": 1384,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41103,6 +41103,66 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-ivanov-vs-karol-sf-r1",
+   "state": "tba-locked",
+   "sha256": "de84fb3dd7ee0a45762baa3646011b6ef346308060df4b45707b126590554cac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T22:11:11Z",
+    "match": "trnava-2-challenger-2026-ivanov-vs-karol-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.504239,
+     0.495761
+    ],
+    "players": [
+     "ivan-ivanov",
+     "milos-karol"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-bennani-vs-carballes-baena-sf-r1",
+   "state": "tba-locked",
+   "sha256": "f9a9a01959522ac627f4119c72f08dcdb031dbe90389e57b5e2860a23e851363",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T22:11:11Z",
+    "match": "monastir-3-challenger-2026-bennani-vs-carballes-baena-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carballes Baena in 2",
+    "most_likely_score": "",
+    "p": [
+     0.293216,
+     0.706784
+    ],
+    "players": [
+     "karim-bennani",
+     "roberto-carballes-baena"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-kirkin-vs-cherie-ligniere-r1",
    "state": "tba-locked",
    "sha256": "7dae6a79f4ba55396d2e928b4875d0d5193fd562d9bf3d0ebfed10a1f91e97f5",
@@ -41159,6 +41219,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-43-2026-bouchelaghem-vs-tepmahc-r1",
+   "state": "tba-locked",
+   "sha256": "f562de93ca6d8e711b15ea393e330cf91f609335a021ffe05eae0f6c35b20996",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T22:11:11Z",
+    "match": "itf-m15-monastir-43-2026-bouchelaghem-vs-tepmahc",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bouchelaghem in 2",
+    "most_likely_score": "",
+    "p": [
+     0.615027,
+     0.384973
+    ],
+    "players": [
+     "cesar-bouchelaghem",
+     "nicolas-tepmahc"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T10:00:00Z",
     "tour": "atp"
    }
   },
@@ -41279,6 +41369,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-langlais-vs-lew-yan-foon-r1",
+   "state": "tba-locked",
+   "sha256": "d87f5030468c7886966d29dfbca2540704aa441266a1f85e87fc60a85c12f426",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T22:11:11Z",
+    "match": "itf-w15-monastir-35-2026-langlais-vs-lew-yan-foon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lew Yan Foon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.269932,
+     0.730068
+    ],
+    "players": [
+     "cindy-langlais",
+     "astrid-lew-yan-foon"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T10:00:00Z",
     "tour": "wta"
    }
   },
