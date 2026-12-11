@@ -39064,9 +39064,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-wiskandt-vs-mchugh-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "576bdc32d7815a8b2d12d22f349d0b763488f18ced4bef508e1cbd5ec9817ea4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -39094,9 +39094,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-misasi-vs-mazza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9982122726ab5bf28be27dac83dc115210bf9917bf57cb7d86fbf554e33e2e40",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
