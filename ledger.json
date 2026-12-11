@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1384,
+ "count": 1387,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41133,6 +41133,36 @@
    }
   },
   {
+   "name": "monastir-3-challenger-2026-balshaw-vs-lagutin-sf-r1",
+   "state": "tba-locked",
+   "sha256": "2abf70cbeab7efba49420ba6e1ca51ae65be52d763a8de2d7c9227cf5010b31d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T23:40:17Z",
+    "match": "monastir-3-challenger-2026-balshaw-vs-lagutin-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Balshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.631967,
+     0.368033
+    ],
+    "players": [
+     "felix-balshaw",
+     "pavel-lagutin"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "monastir-3-challenger-2026-bennani-vs-carballes-baena-sf-r1",
    "state": "tba-locked",
    "sha256": "f9a9a01959522ac627f4119c72f08dcdb031dbe90389e57b5e2860a23e851363",
@@ -41163,6 +41193,36 @@
    }
   },
   {
+   "name": "trnava-2-challenger-2026-wiskandt-vs-maxted-sf-r1",
+   "state": "tba-locked",
+   "sha256": "e9b0338bb2230d87346882fb3a2da3c21f09c7ebe60457424129db1913278683",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "trnava-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T23:40:17Z",
+    "match": "trnava-2-challenger-2026-wiskandt-vs-maxted-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maxted in 2",
+    "most_likely_score": "",
+    "p": [
+     0.262209,
+     0.737791
+    ],
+    "players": [
+     "max-wiskandt",
+     "lui-maxted"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-kirkin-vs-cherie-ligniere-r1",
    "state": "tba-locked",
    "sha256": "7dae6a79f4ba55396d2e928b4875d0d5193fd562d9bf3d0ebfed10a1f91e97f5",
@@ -41189,6 +41249,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-rincon-vs-monday-sf-r1",
+   "state": "tba-locked",
+   "sha256": "01e7daf609485eece9e7776f0241f5579cf9db31ebfb99ad925ff478a15b188c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T23:40:17Z",
+    "match": "copenhagen-challenger-2026-rincon-vs-monday-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rincon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.555983,
+     0.444017
+    ],
+    "players": [
+     "daniel-rincon",
+     "johannus-monday"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T11:30:00Z",
     "tour": "atp"
    }
   },

@@ -185,6 +185,7 @@ c961999124b7659027f1e3cd9b83aef1476a1b0f5b7546b033e13a218f3f2411  records/copenh
 d7c164a932bc745d4ce985e172eb7c529113cf9c1bcd5e68760860559d3bd1d4  records/copenhagen-challenger-2026-moller-vs-pieczonka-r16-r1.json
 460e73f113484c1dcf6c848f6cdb3d3cb9da6ec7874d8bdafb8b8619ea1dbdc4  records/copenhagen-challenger-2026-moller-vs-wallin-r32-r1.json
 4d34bd0565a774f20c1fcd63a8691c059773b39e4ccdb138141067911183d3c6  records/copenhagen-challenger-2026-monday-vs-holmgren-r16-r1.json
+01e7daf609485eece9e7776f0241f5579cf9db31ebfb99ad925ff478a15b188c  records/copenhagen-challenger-2026-rincon-vs-monday-sf-r1.json
 ec176a7282584bdeab7cdcaf91a0fd2ce9efab3db117790a1848854857c491ee  records/copenhagen-challenger-2026-teodor-pieleanu-vs-miyoshi-r16-r1.json
 8d66723b08450efa3872a2f77810d6a8606c7e84a6808fb140027113a7181beb  records/florianopolis-challenger-2026-aguilar-cardozo-vs-alberto-olivieri-r16-r1.json
 4a38fb4576e34f4da98fa1dd6963ad9aa90d6943f146a55ea191f86a2c1f57fd  records/florianopolis-challenger-2026-alcala-gurri-vs-ribeiro-r16-r1.json
@@ -1115,6 +1116,7 @@ b9af1bddf08964d6a3fb528c5e5a9c7ca026936035499eaf5cecb72ecd7462c8  records/monast
 b2a99556ce08c3aa96d7a4877598250eda492878dd82b544fddf5d7567acd5b2  records/monastir-2-challenger-2026-vives-marcos-vs-debru-qf-r1.json
 1f075a7f2d5f39ff62484e55246a975d001f18a4dc6bbc031aba6fd4a0a7c116  records/monastir-3-challenger-2026-ajdukovic-vs-ouakaa-r16-r1.json
 ebef10e923c186c5e4c41083cf97985ce6433a5ebe586695644235e45f740c14  records/monastir-3-challenger-2026-arnaud-bailly-vs-broska-r16-r1.json
+2abf70cbeab7efba49420ba6e1ca51ae65be52d763a8de2d7c9227cf5010b31d  records/monastir-3-challenger-2026-balshaw-vs-lagutin-sf-r1.json
 efd4f5476599372e0e8019663deb41ddf2a04089c0bc587981f4a3a02aad4a8f  records/monastir-3-challenger-2026-balshaw-vs-pereira-qf-r1.json
 ace43888814041c98d890c7007265621112de27668b113d9ae72ea707812e40b  records/monastir-3-challenger-2026-balshaw-vs-potenza-r32-r1.json
 23b6900ddec47b76a73140d89a4ce26d9c75ac334516fb909ccdb588a912f2a7  records/monastir-3-challenger-2026-balshaw-vs-tabacco-r16-r1.json
@@ -1323,6 +1325,7 @@ cb9f9696c70aabf0fda15b84e73ebace99ad0b1291a0949bbec099fae2fab3d5  records/trnava
 d064a7b61c50e957733c0ed634a99612a37ac4b2e28da834d8cf45c632133237  records/trnava-2-challenger-2026-siniakov-vs-paldanius-r16-r1.json
 2e4cf81398bcb7c6606d349acf83ec4303fe0f6eb961e1f22afe27bf3c81a82c  records/trnava-2-challenger-2026-sperle-vs-brunclik-r32-r1.json
 66342ef561e01bf130dc922726dadb509fba72ff30d0020d0cb1fb4eece02b70  records/trnava-2-challenger-2026-wiskandt-vs-ehrenschneider-r16-r1.json
+e9b0338bb2230d87346882fb3a2da3c21f09c7ebe60457424129db1913278683  records/trnava-2-challenger-2026-wiskandt-vs-maxted-sf-r1.json
 576bdc32d7815a8b2d12d22f349d0b763488f18ced4bef508e1cbd5ec9817ea4  records/trnava-2-challenger-2026-wiskandt-vs-mchugh-qf-r1.json
 1a5c490ffe335c653a5a462b351435bb1db1ff2fcab2c4ad32e69ed52caae537  records/trnava-2-challenger-2026-wiskandt-vs-ursu-r32-r1.json
 3bc6039fc38be6f05a07958a94074fea6fd2b452e78783f44ed730409325dc44  records/trnava-challenger-2026-alberto-caniato-vs-hrazdil-r32-r1.json
