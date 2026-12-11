@@ -37504,9 +37504,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-gadamauri-vs-de-jonge-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5bea14003cd11c7f5dcf0be5a6e17f4e983b58bf70bdc5011609862969eb0e29",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
@@ -40144,9 +40144,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-hu-vs-matushkina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fcc156b8e5a36a81671b9f4cf5a7019c176944fbb787f3a9462dec4dfa54c19f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -40234,9 +40234,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-teixido-garcia-vs-burgic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "04d8bd52d2b884c3000c4a6f64d6ee687a4a62b09d687dc742cbdb572eb81659",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -40384,9 +40384,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-torres-vs-dlimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bf13257947b2515773d67500a64ae101d42ac0ebfb96f9090b7260b404e10969",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
