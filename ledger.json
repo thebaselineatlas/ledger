@@ -38944,9 +38944,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-tupitsyna-vs-alhussein-abdel-aziz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "da70073146ede06b490019b9d44149101675e3b3fd58d047ece43a5dc60eb748",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -39244,9 +39244,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-osminkin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc10a476a64bc9754c55a61968994d6a5a9baeb79332b2e6e6a45446ea8bd47e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -39274,9 +39274,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-salbiev-vs-safonov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1f768c5ae192daf5414b6ed19ac40057f0861c42ee32038f251470278bdee742",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
