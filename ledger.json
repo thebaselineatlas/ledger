@@ -39154,9 +39154,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-todoran-vs-rispoli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a62381fce355b3bd9378adcee8f2dbb7705c8c43917c7c97f451d2e08d8730e7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -39724,9 +39724,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-dvorackova-vs-inisan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5e6f157d73b4d5ef47224465a6eaa00d510c0bfc801b44d50983890acae08bc3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
