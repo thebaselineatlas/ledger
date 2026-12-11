@@ -39394,9 +39394,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-miyoshi-vs-monday-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ec5c2d625ccf32050a0a8a59978a94964dd087e0318d0250ce3072b61cd7c486",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
@@ -39604,9 +39604,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-simionescu-vs-trevisan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "64c1609811a3491b05db00a4b2ab2e8511bbee5e3f6e913fa04b11fec4ade6eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -39814,9 +39814,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-vaissaud-vs-rus-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "26e07aadc991458b62c40fbaceb7e9d8e8c6e4b77b2bf1a2cef80d8108b076d0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
