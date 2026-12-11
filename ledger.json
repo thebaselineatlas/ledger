@@ -37444,9 +37444,9 @@
   },
   {
    "name": "la-paz-challenger-2026-pablo-ficovich-vs-da-silva-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "33ef64cb59b2b8759afdc4c38dfb206dde500062adeecb4991a63e36924881ba",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -40504,9 +40504,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-crivellaro-vs-connel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7e0463140988360fb2c3e5bc6a385cf928117dc800ad46667d4a67aa83619119",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
