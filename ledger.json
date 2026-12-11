@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1343,
+ "count": 1349,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -36123,6 +36123,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-agamenone-qf-r1",
+   "state": "tba-locked",
+   "sha256": "46b1f7d34818d60b00cb9bcf64537fe9ae22cc043e5627b3b6f856fabe100a33",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T04:10:17Z",
+    "match": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-agamenone-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carlos Alvarez Valdes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.583664,
+     0.416336
+    ],
+    "players": [
+     "luis-carlos-alvarez-valdes",
+     "franco-agamenone"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2-2026-baker-vs-dlimi-r1",
    "state": "tba-graded",
    "sha256": "cd46bd1a4c91becdf4e46e5ddee59beb6d90f5428da5b20dd3942eca3df2dc5f",
@@ -38224,9 +38254,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-lu-vs-yuan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "90dac14b25a31b7ba7f83786f59cb23b334fbc5889842f1f1e20209e3b505ec9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -39843,6 +39873,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-2-2026-ahouda-vs-nagel-r1",
+   "state": "tba-locked",
+   "sha256": "1c2b2445f5011a6c4a345b5dff0f2dec5b10e8a725cc2b72c7255d791faa9446",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T04:10:17Z",
+    "match": "itf-m25-punta-cana-2-2026-ahouda-vs-nagel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nagel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.374356,
+     0.625644
+    ],
+    "players": [
+     "walid-ahouda",
+     "arthur-nagel"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-2-2026-mashtakov-vs-johns-r1",
    "state": "tba-locked",
    "sha256": "a5fd580400826dad02a31f0e874f61a30b888fc7198e643de53537692310e8e6",
@@ -39869,6 +39929,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-moller-vs-cazaux-qf-r1",
+   "state": "tba-locked",
+   "sha256": "c961999124b7659027f1e3cd9b83aef1476a1b0f5b7546b033e13a218f3f2411",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T04:10:17Z",
+    "match": "copenhagen-challenger-2026-moller-vs-cazaux-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cazaux in 2",
+    "most_likely_score": "",
+    "p": [
+     0.179099,
+     0.820901
+    ],
+    "players": [
+     "elmer-moller",
+     "arthur-cazaux"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-de-dios-vs-emanuel-ambrogi-qf-r1",
+   "state": "tba-locked",
+   "sha256": "a05bc5e603bb53f91c488713d750c08da4848e3acf5c7f686d2f2017083513a1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T04:10:17Z",
+    "match": "la-paz-challenger-2026-de-dios-vs-emanuel-ambrogi-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Emanuel Ambrogi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.192849,
+     0.807151
+    ],
+    "players": [
+     "felipe-de-dios",
+     "luciano-emanuel-ambrogi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T16:00:00Z",
     "tour": "atp"
    }
   },
@@ -40290,6 +40410,66 @@
     "season": 2026,
     "start_utc": "2026-12-11T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-o-connell-vs-zamora-r1",
+   "state": "tba-locked",
+   "sha256": "29d883d312ce0f25ca41578a915c9a56f54312d25af03fafa0a5e34848342fde",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T04:10:17Z",
+    "match": "itf-m15-san-diego-ca-3-2026-o-connell-vs-zamora",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zamora in 2",
+    "most_likely_score": "",
+    "p": [
+     0.375089,
+     0.624911
+    ],
+    "players": [
+     "benjamin-o-connell",
+     "noah-zamora"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-pieczkowski-vs-van-loben-sels-r1",
+   "state": "tba-locked",
+   "sha256": "a6c5adb8697151663927699734318888ffc0dc52a67789b0055811e535f29457",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T04:10:17Z",
+    "match": "itf-m15-san-diego-ca-3-2026-pieczkowski-vs-van-loben-sels",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pieczkowski in 2",
+    "most_likely_score": "",
+    "p": [
+     0.61097,
+     0.38903
+    ],
+    "players": [
+     "olaf-pieczkowski",
+     "emon-van-loben-sels"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T16:00:00Z",
+    "tour": "atp"
    }
   }
  ]
