@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1368,
+ "count": 1370,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41040,6 +41040,66 @@
     "season": 2026,
     "start_utc": "2026-12-12T03:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-kirkin-vs-cherie-ligniere-r1",
+   "state": "tba-locked",
+   "sha256": "7dae6a79f4ba55396d2e928b4875d0d5193fd562d9bf3d0ebfed10a1f91e97f5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T17:11:15Z",
+    "match": "itf-m25-islamabad-2026-kirkin-vs-cherie-ligniere",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kirkin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.588321,
+     0.411679
+    ],
+    "players": [
+     "ergi-kirkin",
+     "edoardo-cherie-ligniere"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-tamm-vs-alkotop-r1",
+   "state": "tba-locked",
+   "sha256": "4a2ac95c459c30ab0387b91a918a025e65d5eb8e389cfc1345b9bf7ac56cc3a5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T17:11:15Z",
+    "match": "itf-m25-islamabad-2026-tamm-vs-alkotop",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.526758,
+     0.473242
+    ],
+    "players": [
+     "kristjan-tamm",
+     "mohammad-alkotop"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T05:00:00Z",
+    "tour": "atp"
    }
   }
  ]
