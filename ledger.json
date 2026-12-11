@@ -34804,9 +34804,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-perez-contri-vs-lagutin-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5a85825e41fb5b4c2b00f78b6b364779b769d7e226c1ca8409cc4c80d353f85c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -38974,9 +38974,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-kravchenko-vs-rincon-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c97662faf9b77db2f7db7d4df9729196eb3a38d109559c5ad3761319b7c3380",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
@@ -39004,9 +39004,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-bennani-vs-arnaud-bailly-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f6f208dbfec6b31cba1f39e67c84a92bc52a8c806b9b47506566410709eda91e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
@@ -39544,9 +39544,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-jeran-vs-vandermeersch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "93e48c7fd8039f281f2b14a6fb6e050b8d272905026b2e1cdb10777c0c3831c8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -39634,9 +39634,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-teixido-garcia-vs-argyrokastriti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "971811938d8eff18c00a719c03c9f8fea65087c51560b7eb2e5fca9becc24382",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
