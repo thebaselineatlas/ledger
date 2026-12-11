@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1370,
+ "count": 1378,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41043,6 +41043,66 @@
    }
   },
   {
+   "name": "itf-w35-sharm-elsheikh-3-2026-alhussein-abdel-aziz-vs-ma-r1",
+   "state": "tba-locked",
+   "sha256": "e43076fa9451953adda5251355e7eb3d1d3f4bba4a8444859be3e08077119b98",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-alhussein-abdel-aziz-vs-ma",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.125508,
+     0.874492
+    ],
+    "players": [
+     "lamis-alhussein-abdel-aziz",
+     "connie-ma"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "324764961ae887d0f51e4e4897ef12e02c0659e00f5453476fc9b05cc760ca50",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-sharm-elsheikh-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "2001 Kuzmova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.502691,
+     0.497309
+    ],
+    "players": [
+     "katarina-2001-kuzmova",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-kirkin-vs-cherie-ligniere-r1",
    "state": "tba-locked",
    "sha256": "7dae6a79f4ba55396d2e928b4875d0d5193fd562d9bf3d0ebfed10a1f91e97f5",
@@ -41100,6 +41160,186 @@
     "season": 2026,
     "start_utc": "2026-12-12T05:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-anavatan-vs-purtseladze-r1",
+   "state": "tba-locked",
+   "sha256": "c214e5dfd374604beda9322126bf2515e293fef3ddbf17ed0ad9599fe541cf17",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-anavatan-vs-purtseladze",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purtseladze in 2",
+    "most_likely_score": "",
+    "p": [
+     0.296579,
+     0.703421
+    ],
+    "players": [
+     "melih-anavatan",
+     "saba-purtseladze"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-sharm-elsheikh-21-2026-senn-vs-safonov-r1",
+   "state": "tba-locked",
+   "sha256": "abac26a14c7dffe3cc28800f26f6aa31c4b548a6f7e150a3b4a6801fe7c0f34e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-sharm-elsheikh-21",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-m15-sharm-elsheikh-21-2026-senn-vs-safonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Safonov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.344868,
+     0.655132
+    ],
+    "players": [
+     "nicola-senn",
+     "aristarkh-safonov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-mazza-vs-todoran-r1",
+   "state": "tba-locked",
+   "sha256": "53327fcb65357031a5b66b8febb7c21cab6e9c9b93a14792635fcdd743dff797",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-m15-antalya-11-2026-mazza-vs-todoran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mazza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.729747,
+     0.270253
+    ],
+    "players": [
+     "manuel-mazza",
+     "matei-todoran"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-11-2026-pennaforti-vs-spadola-r1",
+   "state": "tba-locked",
+   "sha256": "e724ae5cf6665ce82de340143ee1fb41c9e442eccc3558b960d3f078a1348a2a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-m15-antalya-11-2026-pennaforti-vs-spadola",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pennaforti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.650863,
+     0.349137
+    ],
+    "players": [
+     "gabriele-pennaforti",
+     "alessandro-spadola"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-argyrokastriti-vs-balan-r1",
+   "state": "tba-locked",
+   "sha256": "4fcdc59fd03f2a15b94b68576e491b16293c9f792d8d1c0c56765f25d19dddf4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-w15-antalya-11-2026-argyrokastriti-vs-balan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Argyrokastriti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.667178,
+     0.332822
+    ],
+    "players": [
+     "marianne-argyrokastriti",
+     "sara-victoria-balan"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-11-2026-popa-vs-trevisan-r1",
+   "state": "tba-locked",
+   "sha256": "04bd8e1fc509ce945654141ce614efb175c0e5f0bb69b145153fe302e78ac34f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-11",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:10:19Z",
+    "match": "itf-w15-antalya-11-2026-popa-vs-trevisan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sara Popa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.532507,
+     0.467493
+    ],
+    "players": [
+     "maria-sara-popa",
+     "federica-trevisan"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "wta"
    }
   }
  ]
