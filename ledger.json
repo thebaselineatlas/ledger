@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1328,
+ "count": 1332,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -37413,6 +37413,66 @@
    }
   },
   {
+   "name": "rio-de-janeiro-challenger-2026-rodriguez-taverna-vs-villanueva-qf-r1",
+   "state": "tba-locked",
+   "sha256": "a891f436f14640fe2fe6545177fda583fee486a8636f20c814a014c3ee963965",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "rio-de-janeiro-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T02:10:16Z",
+    "match": "rio-de-janeiro-challenger-2026-rodriguez-taverna-vs-villanueva-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Villanueva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.394189,
+     0.605811
+    ],
+    "players": [
+     "santiago-rodriguez-taverna",
+     "gonzalo-villanueva"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-gadamauri-vs-de-jonge-qf-r1",
+   "state": "tba-locked",
+   "sha256": "5bea14003cd11c7f5dcf0be5a6e17f4e983b58bf70bdc5011609862969eb0e29",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T02:10:16Z",
+    "match": "copenhagen-challenger-2026-gadamauri-vs-de-jonge-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gadamauri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.726639,
+     0.273361
+    ],
+    "players": [
+     "buvaysar-gadamauri",
+     "daniel-de-jonge"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "trnava-2-challenger-2026-ivanov-vs-brunclik-qf-r1",
    "state": "tba-locked",
    "sha256": "7dc59eac1231ef60ebc6bb55ee415d4727b625eba5179ce396b209e7aaa4fe58",
@@ -39693,6 +39753,36 @@
    }
   },
   {
+   "name": "rio-de-janeiro-challenger-2026-agustin-gomez-vs-barranco-cosano-qf-r1",
+   "state": "tba-locked",
+   "sha256": "d7f05f74a4938de6d1ab4d60b1cb9fb31fdeab81f0523d0c31443bf2467172aa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "rio-de-janeiro-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T02:10:16Z",
+    "match": "rio-de-janeiro-challenger-2026-agustin-gomez-vs-barranco-cosano-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agustin Gomez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.659568,
+     0.340432
+    ],
+    "players": [
+     "federico-agustin-gomez",
+     "javier-barranco-cosano"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-35-2026-gasparini-vs-soriano-santiago-r1",
    "state": "tba-locked",
    "sha256": "f88d816b7d2982d603e85251fa4a45ae34664b9b12ebdbd6df8050a05886756d",
@@ -39839,6 +39929,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-torres-vs-dlimi-r1",
+   "state": "tba-locked",
+   "sha256": "bf13257947b2515773d67500a64ae101d42ac0ebfb96f9090b7260b404e10969",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T02:10:16Z",
+    "match": "itf-m25-punta-cana-2-2026-torres-vs-dlimi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bautista Torres in 2",
+    "most_likely_score": "",
+    "p": [
+     0.726427,
+     0.273573
+    ],
+    "players": [
+     "juan-bautista-torres",
+     "yassine-dlimi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T14:00:00Z",
     "tour": "atp"
    }
   }
