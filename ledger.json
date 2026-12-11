@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1355,
+ "count": 1359,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -37443,6 +37443,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-pablo-ficovich-vs-da-silva-qf-r1",
+   "state": "tba-locked",
+   "sha256": "33ef64cb59b2b8759afdc4c38dfb206dde500062adeecb4991a63e36924881ba",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T05:40:17Z",
+    "match": "la-paz-challenger-2026-pablo-ficovich-vs-da-silva-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pablo Ficovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.891965,
+     0.108035
+    ],
+    "players": [
+     "juan-pablo-ficovich",
+     "lucas-da-silva"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "rio-de-janeiro-challenger-2026-rodriguez-taverna-vs-villanueva-qf-r1",
    "state": "tba-locked",
    "sha256": "a891f436f14640fe2fe6545177fda583fee486a8636f20c814a014c3ee963965",
@@ -39963,6 +39993,36 @@
    }
   },
   {
+   "name": "la-paz-challenger-2026-aboian-vs-cardoso-alves-qf-r1",
+   "state": "tba-locked",
+   "sha256": "6ac89cc7b209a2180c092859cbaa807b7d276b07873c0d8474d6e61db1ae9ab1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T05:40:17Z",
+    "match": "la-paz-challenger-2026-aboian-vs-cardoso-alves-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aboian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.736555,
+     0.263445
+    ],
+    "players": [
+     "valerio-aboian",
+     "mateus-cardoso-alves"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "copenhagen-challenger-2026-moller-vs-cazaux-qf-r1",
    "state": "tba-locked",
    "sha256": "c961999124b7659027f1e3cd9b83aef1476a1b0f5b7546b033e13a218f3f2411",
@@ -40649,6 +40709,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-11T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-marysko-vs-balciunas-r1",
+   "state": "tba-locked",
+   "sha256": "612575bc0763aa10dc4a059d27a1dc0a65069fb0bd692c42867da6301dc32140",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T05:40:17Z",
+    "match": "itf-m15-san-diego-ca-3-2026-marysko-vs-balciunas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marysko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.683729,
+     0.316271
+    ],
+    "players": [
+     "vincent-marysko",
+     "manvydas-balciunas"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-seggerman-vs-almeida-r1",
+   "state": "tba-locked",
+   "sha256": "13b4e58e58a37bd44c3041577e8499a7db6ab21a2eda077dc731119db390d1a5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T05:40:17Z",
+    "match": "itf-m15-san-diego-ca-3-2026-seggerman-vs-almeida",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seggerman in 2",
+    "most_likely_score": "",
+    "p": [
+     0.83783,
+     0.16217
+    ],
+    "players": [
+     "ryan-seggerman",
+     "joaquim-almeida"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-11T17:30:00Z",
     "tour": "atp"
    }
   }

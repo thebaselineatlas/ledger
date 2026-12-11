@@ -458,6 +458,7 @@ d3d66279efc37bcae15f7fb47f7fc179bf25e8fcc5577ce3e882d1717163cc37  records/itf-m1
 2cd734da52ba28f767c6a963de532c77ba8959ba8da9bf4272918061ce5b9d76  records/itf-m15-san-diego-ca-3-2026-hayen-vs-marysko-r1.json
 623d92f369eba4c3e4e8eb15c93833c0c20713f4d03b3d0d68855d1996acdb7e  records/itf-m15-san-diego-ca-3-2026-johnson-vs-fellows-r1.json
 fde72542f39123189957e5aac880d8e1f76fdcbd79056f044ee2a8e05e965418  records/itf-m15-san-diego-ca-3-2026-latak-vs-exsted-r1.json
+612575bc0763aa10dc4a059d27a1dc0a65069fb0bd692c42867da6301dc32140  records/itf-m15-san-diego-ca-3-2026-marysko-vs-balciunas-r1.json
 86f60e14e380c8ffb4cbaa6e0966db4c77b6f53ef1a7b2a96fdcc6c5a167baae  records/itf-m15-san-diego-ca-3-2026-ngounoue-vs-kleege-r1.json
 fe876e1a2ef6cc4ed2e183045ee034be15ceb8ff74ee32859ae604c27c1f7318  records/itf-m15-san-diego-ca-3-2026-ngounoue-vs-zamora-r1.json
 b21d3067c9d943e14eaca9b088664b08fd9e777cb86595a3b43ce775e5462bb2  records/itf-m15-san-diego-ca-3-2026-niedner-vs-balciunas-r1.json
@@ -469,6 +470,7 @@ a6c5adb8697151663927699734318888ffc0dc52a67789b0055811e535f29457  records/itf-m1
 505b2af91ca4de58da296d68f022d03f07c7e7cc33a794e412ca5d425f909a72  records/itf-m15-san-diego-ca-3-2026-rolland-vs-niedner-r1.json
 5a4e1cdc174355361f84e69e0181490ef6b9838e8963bede3702bbc530e1462f  records/itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-liu-r1.json
 61ecb6573d6680c810225b97d3eac606308b4c9f02bf967eab4063a09e4c95ef  records/itf-m15-san-diego-ca-3-2026-rubio-fierros-vs-pieczkowski-r1.json
+13b4e58e58a37bd44c3041577e8499a7db6ab21a2eda077dc731119db390d1a5  records/itf-m15-san-diego-ca-3-2026-seggerman-vs-almeida-r1.json
 b560bf8c04d9987939cd199c6c148c7bd70fc199288ced01eb62670d4e9ea8f8  records/itf-m15-san-diego-ca-3-2026-seggerman-vs-hashimoto-r1.json
 437e5336d4036621d59a87c6f72d9cc5473b81fe7bf2855b7b2f247062e240f0  records/itf-m15-san-diego-ca-3-2026-van-loben-sels-vs-mckennon-r1.json
 b6c760cb63a2610dfcebc961249679c7c73a483629b1d34c0795959f31507768  records/itf-m15-santa-cruz-3-2026-alberca-vs-cuellar-lorberg-r1.json
@@ -1040,6 +1042,7 @@ a70fdaa1231c0a4aed425fa6106880e26367f39c0584c1bba483a6a2b8b60a5a  records/itf-w5
 4a8fd90ed756af045e05207a0237bd81b43be67dfa4a1159cafe67a1b9bd2d6e  records/itf-w50-selva-gardena-2026-laboutkova-vs-urgesi-r1.json
 0cdc05355a59115a246c0622c08ff6ea3f63d008bafc9beac7d6f40910ee2e5f  records/itf-w50-selva-gardena-2026-shymanovich-vs-laboutkova-r1.json
 75142fa4c352288570dec6e47a87be0927f3662afa50b1ad2ef469245b1cd3a4  records/itf-w50-selva-gardena-2026-shymanovich-vs-mazzola-r1.json
+6ac89cc7b209a2180c092859cbaa807b7d276b07873c0d8474d6e61db1ae9ab1  records/la-paz-challenger-2026-aboian-vs-cardoso-alves-qf-r1.json
 1392baadf7913f8d41685339501ab26163ca9ab325edd62438d89dc1df23ff89  records/la-paz-challenger-2026-aboian-vs-dellien-r32-r1.json
 b75c99c585f14225f9593de05f345f2bb076a89873e5616e0bbed51486a3bb38  records/la-paz-challenger-2026-aboian-vs-fernandez-r16-r1.json
 d3401f2d374d1ae988104ec8af3e5afb56880f9b3f38fad473ef4ae11b5f654f  records/la-paz-challenger-2026-bini-vs-haita-r32-r1.json
@@ -1060,6 +1063,7 @@ a05bc5e603bb53f91c488713d750c08da4848e3acf5c7f686d2f2017083513a1  records/la-paz
 98738a6f0677cab0baa1205153bdc18e15bf480c7492901c86308809aff80e9e  records/la-paz-challenger-2026-jarry-vs-claverie-r32-r1.json
 5d75cf9c26606c3f893859c017367159506dbfdb310d44a2a45de4ec3ef8e8a7  records/la-paz-challenger-2026-magadan-vs-sebastian-gomez-r32-r1.json
 c4e99b430a30f0b29981ebdd364684d6e1283d2a3aba8336fce45e2e690f9b9a  records/la-paz-challenger-2026-pablo-ficovich-vs-bini-r16-r1.json
+33ef64cb59b2b8759afdc4c38dfb206dde500062adeecb4991a63e36924881ba  records/la-paz-challenger-2026-pablo-ficovich-vs-da-silva-qf-r1.json
 1d6999fd345d697a65c7482288189a50b280c4ee497fd4a643e8f7438a9d281f  records/la-paz-challenger-2026-sebastian-gomez-vs-de-dios-r16-r1.json
 41275c3eaca6a77ba1f71d862b9ed728e75f35fe8c4f14130ef4b081652e331e  records/la-paz-challenger-2026-sebastian-osorio-vs-agamenone-r16-r1.json
 caa282f813a690d669b385f58341a4b4c7708d01f5895c756f27bb35dddc723c  records/la-paz-challenger-2026-voelzke-vs-hollender-r32-r1.json
