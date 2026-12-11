@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1378,
+ "count": 1380,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41133,6 +41133,36 @@
    }
   },
   {
+   "name": "itf-m15-monastir-43-2026-domingos-vs-jeran-r1",
+   "state": "tba-locked",
+   "sha256": "2869ca47151cee639b6a3a7c2c052f666020aa8e23d760de038d4cc8e531bd18",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:40:17Z",
+    "match": "itf-m15-monastir-43-2026-domingos-vs-jeran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Domingos in 2",
+    "most_likely_score": "",
+    "p": [
+     0.501797,
+     0.498203
+    ],
+    "players": [
+     "daniel-domingos",
+     "aljaz-jeran"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-islamabad-2026-tamm-vs-alkotop-r1",
    "state": "tba-locked",
    "sha256": "4a2ac95c459c30ab0387b91a918a025e65d5eb8e389cfc1345b9bf7ac56cc3a5",
@@ -41220,6 +41250,36 @@
     "season": 2026,
     "start_utc": "2026-12-12T08:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-soriano-santiago-vs-dvorackova-r1",
+   "state": "tba-locked",
+   "sha256": "bb20bf0eece991e45184937ce1f4afa6d1f50e53e5d18121a50de89a5b144b1a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-11T20:40:17Z",
+    "match": "itf-w15-monastir-35-2026-soriano-santiago-vs-dvorackova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Soriano Santiago in 2",
+    "most_likely_score": "",
+    "p": [
+     0.642631,
+     0.357369
+    ],
+    "players": [
+     "marta-soriano-santiago",
+     "anna-dvorackova"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T08:30:00Z",
+    "tour": "wta"
    }
   },
   {
