@@ -38914,9 +38914,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-vladson-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eb1d9d8a309ab6a0b3bcde9bec1852e6227dc069a895726c1939e7bd6c6b7b46",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -39334,9 +39334,9 @@
   },
   {
    "name": "itf-m15-sharm-elsheikh-21-2026-zakaria-vs-anavatan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8578dc878b53e282f1f3991e7723d1177cf77e21bde3a56685876e2c89228ade",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-sharm-elsheikh-21",
@@ -39454,9 +39454,9 @@
   },
   {
    "name": "itf-w35-sharm-elsheikh-3-2026-samir-vs-ma-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b78f60cd32501ecfba43db67d5c2f9b0749f2e09da157c247db8a355a8fcf9a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-sharm-elsheikh-3",
@@ -39484,9 +39484,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-bouchelaghem-vs-makhlouf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "20a31d0dc376a79cdbf036b6cf712e2f85569ddd6416d4b280214a3d1a12bdd4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -39874,9 +39874,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-gasparini-vs-soriano-santiago-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f88d816b7d2982d603e85251fa4a45ae34664b9b12ebdbd6df8050a05886756d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
