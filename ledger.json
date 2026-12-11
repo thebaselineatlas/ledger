@@ -38314,9 +38314,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-naito-vs-lin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ffd0a610b88519b08669b605ef1189522f4ae836f9e2c78eb753e0805efe811a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -38344,9 +38344,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-weber-vs-matsuoka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3dae3e32f3aeb3e4dc072ded54880bd8e458fc18a1628431c6dc7856609c6b48",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
