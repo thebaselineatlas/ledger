@@ -39994,9 +39994,9 @@
   },
   {
    "name": "la-paz-challenger-2026-aboian-vs-cardoso-alves-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ac89cc7b209a2180c092859cbaa807b7d276b07873c0d8474d6e61db1ae9ab1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
@@ -40174,9 +40174,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-mcadoo-vs-korpanec-davies-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bdfbe78ed4c4faa5c7168e45eacaf7e1a1be07474d46505c672ea31a6d877fda",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -40654,9 +40654,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-o-connell-vs-zamora-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "29d883d312ce0f25ca41578a915c9a56f54312d25af03fafa0a5e34848342fde",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
