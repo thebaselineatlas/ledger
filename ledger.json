@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1413,
+ "count": 1414,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41524,9 +41524,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-bartashevich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "37b3dbbd5cb6ff5889d5588be085fec9b7da43544907748afc15a60caf87c46f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -42300,6 +42300,36 @@
     "season": 2026,
     "start_utc": "2026-12-13T00:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2026-lee-vs-yoshida-r1",
+   "state": "tba-locked",
+   "sha256": "17224ecc250323e8a108f5ca7a3b2bc25031aa66c866bb8576eb2010bda5dee2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T15:10:16Z",
+    "match": "itf-w15-hua-hin-2026-lee-vs-yoshida",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seo Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.55088,
+     0.44912
+    ],
+    "players": [
+     "gyeong-seo-lee",
+     "sara-yoshida"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T03:00:00Z",
+    "tour": "wta"
    }
   },
   {
