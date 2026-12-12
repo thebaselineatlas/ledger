@@ -41194,9 +41194,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-wiskandt-vs-maxted-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e9b0338bb2230d87346882fb3a2da3c21f09c7ebe60457424129db1913278683",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -41284,9 +41284,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-domingos-vs-jeran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2869ca47151cee639b6a3a7c2c052f666020aa8e23d760de038d4cc8e531bd18",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -41434,9 +41434,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-soriano-santiago-vs-dvorackova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bb20bf0eece991e45184937ce1f4afa6d1f50e53e5d18121a50de89a5b144b1a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
@@ -41644,9 +41644,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-pennaforti-vs-spadola-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e724ae5cf6665ce82de340143ee1fb41c9e442eccc3558b960d3f078a1348a2a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
