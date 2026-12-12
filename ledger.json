@@ -40804,9 +40804,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-dellavedova-vs-hoole-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c49a8a90b0b5ffbeb22f4e486c8eed16efa302af55705015e216829ec3c6f0ad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
