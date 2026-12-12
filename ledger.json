@@ -41254,9 +41254,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-rincon-vs-monday-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "01e7daf609485eece9e7776f0241f5579cf9db31ebfb99ad925ff478a15b188c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
