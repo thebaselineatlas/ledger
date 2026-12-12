@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1422,
+ "count": 1423,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42539,6 +42539,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-13T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "monastir-3-challenger-2026-balshaw-vs-carballes-baena-f-r1",
+   "state": "tba-locked",
+   "sha256": "b650d04c5dd412ae9094fcf90a52dc4addcb32183eb6e9024c50d511559064b4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "monastir-3-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T23:11:10Z",
+    "match": "monastir-3-challenger-2026-balshaw-vs-carballes-baena-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Balshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.548182,
+     0.451818
+    ],
+    "players": [
+     "felix-balshaw",
+     "roberto-carballes-baena"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T11:00:00Z",
     "tour": "atp"
    }
   },
