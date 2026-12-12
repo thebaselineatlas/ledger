@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1405,
+ "count": 1407,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42090,6 +42090,66 @@
     "season": 2026,
     "start_utc": "2026-12-12T13:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-seggerman-vs-balciunas-r1",
+   "state": "tba-locked",
+   "sha256": "85ded0f64bb245e8a18afaf099d67e1db5ff1a567259d4628da27f242d081ac9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T06:10:14Z",
+    "match": "itf-m15-san-diego-ca-3-2026-seggerman-vs-balciunas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seggerman in 2",
+    "most_likely_score": "",
+    "p": [
+     0.837521,
+     0.162479
+    ],
+    "players": [
+     "ryan-seggerman",
+     "manvydas-balciunas"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-zamora-vs-pieczkowski-r1",
+   "state": "tba-locked",
+   "sha256": "cf68edae69d76cf64a03daf5d96be8042fac35cfd3adaf7211374d092d749558",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T06:10:14Z",
+    "match": "itf-m15-san-diego-ca-3-2026-zamora-vs-pieczkowski",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pieczkowski in 2",
+    "most_likely_score": "",
+    "p": [
+     0.441327,
+     0.558673
+    ],
+    "players": [
+     "noah-zamora",
+     "olaf-pieczkowski"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T18:00:00Z",
+    "tour": "atp"
    }
   },
   {
