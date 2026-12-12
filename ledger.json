@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1409,
+ "count": 1410,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42270,6 +42270,36 @@
     "season": 2026,
     "start_utc": "2026-12-12T21:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hamilton-2026-nishimura-vs-das-r1",
+   "state": "tba-locked",
+   "sha256": "173e21aed672405323ff97720397744d6b9bae3980fea1e9f8edd09adf5a573b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hamilton",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T10:55:13Z",
+    "match": "itf-w15-hamilton-2026-nishimura-vs-das",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nishimura in 2",
+    "most_likely_score": "",
+    "p": [
+     0.661524,
+     0.338476
+    ],
+    "players": [
+     "kayo-nishimura",
+     "aishi-das"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-12T22:00:00Z",
+    "tour": "wta"
    }
   }
  ]
