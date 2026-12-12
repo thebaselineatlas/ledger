@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1387,
+ "count": 1389,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41609,6 +41609,66 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-konishi-silva-vs-candiotto-r1",
+   "state": "tba-locked",
+   "sha256": "f791305bd7512ee3bbb773ddcaff4c0022ba0759ec52c6b87652df92ad79cf07",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T01:10:14Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-konishi-silva-vs-candiotto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Candiotto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.327498,
+     0.672502
+    ],
+    "players": [
+     "konishi-silva-j",
+     "ana-candiotto"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-rivoli-r1",
+   "state": "tba-locked",
+   "sha256": "909848f6566d90f2ce50ebbddc4b67fce805436814216f4c501fcfd848309637",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T01:10:14Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-tona-vs-rivoli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tona in 2",
+    "most_likely_score": "",
+    "p": [
+     0.82624,
+     0.17376
+    ],
+    "players": [
+     "miriana-tona",
+     "pietra-rivoli"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T13:00:00Z",
     "tour": "wta"
    }
   }
