@@ -40894,9 +40894,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-naito-vs-lu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ea37ad80ee65fda52748da2304c2107d796f8ac5f7b927075f1984fcc2b348e6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -41344,9 +41344,9 @@
   },
   {
    "name": "itf-m25-islamabad-2026-tamm-vs-alkotop-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a2ac95c459c30ab0387b91a918a025e65d5eb8e389cfc1345b9bf7ac56cc3a5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-islamabad",
