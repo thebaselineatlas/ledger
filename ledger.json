@@ -41164,9 +41164,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-bennani-vs-carballes-baena-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f9a9a01959522ac627f4119c72f08dcdb031dbe90389e57b5e2860a23e851363",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
