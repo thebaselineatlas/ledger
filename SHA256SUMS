@@ -177,6 +177,7 @@ a53b8b43bda2d3088d19d8b9f462381261fdfc2c23def20c97a12d72d5e7c4b8  records/colina
 ea7a9066f37f8ee9dcb76e9f0f5df6e671ba87c61ff726c11db9c858839e917c  records/colina-2026-strakhova-vs-erjavec-r16-r1.json
 cb7dc7818cb5af57da3df31cb9deab0b1423197338406ec7789fecd2fd38aa3f  records/colina-2026-strakhova-vs-tikhonova-r32-r1.json
 5791df4d16a294d0d0a20ef5b6c057214b849c5a41e78517c29e0cb70e4ba76f  records/colina-2026-zolotareva-vs-burillo-r16-r1.json
+ecd6ee7a05ab0354e9fdb8750f04a2a24d0d0c8448fb80726a05c422d07cef27  records/copenhagen-challenger-2026-cazaux-vs-gadamauri-sf-r1.json
 5bea14003cd11c7f5dcf0be5a6e17f4e983b58bf70bdc5011609862969eb0e29  records/copenhagen-challenger-2026-gadamauri-vs-de-jonge-qf-r1.json
 343d8b5a1b3abee02c78efcaa84a1b550b046c87f8d716b4608b2fb691850a3b  records/copenhagen-challenger-2026-kravchenko-vs-deckers-r16-r1.json
 8c97662faf9b77db2f7db7d4df9729196eb3a38d109559c5ad3761319b7c3380  records/copenhagen-challenger-2026-kravchenko-vs-rincon-qf-r1.json
@@ -659,6 +660,7 @@ dba5fe5fa143712d733a71f46f234677e6c0dc112c140ef72f1f9b9646c810a1  records/itf-m2
 281de6701dd3d69aa71549316e562ef337d3f18be48adb250e30dae5fc12f14e  records/itf-m25-punta-cana-2-2026-torres-vs-bertran-r1.json
 bf13257947b2515773d67500a64ae101d42ac0ebfb96f9090b7260b404e10969  records/itf-m25-punta-cana-2-2026-torres-vs-dlimi-r1.json
 42433ed6285169f62a69ec3da1f7409fa2f63ab5ee66f3b74e4bb8b4f1c16a24  records/itf-m25-punta-cana-2-2026-torres-vs-george-r1.json
+951ac180ada0fa6e46a4e4dabeff76ed73261eb3448f80c18b2cefdeace717c2  records/itf-m25-punta-cana-2-2026-torres-vs-mashtakov-r1.json
 6ddc4b0337c7ab3d0264fbe9918ebce97c51ada5407df45b78176b9ef73c9cfe  records/itf-m25-punta-cana-2-2026-weis-vs-ahouda-r1.json
 b6169220bd2dde10cac993ab44cb4448e9f78685245fce1d453e4758e039135b  records/itf-m25-punta-cana-2026-ahouda-vs-nagel-r1.json
 c9c827fcb3e7cee56535b184547a3e6fb4f0cd9e419da3be0590b79d6fef8f6a  records/itf-m25-punta-cana-2026-bertran-vs-lynch-r1.json
@@ -1021,6 +1023,7 @@ f2fc70c49eeb2754dfdc7bb9d773f4719c947b83b18110768313b9351fd02d4d  records/itf-w5
 0c596853701b51ed670b5e101f5e809a8d9315d95795d2103fded1fee8a11000  records/itf-w50-heraklion-5-2026-stoyanov-vs-matoula-r1.json
 67d3f5c7c32c788de2b3c27c00ab7c86af81e850569eab0ef3934bcf5d05a987  records/itf-w50-heraklion-5-2026-stoyanov-vs-pedone-r1.json
 58b123198f69869832dfa8a58edb90c8830ea7b44232f7798a5604a7198ad56f  records/itf-w50-punta-cana-2-2026-bartashevich-vs-fullana-r1.json
+37b3dbbd5cb6ff5889d5588be085fec9b7da43544907748afc15a60caf87c46f  records/itf-w50-punta-cana-2-2026-brancaccio-vs-bartashevich-r1.json
 f2ac0b21623225a7d1641ff22ce7b0cfceb6de09e96916bbdd788f9ddf484adf  records/itf-w50-punta-cana-2-2026-brancaccio-vs-ce-r1.json
 0a02ae67bc903a624bd5d486d231210f4e376cee40487535fb573df151ebca10  records/itf-w50-punta-cana-2-2026-brancaccio-vs-maduzzi-r1.json
 32f19dd096e24987d940f99186dd91467e455f605311156e1155e56590b4e16c  records/itf-w50-punta-cana-2-2026-brancaccio-vs-rouvroy-r1.json

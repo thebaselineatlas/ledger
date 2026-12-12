@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1389,
+ "count": 1392,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41493,6 +41493,66 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-bartashevich-r1",
+   "state": "tba-locked",
+   "sha256": "37b3dbbd5cb6ff5889d5588be085fec9b7da43544907748afc15a60caf87c46f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T01:40:14Z",
+    "match": "itf-w50-punta-cana-2-2026-brancaccio-vs-bartashevich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brancaccio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.841701,
+     0.158299
+    ],
+    "players": [
+     "nuria-brancaccio",
+     "yaroslava-bartashevich"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T13:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-cazaux-vs-gadamauri-sf-r1",
+   "state": "tba-locked",
+   "sha256": "ecd6ee7a05ab0354e9fdb8750f04a2a24d0d0c8448fb80726a05c422d07cef27",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T01:40:14Z",
+    "match": "copenhagen-challenger-2026-cazaux-vs-gadamauri-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cazaux in 2",
+    "most_likely_score": "",
+    "p": [
+     0.793202,
+     0.206798
+    ],
+    "players": [
+     "arthur-cazaux",
+     "buvaysar-gadamauri"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-antalya-11-2026-mazza-vs-todoran-r1",
    "state": "tba-locked",
    "sha256": "53327fcb65357031a5b66b8febb7c21cab6e9c9b93a14792635fcdd743dff797",
@@ -41549,6 +41609,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-torres-vs-mashtakov-r1",
+   "state": "tba-locked",
+   "sha256": "951ac180ada0fa6e46a4e4dabeff76ed73261eb3448f80c18b2cefdeace717c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T01:40:14Z",
+    "match": "itf-m25-punta-cana-2-2026-torres-vs-mashtakov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bautista Torres in 2",
+    "most_likely_score": "",
+    "p": [
+     0.758784,
+     0.241216
+    ],
+    "players": [
+     "juan-bautista-torres",
+     "nikita-mashtakov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T13:30:00Z",
     "tour": "atp"
    }
   },
