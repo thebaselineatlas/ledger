@@ -41974,9 +41974,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-vogt-vs-el-aouni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b2f7ec36d0e64d8a0121758cc7b93a27dfac295fe8b69b125b4ef465940778c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
@@ -42004,9 +42004,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-gabriel-vs-rodriguez-2-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "269c263982dc5aaf54fc8d82d436046966e19b4e5c1a1f512408b41a8d8a6c5a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
