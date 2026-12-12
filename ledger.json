@@ -41494,9 +41494,9 @@
   },
   {
    "name": "rio-de-janeiro-challenger-2026-villanueva-vs-agustin-gomez-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f9fe83ecac0e918d460b4304246daaa072adbf579367f768f0931ed009ef054e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "rio-de-janeiro-challenger",
@@ -42034,9 +42034,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-konishi-silva-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f791305bd7512ee3bbb773ddcaff4c0022ba0759ec52c6b87652df92ad79cf07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -42064,9 +42064,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-rivoli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "909848f6566d90f2ce50ebbddc4b67fce805436814216f4c501fcfd848309637",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
