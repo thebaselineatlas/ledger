@@ -41824,9 +41824,9 @@
   },
   {
    "name": "la-paz-challenger-2026-cardoso-alves-vs-carlos-alvarez-valdes-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "156e68771ef90498f8d1b31980253e637887c4bdd1093f158afe051486e94fb0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
