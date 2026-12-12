@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1402,
+ "count": 1404,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41880,6 +41880,66 @@
     "season": 2026,
     "start_utc": "2026-12-12T15:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-bocchi-vs-connel-r1",
+   "state": "tba-locked",
+   "sha256": "a0d9a4ee58283d4b0712053ed5468ea404e5f6d7b59b6f6828d373afc0368a19",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T04:40:13Z",
+    "match": "itf-m15-lima-2-2026-bocchi-vs-connel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bocchi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.568652,
+     0.431348
+    ],
+    "players": [
+     "lorenzo-bocchi",
+     "james-connel"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-lima-2-2026-kohlmann-vs-lopez-r1",
+   "state": "tba-locked",
+   "sha256": "5d76b29ef4942ce753f1b7fc9737c9187ad88f23100e38cccfd56921362e3e4c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T04:40:13Z",
+    "match": "itf-m15-lima-2-2026-kohlmann-vs-lopez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lopez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.450195,
+     0.549805
+    ],
+    "players": [
+     "enzo-kohlmann",
+     "noah-lopez"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T16:30:00Z",
+    "tour": "atp"
    }
   },
   {
