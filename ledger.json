@@ -41014,9 +41014,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-yoshida-vs-naklo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f3a6737ba5c16bb1767588f2e5511f9267a4afb6e3bf7b5881011514d20697e0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
