@@ -286,6 +286,7 @@ e724ae5cf6665ce82de340143ee1fb41c9e442eccc3558b960d3f078a1348a2a  records/itf-m1
 9425eb92ec44f7bf35a5f748ba051133e6409d21e9ab8a23a6d6d454d0965a7d  records/itf-m15-antalya-11-2026-rispoli-vs-madaras-r1.json
 c895638a0e26978e7eae0349970a31cef08eacc4e1cb9345229e726773d63f65  records/itf-m15-antalya-11-2026-shylov-vs-vavassori-r1.json
 7f549b228cff39bba13d1a257c9934e2c2655ed38f1752fff091839147144ca4  records/itf-m15-antalya-11-2026-spadola-vs-hausberger-r1.json
+76efbd314b41af31c714a4a080c348c4b7e07c5cf6b00b634d12e0958e8625a8  records/itf-m15-antalya-11-2026-spadola-vs-mazza-r1.json
 3f2c1c0f7e7dc8c40c98756c5e3a64ccc5ff0746cf06d8ed73c26f05e494f582  records/itf-m15-antalya-11-2026-spadola-vs-miletich-r1.json
 d943182373375f1a43fd81d0082ac61a740d0045753db17c66fcee1f4630d11f  records/itf-m15-antalya-11-2026-todoran-vs-michalik-r1.json
 a62381fce355b3bd9378adcee8f2dbb7705c8c43917c7c97f451d2e08d8730e7  records/itf-m15-antalya-11-2026-todoran-vs-rispoli-r1.json
@@ -556,6 +557,7 @@ decbca665183d9b1e21d20c2bcf5ba052664bae80109af9d1330bbeb7f507246  records/itf-m1
 e193deb81e4c14026c8e003813e97b1e3f71f528adcf2ff00ff8fbe02839e96c  records/itf-m15-sharm-elsheikh-21-2026-pleshivtsev-vs-salbiev-r1.json
 81eb2488028c8ea1913f2176baf53846aaa7b5191cab3c658df3c2e13585d769  records/itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-ibrahim-r1.json
 fc10a476a64bc9754c55a61968994d6a5a9baeb79332b2e6e6a45446ea8bd47e  records/itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-osminkin-r1.json
+88f36e68500d3d1e7dcd566d6b75b717c94e3ccce391c903e1678d539f74bafa  records/itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-safonov-r1.json
 70488366c5d1f4de15f6f2cb418af50ec638e738f036fbeb4085330ef9039231  records/itf-m15-sharm-elsheikh-21-2026-purtseladze-vs-waldner-r1.json
 5ee5c0f7d2fc484b1b48dae38f6b28e57e14eb53a0500eb0d2a267085e19722c  records/itf-m15-sharm-elsheikh-21-2026-safonov-vs-beckley-r1.json
 1f768c5ae192daf5414b6ed19ac40057f0861c42ee32038f251470278bdee742  records/itf-m15-sharm-elsheikh-21-2026-salbiev-vs-safonov-r1.json
@@ -729,6 +731,7 @@ f8e319fb9cc981048ab9e13adb23a6a3d8ddfaf6f7b46a5020948f38759d3a22  records/itf-w1
 59dd6b22de28a9916c085d7a339e3dc17a35a3f88dfb99af15f73a3f939d9905  records/itf-w15-antalya-11-2026-ivanova-vs-argyrokastriti-r1.json
 a379c279291f63428a35a64181da268bf64d041081a0b6f7ef2f9a43e6e34c7d  records/itf-w15-antalya-11-2026-krastenova-vs-atay-r1.json
 d6935791d33aaec941b3f1bdec80da456d8eb6fdd722b5863a2e25898740c6ac  records/itf-w15-antalya-11-2026-marino-vs-balan-r1.json
+dd00055c071a2af496155767b04ce77991c88ead027c4de3bb6771c600089c2d  records/itf-w15-antalya-11-2026-popa-vs-argyrokastriti-r1.json
 34c22e0b00695650de3326e27b98026a64638056e935c0fa2d28443c1b60135e  records/itf-w15-antalya-11-2026-popa-vs-odorizzi-r1.json
 04bd8e1fc509ce945654141ce614efb175c0e5f0bb69b145153fe302e78ac34f  records/itf-w15-antalya-11-2026-popa-vs-trevisan-r1.json
 ebd87eab153fd3332e412ebb0e123391ba1f29d4642185ade0334c0142d8272a  records/itf-w15-antalya-11-2026-simionescu-vs-bruno-r1.json
@@ -949,6 +952,7 @@ e43076fa9451953adda5251355e7eb3d1d3f4bba4a8444859be3e08077119b98  records/itf-w3
 4ac70577bfb7f8580b819c7475b63e6111245eb3f3ea28e44763030c4941be92  records/itf-w35-sharm-elsheikh-3-2026-ezzat-vs-perapekhina-r1.json
 c9f6eb17cda7c9081ed7f29a42057c2f1f0aa269d6973c8f8c6f5a9274c7b1bc  records/itf-w35-sharm-elsheikh-3-2026-kucikova-vs-sedysheva-r1.json
 9007e0f58bd60a7055952e89b4955377eb94c415209aefd49d1c9e1f310daf07  records/itf-w35-sharm-elsheikh-3-2026-kujovic-vs-ziatdinova-r1.json
+467268f8dd12d80ea6f0ebcc7402797cf8b8cfe00db4b0918c2bddfde385b038  records/itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-ma-r1.json
 324764961ae887d0f51e4e4897ef12e02c0659e00f5453476fc9b05cc760ca50  records/itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-milovanova-r1.json
 7c16c030d99931d745b738cd7633d86b1f57a92c2e6e04c13e5243bf41e18246  records/itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-perapekhina-r1.json
 96dc8f519af16fcd42db013aaadb4f5e14ea5df1d368030876fb3552247761fa  records/itf-w35-sharm-elsheikh-3-2026-kuzmova-vs-snigireva-r1.json
