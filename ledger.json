@@ -42154,9 +42154,9 @@
   },
   {
    "name": "itf-m15-santiago-2026-dreycopp-vs-alujas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "911953ce33b2c3ac2c94bfe51197decc019c7eaf77e48bd8f297d7c1ec909eb5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago",
