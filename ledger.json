@@ -41584,9 +41584,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-cazaux-vs-gadamauri-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ecd6ee7a05ab0354e9fdb8750f04a2a24d0d0c8448fb80726a05c422d07cef27",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
