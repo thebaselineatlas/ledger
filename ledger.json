@@ -41104,9 +41104,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-ivanov-vs-karol-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "de84fb3dd7ee0a45762baa3646011b6ef346308060df4b45707b126590554cac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
@@ -41314,9 +41314,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-bouchelaghem-vs-tepmahc-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f562de93ca6d8e711b15ea393e330cf91f609335a021ffe05eae0f6c35b20996",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
@@ -41764,9 +41764,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-argyrokastriti-vs-balan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4fcdc59fd03f2a15b94b68576e491b16293c9f792d8d1c0c56765f25d19dddf4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
