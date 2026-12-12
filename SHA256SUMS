@@ -505,6 +505,7 @@ ab4dee366c6e98a9c38a5e3a99c56e88c57738988b9cb747a732f94ab94c9d7b  records/itf-m1
 dcb79ab8be0e33c6d330c9e412ecb46df5a45b98d8432f71e13e2b74ec91b4dd  records/itf-m15-santiago-2026-correa-beguerie-vs-alujas-r1.json
 8d2bb4cac882ba58159e63e5bbf3bd8abf28c60fcb488287bd25d65320275ee9  records/itf-m15-santiago-2026-de-la-pena-vs-gschwendtner-r1.json
 651b81a35e14088895377cc9671346a35a235be8cba9c9cf8eaa9c875712ec46  records/itf-m15-santiago-2026-de-la-pena-vs-perez-r1.json
+911953ce33b2c3ac2c94bfe51197decc019c7eaf77e48bd8f297d7c1ec909eb5  records/itf-m15-santiago-2026-dreycopp-vs-alujas-r1.json
 c554c2e7e43261584b1ef01995acebd0c7e572a6b74403bb9deb611d0ff6ed40  records/itf-m15-santiago-2026-dreycopp-vs-giamichelle-r1.json
 74ac9b09773f002d9465ef6e8374530a210523a0626ea3390cb658612ce0f5eb  records/itf-m15-santiago-2026-fernandez-flores-vs-alujas-r1.json
 7f4ea4632fea15d9b448ed93120b4c2d10573d42a2b8d222d67af0bda8979a1f  records/itf-m15-santiago-2026-fernandez-flores-vs-garcia-longo-r1.json
@@ -517,6 +518,7 @@ c768c2bf41f8b894ced3c0a06ec54d5ce553aecd85dae3802295daf6bf4a13f6  records/itf-m1
 d85a8c47c5cfe8f3955cc318421b01f8e815b4d7402118238f6f7e38eb63cbef  records/itf-m15-santiago-2026-monferrer-vs-guadagno-r1.json
 f3232cdb248202e6587dc718f3aed85ea4d761e4597de5c4444943d09cb3be12  records/itf-m15-santiago-2026-re-vs-garay-r1.json
 2d3ff22ca0f2389981e941d6572248df6130596f27a64f3105e5c86115e7a416  records/itf-m15-santiago-2026-salazar-vs-branchetti-r1.json
+ddedfe1c42ac1b54b5973244e11fb66e909136859c4cbfa11d21334f822f18bf  records/itf-m15-santiago-2026-valente-vs-alexandrescou-r1.json
 9f788ec1b687ccc4a2a4e921319072e412edad4b42ec8203ff06f91c2cb802ff  records/itf-m15-santiago-2026-villalon-vs-re-r1.json
 f1da61458a9d396b1ab8b8af87b1ccd8f26d9a70c73674b7736d3cd3f5ff9b70  records/itf-m15-santiago-2026-zapp-vs-branchetti-r1.json
 02d7a1ce367c14d8d0da92d0323ccb6e87a5548fa0d869aa25f9d717839e99a3  records/itf-m15-santiago-2026-zapp-vs-dreycopp-r1.json
@@ -649,6 +651,7 @@ a17c002c45a3c5a1eae2eaee2b4af293967141e08b9712675418a3945d21161d  records/itf-m2
 75ef045d2c1039d4e00bf54952588018b0742849bfc46f279780e2c06d47cf35  records/itf-m25-punta-cana-2-2026-fabre-vs-baker-r1.json
 a0d5ccd49ba3140630fbeb8bece01642dcc27374345b486f6f5a175dba0c65d7  records/itf-m25-punta-cana-2-2026-figl-vs-johns-r1.json
 c040b97658e2e73327897a149967d06f8890003e1a5abe0976912d19ff72439a  records/itf-m25-punta-cana-2-2026-gakhov-vs-munoz-r1.json
+179a49bbee26982ddcaa24fa8fab3feca5196466b6a09f9e6ea010bc00f0fd68  records/itf-m25-punta-cana-2-2026-gakhov-vs-nagel-r1.json
 48c8ac6779b38b230726b104633e009e2c9a3b6c3bcd747a29ddfbe81cdca8a6  records/itf-m25-punta-cana-2-2026-gakhov-vs-rivera-r1.json
 07a23cd99bea3d89a87c419af6d51a02101528f85d786fbcccf6d2ce9483d561  records/itf-m25-punta-cana-2-2026-gakhov-vs-tazabekov-r1.json
 1995131497e831674ebd6358762bb9c4e6abae561e057274a71e94a8574631d0  records/itf-m25-punta-cana-2-2026-george-vs-papa-r1.json
@@ -783,6 +786,7 @@ cfb181943ff4381c85e391851f6f72e8d9534473705f0ac386b663519f8202a8  records/itf-w1
 6ab053772243d9db330bb412d0b65330ff10ac8ca07f5df1602e57b358489db8  records/itf-w15-lima-2-2026-fajardo-vs-barrera-aguirre-r1.json
 d2d1e280ed0e9f8d4499faf3dd77c540a3a11413f02cf6a9ef91ebd8e6576f87  records/itf-w15-lima-2-2026-fernandez-vs-zharkikh-r1.json
 2b211716c97d311fcb1d12b1cfd933bfd19bc5f6fcc044d058547fd78e37587d  records/itf-w15-lima-2-2026-gabriel-vs-madrid-rocca-r1.json
+269c263982dc5aaf54fc8d82d436046966e19b4e5c1a1f512408b41a8d8a6c5a  records/itf-w15-lima-2-2026-gabriel-vs-rodriguez-2-r1.json
 1c309f6b2510abe40fc2caa1f2d66a17174d9ab0be01a320f8e60bcfadbdc5c9  records/itf-w15-lima-2-2026-gabriel-vs-rodriguez-r1.json
 5ef5aaff557f9b0fa0d5e2c2d8d9d1dd35cb9ebe06ee4123c9ee0c927c9c8762  records/itf-w15-lima-2-2026-hayashida-vs-barrera-aguirre-r1.json
 36f04106c359353e1b0f10103fbc446c93e36b50f17fc71e91966f0f7c7161a1  records/itf-w15-lima-2-2026-moyano-vs-el-aouni-r1.json
@@ -790,6 +794,7 @@ d0ca8390c5ed0d55b554464a98d444466fa56cf960a48d3a1d5e060a88d643ee  records/itf-w1
 ab7eb33edfa3088add73220a5a707072c222c5bc05cf1744dffae3ee927be6fb  records/itf-w15-lima-2-2026-moyano-vs-luna-r1.json
 5994f40733d9bb8a71c88635d9dc816cc695edcd435c2532b5537a756c68fffe  records/itf-w15-lima-2-2026-rain-contreras-vs-gibbs-r1.json
 bda9c26163549eba421dd3e237f147c94e8fcfbd94b25d1e3f45eb51b21d8663  records/itf-w15-lima-2-2026-sousa-salazar-vs-el-aouni-r1.json
+b2f7ec36d0e64d8a0121758cc7b93a27dfac295fe8b69b125b4ef465940778c2  records/itf-w15-lima-2-2026-vogt-vs-el-aouni-r1.json
 6132cbc8da380f27d6332aec6492013102f172ad15215d91e3bf357c5eb53589  records/itf-w15-lima-2-2026-vogt-vs-fajardo-r1.json
 84c6a790524f43c92b873e6404674151fc1f9805b4e264a6e035ae4fae98464d  records/itf-w15-lima-2-2026-vogt-vs-rain-contreras-r1.json
 5312ac642230949d9c3b9964d45d8b846502db24e665f7a9a6ae4262795744de  records/itf-w15-lima-2-2026-wagner-vs-tran-r1.json
@@ -989,9 +994,11 @@ e9acbfa6b8563bd6befcf79dda0e7898f820e3bccba591b77496cd230e2813ac  records/itf-w3
 2c7100ffc322fb18cf5a92bdd69cee958f81feeccd95e3bde31c10f84095fb62  records/itf-w35-weston-fl-3-2026-chang-vs-hu-r1.json
 8235ea1bc0bb96a421b0b9ff06cebd4b0ae6501721ce7a53c9a8bd0e404a57a2  records/itf-w35-weston-fl-3-2026-grubor-vs-hu-r1.json
 fcc156b8e5a36a81671b9f4cf5a7019c176944fbb787f3a9462dec4dfa54c19f  records/itf-w35-weston-fl-3-2026-hu-vs-matushkina-r1.json
+8919974384543753c808137bb99b25191e0f91f220bd29c1c16a1bbe2f0d996b  records/itf-w35-weston-fl-3-2026-hu-vs-teixido-garcia-r1.json
 f822e00412db80d63c49ab126659b1b7fb0675f461bafaa5a3b167dbcaf2676b  records/itf-w35-weston-fl-3-2026-jauffret-vs-thamm-r1.json
 aa1b0a53e3619811d8f33096541b45585947d57b7aa1c273ce8073d52d5d7959  records/itf-w35-weston-fl-3-2026-korpanec-davies-vs-mi-r1.json
 8c82b5bf968346c16f8ed48956ab3d9dd18e02ca2c951fe0dc273aa5d6fcb9d9  records/itf-w35-weston-fl-3-2026-korpanec-davies-vs-slama-r1.json
+e193ffe8a7db7415a3cf6f39c1f022f38685488f3c5e328df599c40a4fe69fdc  records/itf-w35-weston-fl-3-2026-korpanec-davies-vs-thamm-r1.json
 ea9aa0e67b97cfb9678ca7c08b7d40e1ac07cf4717ef5135f6d2cc87b0aafef3  records/itf-w35-weston-fl-3-2026-matushkina-vs-price-r1.json
 892ef24b8e628011608b1997b7331cb4580ff125bc5826e940c1e8afe0ef4578  records/itf-w35-weston-fl-3-2026-mcadoo-vs-gailis-r1.json
 b813fab1cc4b01fc94778d124d25291150048adbae9ee19846b518fbf5405923  records/itf-w35-weston-fl-3-2026-mcadoo-vs-hinojosa-gomez-r1.json
@@ -1033,6 +1040,7 @@ fbf793584b04fbcce42ce8044c0ee91fed6004907a231d323d1d5ce789d31fc4  records/itf-w5
 ddbb3d0de2baee5badff10a0e475d8349ebad7854b6630e820f6edda6b1aed21  records/itf-w50-punta-cana-2-2026-fullana-vs-strakhova-r1.json
 a016e6e4f15914117d66322026e04d757a669449a5eeb973ff3b810e0c6d994a  records/itf-w50-punta-cana-2-2026-garcia-vs-rus-r1.json
 cf899a5d12d9a079d0c5cb4b6814efd1e3e5a42d8677145836a6e49e1c0c253f  records/itf-w50-punta-cana-2-2026-gatica-vs-egorova-r1.json
+b55f48f9df56d99c6262d83da82a07053bab7c26cffe8a00a6608c354d782dc8  records/itf-w50-punta-cana-2-2026-gatica-vs-rus-r1.json
 1b024230c2806fc0fe47a7533ba869eda2788c45a61d61617952ed55980f6039  records/itf-w50-punta-cana-2-2026-herazo-gonzalez-vs-egorova-r1.json
 4738d79502fea227bb556231295476212b9fea555b0065a444f63ea295df66cf  records/itf-w50-punta-cana-2-2026-johnson-vs-gatica-r1.json
 2fc8d99e3490d5f742b600cd9b3096d1df7b40ae3d53a85f51c2847a081071c8  records/itf-w50-punta-cana-2-2026-johnson-vs-yesypchuk-r1.json
