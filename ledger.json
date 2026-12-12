@@ -38524,9 +38524,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-brown-vs-loutit-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0f1886e659df7f3f98bacadf71a01694e24344153dfa9242376104d8e29cd1ff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
