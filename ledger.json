@@ -40774,9 +40774,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-zolotareva-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6c1268b8ef10612dbbe3c41dbf157a4f5e1ef93131c772ad11388e4699abf757",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
@@ -40834,9 +40834,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-bailly-vs-ogura-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b966430fdf688c82206622c8b12a5780fcb77db96c994d509caaef6fbb83213",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -40984,9 +40984,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-lee-vs-cheapchandej-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae6047c64c15e6da51ebb51ae12786c7d3413b0be53da2fa6111eb94503f606c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
