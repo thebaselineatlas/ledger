@@ -41464,9 +41464,9 @@
   },
   {
    "name": "itf-w15-monastir-35-2026-langlais-vs-lew-yan-foon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d87f5030468c7886966d29dfbca2540704aa441266a1f85e87fc60a85c12f426",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-35",
