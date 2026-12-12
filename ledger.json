@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1410,
+ "count": 1411,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41614,9 +41614,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-mazza-vs-todoran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53327fcb65357031a5b66b8febb7c21cab6e9c9b93a14792635fcdd743dff797",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
@@ -41794,9 +41794,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-popa-vs-trevisan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "04bd8e1fc509ce945654141ce614efb175c0e5f0bb69b145153fe302e78ac34f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
@@ -42209,6 +42209,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-islamabad-2026-cherie-ligniere-vs-alkotop-r1",
+   "state": "tba-locked",
+   "sha256": "52ff837739d23f6aa54994567b60373dce6b93ad453c6be13c8680e5c52a774c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-islamabad",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T12:10:14Z",
+    "match": "itf-m25-islamabad-2026-cherie-ligniere-vs-alkotop",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cherie Ligniere in 2",
+    "most_likely_score": "",
+    "p": [
+     0.700779,
+     0.299221
+    ],
+    "players": [
+     "edoardo-cherie-ligniere",
+     "mohammad-alkotop"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T00:00:00Z",
     "tour": "atp"
    }
   },
