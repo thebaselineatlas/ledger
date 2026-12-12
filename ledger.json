@@ -41854,9 +41854,9 @@
   },
   {
    "name": "la-paz-challenger-2026-da-silva-vs-emanuel-ambrogi-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "158b2e9f66b8d6032504582a0b650f3f06f811679f486825aae5a4d134e68736",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
