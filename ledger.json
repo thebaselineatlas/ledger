@@ -41674,9 +41674,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-hu-vs-teixido-garcia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8919974384543753c808137bb99b25191e0f91f220bd29c1c16a1bbe2f0d996b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -41704,9 +41704,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-gakhov-vs-nagel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "179a49bbee26982ddcaa24fa8fab3feca5196466b6a09f9e6ea010bc00f0fd68",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
