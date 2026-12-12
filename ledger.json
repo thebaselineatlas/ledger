@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1404,
+ "count": 1405,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41849,6 +41849,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-12T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-da-silva-vs-emanuel-ambrogi-sf-r1",
+   "state": "tba-locked",
+   "sha256": "158b2e9f66b8d6032504582a0b650f3f06f811679f486825aae5a4d134e68736",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T05:41:08Z",
+    "match": "la-paz-challenger-2026-da-silva-vs-emanuel-ambrogi-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Emanuel Ambrogi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.117615,
+     0.882385
+    ],
+    "players": [
+     "lucas-da-silva",
+     "luciano-emanuel-ambrogi"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-12T17:30:00Z",
     "tour": "atp"
    }
   },
