@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1419,
+ "count": 1421,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -41554,9 +41554,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-gatica-vs-rus-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b55f48f9df56d99c6262d83da82a07053bab7c26cffe8a00a6608c354d782dc8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -41914,9 +41914,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-bocchi-vs-connel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a0d9a4ee58283d4b0712053ed5468ea404e5f6d7b59b6f6828d373afc0368a19",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
@@ -42540,6 +42540,66 @@
     "season": 2026,
     "start_utc": "2026-12-13T08:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-43-2026-bouchelaghem-vs-jeran-r1",
+   "state": "tba-locked",
+   "sha256": "58b6093acf71019df20d094c0062145849e5f602639f3afebb6a112bcfb9b486",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-43",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T20:41:12Z",
+    "match": "itf-m15-monastir-43-2026-bouchelaghem-vs-jeran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bouchelaghem in 2",
+    "most_likely_score": "",
+    "p": [
+     0.68289,
+     0.31711
+    ],
+    "players": [
+     "cesar-bouchelaghem",
+     "aljaz-jeran"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-35-2026-lew-yan-foon-vs-dvorackova-r1",
+   "state": "tba-locked",
+   "sha256": "92bc7c8b359b835fc0249bf63ea337d72cd8de0cdc6452dfb21f9bec5fa764c3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-35",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-12T20:41:12Z",
+    "match": "itf-w15-monastir-35-2026-lew-yan-foon-vs-dvorackova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lew Yan Foon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.742428,
+     0.257572
+    ],
+    "players": [
+     "astrid-lew-yan-foon",
+     "anna-dvorackova"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T08:30:00Z",
+    "tour": "wta"
    }
   },
   {
