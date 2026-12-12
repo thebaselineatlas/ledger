@@ -40864,9 +40864,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-weber-vs-chan-yeong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3baa38775e501a52afbd6387e87620de5894d2be4cd5d57113a8a86419d92ae2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
