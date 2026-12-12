@@ -38434,9 +38434,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-stevens-vs-das-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e9e60a581f9aaaaff55f1aefb9968a8b38c3e513f753a4dc70eae09e665aaa5e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -38494,9 +38494,9 @@
   },
   {
    "name": "itf-m15-hamilton-2026-beamish-vs-bradshaw-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e4a57934bdf0ae07b89c3eef00df631c89f74da7188d70e0e7febd545bbcf6d7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-hamilton",
@@ -40714,9 +40714,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-marysko-vs-balciunas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "612575bc0763aa10dc4a059d27a1dc0a65069fb0bd692c42867da6301dc32140",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
@@ -40924,9 +40924,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-lahey-vs-tse-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "776b6d268c9ac4a62f2cf85dd6992791881cc66aeaecf042a1f77f695f0aa364",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -40954,9 +40954,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-nishimura-vs-simes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e4e68b40b3e59642d9e9b9b8a7887774cbd3f57190e8e96a10fcc24afe5c79c3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
