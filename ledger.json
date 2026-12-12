@@ -41734,9 +41734,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-torres-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "951ac180ada0fa6e46a4e4dabeff76ed73261eb3448f80c18b2cefdeace717c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
@@ -41884,9 +41884,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-korpanec-davies-vs-thamm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e193ffe8a7db7415a3cf6f39c1f022f38685488f3c5e328df599c40a4fe69fdc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
