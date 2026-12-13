@@ -42514,9 +42514,9 @@
   },
   {
    "name": "trnava-2-challenger-2026-karol-vs-maxted-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "379822fadaaa6c6dee779511100d19dee4b23c1e74cfe0c34a8e7e4f7ef109a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "trnava-2-challenger",
