@@ -42694,9 +42694,9 @@
   },
   {
    "name": "copenhagen-challenger-2026-cazaux-vs-monday-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4c95dc41eb5af7116d3a8c36356264e5ab47e5d95c195391d9642f2e9a00b920",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "copenhagen-challenger",
