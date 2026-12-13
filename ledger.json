@@ -42754,9 +42754,9 @@
   },
   {
    "name": "itf-m25-punta-cana-2-2026-torres-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f574bc5114e7430e098ce57b9b4d6cff081edac1fe522bc51a33dc5abd4feab4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-2",
