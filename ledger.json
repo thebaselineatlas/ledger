@@ -42244,9 +42244,9 @@
   },
   {
    "name": "nonthaburi-3-challenger-2026-dellavedova-vs-purcell-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b47e7390d8bcfc04be8be3c08b9279e0b6c4647eca03e8a2fca4563913d39dfd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-3-challenger",
@@ -42334,9 +42334,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2026-lee-vs-yoshida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "17224ecc250323e8a108f5ca7a3b2bc25031aa66c866bb8576eb2010bda5dee2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin",
