@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1428,
+ "count": 1432,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42454,9 +42454,9 @@
   },
   {
    "name": "itf-w15-hamilton-2026-nishimura-vs-das-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "173e21aed672405323ff97720397744d6b9bae3980fea1e9f8edd09adf5a573b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hamilton",
@@ -42783,6 +42783,36 @@
    }
   },
   {
+   "name": "itf-w35-weston-fl-3-2026-hu-vs-thamm-r1",
+   "state": "tba-locked",
+   "sha256": "815772a0b6865cda0628b468a69469e5e9b08044bb642a780eec8b1a1575e99b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-weston-fl-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T03:10:15Z",
+    "match": "itf-w35-weston-fl-3-2026-hu-vs-thamm",
+    "model": "v1.1-2026-12",
+    "most_likely": "Thamm in 2",
+    "most_likely_score": "",
+    "p": [
+     0.266585,
+     0.733415
+    ],
+    "players": [
+     "victoria-hu",
+     "mariella-thamm"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto-r1",
    "state": "tba-locked",
    "sha256": "9b25acb4ca370bef86be82d6a509fa13cb8cf59e59a5158e92492f486ca62c6f",
@@ -42840,6 +42870,96 @@
     "season": 2026,
     "start_utc": "2026-12-13T14:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-da-silva-f-r1",
+   "state": "tba-locked",
+   "sha256": "bb87a50c0accd18b0d0927b9728d24fc90e2ea8244554dc95ab949c72b9c7804",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T03:10:15Z",
+    "match": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-da-silva-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carlos Alvarez Valdes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.935751,
+     0.064249
+    ],
+    "players": [
+     "luis-carlos-alvarez-valdes",
+     "lucas-da-silva"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-lima-2-2026-el-aouni-vs-rodriguez-r1",
+   "state": "tba-locked",
+   "sha256": "71400581f90f50e08448d650c39b1fea803bce9ce5305fb780a94d379047fedb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-lima-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T03:10:15Z",
+    "match": "itf-w15-lima-2-2026-el-aouni-vs-rodriguez",
+    "model": "v1.1-2026-12",
+    "most_likely": "El Aouni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.532771,
+     0.467229
+    ],
+    "players": [
+     "aya-el-aouni",
+     "victoria-rodriguez"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2026-alexandrescou-vs-alujas-r1",
+   "state": "tba-locked",
+   "sha256": "f8b1b5db596ea6cc96c360a18c083180e3235dfbc83584aa21752e58e3cee2c0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T03:10:15Z",
+    "match": "itf-m15-santiago-2026-alexandrescou-vs-alujas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Theodor Alexandrescou in 2",
+    "most_likely_score": "",
+    "p": [
+     0.68611,
+     0.31389
+    ],
+    "players": [
+     "yannick-theodor-alexandrescou",
+     "rodrigo-alujas"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T15:00:00Z",
+    "tour": "atp"
    }
   }
  ]
