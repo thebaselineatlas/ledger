@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1423,
+ "count": 1428,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42689,6 +42689,156 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-13T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "copenhagen-challenger-2026-cazaux-vs-monday-f-r1",
+   "state": "tba-locked",
+   "sha256": "4c95dc41eb5af7116d3a8c36356264e5ab47e5d95c195391d9642f2e9a00b920",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "copenhagen-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T02:10:15Z",
+    "match": "copenhagen-challenger-2026-cazaux-vs-monday-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cazaux in 2",
+    "most_likely_score": "",
+    "p": [
+     0.783722,
+     0.216278
+    ],
+    "players": [
+     "arthur-cazaux",
+     "johannus-monday"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "rio-de-janeiro-challenger-2026-roca-batalla-vs-villanueva-f-r1",
+   "state": "tba-locked",
+   "sha256": "fa1406b5cbadc992f8d16e95ef64c0dde17af4d37cf769ea294ba1db4c804cfc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "rio-de-janeiro-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T02:10:15Z",
+    "match": "rio-de-janeiro-challenger-2026-roca-batalla-vs-villanueva-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Roca Batalla in 2",
+    "most_likely_score": "",
+    "p": [
+     0.538763,
+     0.461237
+    ],
+    "players": [
+     "oriol-roca-batalla",
+     "gonzalo-villanueva"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-2-2026-torres-vs-gakhov-r1",
+   "state": "tba-locked",
+   "sha256": "f574bc5114e7430e098ce57b9b4d6cff081edac1fe522bc51a33dc5abd4feab4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T02:10:15Z",
+    "match": "itf-m25-punta-cana-2-2026-torres-vs-gakhov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bautista Torres in 2",
+    "most_likely_score": "",
+    "p": [
+     0.671451,
+     0.328549
+    ],
+    "players": [
+     "juan-bautista-torres",
+     "ivan-gakhov"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto-r1",
+   "state": "tba-locked",
+   "sha256": "9b25acb4ca370bef86be82d6a509fa13cb8cf59e59a5158e92492f486ca62c6f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T02:10:15Z",
+    "match": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tona in 2",
+    "most_likely_score": "",
+    "p": [
+     0.702272,
+     0.297728
+    ],
+    "players": [
+     "miriana-tona",
+     "ana-candiotto"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-gatica-r1",
+   "state": "tba-locked",
+   "sha256": "635ae22565d4cd4e7f9bbc245cfb7491b1341da367daa32bbeabdd6ecbb000ea",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T02:10:15Z",
+    "match": "itf-w50-punta-cana-2-2026-brancaccio-vs-gatica",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brancaccio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.59481,
+     0.40519
+    ],
+    "players": [
+     "nuria-brancaccio",
+     "barbara-gatica"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T14:00:00Z",
     "tour": "wta"
    }
   }
