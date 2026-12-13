@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1433,
+ "count": 1434,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42899,6 +42899,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-13T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-san-diego-ca-3-2026-balciunas-vs-pieczkowski-r1",
+   "state": "tba-locked",
+   "sha256": "6317f4409c6141c1343e716a281539cc21194690bc01bbfb45343fd4766275ec",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-san-diego-ca-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T05:10:15Z",
+    "match": "itf-m15-san-diego-ca-3-2026-balciunas-vs-pieczkowski",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pieczkowski in 2",
+    "most_likely_score": "",
+    "p": [
+     0.437938,
+     0.562062
+    ],
+    "players": [
+     "manvydas-balciunas",
+     "olaf-pieczkowski"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-13T17:00:00Z",
     "tour": "atp"
    }
   },
