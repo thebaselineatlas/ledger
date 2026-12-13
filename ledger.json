@@ -42604,9 +42604,9 @@
   },
   {
    "name": "itf-m15-monastir-43-2026-bouchelaghem-vs-jeran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "58b6093acf71019df20d094c0062145849e5f602639f3afebb6a112bcfb9b486",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-43",
