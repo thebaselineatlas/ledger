@@ -43054,9 +43054,9 @@
   },
   {
    "name": "itf-m15-lima-2-2026-connel-vs-lopez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8e6d43940a09cb4135d3465508ae31a1479670bc00371a863d7057173802ed25",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-lima-2",
