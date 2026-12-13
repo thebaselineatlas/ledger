@@ -42784,9 +42784,9 @@
   },
   {
    "name": "itf-w35-weston-fl-3-2026-hu-vs-thamm-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "815772a0b6865cda0628b468a69469e5e9b08044bb642a780eec8b1a1575e99b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-weston-fl-3",
@@ -42814,9 +42814,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9b25acb4ca370bef86be82d6a509fa13cb8cf59e59a5158e92492f486ca62c6f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes",
@@ -42844,9 +42844,9 @@
   },
   {
    "name": "itf-w50-punta-cana-2-2026-brancaccio-vs-gatica-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "635ae22565d4cd4e7f9bbc245cfb7491b1341da367daa32bbeabdd6ecbb000ea",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-2",
@@ -42964,9 +42964,9 @@
   },
   {
    "name": "itf-w15-lima-2-2026-el-aouni-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "71400581f90f50e08448d650c39b1fea803bce9ce5305fb780a94d379047fedb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-lima-2",
