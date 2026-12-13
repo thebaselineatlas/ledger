@@ -42724,9 +42724,9 @@
   },
   {
    "name": "rio-de-janeiro-challenger-2026-roca-batalla-vs-villanueva-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fa1406b5cbadc992f8d16e95ef64c0dde17af4d37cf769ea294ba1db4c804cfc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "rio-de-janeiro-challenger",
@@ -42874,9 +42874,9 @@
   },
   {
    "name": "la-paz-challenger-2026-carlos-alvarez-valdes-vs-da-silva-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bb87a50c0accd18b0d0927b9728d24fc90e2ea8244554dc95ab949c72b9c7804",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-challenger",
