@@ -42544,9 +42544,9 @@
   },
   {
    "name": "monastir-3-challenger-2026-balshaw-vs-carballes-baena-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b650d04c5dd412ae9094fcf90a52dc4addcb32183eb6e9024c50d511559064b4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "monastir-3-challenger",
