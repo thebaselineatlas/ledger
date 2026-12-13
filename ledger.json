@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1434,
+ "count": 1436,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42929,6 +42929,66 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-13T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-bax-vs-boogaard-r32-r1",
+   "state": "tba-locked",
+   "sha256": "fc999ffe65faebf0738cd0e67633d707683c754b5a9827268aabaaf91445c6c7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T18:10:16Z",
+    "match": "nonthaburi-4-challenger-2026-bax-vs-boogaard-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bax in 2",
+    "most_likely_score": "",
+    "p": [
+     0.610934,
+     0.389066
+    ],
+    "players": [
+     "florent-bax",
+     "thijs-boogaard"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-kent-trotter-vs-vales-r32-r1",
+   "state": "tba-locked",
+   "sha256": "e8f135e9f2cf6fc3f04e0a20a695f30fe7922a1aec8ed1382b213e502891ff16",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-13T18:10:16Z",
+    "match": "nonthaburi-4-challenger-2026-kent-trotter-vs-vales-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kent Trotter in 2",
+    "most_likely_score": "",
+    "p": [
+     0.747041,
+     0.252959
+    ],
+    "players": [
+     "james-kent-trotter",
+     "amit-vales"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T06:00:00Z",
     "tour": "atp"
    }
   },
