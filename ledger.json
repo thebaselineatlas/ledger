@@ -42904,9 +42904,9 @@
   },
   {
    "name": "itf-m15-san-diego-ca-3-2026-balciunas-vs-pieczkowski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6317f4409c6141c1343e716a281539cc21194690bc01bbfb45343fd4766275ec",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-san-diego-ca-3",
