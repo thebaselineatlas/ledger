@@ -42214,9 +42214,9 @@
   },
   {
    "name": "itf-m25-singapore-2026-chan-yeong-vs-ogura-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8dcafbd868a95dde33c7626e7d2257c9424969e6eebdb1dc15b7945b25aaa1b7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-singapore",
@@ -42274,9 +42274,9 @@
   },
   {
    "name": "itf-w35-singapore-2026-naito-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f0cf3790bdfafdbaf518a2942674673786529d5bd37b786801d9782f629be2ab",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-singapore",
