@@ -43414,9 +43414,9 @@
   },
   {
    "name": "limoges-2026-cengiz-vs-kucmova-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf092e2127b1329792dc0cbb22de79951495c96a17fc08d53f420df9b604c19b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -44254,9 +44254,9 @@
   },
   {
    "name": "guanzate-challenger-2026-gulin-vs-tabacco-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -44374,9 +44374,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-heredia-vs-brown-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "17461f7256d9d5aba0ca40d8a4756b1f6082cd2db4d97db4c016a6a13fd42593",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
