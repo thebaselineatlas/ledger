@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1448,
+ "count": 1452,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43440,6 +43440,126 @@
     "season": 2026,
     "start_utc": "2026-12-14T21:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-eto-vs-russell-r1",
+   "state": "tba-locked",
+   "sha256": "9bafc978511339778e2494ab782124ddea9e532e0b6b7a4e17ce0b48822b4b95",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T10:10:50Z",
+    "match": "itf-w50-tauranga-2026-eto-vs-russell",
+    "model": "v1.1-2026-12",
+    "most_likely": "Russell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.124566,
+     0.875434
+    ],
+    "players": [
+     "naoko-eto",
+     "tori-russell"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-hou-vs-yang-r1",
+   "state": "tba-locked",
+   "sha256": "78d88df8b0a59caa65d28b1efe3b438155e6044b231a6da8c57234547aa6f6ab",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T10:10:50Z",
+    "match": "itf-w50-tauranga-2026-hou-vs-yang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.367901,
+     0.632099
+    ],
+    "players": [
+     "yanan-hou",
+     "vivian-yang"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-muramatsu-vs-arakawa-r1",
+   "state": "tba-locked",
+   "sha256": "93e6c275340a9155e1d8a3bcf06ec2b603dbd099e65e7427a0a9265d8837b16e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T10:10:50Z",
+    "match": "itf-w50-tauranga-2026-muramatsu-vs-arakawa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Muramatsu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.83356,
+     0.16644
+    ],
+    "players": [
+     "chihiro-muramatsu",
+     "natsuho-arakawa"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-zhang-vs-ivanov-r1",
+   "state": "tba-locked",
+   "sha256": "929b4d11d57f2463369cb31e6d401f9cba98b97dbcdeff1fad518dcaecdf0349",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T10:10:50Z",
+    "match": "itf-w50-tauranga-2026-zhang-vs-ivanov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.364594,
+     0.635406
+    ],
+    "players": [
+     "junhan-zhang",
+     "valentina-ivanov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T22:00:00Z",
+    "tour": "wta"
    }
   }
  ]
