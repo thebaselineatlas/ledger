@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1444,
+ "count": 1448,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43320,6 +43320,126 @@
     "season": 2026,
     "start_utc": "2026-12-14T18:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-becroft-vs-pugh-r1",
+   "state": "tba-locked",
+   "sha256": "c37fb2d975edcdaafb87b5b544bc2dd16046ea45d9239faee5fda1e424d3b29a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T09:10:16Z",
+    "match": "itf-m25-tauranga-2026-becroft-vs-pugh",
+    "model": "v1.1-2026-12",
+    "most_likely": "Becroft in 2",
+    "most_likely_score": "",
+    "p": [
+     0.880835,
+     0.119165
+    ],
+    "players": [
+     "isaac-becroft",
+     "harry-pugh"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-dong-vs-mcleod-r1",
+   "state": "tba-locked",
+   "sha256": "3d918e15c4140c8287f27667246d52031b952fec7bd6845a4f8cd2a3a96f3041",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T09:10:16Z",
+    "match": "itf-m25-tauranga-2026-dong-vs-mcleod",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.664546,
+     0.335454
+    ],
+    "players": [
+     "chen-dong",
+     "ashton-mcleod"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-tripathi-vs-karigyo-r1",
+   "state": "tba-locked",
+   "sha256": "d44abfc8d01830143db7c4523142cd0d007f53cacb6db797f1a007c01d62c09f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T09:10:16Z",
+    "match": "itf-m25-tauranga-2026-tripathi-vs-karigyo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tripathi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.609018,
+     0.390982
+    ],
+    "players": [
+     "eric-tripathi",
+     "toshiki-karigyo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-vickery-vs-jovanovski-r1",
+   "state": "tba-locked",
+   "sha256": "37d4dfcc0941f9be04f98239595c27c9b049f406188fe377f4e0b03bd2a693fd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T09:10:16Z",
+    "match": "itf-m25-tauranga-2026-vickery-vs-jovanovski",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vickery in 2",
+    "most_likely_score": "",
+    "p": [
+     0.582977,
+     0.417023
+    ],
+    "players": [
+     "lachlan-vickery",
+     "daniel-jovanovski"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T21:00:00Z",
+    "tour": "atp"
    }
   }
  ]
