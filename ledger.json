@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1469,
+ "count": 1474,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43563,6 +43563,96 @@
    }
   },
   {
+   "name": "itf-w15-hua-hin-2-2026-chimchum-vs-suvirdjonkova-r1",
+   "state": "tba-locked",
+   "sha256": "7f9acd1eed3c4173db652928b5566dc169c9f38d330798090c5f05f83ed4159d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T15:10:59Z",
+    "match": "itf-w15-hua-hin-2-2026-chimchum-vs-suvirdjonkova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Suvirdjonkova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.374907,
+     0.625093
+    ],
+    "players": [
+     "yatawee-chimchum",
+     "darja-suvirdjonkova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-onozawa-vs-koyama-r1",
+   "state": "tba-locked",
+   "sha256": "a4bc99fdd6ac9cac8f05c7197acca560a7d18143b13155457979d43f1ca634fd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T15:10:59Z",
+    "match": "itf-w15-hua-hin-2-2026-onozawa-vs-koyama",
+    "model": "v1.1-2026-12",
+    "most_likely": "Onozawa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.79753,
+     0.20247
+    ],
+    "players": [
+     "nana-onozawa",
+     "honori-koyama"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-podgorichani-vs-nishimoto-r1",
+   "state": "tba-locked",
+   "sha256": "cb43177754ba54fc31bd0e0ffc5b0440788a2ea9a4767b42721b1fb431b5ca5d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T15:10:59Z",
+    "match": "itf-w15-hua-hin-2-2026-podgorichani-vs-nishimoto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nishimoto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.468914,
+     0.531086
+    ],
+    "players": [
+     "lidia-podgorichani",
+     "sera-nishimoto"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-singapore-5-2026-krywoj-vs-apisah-r1",
    "state": "tba-locked",
    "sha256": "205b2c1c89c2bef11fdbca326047d00d4d4231f9196f4d8faf0f65a1d1398511",
@@ -43590,6 +43680,66 @@
     "season": 2026,
     "start_utc": "2026-12-15T02:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-chan-hong-vs-johnson-r32-r1",
+   "state": "tba-locked",
+   "sha256": "7c964e515adf51ca482e6bb918b7b71c678077abb277289b1a3a30e7a519886f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T15:10:59Z",
+    "match": "nonthaburi-4-challenger-2026-chan-hong-vs-johnson-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chan Hong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.688969,
+     0.311031
+    ],
+    "players": [
+     "seong-chan-hong",
+     "spencer-johnson"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-demin-vs-honda-r32-r1",
+   "state": "tba-locked",
+   "sha256": "2abb55bd63d74cd2bf72463335c48d25442f0e6cdd549e9371d299d38647ab8b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T15:10:59Z",
+    "match": "nonthaburi-4-challenger-2026-demin-vs-honda-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Demin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.591575,
+     0.408425
+    ],
+    "players": [
+     "yaroslav-demin",
+     "naoya-honda"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T03:00:00Z",
+    "tour": "atp"
    }
   },
   {
