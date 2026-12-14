@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1456,
+ "count": 1460,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43563,6 +43563,36 @@
    }
   },
   {
+   "name": "itf-w15-singapore-5-2026-krywoj-vs-apisah-r1",
+   "state": "tba-locked",
+   "sha256": "205b2c1c89c2bef11fdbca326047d00d4d4231f9196f4d8faf0f65a1d1398511",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:40:19Z",
+    "match": "itf-w15-singapore-5-2026-krywoj-vs-apisah",
+    "model": "v1.1-2026-12",
+    "most_likely": "Apisah in 2",
+    "most_likely_score": "",
+    "p": [
+     0.265499,
+     0.734501
+    ],
+    "players": [
+     "melany-solange-krywoj",
+     "violet-apisah"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-singapore-5-2026-alam-vs-sasikumar-r1",
    "state": "tba-locked",
    "sha256": "2a0fea97583afecb3f9986fbc269e7bedbd8a5ec2e2a07dc8554d9db5266908b",
@@ -43679,6 +43709,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-suksumrarn-vs-inui-r1",
+   "state": "tba-locked",
+   "sha256": "60775e1d342336f27228668ef96d32358c490b65898fd88fc7a8185ecaad3556",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:40:19Z",
+    "match": "itf-m15-singapore-5-2026-suksumrarn-vs-inui",
+    "model": "v1.1-2026-12",
+    "most_likely": "Suksumrarn in 2",
+    "most_likely_score": "",
+    "p": [
+     0.687011,
+     0.312989
+    ],
+    "players": [
+     "thantub-suksumrarn",
+     "yuichiro-inui"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-taguchi-vs-chen-r1",
+   "state": "tba-locked",
+   "sha256": "de5991e7486da522180c49a26d15f53aecdd406a6a0108a385acdaa7d82d4730",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:40:19Z",
+    "match": "itf-m15-singapore-5-2026-taguchi-vs-chen",
+    "model": "v1.1-2026-12",
+    "most_likely": "R. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.515439,
+     0.484561
+    ],
+    "players": [
+     "taguchi-r",
+     "yan-cheng-chen"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-tan-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "1c3e1b3f3a46a18375daf4ba4fe7421682041fca2e743455d237af2f6d2a11ed",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:40:19Z",
+    "match": "itf-m15-singapore-5-2026-tan-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kazuma Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.193197,
+     0.806803
+    ],
+    "players": [
+     "jaden-dewandaka-tan",
+     "karl-kazuma-lee"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T02:30:00Z",
     "tour": "atp"
    }
   }
