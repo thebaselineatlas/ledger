@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1460,
+ "count": 1469,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43799,6 +43799,276 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-orlov-vs-tenti-r32-r1",
+   "state": "tba-locked",
+   "sha256": "0089d78c47196edb61a06d86b371d5fb848aff0b133d9120daa67741f60a6c8a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "blumenau-challenger-2026-orlov-vs-tenti-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Orlov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.64948,
+     0.35052
+    ],
+    "players": [
+     "vladyslav-orlov",
+     "fermin-tenti"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-aguilar-cardozo-vs-joaquin-rodriguez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "32d544bdeca57e6fc4e5442cdc33e978f6d8d0b7588b474790ac56d3b7858fa7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "blumenau-challenger-2026-aguilar-cardozo-vs-joaquin-rodriguez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aguilar Cardozo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.702218,
+     0.297782
+    ],
+    "players": [
+     "joaquin-aguilar-cardozo",
+     "lorenzo-joaquin-rodriguez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T18:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-boscardin-dias-vs-tosetto-r32-r1",
+   "state": "tba-locked",
+   "sha256": "7120e0ada436f4315a7fee5adf00705ffb06849c5d73fdcad2f9b4e7008fcc46",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "blumenau-challenger-2026-boscardin-dias-vs-tosetto-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Boscardin Dias in 2",
+    "most_likely_score": "",
+    "p": [
+     0.736947,
+     0.263053
+    ],
+    "players": [
+     "pedro-boscardin-dias",
+     "rafael-tosetto"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T21:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-gulin-vs-tabacco-r32-r1",
+   "state": "tba-locked",
+   "sha256": "3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "guanzate-challenger-2026-gulin-vs-tabacco-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gulin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.696669,
+     0.303331
+    ],
+    "players": [
+     "svyatoslav-gulin",
+     "fausto-tabacco"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T15:50:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-arnaboldi-vs-willwerth-r32-r1",
+   "state": "tba-locked",
+   "sha256": "69540ea2b9e709679d5196698d708bc9720926ae890610db3c87d7666c4709e8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "guanzate-challenger-2026-arnaboldi-vs-willwerth-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Arnaboldi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.616983,
+     0.383017
+    ],
+    "players": [
+     "federico-arnaboldi",
+     "benjamin-willwerth"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T16:45:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-sheyngezikht-vs-tabacco-r32-r1",
+   "state": "tba-locked",
+   "sha256": "3de19f14f5d09343c799ebd51e2199f8a0d3355fc7a08608d951055f4555f3ea",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "guanzate-challenger-2026-sheyngezikht-vs-tabacco-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tabacco in 2",
+    "most_likely_score": "",
+    "p": [
+     0.117785,
+     0.882215
+    ],
+    "players": [
+     "leonid-sheyngezikht",
+     "giorgio-tabacco"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T18:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-sebastian-gomez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "26d335c348ea9b35c9911ad61ff83694faa0fc4b417413ca518d2512b005c969",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "la-paz-2-challenger-2026-pablo-ficovich-vs-sebastian-gomez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pablo Ficovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.705752,
+     0.294248
+    ],
+    "players": [
+     "juan-pablo-ficovich",
+     "juan-sebastian-gomez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-heredia-vs-brown-r32-r1",
+   "state": "tba-locked",
+   "sha256": "17461f7256d9d5aba0ca40d8a4756b1f6082cd2db4d97db4c016a6a13fd42593",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "la-paz-2-challenger-2026-heredia-vs-brown-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Heredia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.732855,
+     0.267145
+    ],
+    "players": [
+     "samuel-heredia",
+     "preston-brown"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-fernandez-vs-farjat-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a853b50f4da9a695b92c686b6827eaa6fae3114ba2208d7a1ed355e265086a35",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T14:55:18Z",
+    "match": "la-paz-2-challenger-2026-fernandez-vs-farjat-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Farjat in 2",
+    "most_likely_score": "",
+    "p": [
+     0.485803,
+     0.514197
+    ],
+    "players": [
+     "bruno-fernandez",
+     "tomas-farjat"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T19:30:00Z",
     "tour": "atp"
    }
   }
