@@ -43504,9 +43504,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-becroft-vs-pugh-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c37fb2d975edcdaafb87b5b544bc2dd16046ea45d9239faee5fda1e424d3b29a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
