@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1500,
+ "count": 1507,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42933,6 +42933,36 @@
    }
   },
   {
+   "name": "limoges-2026-de-stefano-vs-gorgodze-r32-r1",
+   "state": "tba-locked",
+   "sha256": "529e5138078bfa8fc9c845bb0849b7fde77bb06ce5e655930be7681804a1ca37",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "limoges-2026-de-stefano-vs-gorgodze-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "De Stefano in 2",
+    "most_likely_score": "",
+    "p": [
+     0.601947,
+     0.398053
+    ],
+    "players": [
+     "samira-de-stefano",
+     "ekaterine-gorgodze"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto-r1",
    "state": "tba-graded",
    "sha256": "9b25acb4ca370bef86be82d6a509fa13cb8cf59e59a5158e92492f486ca62c6f",
@@ -44614,9 +44644,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-sebastian-gomez-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "26d335c348ea9b35c9911ad61ff83694faa0fc4b417413ca518d2512b005c969",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -44674,9 +44704,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-fernandez-vs-farjat-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a853b50f4da9a695b92c686b6827eaa6fae3114ba2208d7a1ed355e265086a35",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -44909,6 +44939,186 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-rahmani-vs-radu-r1",
+   "state": "tba-locked",
+   "sha256": "052b0b617e649a5ee72f84ae3e46ce8a90cbfb3b68e916292f9fca2bcb38f51f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "itf-m25-monastir-9-2026-rahmani-vs-radu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rahmani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.892339,
+     0.107661
+    ],
+    "players": [
+     "kasra-rahmani",
+     "andrei-radu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-van-wyk-vs-carboni-r1",
+   "state": "tba-locked",
+   "sha256": "d41697fdb33f97f64fa7e76f323e11dcdadb6bb59ae7df4973074c87e7c31ca0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "itf-m25-monastir-9-2026-van-wyk-vs-carboni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carboni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.196848,
+     0.803152
+    ],
+    "players": [
+     "kris-van-wyk",
+     "lorenzo-carboni"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-villoslada-vs-bertrand-r1",
+   "state": "tba-locked",
+   "sha256": "06485e17d43cde463c295f46b5107f7e919351becb0d358a0777e301582dd1c8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "itf-m25-monastir-9-2026-villoslada-vs-bertrand",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bertrand in 2",
+    "most_likely_score": "",
+    "p": [
+     0.058161,
+     0.941839
+    ],
+    "players": [
+     "edouard-villoslada",
+     "robin-bertrand"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-zhang-vs-de-felipe-garcia-r1",
+   "state": "tba-locked",
+   "sha256": "4bf2d329593d757736993e2e9bd2e899c02662e11c724bdd12bfc4e4957edeb0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "itf-m25-monastir-9-2026-zhang-vs-de-felipe-garcia",
+    "model": "v1.1-2026-12",
+    "most_likely": "De Felipe Garcia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.491658,
+     0.508342
+    ],
+    "players": [
+     "minghui-zhang",
+     "samuel-de-felipe-garcia"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-makk-vs-perego-r32-r1",
+   "state": "tba-locked",
+   "sha256": "596c6c5d994669fa81ef8fde882a849cbead85ee774565b7dae41a0e31440c4b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "guanzate-challenger-2026-makk-vs-perego-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.630565,
+     0.369435
+    ],
+    "players": [
+     "peter-makk",
+     "giulio-perego"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-milev-vs-debru-r32-r1",
+   "state": "tba-locked",
+   "sha256": "b59c0b00e3809ef1752c9a62bf1b178cd38d829bded3734ef4cf21c85af5ab49",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T22:40:53Z",
+    "match": "guanzate-challenger-2026-milev-vs-debru-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Debru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.254123,
+     0.745877
+    ],
+    "players": [
+     "yanaki-milev",
+     "gabriel-debru"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T10:30:00Z",
     "tour": "atp"
    }
   },

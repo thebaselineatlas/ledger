@@ -222,6 +222,8 @@ a86047d6cf80282d2a1fea5d99396748c6c3eddced98193dc029b161526c033b  records/floria
 8f5a54bc524d29c5ccefef32e30620da7d90c1b24f681085d270339c641bcbd2  records/florianopolis-challenger-2026-zanellato-vs-moller-r16-r1.json
 69540ea2b9e709679d5196698d708bc9720926ae890610db3c87d7666c4709e8  records/guanzate-challenger-2026-arnaboldi-vs-willwerth-r32-r1.json
 3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109  records/guanzate-challenger-2026-gulin-vs-tabacco-r32-r1.json
+596c6c5d994669fa81ef8fde882a849cbead85ee774565b7dae41a0e31440c4b  records/guanzate-challenger-2026-makk-vs-perego-r32-r1.json
+b59c0b00e3809ef1752c9a62bf1b178cd38d829bded3734ef4cf21c85af5ab49  records/guanzate-challenger-2026-milev-vs-debru-r32-r1.json
 3de19f14f5d09343c799ebd51e2199f8a0d3355fc7a08608d951055f4555f3ea  records/guanzate-challenger-2026-sheyngezikht-vs-tabacco-r32-r1.json
 a52f473eea14ce3341b7ac9aa6029ba3a2e267be99176457f8ffcb0e14cd677e  records/hersonissos-4-challenger-2026-arnaud-bailly-vs-henning-sf-r1.json
 68f4a0850ba315262da1df580415268340d9e7fa16158e8fa90983ef0c2332c6  records/hersonissos-4-challenger-2026-arnaud-bailly-vs-pietri-qf-r1.json
@@ -668,6 +670,10 @@ e8998859905e1c7c1c345a7d67c1a6ed39eec80520932d85d489511ba28bf4bd  records/itf-m2
 a8a2805b5726dd686bd153fede9e56b79a1014f0697c706ee1928676d30c7d57  records/itf-m25-monastir-8-2026-potenza-vs-lagutin-r1.json
 68f1f1acc444d58c609a523176dac5842afabc14f44bd04dd90c875dd73298c4  records/itf-m25-monastir-8-2026-rahmani-vs-kelm-r1.json
 a46c8be440b92d31f1e436fa88c873a250d1fb46f59720a54f3ced1ccd8a4139  records/itf-m25-monastir-8-2026-sahtali-vs-rahmani-r1.json
+052b0b617e649a5ee72f84ae3e46ce8a90cbfb3b68e916292f9fca2bcb38f51f  records/itf-m25-monastir-9-2026-rahmani-vs-radu-r1.json
+d41697fdb33f97f64fa7e76f323e11dcdadb6bb59ae7df4973074c87e7c31ca0  records/itf-m25-monastir-9-2026-van-wyk-vs-carboni-r1.json
+06485e17d43cde463c295f46b5107f7e919351becb0d358a0777e301582dd1c8  records/itf-m25-monastir-9-2026-villoslada-vs-bertrand-r1.json
+4bf2d329593d757736993e2e9bd2e899c02662e11c724bdd12bfc4e4957edeb0  records/itf-m25-monastir-9-2026-zhang-vs-de-felipe-garcia-r1.json
 c04d2b401dbb05c0f0eaa130c53f527346d61d811c606d0164248a847a5cc9e7  records/itf-m25-port-st-lucie-fl-2026-bolivar-idarraga-vs-bertimon-r1.json
 100d1eb28518349caccaeced793c8a86f328353528b58deb75eb241ea6d87587  records/itf-m25-port-st-lucie-fl-2026-domenc-vs-bolivar-idarraga-r1.json
 8490b9b8e2f3efd2df0668ac15446a0bd014b18bfbcfeb727b65608475b7027e  records/itf-m25-port-st-lucie-fl-2026-domenc-vs-gakhov-r1.json
@@ -1182,6 +1188,7 @@ caa282f813a690d669b385f58341a4b4c7708d01f5895c756f27bb35dddc723c  records/la-paz
 84f965207c703311701d7ec046de64ce9ff8da9e47e11ac2752ac5b273ddcb9d  records/la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32-r1.json
 943c73480a3cc1a532af5da9a0b6cadcb9d7e58c3686bee95334bea96189e2b9  records/limoges-2026-bolkvadze-vs-boulard-r32-r1.json
 cf092e2127b1329792dc0cbb22de79951495c96a17fc08d53f420df9b604c19b  records/limoges-2026-cengiz-vs-kucmova-r32-r1.json
+529e5138078bfa8fc9c845bb0849b7fde77bb06ce5e655930be7681804a1ca37  records/limoges-2026-de-stefano-vs-gorgodze-r32-r1.json
 8c7164b0ea83b2bbd4ccf38b09c4cfe6b0de8b4dd95d2c6463cfb5a58d1179fc  records/limoges-2026-garland-vs-nguyen-tan-r32-r1.json
 0d2ddcb9eafeaf98e8a6ec35f9efd7d7bec7dc0fd81d973f22ffaa76794f5955  records/limoges-2026-lene-vs-timofeeva-r32-r1.json
 5d4604377d06352b951fccd66eaad5f01c0054aa80b2f7b1acd6d93e14a4c32d  records/limoges-2026-lim-vs-stefanini-r32-r1.json
