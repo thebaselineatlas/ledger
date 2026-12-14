@@ -42664,9 +42664,9 @@
   },
   {
    "name": "itf-w15-antalya-11-2026-popa-vs-argyrokastriti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dd00055c071a2af496155767b04ce77991c88ead027c4de3bb6771c600089c2d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-11",
