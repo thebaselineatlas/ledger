@@ -44314,9 +44314,9 @@
   },
   {
    "name": "guanzate-challenger-2026-sheyngezikht-vs-tabacco-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3de19f14f5d09343c799ebd51e2199f8a0d3355fc7a08608d951055f4555f3ea",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
