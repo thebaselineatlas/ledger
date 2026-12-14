@@ -44224,9 +44224,9 @@
   },
   {
    "name": "guanzate-challenger-2026-arnaboldi-vs-willwerth-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "69540ea2b9e709679d5196698d708bc9720926ae890610db3c87d7666c4709e8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
