@@ -458,15 +458,19 @@ b53b59f09258adb690f7932f059c39827e055fcb4b92d3daad19801b5af2092b  records/itf-m1
 769fd2d39aac3463ff62b078e8587a7fc94734e842d162f5f784c83fcd0b7d2e  records/itf-m15-monastir-43-2026-tepmahc-vs-dugardin-r1.json
 de70483f86e3e0277e8645326b90ef9db7b4fb034806954e933d0dcca786578e  records/itf-m15-monastir-43-2026-tepmahc-vs-gonzalez-galino-r1.json
 b88f4abd989f39aca689379d841c8a2a3a89c50ccbc6eaf4449d6e014a0c7842  records/itf-m15-monastir-43-2026-tepmahc-vs-thies-r1.json
+14ae5607aff75024df7f8795f20af052db5d3f4b5ca3844b3bc8ccbbf0c1f57b  records/itf-m15-monastir-44-2026-chetouane-vs-bosio-r1.json
 c79d28b96e9544b83f4d4841ee53961e6d415ded4ed604440d06721f18ac5fae  records/itf-m15-monastir-44-2026-dugardin-vs-pontjodikromo-r1.json
 3103dcb4f72c0cf1c52118e9a625717910215fba28387f58d08e0a4b1f3177f2  records/itf-m15-monastir-44-2026-dungs-vs-makhlouf-r1.json
 97cf05ae3bbc4d4b98bf4ff9ea500400ccdd55b8060709590eb959e132fe661a  records/itf-m15-monastir-44-2026-gatoto-vs-nortey-r1.json
 6070f86ff11eb98c5f7fd5d512c1a560e4e4fe50c0778a6d73afbb5e804a7192  records/itf-m15-monastir-44-2026-jones-vs-batsabaken-r1.json
 c24e22effa227c4fc9f80fe2c2544ad4e8a56abad29a2088be9e7aecfab84419  records/itf-m15-monastir-44-2026-kukasian-vs-raynel-r1.json
+b4a5e3e5dbcb9fa217b4adb70140617a274d9e578c92f3e0885a71a29f404c48  records/itf-m15-monastir-44-2026-montana-vs-rohseano-r1.json
 b128fc80ad20ddd88725918933a8ba5ca0ad2b1fc65988731f53fb001fcededb  records/itf-m15-monastir-44-2026-nidunjianzan-vs-herrmann-r1.json
 cf1098ffa0f4c7f58b17e30e6a73ae9cc529fe63ea28c3f0df3fe8ab370f3351  records/itf-m15-monastir-44-2026-ogunsakin-vs-hooper-r1.json
+96d0d9c5732303754d7382d00d82a1db6bb411ec150fe81b808f8f7236d1e9c0  records/itf-m15-monastir-44-2026-oueslati-vs-berkieta-r1.json
 7c90c46cf5f5986fef30b2b8823092013c2d914003c65e14002635f6f8c8c068  records/itf-m15-monastir-44-2026-peniston-vs-abibsi-r1.json
 3bd74a3049b932b0224d664d47ddf329e6a2e8065cf6d39202085f80c3aadef3  records/itf-m15-monastir-44-2026-smiej-vs-corbinais-r1.json
+8c3a868a94770c009529d589a79f3d99ccc380390af156dbb3d7e0bfa9a999f7  records/itf-m15-monastir-44-2026-teglas-vs-livet-novkirichka-r1.json
 347240f3c7d557457357acac8635f9cb9b16642241252dc07ecde396eb7426cd  records/itf-m15-monastir-44-2026-tepmahc-vs-lestir-r1.json
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
 4055d4da6aea893c8b7986ebc9373016eb3597a735ce20cad0cce2ee6b8f9427  records/itf-m15-san-diego-ca-2-2026-braswell-vs-poertner-r1.json
@@ -968,6 +972,9 @@ bb20bf0eece991e45184937ce1f4afa6d1f50e53e5d18121a50de89a5b144b1a  records/itf-w1
 12cd594cef982f30e92c1c7f13565e33b7e04652bcef56c88335dec4789167b1  records/itf-w15-monastir-35-2026-soriano-santiago-vs-mariani-r1.json
 eff68bd940fe4964b4ecc37380e2b589d2a1ef336d5b408eb7c2fb2389b225dd  records/itf-w15-monastir-35-2026-soriano-santiago-vs-villet-r1.json
 4f5ba3472265117f28d89c1153dfb6dc1ae1a0c4a05b823ca824412eb2982d2d  records/itf-w15-monastir-35-2026-vosloo-vs-ben-ezzedine-r1.json
+41d9be45d2ccc2650b7ef7b031ae32322b23fddfb856f8b42a6b1ba6df541cc5  records/itf-w15-monastir-36-2026-ben-ezzedine-vs-luciano-r1.json
+347925a2e28bac1fd9fb050fe9b59b8801eb1a213f3a7652bc8dca9918dd1162  records/itf-w15-monastir-36-2026-milic-vs-sakellaridi-r1.json
+247911887bd55d56d33b2fba1e06f68a1c659280db61c168cc0d3e25171959d8  records/itf-w15-monastir-36-2026-paoletti-vs-husar-r1.json
 770e4828bc4b5c7da05ee78e2e5bc38f9a33807631982f035d95a2d57e0c0b34  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-sedysheva-r1.json
 45d15ae533bc1ede123fdfa70280e1992b7132b201e06ee60704eb24af969bb9  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher-r1.json
 fe36adb83f21620b68d9ac1bf0ba252e9257298f70b92a71670fe4f472da5c58  records/itf-w15-sharm-elsheikh-22-2026-ewald-vs-terentyeva-r1.json
@@ -1195,6 +1202,7 @@ cf092e2127b1329792dc0cbb22de79951495c96a17fc08d53f420df9b604c19b  records/limoge
 5d4604377d06352b951fccd66eaad5f01c0054aa80b2f7b1acd6d93e14a4c32d  records/limoges-2026-lim-vs-stefanini-r32-r1.json
 b4c3c3ab65f96a83dac7d32697a6ef1f08ca61fb431b6c13680c3d70c0300952  records/limoges-2026-pigato-vs-laboutkova-r32-r1.json
 bedb98ecb25e781b66a9a776b59203cfc6b41e494d1e082e2cfe0aa5039ca2c1  records/limoges-2026-ristic-vs-iatcenko-r32-r1.json
+eae0f1d89984a9c3dfe50af44d36b69f65db03e05d366f9fcc1d63b7de2165fe  records/limoges-2026-tubello-vs-teichmann-r32-r1.json
 c94e0fbb604725b464c5659b4779fae77dd498f338619fdb856a88e4468316df  records/monastir-2-challenger-2026-barroso-campos-vs-tabacco-r32-r1.json
 e6515945be605502233c9fce57816934e2be8ae1e43aedbd5e4276d12cf354d9  records/monastir-2-challenger-2026-bondioli-vs-pankin-qf-r1.json
 791b51cc81598c9fba1ecd430b8dfd2956c8098cca5815cf7ac59b7e967cd1b4  records/monastir-2-challenger-2026-bondioli-vs-parizzia-r32-r1.json
