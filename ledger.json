@@ -42574,9 +42574,9 @@
   },
   {
    "name": "itf-m15-antalya-11-2026-spadola-vs-mazza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "76efbd314b41af31c714a4a080c348c4b7e07c5cf6b00b634d12e0958e8625a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-11",
