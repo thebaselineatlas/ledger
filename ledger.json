@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1439,
+ "count": 1440,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42809,6 +42809,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-13T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "limoges-2026-lim-vs-stefanini-r32-r1",
+   "state": "tba-locked",
+   "sha256": "5d4604377d06352b951fccd66eaad5f01c0054aa80b2f7b1acd6d93e14a4c32d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T00:10:51Z",
+    "match": "limoges-2026-lim-vs-stefanini-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Stefanini in 2",
+    "most_likely_score": "",
+    "p": [
+     0.136153,
+     0.863847
+    ],
+    "players": [
+     "jenny-lim",
+     "lucrezia-stefanini"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T12:00:00Z",
     "tour": "wta"
    }
   },
