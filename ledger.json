@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1486,
+ "count": 1488,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42903,6 +42903,36 @@
    }
   },
   {
+   "name": "limoges-2026-ristic-vs-iatcenko-r32-r1",
+   "state": "tba-locked",
+   "sha256": "bedb98ecb25e781b66a9a776b59203cfc6b41e494d1e082e2cfe0aa5039ca2c1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T21:10:15Z",
+    "match": "limoges-2026-ristic-vs-iatcenko-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Iatcenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.36724,
+     0.63276
+    ],
+    "players": [
+     "mia-ristic",
+     "polina-iatcenko"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto-r1",
    "state": "tba-graded",
    "sha256": "9b25acb4ca370bef86be82d6a509fa13cb8cf59e59a5158e92492f486ca62c6f",
@@ -43949,6 +43979,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T04:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-harris-vs-simundza-r32-r1",
+   "state": "tba-locked",
+   "sha256": "550c23bd6568c60e47aebf015089a33f8ede77aac3d7088cd6662e489b8e94cb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T21:10:15Z",
+    "match": "nonthaburi-4-challenger-2026-harris-vs-simundza-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Harris in 2",
+    "most_likely_score": "",
+    "p": [
+     0.748782,
+     0.251218
+    ],
+    "players": [
+     "billy-harris",
+     "josip-simundza"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T09:00:00Z",
     "tour": "atp"
    }
   },
