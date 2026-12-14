@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1479,
+ "count": 1481,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43083,6 +43083,36 @@
    }
   },
   {
+   "name": "nonthaburi-4-challenger-2026-cui-vs-samrej-r32-r1",
+   "state": "tba-locked",
+   "sha256": "6206c28d02abe0bd28b2a8783b7b02aa0c2a48e560b13244bd8146a2019d2fce",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T19:40:16Z",
+    "match": "nonthaburi-4-challenger-2026-cui-vs-samrej-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.517703,
+     0.482297
+    ],
+    "players": [
+     "jie-cui",
+     "kasidit-samrej"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-singh-vs-strombachs-r32-r1",
    "state": "tba-graded",
    "sha256": "005b4cfb61485af7109aec9f085fb6e7e90bf3a6c9f47644afbae3bee3048e44",
@@ -43199,6 +43229,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-milic-vs-bouzige-r32-r1",
+   "state": "tba-locked",
+   "sha256": "b8d71df932195daaf5c5c4b1b392e6ccb3f897d42c8a7c587a990ea7cf58acc8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T19:40:16Z",
+    "match": "nonthaburi-4-challenger-2026-milic-vs-bouzige-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.660726,
+     0.339274
+    ],
+    "players": [
+     "ognjen-milic",
+     "moerani-bouzige"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T07:30:00Z",
     "tour": "atp"
    }
   },
