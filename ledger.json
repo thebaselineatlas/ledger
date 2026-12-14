@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1478,
+ "count": 1479,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43324,9 +43324,9 @@
   },
   {
    "name": "limoges-2026-pigato-vs-laboutkova-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b4c3c3ab65f96a83dac7d32697a6ef1f08ca61fb431b6c13680c3d70c0300952",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -43769,6 +43769,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-aikawa-vs-messerli-r1",
+   "state": "tba-locked",
+   "sha256": "6a92a79a7199823c33b2f250a2cc7a0d208024315e172ef103f357184d1dce03",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T18:40:18Z",
+    "match": "itf-w15-singapore-5-2026-aikawa-vs-messerli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aikawa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.822111,
+     0.177889
+    ],
+    "players": [
+     "mayuka-aikawa",
+     "tia-messerli"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T06:30:00Z",
     "tour": "wta"
    }
   },
