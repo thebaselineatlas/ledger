@@ -43054,9 +43054,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-kent-trotter-vs-vales-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e8f135e9f2cf6fc3f04e0a20a695f30fe7922a1aec8ed1382b213e502891ff16",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -43114,9 +43114,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-malaszszak-vs-sharipov-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7fd12a5fde000eec0d5c296d262b76ef6146100a5b600f53da1552e42407fd26",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
