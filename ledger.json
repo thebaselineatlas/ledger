@@ -42874,9 +42874,9 @@
   },
   {
    "name": "limoges-2026-lene-vs-timofeeva-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d2ddcb9eafeaf98e8a6ec35f9efd7d7bec7dc0fd81d973f22ffaa76794f5955",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
