@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1474,
+ "count": 1475,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43234,9 +43234,9 @@
   },
   {
    "name": "limoges-2026-bolkvadze-vs-boulard-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "943c73480a3cc1a532af5da9a0b6cadcb9d7e58c3686bee95334bea96189e2b9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -43679,6 +43679,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-p-c-vs-sun-r1",
+   "state": "tba-locked",
+   "sha256": "283482f8c0f4989f1030db0cd7c3d064fbdb6af3d44ebb287a8ed9e8c728b0e7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T16:10:18Z",
+    "match": "itf-w15-singapore-5-2026-p-c-vs-sun",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sun in 2",
+    "most_likely_score": "",
+    "p": [
+     0.488013,
+     0.511987
+    ],
+    "players": [
+     "lee-p-c",
+     "yingqun-sun"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T04:00:00Z",
     "tour": "wta"
    }
   },
