@@ -42844,9 +42844,9 @@
   },
   {
    "name": "limoges-2026-lim-vs-stefanini-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5d4604377d06352b951fccd66eaad5f01c0054aa80b2f7b1acd6d93e14a4c32d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
