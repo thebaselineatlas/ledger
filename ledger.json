@@ -43084,9 +43084,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-singh-vs-strombachs-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "005b4cfb61485af7109aec9f085fb6e7e90bf3a6c9f47644afbae3bee3048e44",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
