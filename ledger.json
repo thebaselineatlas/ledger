@@ -42814,9 +42814,9 @@
   },
   {
    "name": "limoges-2026-garland-vs-nguyen-tan-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c7164b0ea83b2bbd4ccf38b09c4cfe6b0de8b4dd95d2c6463cfb5a58d1179fc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
