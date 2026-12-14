@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1476,
+ "count": 1478,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43139,6 +43139,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-14T07:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-purcell-vs-prihodko-r32-r1",
+   "state": "tba-locked",
+   "sha256": "b5ee2d501512a0bb83e6ab97f762fa66f9049fcb64601650c9639b4f88a5f7f0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T18:10:15Z",
+    "match": "nonthaburi-4-challenger-2026-purcell-vs-prihodko-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purcell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.851464,
+     0.148536
+    ],
+    "players": [
+     "max-purcell",
+     "oleg-prihodko"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T06:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-wei-kang-leong-vs-sornlaksup-r32-r1",
+   "state": "tba-locked",
+   "sha256": "c6e78896136f769382df5aa1910f18e2dfd2d39a8289560e6f177c6a97c02d22",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T18:10:15Z",
+    "match": "nonthaburi-4-challenger-2026-wei-kang-leong-vs-sornlaksup-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wei Kang Leong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.650195,
+     0.349805
+    ],
+    "players": [
+     "mitsuki-wei-kang-leong",
+     "pawit-sornlaksup"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T06:00:00Z",
     "tour": "atp"
    }
   },
