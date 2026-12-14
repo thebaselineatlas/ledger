@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1481,
+ "count": 1486,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44159,6 +44159,156 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-dugardin-vs-pontjodikromo-r1",
+   "state": "tba-locked",
+   "sha256": "c79d28b96e9544b83f4d4841ee53961e6d415ded4ed604440d06721f18ac5fae",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T20:40:15Z",
+    "match": "itf-m15-monastir-44-2026-dugardin-vs-pontjodikromo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pontjodikromo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.430774,
+     0.569226
+    ],
+    "players": [
+     "remy-dugardin",
+     "sidane-pontjodikromo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-gatoto-vs-nortey-r1",
+   "state": "tba-locked",
+   "sha256": "97cf05ae3bbc4d4b98bf4ff9ea500400ccdd55b8060709590eb959e132fe661a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T20:40:15Z",
+    "match": "itf-m15-monastir-44-2026-gatoto-vs-nortey",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gatoto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.502036,
+     0.497964
+    ],
+    "players": [
+     "allan-gatoto",
+     "isaac-nortey"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-kukasian-vs-raynel-r1",
+   "state": "tba-locked",
+   "sha256": "c24e22effa227c4fc9f80fe2c2544ad4e8a56abad29a2088be9e7aecfab84419",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T20:40:15Z",
+    "match": "itf-m15-monastir-44-2026-kukasian-vs-raynel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kukasian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.681057,
+     0.318943
+    ],
+    "players": [
+     "artur-kukasian",
+     "amaury-raynel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-nidunjianzan-vs-herrmann-r1",
+   "state": "tba-locked",
+   "sha256": "b128fc80ad20ddd88725918933a8ba5ca0ad2b1fc65988731f53fb001fcededb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T20:40:15Z",
+    "match": "itf-m15-monastir-44-2026-nidunjianzan-vs-herrmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nidunjianzan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.633073,
+     0.366927
+    ],
+    "players": [
+     "fnu-nidunjianzan",
+     "theo-herrmann"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-ogunsakin-vs-hooper-r1",
+   "state": "tba-locked",
+   "sha256": "cf1098ffa0f4c7f58b17e30e6a73ae9cc529fe63ea28c3f0df3fe8ab370f3351",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T20:40:15Z",
+    "match": "itf-m15-monastir-44-2026-ogunsakin-vs-hooper",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hooper in 2",
+    "most_likely_score": "",
+    "p": [
+     0.376932,
+     0.623068
+    ],
+    "players": [
+     "oluwaseun-ogunsakin",
+     "luke-hooper"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T08:30:00Z",
     "tour": "atp"
    }
   },
