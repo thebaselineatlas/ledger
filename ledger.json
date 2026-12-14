@@ -43564,9 +43564,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-tripathi-vs-karigyo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d44abfc8d01830143db7c4523142cd0d007f53cacb6db797f1a007c01d62c09f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
