@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1443,
+ "count": 1444,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43289,6 +43289,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-14T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "limoges-2026-cengiz-vs-kucmova-r32-r1",
+   "state": "tba-locked",
+   "sha256": "cf092e2127b1329792dc0cbb22de79951495c96a17fc08d53f420df9b604c19b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-14T06:10:13Z",
+    "match": "limoges-2026-cengiz-vs-kucmova-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cengiz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.669172,
+     0.330828
+    ],
+    "players": [
+     "berfu-cengiz",
+     "aneta-kucmova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-14T18:00:00Z",
     "tour": "wta"
    }
   }
