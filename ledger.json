@@ -43714,9 +43714,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-muramatsu-vs-arakawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "93e6c275340a9155e1d8a3bcf06ec2b603dbd099e65e7427a0a9265d8837b16e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
