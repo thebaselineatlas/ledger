@@ -44644,9 +44644,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-nidunjianzan-vs-herrmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b128fc80ad20ddd88725918933a8ba5ca0ad2b1fc65988731f53fb001fcededb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -45484,9 +45484,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-tepmahc-vs-lestir-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "347240f3c7d557457357acac8635f9cb9b16642241252dc07ecde396eb7426cd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
