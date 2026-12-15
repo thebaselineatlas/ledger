@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1589,
+ "count": 1597,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44523,6 +44523,36 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-shearer-vs-brown-r1",
+   "state": "tba-locked",
+   "sha256": "b53745ad27814f58a39928e4dab4fdd3d4f990e58e4ffe7422bf3b5e23a34f42",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-m25-tauranga-2026-shearer-vs-brown",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brown in 2",
+    "most_likely_score": "",
+    "p": [
+     0.108201,
+     0.891799
+    ],
+    "players": [
+     "matthew-shearer",
+     "oscar-brown"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-tauranga-2026-van-sambeek-vs-nicholls-r1",
    "state": "tba-locked",
    "sha256": "9730d00caec6df50c725909b5fb6c8a8d7eb6889360caf7f178d3b75aaca9d2e",
@@ -44549,6 +44579,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T22:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-visaya-vs-satara-r1",
+   "state": "tba-locked",
+   "sha256": "052424a353273c9b8bd3dbf77bb4269c44facf7622c3601dff4e8a9cd94ecb6f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-m25-tauranga-2026-visaya-vs-satara",
+    "model": "v1.1-2026-12",
+    "most_likely": "Visaya in 2",
+    "most_likely_score": "",
+    "p": [
+     0.570198,
+     0.429802
+    ],
+    "players": [
+     "azuma-visaya",
+     "harrison-satara"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-wensley-vs-arcon-r1",
+   "state": "tba-locked",
+   "sha256": "408456f6fd6c45cc724bcca691b81e723260f089e0d989d5542fc091f4376f53",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-m25-tauranga-2026-wensley-vs-arcon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wensley in 2",
+    "most_likely_score": "",
+    "p": [
+     0.523975,
+     0.476025
+    ],
+    "players": [
+     "sam-wensley",
+     "adrian-arcon"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-werner-vs-bradshaw-r1",
+   "state": "tba-locked",
+   "sha256": "ab52aa9f165f085c84166218ff3ffe014d3c69c574ffcae8214bb1851b8c9235",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-m25-tauranga-2026-werner-vs-bradshaw",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bradshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.052544,
+     0.947456
+    ],
+    "players": [
+     "elias-julian-werner",
+     "jacob-bradshaw"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
     "tour": "atp"
    }
   },
@@ -44639,6 +44759,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T00:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-mio-vs-mckenzie-r1",
+   "state": "tba-locked",
+   "sha256": "58d24a504c5b445fbb0dda382c6c37b83a9ecd00b6c544da60e1791e220de2ac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-w50-tauranga-2026-mio-vs-mckenzie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.828787,
+     0.171213
+    ],
+    "players": [
+     "mushika-mio",
+     "naomi-mckenzie"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
     "tour": "wta"
    }
   },
@@ -47669,6 +47819,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-ng-vs-jani-r1",
+   "state": "tba-locked",
+   "sha256": "2a853a1189d339053c9eaa23b79fa85ecc42dfc2c1be84718821c0af959fc067",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-w15-singapore-5-2026-ng-vs-jani",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ning Chanya Ng in 2",
+    "most_likely_score": "",
+    "p": [
+     0.729933,
+     0.270067
+    ],
+    "players": [
+     "kai-ning-chanya-ng",
+     "vidhi-jani"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-jeong-vs-jimenez-r1",
+   "state": "tba-locked",
+   "sha256": "941fd8b4506c04153caccc625260ec1e5c3d21d6d3976ec61ac7fa06ff021ea8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-m15-singapore-5-2026-jeong-vs-jimenez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jeong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.8213,
+     0.1787
+    ],
+    "players": [
+     "yeongseok-jeong",
+     "michael-dylan-jimenez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-lee-vs-mueller-r1",
+   "state": "tba-locked",
+   "sha256": "773d94d4f904d8dcdd08a82cfa44c00eaa416dc11351aba06275af5aa4cdc1fe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T13:40:49Z",
+    "match": "itf-m15-singapore-5-2026-lee-vs-mueller",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mueller in 2",
+    "most_likely_score": "",
+    "p": [
+     0.388033,
+     0.611967
+    ],
+    "players": [
+     "duck-hee-lee",
+     "calvin-mueller"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T01:30:00Z",
     "tour": "atp"
    }
   }
