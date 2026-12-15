@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1659,
+ "count": 1663,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42934,9 +42934,9 @@
   },
   {
    "name": "limoges-2026-minnen-vs-feistel-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a694e788b334cb1ea253ccdd221f55e206935ebedfe812083c6be5b56682674d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -49353,6 +49353,66 @@
    }
   },
   {
+   "name": "itf-w15-antalya-12-2026-ivanova-vs-balan-r1",
+   "state": "tba-locked",
+   "sha256": "ff27c2515530ae7a917afb591d59bb82988474d26b8b001fce162c75185c4e31",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:40:20Z",
+    "match": "itf-w15-antalya-12-2026-ivanova-vs-balan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Victoria Balan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.376454,
+     0.623546
+    ],
+    "players": [
+     "briyana-ivanova",
+     "sara-victoria-balan"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-lekomtseva-vs-yoruk-r1",
+   "state": "tba-locked",
+   "sha256": "79e42ea5e6e208513f1f5fdcd5b44ab166366feefd459e1f4b66e1b6a2f7ada1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:40:20Z",
+    "match": "itf-w15-antalya-12-2026-lekomtseva-vs-yoruk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoruk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.26602,
+     0.73398
+    ],
+    "players": [
+     "ustiniya-lekomtseva",
+     "ilay-yoruk"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "limoges-2026-smith-vs-valdmannova-r32-2-r1",
    "state": "tba-locked",
    "sha256": "28098e562ea709b657ec3b0f9fdd7b38ca9528069fdb03c283ba0cf7172abf1e",
@@ -49649,6 +49709,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-kukasian-vs-livet-novkirichka-r1",
+   "state": "tba-locked",
+   "sha256": "8577792d2e61d231ee5a3baf360c114650692f460b5bd9304a9bb06f1c654e7d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:40:20Z",
+    "match": "itf-m15-monastir-44-2026-kukasian-vs-livet-novkirichka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kukasian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.676836,
+     0.323164
+    ],
+    "players": [
+     "artur-kukasian",
+     "ferdinand-livet-novkirichka"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-smiej-vs-makhlouf-r1",
+   "state": "tba-locked",
+   "sha256": "2a961ffa62077960c58f695c7e71b9e0996512045c2c20a8164462532229d556",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:40:20Z",
+    "match": "itf-m15-monastir-44-2026-smiej-vs-makhlouf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makhlouf in 2",
+    "most_likely_score": "",
+    "p": [
+     0.294428,
+     0.705572
+    ],
+    "players": [
+     "yassine-smiej",
+     "nazim-makhlouf"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:30:00Z",
     "tour": "atp"
    }
   },
