@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1630,
+ "count": 1638,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -47973,6 +47973,156 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-korpanec-davies-vs-moyano-r1",
+   "state": "tba-locked",
+   "sha256": "88ddbeab2ed269c3408e6316a2541ab68dfa969bdeb55b07a4a511b3d52cd827",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-w35-lima-2026-korpanec-davies-vs-moyano",
+    "model": "v1.1-2026-12",
+    "most_likely": "Moyano in 2",
+    "most_likely_score": "",
+    "p": [
+     0.436979,
+     0.563021
+    ],
+    "players": [
+     "allegra-korpanec-davies",
+     "luciana-moyano"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-lizarazo-vs-fernandez-r1",
+   "state": "tba-locked",
+   "sha256": "de5230fb2b6e7d694f84ddbcb41c1de92f979d831202a05e7e0699730caf1c35",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-w35-lima-2026-lizarazo-vs-fernandez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lizarazo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.776542,
+     0.223458
+    ],
+    "players": [
+     "yuliana-lizarazo",
+     "bianca-jolie-fernandez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-rodriguez-vs-maguina-bunikowska-r1",
+   "state": "tba-locked",
+   "sha256": "4798f47e41a2bd02f23848bba95c6b8494963a5fe36d50d3db9424b0bd200f6d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-w35-lima-2026-rodriguez-vs-maguina-bunikowska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.869065,
+     0.130935
+    ],
+    "players": [
+     "ava-rodriguez",
+     "francesca-maguina-bunikowska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-rodriguez-vs-castro-r1",
+   "state": "tba-locked",
+   "sha256": "ed58cc7728f072879b5b507ecfeafdeacd0bfc1272ff85c5b4f56cc4f4ddce1b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-w35-lima-2026-rodriguez-vs-castro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.903465,
+     0.096535
+    ],
+    "players": [
+     "victoria-rodriguez",
+     "zunino-michela-castro"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-sanchez-vs-zharkikh-r1",
+   "state": "tba-locked",
+   "sha256": "cd644a50383478274162bdfb6f996ec63651125a707a269c97ebf6ce97c37f9e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-w35-lima-2026-sanchez-vs-zharkikh",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sofia Sanchez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.90486,
+     0.09514
+    ],
+    "players": [
+     "ana-sofia-sanchez",
+     "mariya-zharkikh"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-burgic-vs-zantedeschi-r1",
    "state": "tba-locked",
    "sha256": "0a0e97132d3ce9523d4cc5da785f87e3da6abfeb830eb2bb383ad1d207f46080",
@@ -48269,6 +48419,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-connel-vs-sanchez-rojas-r1",
+   "state": "tba-locked",
+   "sha256": "31d6874a9158c1bca8a34544bf4c24f0f3baae381c3e07a4c4c2c39460c39510",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-m25-lima-2026-connel-vs-sanchez-rojas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Connel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.89152,
+     0.10848
+    ],
+    "players": [
+     "james-connel",
+     "cristian-felipe-sanchez-rojas"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-crivellaro-vs-rubini-garcia-belaunde-r1",
+   "state": "tba-locked",
+   "sha256": "970860a76fd6b067fbb54c9cf9dbde46724001ce0112c3a6d272b4073eccc23e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-m25-lima-2026-crivellaro-vs-rubini-garcia-belaunde",
+    "model": "v1.1-2026-12",
+    "most_likely": "Crivellaro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.895759,
+     0.104241
+    ],
+    "players": [
+     "gabriele-crivellaro",
+     "alessandro-rubini-garcia-belaunde"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-nakamine-vs-plunger-r1",
+   "state": "tba-locked",
+   "sha256": "4dcb187018b6752c27d7ca28af29bd051fb65bdec22ed14f16992f14049086a8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T17:10:19Z",
+    "match": "itf-m25-lima-2026-nakamine-vs-plunger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Plunger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.186765,
+     0.813235
+    ],
+    "players": [
+     "luis-jose-nakamine",
+     "manuel-plunger"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T05:00:00Z",
     "tour": "atp"
    }
   },
