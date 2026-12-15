@@ -45154,9 +45154,9 @@
   },
   {
    "name": "blumenau-challenger-2026-boscardin-dias-vs-tosetto-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7120e0ada436f4315a7fee5adf00705ffb06849c5d73fdcad2f9b4e7008fcc46",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -45664,9 +45664,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-david-turcanu-vs-magadan-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9aea67ae4b89e2eea2576ca0ad594c1edcc986a0667040c763d88788299c263a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -46354,9 +46354,9 @@
   },
   {
    "name": "guanzate-challenger-2026-deckers-vs-bertola-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a702065d91256126afc7674eb8f870f7362d3358a6cd59bfaf3a286541be10e2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -47824,9 +47824,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-garcia-vs-peet-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a25577061db71db419c0212ce8c1a4ff6bed3b8c3aacaea0b0aee3207d3c1536",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
