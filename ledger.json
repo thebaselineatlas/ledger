@@ -45094,9 +45094,9 @@
   },
   {
    "name": "blumenau-challenger-2026-orlov-vs-tenti-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0089d78c47196edb61a06d86b371d5fb848aff0b133d9120daa67741f60a6c8a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -45544,9 +45544,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-agamenone-vs-hernandez-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "96884a8d1d08e2c8d264eecc007f568aa82619a89a100916a4acdf239b4c3e7e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -46294,9 +46294,9 @@
   },
   {
    "name": "guanzate-challenger-2026-grenier-vs-iannaccone-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f13ff767da5434068cf25e97c8ef54d52f49e650c8f384e14899430ffb7fdb80",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -46324,9 +46324,9 @@
   },
   {
    "name": "guanzate-challenger-2026-bonding-vs-wehnelt-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b7a5c5780ab617b1b4692a6f41ff2cfa4aec5084ab7bf4215962b9321b0a168d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
