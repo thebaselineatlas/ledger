@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1655,
+ "count": 1659,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43623,6 +43623,36 @@
    }
   },
   {
+   "name": "limoges-2026-smith-vs-valdmannova-r32-r1",
+   "state": "tba-locked",
+   "sha256": "df6f661b7b6733a8bedc9e611c3c87ffca6793e1bd1cbcd247e5b5e6917e2595",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:10:49Z",
+    "match": "limoges-2026-smith-vs-valdmannova-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valdmannova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.320769,
+     0.679231
+    ],
+    "players": [
+     "tina-nadine-smith",
+     "vendula-valdmannova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-tauranga-2026-becroft-vs-pugh-r1",
    "state": "tba-graded",
    "sha256": "c37fb2d975edcdaafb87b5b544bc2dd16046ea45d9239faee5fda1e424d3b29a",
@@ -45453,6 +45483,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-ursu-vs-ghibaudo-r32-r1",
+   "state": "tba-locked",
+   "sha256": "685f7e895705d35f4e7f73ba2d84eaa1d9073e0451f5b8b0179c099ca14d65d4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:10:49Z",
+    "match": "guanzate-challenger-2026-ursu-vs-ghibaudo-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ghibaudo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.286209,
+     0.713791
+    ],
+    "players": [
+     "vadym-ursu",
+     "antoine-ghibaudo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-sebastian-gomez-r32-r1",
    "state": "tba-graded",
    "sha256": "26d335c348ea9b35c9911ad61ff83694faa0fc4b417413ca518d2512b005c969",
@@ -47039,6 +47099,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-martin-vs-colombo-r32-r1",
+   "state": "tba-locked",
+   "sha256": "4572fe2706a9aede5c72bbfc296a67ca5f53b810efd44ad16c7eda289c3d3c12",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:10:49Z",
+    "match": "guanzate-challenger-2026-martin-vs-colombo-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Colombo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.17914,
+     0.82086
+    ],
+    "players": [
+     "juan-martin",
+     "andrea-colombo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:00:00Z",
     "tour": "atp"
    }
   },
@@ -49260,6 +49350,36 @@
     "season": 2026,
     "start_utc": "2026-12-16T04:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "limoges-2026-smith-vs-valdmannova-r32-2-r1",
+   "state": "tba-locked",
+   "sha256": "28098e562ea709b657ec3b0f9fdd7b38ca9528069fdb03c283ba0cf7172abf1e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T21:10:49Z",
+    "match": "limoges-2026-smith-vs-valdmannova-r32-2",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valdmannova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.320769,
+     0.679231
+    ],
+    "players": [
+     "tina-smith",
+     "vendula-valdmannova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:00:00Z",
+    "tour": "wta"
    }
   },
   {
