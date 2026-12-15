@@ -45634,9 +45634,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-sebastian-osorio-vs-arias-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "31ed29952647da8a32590124ceef9859c39f55268c7694238deba2d82f1b0779",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -46624,9 +46624,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-becerra-otarola-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7ed7f6a496e772177584fa79c5f6b0a60867b289b369ceb07a8861b53d67293b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -46654,9 +46654,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-garay-vs-menzel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "84303260ba5b2368c5ae937d951480460c4acc09617e069701496d04800c93e5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
