@@ -47044,9 +47044,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-chayka-vs-tavarez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "04fb502c17328e24b8a9cdf80afd5cf145136bcd280d60c364aee50702030bfc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -47854,9 +47854,9 @@
   },
   {
    "name": "itf-w35-lima-2026-mi-vs-luna-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0e877a34bd4abe3d10e2291a1a2daaf7d946597894044df3c1d16aff3bb291fc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
