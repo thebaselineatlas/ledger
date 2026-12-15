@@ -45034,9 +45034,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-smiej-vs-corbinais-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3bd74a3049b932b0224d664d47ddf329e6a2e8065cf6d39202085f80c3aadef3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -47344,9 +47344,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-de-la-cruz-champagne-vs-mettraux-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "560ad419d872f6bd72e02edafaceb36b294100879ea2289163f90ee9e8395cef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -47614,9 +47614,9 @@
   },
   {
    "name": "itf-w35-lima-2026-klys-vs-tran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "065b9c5f3967b806fbe3388d3643a1989d32c713171a066940cf7cd3f41b4386",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
