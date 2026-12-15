@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1566,
+ "count": 1568,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45093,6 +45093,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-sebastian-osorio-vs-arias-r32-r1",
+   "state": "tba-locked",
+   "sha256": "31ed29952647da8a32590124ceef9859c39f55268c7694238deba2d82f1b0779",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T07:10:14Z",
+    "match": "la-paz-2-challenger-2026-sebastian-osorio-vs-arias-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sebastian Osorio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.780455,
+     0.219545
+    ],
+    "players": [
+     "juan-sebastian-osorio",
+     "boris-arias"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T19:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-2-challenger-2026-chopra-vs-carlos-alvarez-valdes-r32-r1",
    "state": "tba-locked",
    "sha256": "07a799333a2a56aa4b884609361b0c35c7dcdfb1963cec383435271ee14d22b0",
@@ -46739,6 +46769,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T17:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-mi-vs-luna-r1",
+   "state": "tba-locked",
+   "sha256": "0e877a34bd4abe3d10e2291a1a2daaf7d946597894044df3c1d16aff3bb291fc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T07:10:14Z",
+    "match": "itf-w35-lima-2026-mi-vs-luna",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.894165,
+     0.105835
+    ],
+    "players": [
+     "lan-mi",
+     "luciana-luna"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T19:00:00Z",
     "tour": "wta"
    }
   },
