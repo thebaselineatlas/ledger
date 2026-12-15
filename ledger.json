@@ -46084,9 +46084,9 @@
   },
   {
    "name": "guanzate-challenger-2026-makk-vs-perego-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "596c6c5d994669fa81ef8fde882a849cbead85ee774565b7dae41a0e31440c4b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
