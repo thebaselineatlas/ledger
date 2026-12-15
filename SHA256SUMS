@@ -70,6 +70,7 @@ c1129a772f559c02be07a7ca32cac7ffae7e37b6ccd28ac386682f140c8a61e3  records/atp-fi
 7120e0ada436f4315a7fee5adf00705ffb06849c5d73fdcad2f9b4e7008fcc46  records/blumenau-challenger-2026-boscardin-dias-vs-tosetto-r32-r1.json
 de29525591263b6cfb950d4dd6fe69a5d898c964e8a82bbf15b74b9777095612  records/blumenau-challenger-2026-cigarran-vs-fu-wong-r32-r1.json
 e22d424f0224fd4e23fea4ea18b5c426307dd711964b65c5d9732ea0b1732d7c  records/blumenau-challenger-2026-dutra-da-silva-vs-rodriguez-taverna-r32-r1.json
+80938b495083bd3cdf409853b8cf16a53a624f67144e091c2aac925077baf26f  records/blumenau-challenger-2026-malacarne-vs-ribeiro-r32-r1.json
 1e274dc68db4e8a8dfaa8fd7991dd1b94e68d11513f77466558800d3553b20b3  records/blumenau-challenger-2026-martinez-vs-ribero-r32-r1.json
 0089d78c47196edb61a06d86b371d5fb848aff0b133d9120daa67741f60a6c8a  records/blumenau-challenger-2026-orlov-vs-tenti-r32-r1.json
 a5ef6379c2191ec5342ed548452fa1eeec0c2b3f921352a549a968eb18f79265  records/blumenau-challenger-2026-roca-batalla-vs-oliveira-r32-r1.json
@@ -779,8 +780,13 @@ b3c317aad63870f1ca4e9b96e6828bd4343c852d33368a52c1d7cdd09c002528  records/itf-m2
 e4a4c5156011f9d370a1f77eb4fab00633b7f97db67a2be40a9e859745997db0  records/itf-m25-singapore-2026-weber-vs-suksumrarn-r1.json
 103c5c5cae89babe51630870a5a49fe3da448ebbf02a74b8380ac2822b0f7cd0  records/itf-m25-singapore-2026-weber-vs-thadpong-r1.json
 aef6d722cb2e5128a4782b66e114417e83307f7202cf3c55e7985aa3bba07821  records/itf-m25-singapore-2026-wong-vs-park-r1.json
+8799c31375d66031aac15b5f55a312fd90ba8a3f5f7162781c3cc5b45390373b  records/itf-m25-tauranga-2026-atkinson-vs-baker-r1.json
+0634197990a680d98f73a369344f8e92151ec2090bd871328fbd4ef283b83a79  records/itf-m25-tauranga-2026-beamish-vs-falck-r1.json
 c37fb2d975edcdaafb87b5b544bc2dd16046ea45d9239faee5fda1e424d3b29a  records/itf-m25-tauranga-2026-becroft-vs-pugh-r1.json
 3d918e15c4140c8287f27667246d52031b952fec7bd6845a4f8cd2a3a96f3041  records/itf-m25-tauranga-2026-dong-vs-mcleod-r1.json
+1044b304f1eda5ecc6aeea3cd135c264a7c9cdff4caefd6f589fe68e5d465094  records/itf-m25-tauranga-2026-fu-vs-storch-r1.json
+bc6cb0fd446148f5bea4375282624c3b3660462dda06824fbc736e07edbce9f3  records/itf-m25-tauranga-2026-jones-vs-ibraimi-r1.json
+ebf0e6ae7ff24712e2061f191bc21b4f15fe12b46d58e055881f09cc791d8f2a  records/itf-m25-tauranga-2026-stewart-vs-sik-r1.json
 d44abfc8d01830143db7c4523142cd0d007f53cacb6db797f1a007c01d62c09f  records/itf-m25-tauranga-2026-tripathi-vs-karigyo-r1.json
 37d4dfcc0941f9be04f98239595c27c9b049f406188fe377f4e0b03bd2a693fd  records/itf-m25-tauranga-2026-vickery-vs-jovanovski-r1.json
 5b04abbddb395d7bbae9dc3396ba7245fe443b5a317bb3cd2c716b6a4d19ea40  records/itf-w15-antalya-10-2026-amiraghyan-vs-petkovic-r1.json
@@ -1203,6 +1209,7 @@ dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab  records/itf-w5
 9bafc978511339778e2494ab782124ddea9e532e0b6b7a4e17ce0b48822b4b95  records/itf-w50-tauranga-2026-eto-vs-russell-r1.json
 78d88df8b0a59caa65d28b1efe3b438155e6044b231a6da8c57234547aa6f6ab  records/itf-w50-tauranga-2026-hou-vs-yang-r1.json
 93e6c275340a9155e1d8a3bcf06ec2b603dbd099e65e7427a0a9265d8837b16e  records/itf-w50-tauranga-2026-muramatsu-vs-arakawa-r1.json
+970bac72f7cb6ecbe37c6fb8533afea31146f6c281b01d9061d607f0353a176f  records/itf-w50-tauranga-2026-naito-vs-tse-r1.json
 f7de7042ff51432fc041953157e9f8d1602a94afa70723ec5b750fba8350b003  records/itf-w50-tauranga-2026-stevens-vs-simes-r1.json
 929b4d11d57f2463369cb31e6d401f9cba98b97dbcdeff1fad518dcaecdf0349  records/itf-w50-tauranga-2026-zhang-vs-ivanov-r1.json
 bf3f653deb3178e25657c34169a8c0971a749d41b737e7e48c19f11b01a02437  records/la-paz-2-challenger-2026-aboian-vs-dickerson-r32-r1.json

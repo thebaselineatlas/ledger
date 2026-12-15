@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1571,
+ "count": 1578,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44373,6 +44373,156 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-atkinson-vs-baker-r1",
+   "state": "tba-locked",
+   "sha256": "8799c31375d66031aac15b5f55a312fd90ba8a3f5f7162781c3cc5b45390373b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "itf-m25-tauranga-2026-atkinson-vs-baker",
+    "model": "v1.1-2026-12",
+    "most_likely": "Atkinson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.587611,
+     0.412389
+    ],
+    "players": [
+     "cody-atkinson",
+     "nikolas-baker"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-beamish-vs-falck-r1",
+   "state": "tba-locked",
+   "sha256": "0634197990a680d98f73a369344f8e92151ec2090bd871328fbd4ef283b83a79",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "itf-m25-tauranga-2026-beamish-vs-falck",
+    "model": "v1.1-2026-12",
+    "most_likely": "Falck in 2",
+    "most_likely_score": "",
+    "p": [
+     0.414505,
+     0.585495
+    ],
+    "players": [
+     "nick-beamish",
+     "reece-falck"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-fu-vs-storch-r1",
+   "state": "tba-locked",
+   "sha256": "1044b304f1eda5ecc6aeea3cd135c264a7c9cdff4caefd6f589fe68e5d465094",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "itf-m25-tauranga-2026-fu-vs-storch",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lin Fu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.605502,
+     0.394498
+    ],
+    "players": [
+     "hong-lin-fu",
+     "stefan-storch"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-jones-vs-ibraimi-r1",
+   "state": "tba-locked",
+   "sha256": "bc6cb0fd446148f5bea4375282624c3b3660462dda06824fbc736e07edbce9f3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "itf-m25-tauranga-2026-jones-vs-ibraimi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.710196,
+     0.289804
+    ],
+    "players": [
+     "hayden-jones",
+     "ymerali-ibraimi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-naito-vs-tse-r1",
+   "state": "tba-locked",
+   "sha256": "970bac72f7cb6ecbe37c6fb8533afea31146f6c281b01d9061d607f0353a176f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "itf-w50-tauranga-2026-naito-vs-tse",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.879413,
+     0.120587
+    ],
+    "players": [
+     "yuki-naito",
+     "elyse-tse"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-44-2026-dugardin-vs-pontjodikromo-r1",
    "state": "tba-locked",
    "sha256": "c79d28b96e9544b83f4d4841ee53961e6d415ded4ed604440d06721f18ac5fae",
@@ -46443,6 +46593,36 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-stewart-vs-sik-r1",
+   "state": "tba-locked",
+   "sha256": "ebf0e6ae7ff24712e2061f191bc21b4f15fe12b46d58e055881f09cc791d8f2a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "itf-m25-tauranga-2026-stewart-vs-sik",
+    "model": "v1.1-2026-12",
+    "most_likely": "Stewart in 2",
+    "most_likely_score": "",
+    "p": [
+     0.615401,
+     0.384599
+    ],
+    "players": [
+     "archie-stewart",
+     "mustafa-ege-sik"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w50-tauranga-2026-das-vs-barry-r1",
    "state": "tba-locked",
    "sha256": "dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab",
@@ -46979,6 +47159,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T19:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-malacarne-vs-ribeiro-r32-r1",
+   "state": "tba-locked",
+   "sha256": "80938b495083bd3cdf409853b8cf16a53a624f67144e091c2aac925077baf26f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T09:10:15Z",
+    "match": "blumenau-challenger-2026-malacarne-vs-ribeiro-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ribeiro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.151694,
+     0.848306
+    ],
+    "players": [
+     "bruno-malacarne",
+     "eduardo-ribeiro"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T21:00:00Z",
     "tour": "atp"
    }
   },
