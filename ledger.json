@@ -44704,9 +44704,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-dugardin-vs-pontjodikromo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c79d28b96e9544b83f4d4841ee53961e6d415ded4ed604440d06721f18ac5fae",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -44854,9 +44854,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-peniston-vs-abibsi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c90c46cf5f5986fef30b2b8823092013c2d914003c65e14002635f6f8c8c068",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
