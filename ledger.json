@@ -44584,9 +44584,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-kukasian-vs-raynel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c24e22effa227c4fc9f80fe2c2544ad4e8a56abad29a2088be9e7aecfab84419",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
