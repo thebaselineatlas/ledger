@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1642,
+ "count": 1655,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46744,9 +46744,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-schincariol-delatorre-barbosa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "65a8947b8ccc081aa0fded83e74334707d5e0ea90b59dce93e26de96f70390f5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -46774,9 +46774,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-dourado-vs-larraya-guidi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b4fade9d5768e0fdf2e1618d9af8210b50341e46e9969c8cf57b309a4fe76251",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -46804,9 +46804,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-higuita-barraza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6b467a59b97ace2a0f2447e0d75cea63d36e65bd856b911033da9e1c011f0a78",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -49260,6 +49260,396 @@
     "season": 2026,
     "start_utc": "2026-12-16T04:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-frydrych-vs-antoni-r1",
+   "state": "tba-locked",
+   "sha256": "10957bad306ebbbd1a44d00abc5307243498c04ee74b6f176e70808c81a9beb3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m25-monastir-9-2026-frydrych-vs-antoni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Frydrych in 2",
+    "most_likely_score": "",
+    "p": [
+     0.672588,
+     0.327412
+    ],
+    "players": [
+     "viktor-frydrych",
+     "richard-antoni"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-lagutin-vs-brancatelli-r1",
+   "state": "tba-locked",
+   "sha256": "9dda9d46cdb9f34f605b4fa05a155ff6fd5fe87ec59f03de7e35e423aa92e7fd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m25-monastir-9-2026-lagutin-vs-brancatelli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lagutin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.963033,
+     0.036967
+    ],
+    "players": [
+     "pavel-lagutin",
+     "gabriele-thomas-brancatelli"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-shah-vs-manuel-r1",
+   "state": "tba-locked",
+   "sha256": "775d70cecb67d2d93dc27a05f7b6e4e81289ab5ed26d2d72df5d3557d8ffdb3a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m25-monastir-9-2026-shah-vs-manuel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shalin Shah in 2",
+    "most_likely_score": "",
+    "p": [
+     0.602203,
+     0.397797
+    ],
+    "players": [
+     "kael-shalin-shah",
+     "josh-manuel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-dugardin-vs-berkieta-r1",
+   "state": "tba-locked",
+   "sha256": "8d8df440897446e052ad2a610388e17103be20829c0b59ce547fc66c36b0e330",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m15-monastir-44-2026-dugardin-vs-berkieta",
+    "model": "v1.1-2026-12",
+    "most_likely": "Berkieta in 2",
+    "most_likely_score": "",
+    "p": [
+     0.365882,
+     0.634118
+    ],
+    "players": [
+     "remy-dugardin",
+     "tomasz-berkieta"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-heinrich-vs-bosio-r1",
+   "state": "tba-locked",
+   "sha256": "1c4275a425ce631d6f5bfb77652c4ab0905c64dccfb0f0ae920cde9e13a5da97",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m15-monastir-44-2026-heinrich-vs-bosio",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bosio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.286995,
+     0.713005
+    ],
+    "players": [
+     "sebastian-heinrich",
+     "gabriele-bosio"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-hooper-vs-picard-r1",
+   "state": "tba-locked",
+   "sha256": "77d912df70bda1f653f2e5d5772d8d3dc0418b58a681813a27708b50aaed61df",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m15-monastir-44-2026-hooper-vs-picard",
+    "model": "v1.1-2026-12",
+    "most_likely": "Picard in 2",
+    "most_likely_score": "",
+    "p": [
+     0.266101,
+     0.733899
+    ],
+    "players": [
+     "luke-hooper",
+     "mathys-picard"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-jones-vs-rohseano-r1",
+   "state": "tba-locked",
+   "sha256": "d3d8bd2de4e58484776e96ee323a33638b3264c1945e39e43ea0820039f99610",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m15-monastir-44-2026-jones-vs-rohseano",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.908863,
+     0.091137
+    ],
+    "players": [
+     "roan-jones",
+     "lukas-rohseano"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-peniston-vs-herrmann-r1",
+   "state": "tba-locked",
+   "sha256": "6dc818247ee20cac454a6473355a610e4557be3be00b58c950a3c52a6833352a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m15-monastir-44-2026-peniston-vs-herrmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Peniston in 2",
+    "most_likely_score": "",
+    "p": [
+     0.902697,
+     0.097303
+    ],
+    "players": [
+     "ryan-peniston",
+     "theo-herrmann"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-tepmahc-vs-nortey-r1",
+   "state": "tba-locked",
+   "sha256": "a09fd3efa7908850d942e290b47a334c94e9ef6694f1a6aab88b7238c13c6657",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-m15-monastir-44-2026-tepmahc-vs-nortey",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tepmahc in 2",
+    "most_likely_score": "",
+    "p": [
+     0.735308,
+     0.264692
+    ],
+    "players": [
+     "nicolas-tepmahc",
+     "isaac-nortey"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-artemeva-vs-lukosiute-r1",
+   "state": "tba-locked",
+   "sha256": "5a0efc1041c27b5b004dc987ea788cd12958c5383b3eeb82389779989f90ed72",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-w15-monastir-36-2026-artemeva-vs-lukosiute",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lukosiute in 2",
+    "most_likely_score": "",
+    "p": [
+     0.266863,
+     0.733137
+    ],
+    "players": [
+     "valeriia-artemeva",
+     "andre-lukosiute"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-boussaffir-vs-pieroni-r1",
+   "state": "tba-locked",
+   "sha256": "a062fddbbf696e6bcb2fdd297f642e51aace33d77a172eb86dc0bbe387253c96",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-w15-monastir-36-2026-boussaffir-vs-pieroni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pieroni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.368454,
+     0.631546
+    ],
+    "players": [
+     "sarah-boussaffir",
+     "sveva-pieroni"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-pawelska-vs-pascual-montalvo-r1",
+   "state": "tba-locked",
+   "sha256": "b7466edb571872a415e4e57338641b91c4d51e3abfbe43627961947113cb669a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-w15-monastir-36-2026-pawelska-vs-pascual-montalvo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pascual Montalvo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.390214,
+     0.609786
+    ],
+    "players": [
+     "maja-pawelska",
+     "isabel-pascual-montalvo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-vosloo-vs-kujovic-r1",
+   "state": "tba-locked",
+   "sha256": "aceeac6b054020631a97ee8bb352bdc5084348fa75014cc807f3ef326389d575",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T20:40:18Z",
+    "match": "itf-w15-monastir-36-2026-vosloo-vs-kujovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kujovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.232557,
+     0.767443
+    ],
+    "players": [
+     "abigayel-vosloo",
+     "katarina-kujovic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T08:30:00Z",
+    "tour": "wta"
    }
   }
  ]
