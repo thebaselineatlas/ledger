@@ -45694,9 +45694,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-aboian-vs-dickerson-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bf3f653deb3178e25657c34169a8c0971a749d41b737e7e48c19f11b01a02437",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
