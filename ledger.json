@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1525,
+ "count": 1532,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45750,6 +45750,216 @@
     "season": 2026,
     "start_utc": "2026-12-15T13:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-barrera-aguirre-vs-rain-contreras-r1",
+   "state": "tba-locked",
+   "sha256": "feac09f26ce2877d8064212cd6c489b1916b891f66a511c4274b54b706edeb82",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-w35-lima-2026-barrera-aguirre-vs-rain-contreras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Barrera Aguirre in 2",
+    "most_likely_score": "",
+    "p": [
+     0.814476,
+     0.185524
+    ],
+    "players": [
+     "isabella-barrera-aguirre",
+     "fernanda-rain-contreras"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-clarke-vs-rodero-r1",
+   "state": "tba-locked",
+   "sha256": "5fc067925a05848ddaf85c2b331efe44e43c5f0c3c5510659900921374cf4c92",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-w35-lima-2026-clarke-vs-rodero",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodero in 2",
+    "most_likely_score": "",
+    "p": [
+     0.232648,
+     0.767352
+    ],
+    "players": [
+     "sydney-clarke",
+     "camila-rodero"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-klys-vs-tran-r1",
+   "state": "tba-locked",
+   "sha256": "065b9c5f3967b806fbe3388d3643a1989d32c713171a066940cf7cd3f41b4386",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-w35-lima-2026-klys-vs-tran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tran in 2",
+    "most_likely_score": "",
+    "p": [
+     0.077693,
+     0.922307
+    ],
+    "players": [
+     "natalia-klys",
+     "demi-tran"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-xu-vs-sousa-salazar-r1",
+   "state": "tba-locked",
+   "sha256": "3bccfa3994b433f85b7bf2402be95dc3f370c1e80dcf1118ed8f3e5e72bfd91f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-w35-lima-2026-xu-vs-sousa-salazar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Xu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.857699,
+     0.142301
+    ],
+    "players": [
+     "annabele-xu",
+     "natalia-sousa-salazar"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-barreiros-reyes-vs-van-noord-r1",
+   "state": "tba-locked",
+   "sha256": "bf078ee354952d575af7b4f9b9809554205e5c15ea435b4065480106b5ed54c5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-m25-lima-2026-barreiros-reyes-vs-van-noord",
+    "model": "v1.1-2026-12",
+    "most_likely": "Barreiros Reyes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.795009,
+     0.204991
+    ],
+    "players": [
+     "mateo-barreiros-reyes",
+     "niels-peter-van-noord"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-gallego-vs-zavalaga-uculmana-r1",
+   "state": "tba-locked",
+   "sha256": "10acaa44be1f0940555009d24c085dd00595d960aea070061e21f8864712162e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-m25-lima-2026-gallego-vs-zavalaga-uculmana",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ignacio Gallego in 2",
+    "most_likely_score": "",
+    "p": [
+     0.693071,
+     0.306929
+    ],
+    "players": [
+     "juan-ignacio-gallego",
+     "zavalaga-uculmana-f"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-gurenko-vs-price-r1",
+   "state": "tba-locked",
+   "sha256": "5cf812af36ec82af10cb5ae53ad179840d077e846afe991288e0a0e44f2c00e7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:10:15Z",
+    "match": "itf-m25-lima-2026-gurenko-vs-price",
+    "model": "v1.1-2026-12",
+    "most_likely": "Price in 2",
+    "most_likely_score": "",
+    "p": [
+     0.321547,
+     0.678453
+    ],
+    "players": [
+     "volodymyr-gurenko",
+     "salvador-price"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "atp"
    }
   }
  ]

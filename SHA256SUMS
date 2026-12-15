@@ -663,6 +663,9 @@ fc9c653727ea12ffd6352c355f205d249c38b6e295c4940f1ee0b0e05d392358  records/itf-m2
 cd64644b868c2c8a33914b7f1937ad4d96bce158f4d431b3ab56e9e1d592637d  records/itf-m25-islamabad-2026-tamm-vs-asaba-r1.json
 6003b3fdc13e0912401129307ba85987a4f39ab5233ded53664c74ec4314779e  records/itf-m25-islamabad-2026-villard-vs-qureshi-r1.json
 b6dbf1e52ed4ed746ce57803128e711b4c4bf65fe1a4f797edfa8f1f65d5fdd3  records/itf-m25-islamabad-2026-vishenchuk-vishenko-vs-hamza-reguig-r1.json
+bf078ee354952d575af7b4f9b9809554205e5c15ea435b4065480106b5ed54c5  records/itf-m25-lima-2026-barreiros-reyes-vs-van-noord-r1.json
+10acaa44be1f0940555009d24c085dd00595d960aea070061e21f8864712162e  records/itf-m25-lima-2026-gallego-vs-zavalaga-uculmana-r1.json
+5cf812af36ec82af10cb5ae53ad179840d077e846afe991288e0a0e44f2c00e7  records/itf-m25-lima-2026-gurenko-vs-price-r1.json
 91ad862b7611e06c5b5b19283b5fce0d0ad3bd4d31eebafba6f835a6c244c0b5  records/itf-m25-monastir-8-2026-ajdukovic-vs-echeverria-r1.json
 5df9b245e506637d9bf6e8ddf2556ecf17dd801e75f36d67defa4d6f8edc5efa  records/itf-m25-monastir-8-2026-burdet-vs-rahmani-r1.json
 dd8b6cb6641e8ed6a819a4a41138988675bad5b2e902696e694646f3f6b6dbf7  records/itf-m25-monastir-8-2026-carboni-vs-iannaccone-r1.json
@@ -1013,6 +1016,10 @@ c121096dacbe760e94ba9723a05d3ce8debf28b430c3ba44d74fc855de4a3727  records/itf-w3
 987048d6e5c337d5990ba11309a66e2f9e258a75bc8804b0492a862392eb75ad  records/itf-w35-boca-raton-fl-4-2026-thamm-vs-bulatova-r1.json
 748ba29e6678611ee8bfff62f1060efe8b60f8bdabdcf469dcfc181eda6fe20b  records/itf-w35-boca-raton-fl-4-2026-thamm-vs-burgic-r1.json
 548e1cf702ab99a2aec2f0b5828f41e7cc1f1b87b39186f1a45fb48db1059082  records/itf-w35-boca-raton-fl-4-2026-vozniak-vs-sahdiieva-r1.json
+feac09f26ce2877d8064212cd6c489b1916b891f66a511c4274b54b706edeb82  records/itf-w35-lima-2026-barrera-aguirre-vs-rain-contreras-r1.json
+5fc067925a05848ddaf85c2b331efe44e43c5f0c3c5510659900921374cf4c92  records/itf-w35-lima-2026-clarke-vs-rodero-r1.json
+065b9c5f3967b806fbe3388d3643a1989d32c713171a066940cf7cd3f41b4386  records/itf-w35-lima-2026-klys-vs-tran-r1.json
+3bccfa3994b433f85b7bf2402be95dc3f370c1e80dcf1118ed8f3e5e72bfd91f  records/itf-w35-lima-2026-xu-vs-sousa-salazar-r1.json
 e43076fa9451953adda5251355e7eb3d1d3f4bba4a8444859be3e08077119b98  records/itf-w35-sharm-elsheikh-3-2026-alhussein-abdel-aziz-vs-ma-r1.json
 870cdd91feac3a7e3afe29292d49a24a03f2c37db3ddef607b58be5926c5db67  records/itf-w35-sharm-elsheikh-3-2026-bartone-vs-alhussein-abdel-aziz-r1.json
 8b1de2fcc88fa9b26157c5406799505ad867dbf8691e0253165004e65a14e22f  records/itf-w35-sharm-elsheikh-3-2026-claeys-vs-alhussein-abdel-aziz-r1.json
