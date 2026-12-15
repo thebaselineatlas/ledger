@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1564,
+ "count": 1566,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45149,6 +45149,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-david-turcanu-vs-magadan-r32-r1",
+   "state": "tba-locked",
+   "sha256": "9aea67ae4b89e2eea2576ca0ad594c1edcc986a0667040c763d88788299c263a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T06:40:15Z",
+    "match": "la-paz-2-challenger-2026-david-turcanu-vs-magadan-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Magadan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.432724,
+     0.567276
+    ],
+    "players": [
+     "radu-david-turcanu",
+     "alan-magadan"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T18:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-aboian-vs-dickerson-r32-r1",
+   "state": "tba-locked",
+   "sha256": "bf3f653deb3178e25657c34169a8c0971a749d41b737e7e48c19f11b01a02437",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T06:40:15Z",
+    "match": "la-paz-2-challenger-2026-aboian-vs-dickerson-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aboian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.890514,
+     0.109486
+    ],
+    "players": [
+     "valerio-aboian",
+     "ryan-dickerson"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T18:30:00Z",
     "tour": "atp"
    }
   },
