@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1669,
+ "count": 1672,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42903,6 +42903,36 @@
    }
   },
   {
+   "name": "limoges-2026-shuai-vs-avdeeva-r32-r1",
+   "state": "tba-locked",
+   "sha256": "7e277da964f0ab6b5499c0188dcc9131d26bcbaec4d551eb4596394f1fc00b36",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T22:40:18Z",
+    "match": "limoges-2026-shuai-vs-avdeeva-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shuai in 2",
+    "most_likely_score": "",
+    "p": [
+     0.823294,
+     0.176706
+    ],
+    "players": [
+     "zhang-shuai",
+     "julia-avdeeva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "limoges-2026-tubello-vs-teichmann-r32-r1",
    "state": "tba-graded",
    "sha256": "eae0f1d89984a9c3dfe50af44d36b69f65db03e05d366f9fcc1d63b7de2165fe",
@@ -45479,6 +45509,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-travaglia-vs-miyoshi-r32-r1",
+   "state": "tba-locked",
+   "sha256": "64929cc5cf7e6c2a11db3322e39476d037f163b19d6cd45650545d583da24bbe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T22:40:18Z",
+    "match": "guanzate-challenger-2026-travaglia-vs-miyoshi-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Travaglia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.673374,
+     0.326626
+    ],
+    "players": [
+     "stefano-travaglia",
+     "kenta-miyoshi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T10:30:00Z",
     "tour": "atp"
    }
   },
@@ -49440,6 +49500,36 @@
     "season": 2026,
     "start_utc": "2026-12-16T10:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-debru-vs-bobichon-r16-r1",
+   "state": "tba-locked",
+   "sha256": "9c6c74a28d23060ef00a4bdc2048eba2a27246fba71c5f25b2439291dceda52a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T22:40:18Z",
+    "match": "guanzate-challenger-2026-debru-vs-bobichon-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Debru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.607496,
+     0.392504
+    ],
+    "players": [
+     "gabriel-debru",
+     "matisse-bobichon"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T10:30:00Z",
+    "tour": "atp"
    }
   },
   {
