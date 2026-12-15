@@ -44224,9 +44224,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-weber-vs-taka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3e55626380126c74f4c5448cf256090b88cefc53c7094ac2fba52b695703e5a9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
