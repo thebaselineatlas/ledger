@@ -70,6 +70,7 @@ c1129a772f559c02be07a7ca32cac7ffae7e37b6ccd28ac386682f140c8a61e3  records/atp-fi
 7120e0ada436f4315a7fee5adf00705ffb06849c5d73fdcad2f9b4e7008fcc46  records/blumenau-challenger-2026-boscardin-dias-vs-tosetto-r32-r1.json
 e22d424f0224fd4e23fea4ea18b5c426307dd711964b65c5d9732ea0b1732d7c  records/blumenau-challenger-2026-dutra-da-silva-vs-rodriguez-taverna-r32-r1.json
 0089d78c47196edb61a06d86b371d5fb848aff0b133d9120daa67741f60a6c8a  records/blumenau-challenger-2026-orlov-vs-tenti-r32-r1.json
+a5ef6379c2191ec5342ed548452fa1eeec0c2b3f921352a549a968eb18f79265  records/blumenau-challenger-2026-roca-batalla-vs-oliveira-r32-r1.json
 0b86ca953a76c5188009dfabaa9572963a61d780d049e8933ea8035a8924cfd6  records/bogota-2-challenger-2026-aboian-vs-agamenone-qf-r1.json
 05ad8982c1eb7cf5a22c9bdba9b093b2e7e64a843ef9cbcd4759de9aefbf8b72  records/bogota-2-challenger-2026-aboian-vs-cardoso-alves-r32-r1.json
 00f91a53461dda9a86c59615ee37f1cd7a938811112828b06f0d68f3639099c2  records/bogota-2-challenger-2026-aboian-vs-kozlov-f-r1.json
@@ -1176,6 +1177,7 @@ cb62773d60c4d6f6885335573577277e021fb6b9aeea30ff244f3c98d8a92a9e  records/itf-w5
 38aeee913a8939630ce40366ee45ed855bf6e2dfb2190db6f15dc330fb2b1360  records/itf-w50-punta-cana-2026-zantedeschi-vs-ce-r1.json
 65d7020f618e1e90ed6dda8411c38528aa78990777e93ff09e8733946f4c9533  records/itf-w50-punta-cana-2026-zantedeschi-vs-pulchartova-r1.json
 560ad419d872f6bd72e02edafaceb36b294100879ea2289163f90ee9e8395cef  records/itf-w50-punta-cana-3-2026-de-la-cruz-champagne-vs-mettraux-r1.json
+a835ad486146a91074df678f6931038716ce89ef5f4bcf304d6b3a10e49659fe  records/itf-w50-punta-cana-3-2026-fullana-vs-wirges-r1.json
 a25577061db71db419c0212ce8c1a4ff6bed3b8c3aacaea0b0aee3207d3c1536  records/itf-w50-punta-cana-3-2026-garcia-vs-peet-r1.json
 8ca160ee1e5a1147cee25112961965f8e100cac3e6d426e4938092ad51c37099  records/itf-w50-punta-cana-3-2026-liu-vs-vaissaud-r1.json
 5fc844e4b655966b7bb770c206f67c8cf08894666610588b4618b495160f4786  records/itf-w50-punta-cana-3-2026-rus-vs-berecoechea-r1.json
@@ -1195,6 +1197,7 @@ dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab  records/itf-w5
 f7de7042ff51432fc041953157e9f8d1602a94afa70723ec5b750fba8350b003  records/itf-w50-tauranga-2026-stevens-vs-simes-r1.json
 929b4d11d57f2463369cb31e6d401f9cba98b97dbcdeff1fad518dcaecdf0349  records/itf-w50-tauranga-2026-zhang-vs-ivanov-r1.json
 96884a8d1d08e2c8d264eecc007f568aa82619a89a100916a4acdf239b4c3e7e  records/la-paz-2-challenger-2026-agamenone-vs-hernandez-r32-r1.json
+b17beb446b25e2e7d793f44777066b81a2cd83d62c3c7120254660d3362ff5a6  records/la-paz-2-challenger-2026-dellien-vs-emanuel-ambrogi-r32-r1.json
 a853b50f4da9a695b92c686b6827eaa6fae3114ba2208d7a1ed355e265086a35  records/la-paz-2-challenger-2026-fernandez-vs-farjat-r32-r1.json
 17461f7256d9d5aba0ca40d8a4756b1f6082cd2db4d97db4c016a6a13fd42593  records/la-paz-2-challenger-2026-heredia-vs-brown-r32-r1.json
 ea12ac2f3f728bb11e0032544c2dc526d7ce7291c0a6950fd71cb5f096ae15ac  records/la-paz-2-challenger-2026-hollender-vs-claverie-r32-r1.json

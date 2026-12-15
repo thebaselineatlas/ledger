@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1552,
+ "count": 1555,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44733,6 +44733,36 @@
    }
   },
   {
+   "name": "blumenau-challenger-2026-roca-batalla-vs-oliveira-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a5ef6379c2191ec5342ed548452fa1eeec0c2b3f921352a549a968eb18f79265",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T04:40:14Z",
+    "match": "blumenau-challenger-2026-roca-batalla-vs-oliveira-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Roca Batalla in 2",
+    "most_likely_score": "",
+    "p": [
+     0.806301,
+     0.193699
+    ],
+    "players": [
+     "oriol-roca-batalla",
+     "nicolas-oliveira"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "guanzate-challenger-2026-gulin-vs-tabacco-r32-r1",
    "state": "tba-graded",
    "sha256": "3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109",
@@ -44999,6 +45029,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-dellien-vs-emanuel-ambrogi-r32-r1",
+   "state": "tba-locked",
+   "sha256": "b17beb446b25e2e7d793f44777066b81a2cd83d62c3c7120254660d3362ff5a6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T04:40:14Z",
+    "match": "la-paz-2-challenger-2026-dellien-vs-emanuel-ambrogi-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Emanuel Ambrogi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.443882,
+     0.556118
+    ],
+    "players": [
+     "murkel-dellien",
+     "luciano-emanuel-ambrogi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T16:30:00Z",
     "tour": "atp"
    }
   },
@@ -46409,6 +46469,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-fullana-vs-wirges-r1",
+   "state": "tba-locked",
+   "sha256": "a835ad486146a91074df678f6931038716ce89ef5f4bcf304d6b3a10e49659fe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T04:40:14Z",
+    "match": "itf-w50-punta-cana-3-2026-fullana-vs-wirges",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fullana in 2",
+    "most_likely_score": "",
+    "p": [
+     0.745494,
+     0.254506
+    ],
+    "players": [
+     "luiza-fullana",
+     "angelina-wirges"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T16:30:00Z",
     "tour": "wta"
    }
   },
