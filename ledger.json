@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1578,
+ "count": 1579,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44493,6 +44493,36 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-van-sambeek-vs-nicholls-r1",
+   "state": "tba-locked",
+   "sha256": "9730d00caec6df50c725909b5fb6c8a8d7eb6889360caf7f178d3b75aaca9d2e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T10:40:26Z",
+    "match": "itf-m25-tauranga-2026-van-sambeek-vs-nicholls",
+    "model": "v1.1-2026-12",
+    "most_likely": "Van Sambeek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.684619,
+     0.315381
+    ],
+    "players": [
+     "fons-van-sambeek",
+     "darcy-nicholls"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T22:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w50-tauranga-2026-naito-vs-tse-r1",
    "state": "tba-locked",
    "sha256": "970bac72f7cb6ecbe37c6fb8533afea31146f6c281b01d9061d607f0353a176f",
@@ -44554,9 +44584,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-gatoto-vs-nortey-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "97cf05ae3bbc4d4b98bf4ff9ea500400ccdd55b8060709590eb959e132fe661a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -44644,9 +44674,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-ogunsakin-vs-hooper-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf1098ffa0f4c7f58b17e30e6a73ae9cc529fe63ea28c3f0df3fe8ab370f3351",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
