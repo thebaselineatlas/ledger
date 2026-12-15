@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1579,
+ "count": 1584,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43024,9 +43024,9 @@
   },
   {
    "name": "limoges-2026-ristic-vs-iatcenko-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bedb98ecb25e781b66a9a776b59203cfc6b41e494d1e082e2cfe0aa5039ca2c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -46533,6 +46533,126 @@
    }
   },
   {
+   "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-hamza-reguig-r1",
+   "state": "tba-locked",
+   "sha256": "e2a0426d7962716fbc13b60fe56e0ce3b843abde279883eca7320b9257209635",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T11:11:27Z",
+    "match": "itf-m25-monastir-9-2026-bouchelaghem-vs-hamza-reguig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bouchelaghem in 2",
+    "most_likely_score": "",
+    "p": [
+     0.782653,
+     0.217347
+    ],
+    "players": [
+     "cesar-bouchelaghem",
+     "samir-hamza-reguig"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T23:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-doig-vs-d-agostino-r1",
+   "state": "tba-locked",
+   "sha256": "066a3d70635ed40f3617ed3f10b45e8d757d073f24bc392f935e7f3ae2370fdf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T11:11:27Z",
+    "match": "itf-m25-monastir-9-2026-doig-vs-d-agostino",
+    "model": "v1.1-2026-12",
+    "most_likely": "D'Agostino in 2",
+    "most_likely_score": "",
+    "p": [
+     0.223994,
+     0.776006
+    ],
+    "players": [
+     "connor-doig",
+     "stefano-d-agostino"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T23:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-trainauskas-vs-jamji-r1",
+   "state": "tba-locked",
+   "sha256": "4274ed9d087e9c76324f624bafb016fe0e0b9b7f83f283e9369da04b1bfa3311",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T11:11:27Z",
+    "match": "itf-m25-monastir-9-2026-trainauskas-vs-jamji",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jamji in 2",
+    "most_likely_score": "",
+    "p": [
+     0.379286,
+     0.620714
+    ],
+    "players": [
+     "justas-trainauskas",
+     "amine-jamji"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T23:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-trifi-vs-marques-r1",
+   "state": "tba-locked",
+   "sha256": "9bd1e14e72c9b9c448ecf3bb5b6b4d78ae26ed05cd3f862e0b3c239334f2c67a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T11:11:27Z",
+    "match": "itf-m25-monastir-9-2026-trifi-vs-marques",
+    "model": "v1.1-2026-12",
+    "most_likely": "Trifi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.567319,
+     0.432681
+    ],
+    "players": [
+     "alaa-trifi",
+     "diogo-marques"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T23:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-3-2026-rivera-vs-ahouda-r1",
    "state": "tba-locked",
    "sha256": "3a7b337bdbc549e781878480fd3e7272a1ac4bd6d1a87530702407ed9fdc7603",
@@ -46649,6 +46769,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-echeverria-vs-nurlanuly-r1",
+   "state": "tba-locked",
+   "sha256": "23841f3869c506c61627fdac200cf7287a31e3b73caff517925df355227a2b2c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T11:11:27Z",
+    "match": "itf-m25-monastir-9-2026-echeverria-vs-nurlanuly",
+    "model": "v1.1-2026-12",
+    "most_likely": "Echeverria in 2",
+    "most_likely_score": "",
+    "p": [
+     0.88761,
+     0.11239
+    ],
+    "players": [
+     "john-echeverria",
+     "zangar-nurlanuly"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T23:00:00Z",
     "tour": "atp"
    }
   },
