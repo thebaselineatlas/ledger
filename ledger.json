@@ -47584,9 +47584,9 @@
   },
   {
    "name": "itf-w35-lima-2026-clarke-vs-rodero-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5fc067925a05848ddaf85c2b331efe44e43c5f0c3c5510659900921374cf4c92",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -47644,9 +47644,9 @@
   },
   {
    "name": "itf-w35-lima-2026-xu-vs-sousa-salazar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3bccfa3994b433f85b7bf2402be95dc3f370c1e80dcf1118ed8f3e5e72bfd91f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -47704,9 +47704,9 @@
   },
   {
    "name": "itf-w35-lima-2026-madrid-rocca-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "44f54ae31526f937b22d5fe702bed8b108ddec0393ebfa949ec0593f22bdf6e3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -47794,9 +47794,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-liu-vs-vaissaud-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8ca160ee1e5a1147cee25112961965f8e100cac3e6d426e4938092ad51c37099",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -48154,9 +48154,9 @@
   },
   {
    "name": "itf-m25-lima-2026-gallego-vs-zavalaga-uculmana-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "10acaa44be1f0940555009d24c085dd00595d960aea070061e21f8864712162e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -48244,9 +48244,9 @@
   },
   {
    "name": "itf-m25-lima-2026-grippo-vs-de-camargo-silva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "18675cdad8baa3ab2d5642b1b64329bfbfd3449548aa0cc9c1426ee15acfa24f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
