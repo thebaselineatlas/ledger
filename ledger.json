@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1532,
+ "count": 1538,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42933,6 +42933,36 @@
    }
   },
   {
+   "name": "limoges-2026-alexandrova-vs-falkowska-r32-r1",
+   "state": "tba-locked",
+   "sha256": "5c54b884cf19f7b62030c24bcf140350a9bd77e999e4e05e86b2f52f54a64c67",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:40:20Z",
+    "match": "limoges-2026-alexandrova-vs-falkowska-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alexandrova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.897923,
+     0.102077
+    ],
+    "players": [
+     "ekaterina-alexandrova",
+     "weronika-falkowska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "limoges-2026-ristic-vs-iatcenko-r32-r1",
    "state": "tba-locked",
    "sha256": "bedb98ecb25e781b66a9a776b59203cfc6b41e494d1e082e2cfe0aa5039ca2c1",
@@ -44613,6 +44643,66 @@
    }
   },
   {
+   "name": "blumenau-challenger-2026-dutra-da-silva-vs-rodriguez-taverna-r32-r1",
+   "state": "tba-locked",
+   "sha256": "e22d424f0224fd4e23fea4ea18b5c426307dd711964b65c5d9732ea0b1732d7c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:40:20Z",
+    "match": "blumenau-challenger-2026-dutra-da-silva-vs-rodriguez-taverna-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rodriguez Taverna in 2",
+    "most_likely_score": "",
+    "p": [
+     0.40016,
+     0.59984
+    ],
+    "players": [
+     "daniel-dutra-da-silva",
+     "santiago-rodriguez-taverna"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-aguilar-cardozo-vs-estevez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "1d987606b15f477e88eed6f3bbbda275ced88ea073b661933fd55ae69f31c992",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:40:20Z",
+    "match": "blumenau-challenger-2026-aguilar-cardozo-vs-estevez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Aguilar Cardozo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.51817,
+     0.48183
+    ],
+    "players": [
+     "federico-aguilar-cardozo",
+     "juan-estevez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "guanzate-challenger-2026-gulin-vs-tabacco-r32-r1",
    "state": "tba-graded",
    "sha256": "3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109",
@@ -45603,6 +45693,36 @@
    }
   },
   {
+   "name": "itf-m15-santiago-2-2026-teramo-vs-zapp-r1",
+   "state": "tba-locked",
+   "sha256": "0aa64fb14b6579c59cf0979e651f44670796b3271678a23b761866770cd7c500",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:40:20Z",
+    "match": "itf-m15-santiago-2-2026-teramo-vs-zapp",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zapp in 2",
+    "most_likely_score": "",
+    "p": [
+     0.311905,
+     0.688095
+    ],
+    "players": [
+     "dante-carlos-teramo",
+     "logan-zapp"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-3-2026-rivera-vs-ahouda-r1",
    "state": "tba-locked",
    "sha256": "3a7b337bdbc549e781878480fd3e7272a1ac4bd6d1a87530702407ed9fdc7603",
@@ -45753,6 +45873,36 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-3-2026-zamburek-vs-ceuca-r1",
+   "state": "tba-locked",
+   "sha256": "f229cac6bda231e0b2a0adb20541eae7d277d1a63a252df8132549e35e92fe6c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:40:20Z",
+    "match": "itf-w50-punta-cana-3-2026-zamburek-vs-ceuca",
+    "model": "v1.1-2026-12",
+    "most_likely": "Akasha Ceuca in 2",
+    "most_likely_score": "",
+    "p": [
+     0.415371,
+     0.584629
+    ],
+    "players": [
+     "ana-carmen-zamburek",
+     "ann-akasha-ceuca"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-lima-2026-barrera-aguirre-vs-rain-contreras-r1",
    "state": "tba-locked",
    "sha256": "feac09f26ce2877d8064212cd6c489b1916b891f66a511c4274b54b706edeb82",
@@ -45869,6 +46019,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-liu-vs-vaissaud-r1",
+   "state": "tba-locked",
+   "sha256": "8ca160ee1e5a1147cee25112961965f8e100cac3e6d426e4938092ad51c37099",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T02:40:20Z",
+    "match": "itf-w50-punta-cana-3-2026-liu-vs-vaissaud",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vaissaud in 2",
+    "most_likely_score": "",
+    "p": [
+     0.28254,
+     0.71746
+    ],
+    "players": [
+     "kallista-liu",
+     "dune-vaissaud"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T14:30:00Z",
     "tour": "wta"
    }
   },
