@@ -225,6 +225,7 @@ a86047d6cf80282d2a1fea5d99396748c6c3eddced98193dc029b161526c033b  records/floria
 a201780a5ac571500043084f9ad286fa380be47e44ce13cb3facd51968ecf77a  records/guanzate-challenger-2026-almazan-valiente-vs-sanchez-quilez-r32-r1.json
 69540ea2b9e709679d5196698d708bc9720926ae890610db3c87d7666c4709e8  records/guanzate-challenger-2026-arnaboldi-vs-willwerth-r32-r1.json
 b7a5c5780ab617b1b4692a6f41ff2cfa4aec5084ab7bf4215962b9321b0a168d  records/guanzate-challenger-2026-bonding-vs-wehnelt-r32-r1.json
+a702065d91256126afc7674eb8f870f7362d3358a6cd59bfaf3a286541be10e2  records/guanzate-challenger-2026-deckers-vs-bertola-r32-r1.json
 f13ff767da5434068cf25e97c8ef54d52f49e650c8f384e14899430ffb7fdb80  records/guanzate-challenger-2026-grenier-vs-iannaccone-r32-r1.json
 3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109  records/guanzate-challenger-2026-gulin-vs-tabacco-r32-r1.json
 4f844afca29380430275eac34a55faafe5ba3fd492860fc6c6b2b88f7499915c  records/guanzate-challenger-2026-krutykh-vs-rincon-r32-r1.json
@@ -539,6 +540,7 @@ c552c542da1d1aae5b9d65477cc983d274703ecb24d90187d81431a937dcc3fa  records/itf-m1
 f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m15-santa-cruz-3-2026-gagliardo-vs-guadagno-r1.json
 473d5adefbb6902058b873baac89d48e96974c548133919d3141b5e3bc4ddf07  records/itf-m15-santa-cruz-3-2026-liborio-vs-guadagno-r1.json
 2b449a9b6cddada28abaf5cc1ad023ac990e346010c68e71efd98f2201c34781  records/itf-m15-santa-cruz-3-2026-lora-vs-malla-r1.json
+85b915eae589df2981ec64484bf63ce3bb63f0943e1f3171920bb5f830f39880  records/itf-m15-santiago-2-2026-beckles-vs-meneo-r1.json
 0aa64fb14b6579c59cf0979e651f44670796b3271678a23b761866770cd7c500  records/itf-m15-santiago-2-2026-teramo-vs-zapp-r1.json
 138092987a85a88680bf9ca4421e77566c3dd05ac50768acf662fe8de394f1aa  records/itf-m15-santiago-2026-alexandrescou-vs-achurra-correa-r1.json
 f8b1b5db596ea6cc96c360a18c083180e3235dfbc83584aa21752e58e3cee2c0  records/itf-m15-santiago-2026-alexandrescou-vs-alujas-r1.json
@@ -1183,8 +1185,10 @@ dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab  records/itf-w5
 93e6c275340a9155e1d8a3bcf06ec2b603dbd099e65e7427a0a9265d8837b16e  records/itf-w50-tauranga-2026-muramatsu-vs-arakawa-r1.json
 f7de7042ff51432fc041953157e9f8d1602a94afa70723ec5b750fba8350b003  records/itf-w50-tauranga-2026-stevens-vs-simes-r1.json
 929b4d11d57f2463369cb31e6d401f9cba98b97dbcdeff1fad518dcaecdf0349  records/itf-w50-tauranga-2026-zhang-vs-ivanov-r1.json
+96884a8d1d08e2c8d264eecc007f568aa82619a89a100916a4acdf239b4c3e7e  records/la-paz-2-challenger-2026-agamenone-vs-hernandez-r32-r1.json
 a853b50f4da9a695b92c686b6827eaa6fae3114ba2208d7a1ed355e265086a35  records/la-paz-2-challenger-2026-fernandez-vs-farjat-r32-r1.json
 17461f7256d9d5aba0ca40d8a4756b1f6082cd2db4d97db4c016a6a13fd42593  records/la-paz-2-challenger-2026-heredia-vs-brown-r32-r1.json
+ea12ac2f3f728bb11e0032544c2dc526d7ce7291c0a6950fd71cb5f096ae15ac  records/la-paz-2-challenger-2026-hollender-vs-claverie-r32-r1.json
 26d335c348ea9b35c9911ad61ff83694faa0fc4b417413ca518d2512b005c969  records/la-paz-2-challenger-2026-pablo-ficovich-vs-sebastian-gomez-r32-r1.json
 6ac89cc7b209a2180c092859cbaa807b7d276b07873c0d8474d6e61db1ae9ab1  records/la-paz-challenger-2026-aboian-vs-cardoso-alves-qf-r1.json
 1392baadf7913f8d41685339501ab26163ca9ab325edd62438d89dc1df23ff89  records/la-paz-challenger-2026-aboian-vs-dellien-r32-r1.json

@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1538,
+ "count": 1542,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44134,9 +44134,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-gogineni-vs-mehrotra-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e3b7371b7c7da5e0798524ba1934b29aab89b43a3f5f70b0ef3f72fb5778d372",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -44943,6 +44943,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-agamenone-vs-hernandez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "96884a8d1d08e2c8d264eecc007f568aa82619a89a100916a4acdf239b4c3e7e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:10:16Z",
+    "match": "la-paz-2-challenger-2026-agamenone-vs-hernandez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agamenone in 2",
+    "most_likely_score": "",
+    "p": [
+     0.940306,
+     0.059694
+    ],
+    "players": [
+     "franco-agamenone",
+     "alex-hernandez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-monastir-44-2026-dungs-vs-makhlouf-r1",
    "state": "tba-locked",
    "sha256": "3103dcb4f72c0cf1c52118e9a625717910215fba28387f58d08e0a4b1f3177f2",
@@ -45573,6 +45603,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-deckers-vs-bertola-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a702065d91256126afc7674eb8f870f7362d3358a6cd59bfaf3a286541be10e2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:10:16Z",
+    "match": "guanzate-challenger-2026-deckers-vs-bertola-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bertola in 2",
+    "most_likely_score": "",
+    "p": [
+     0.414083,
+     0.585917
+    ],
+    "players": [
+     "alec-deckers",
+     "remy-bertola"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w50-tauranga-2026-stevens-vs-simes-r1",
    "state": "tba-locked",
    "sha256": "f7de7042ff51432fc041953157e9f8d1602a94afa70723ec5b750fba8350b003",
@@ -45719,6 +45779,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-beckles-vs-meneo-r1",
+   "state": "tba-locked",
+   "sha256": "85b915eae589df2981ec64484bf63ce3bb63f0943e1f3171920bb5f830f39880",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:10:16Z",
+    "match": "itf-m15-santiago-2-2026-beckles-vs-meneo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Beckles in 2",
+    "most_likely_score": "",
+    "p": [
+     0.791436,
+     0.208564
+    ],
+    "players": [
+     "dillon-beckles",
+     "tadeo-meneo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-hollender-vs-claverie-r32-r1",
+   "state": "tba-locked",
+   "sha256": "ea12ac2f3f728bb11e0032544c2dc526d7ce7291c0a6950fd71cb5f096ae15ac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:10:15Z",
+    "match": "la-paz-2-challenger-2026-hollender-vs-claverie-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Claverie in 2",
+    "most_likely_score": "",
+    "p": [
+     0.243971,
+     0.756029
+    ],
+    "players": [
+     "nicolas-hollender",
+     "lorenzo-claverie"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:00:00Z",
     "tour": "atp"
    }
   },
