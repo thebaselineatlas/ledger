@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1605,
+ "count": 1608,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45394,9 +45394,9 @@
   },
   {
    "name": "guanzate-challenger-2026-almazan-valiente-vs-sanchez-quilez-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a201780a5ac571500043084f9ad286fa380be47e44ce13cb3facd51968ecf77a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -45424,9 +45424,9 @@
   },
   {
    "name": "guanzate-challenger-2026-krutykh-vs-rincon-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4f844afca29380430275eac34a55faafe5ba3fd492860fc6c6b2b88f7499915c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -46114,9 +46114,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-zhang-vs-de-felipe-garcia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4bf2d329593d757736993e2e9bd2e899c02662e11c724bdd12bfc4e4957edeb0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -46954,9 +46954,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-rivera-vs-ahouda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3a7b337bdbc549e781878480fd3e7272a1ac4bd6d1a87530702407ed9fdc7603",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -47674,9 +47674,9 @@
   },
   {
    "name": "itf-m25-lima-2026-barreiros-reyes-vs-van-noord-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bf078ee354952d575af7b4f9b9809554205e5c15ea435b4065480106b5ed54c5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -47734,9 +47734,9 @@
   },
   {
    "name": "itf-m25-lima-2026-gurenko-vs-price-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5cf812af36ec82af10cb5ae53ad179840d077e846afe991288e0a0e44f2c00e7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -47819,6 +47819,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-chan-hong-vs-sharipov-r16-r1",
+   "state": "tba-locked",
+   "sha256": "38cd0e368e709a49527fcf1708083a09223721e517476e96da1b9e25f22c65c8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:40:21Z",
+    "match": "nonthaburi-4-challenger-2026-chan-hong-vs-sharipov-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chan Hong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.507146,
+     0.492854
+    ],
+    "players": [
+     "seong-chan-hong",
+     "marat-sharipov"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-kent-trotter-vs-demin-r16-r1",
+   "state": "tba-locked",
+   "sha256": "0147b4fdd8d98f6e9efc36bb96eaa8257d77d26049f3f8c22b78cc053d12ae16",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:40:21Z",
+    "match": "nonthaburi-4-challenger-2026-kent-trotter-vs-demin-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kent Trotter in 2",
+    "most_likely_score": "",
+    "p": [
+     0.566621,
+     0.433379
+    ],
+    "players": [
+     "james-kent-trotter",
+     "yaroslav-demin"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-boogaard-vs-castelnuovo-r16-r1",
+   "state": "tba-locked",
+   "sha256": "a43a58f85deaff255f8ce98e90fd21b83eb0e4f21a75dc60286cfc0fb6b93ae0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:40:21Z",
+    "match": "nonthaburi-4-challenger-2026-boogaard-vs-castelnuovo-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Castelnuovo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.463418,
+     0.536582
+    ],
+    "players": [
+     "thijs-boogaard",
+     "luca-castelnuovo"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:30:00Z",
     "tour": "atp"
    }
   },
