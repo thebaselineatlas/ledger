@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1676,
+ "count": 1681,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44494,9 +44494,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-fu-vs-storch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1044b304f1eda5ecc6aeea3cd135c264a7c9cdff4caefd6f589fe68e5d465094",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -47194,9 +47194,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-stewart-vs-sik-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ebf0e6ae7ff24712e2061f191bc21b4f15fe12b46d58e055881f09cc791d8f2a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -49803,6 +49803,66 @@
    }
   },
   {
+   "name": "itf-m25-monastir-9-2026-ambarzumjan-vs-potenza-r1",
+   "state": "tba-locked",
+   "sha256": "07906a0fca7ed4636e29f904622f3803f5451457fcfd5b1bff73f278b8111ff5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:40:57Z",
+    "match": "itf-m25-monastir-9-2026-ambarzumjan-vs-potenza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Potenza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.045658,
+     0.954342
+    ],
+    "players": [
+     "edison-ambarzumjan",
+     "luca-potenza"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-matas-ortega-vs-domingos-r1",
+   "state": "tba-locked",
+   "sha256": "b4a9e12b36385cc42b0b93e96e204c4cff3bf477d06f146cc36d36728b7d3da3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:40:57Z",
+    "match": "itf-m25-monastir-9-2026-matas-ortega-vs-domingos",
+    "model": "v1.1-2026-12",
+    "most_likely": "Domingos in 2",
+    "most_likely_score": "",
+    "p": [
+     0.181377,
+     0.818623
+    ],
+    "players": [
+     "xavi-matas-ortega",
+     "daniel-domingos"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-monastir-9-2026-gales-vs-ovcharenko-r1",
    "state": "tba-locked",
    "sha256": "22a6204507c34b343826af645215b750e2b273b88ceca66a2a5f501038c33526",
@@ -50279,6 +50339,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-rodriguez-vs-mansouri-r1",
+   "state": "tba-locked",
+   "sha256": "8225a89f312abf0098ea9f72feadaabef20788bdfc3e3db39e6221abce1db9c8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:40:57Z",
+    "match": "itf-w15-monastir-36-2026-rodriguez-vs-mansouri",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mansouri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.217637,
+     0.782363
+    ],
+    "players": [
+     "lucia-rodriguez",
+     "yasmine-mansouri"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-shaikh-vs-hays-r1",
+   "state": "tba-locked",
+   "sha256": "551194975c146d0ad7ccfe91839023fdf2a400f7562a6faf392bf02de8280779",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:40:57Z",
+    "match": "itf-w15-monastir-36-2026-shaikh-vs-hays",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shaikh in 2",
+    "most_likely_score": "",
+    "p": [
+     0.944504,
+     0.055496
+    ],
+    "players": [
+     "hibah-shaikh",
+     "georgina-hays"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-villet-vs-claeys-r1",
+   "state": "tba-locked",
+   "sha256": "570a20e10369ae6afeb22f7adffe8a1df968dbd5762bfe005afb650b7497bdc7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:40:57Z",
+    "match": "itf-w15-monastir-36-2026-villet-vs-claeys",
+    "model": "v1.1-2026-12",
+    "most_likely": "Claeys in 2",
+    "most_likely_score": "",
+    "p": [
+     0.33303,
+     0.66697
+    ],
+    "players": [
+     "marie-villet",
+     "lisa-claeys"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:30:00Z",
     "tour": "wta"
    }
   }
