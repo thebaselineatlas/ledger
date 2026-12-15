@@ -42904,9 +42904,9 @@
   },
   {
    "name": "limoges-2026-tubello-vs-teichmann-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eae0f1d89984a9c3dfe50af44d36b69f65db03e05d366f9fcc1d63b7de2165fe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
