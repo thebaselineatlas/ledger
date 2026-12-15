@@ -43354,9 +43354,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-purcell-vs-prihodko-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b5ee2d501512a0bb83e6ab97f762fa66f9049fcb64601650c9639b4f88a5f7f0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
