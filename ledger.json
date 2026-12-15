@@ -43264,9 +43264,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-cui-vs-samrej-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6206c28d02abe0bd28b2a8783b7b02aa0c2a48e560b13244bd8146a2019d2fce",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -44134,9 +44134,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-harris-vs-simundza-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "550c23bd6568c60e47aebf015089a33f8ede77aac3d7088cd6662e489b8e94cb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
