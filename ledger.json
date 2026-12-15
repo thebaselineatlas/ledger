@@ -45604,9 +45604,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-chopra-vs-carlos-alvarez-valdes-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "07a799333a2a56aa4b884609361b0c35c7dcdfb1963cec383435271ee14d22b0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -45634,9 +45634,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-dellien-vs-emanuel-ambrogi-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b17beb446b25e2e7d793f44777066b81a2cd83d62c3c7120254660d3362ff5a6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -46624,9 +46624,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-zeballos-vs-da-silva-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae9ff4459bafa069359d7a2dced30440946f90e62fa209d0678cf238dd5aa32e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -47434,9 +47434,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-zamburek-vs-ceuca-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f229cac6bda231e0b2a0adb20541eae7d277d1a63a252df8132549e35e92fe6c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -47854,9 +47854,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-fullana-vs-wirges-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a835ad486146a91074df678f6931038716ce89ef5f4bcf304d6b3a10e49659fe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -48364,9 +48364,9 @@
   },
   {
    "name": "itf-m25-lima-2026-darderi-vs-monge-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1672c1ca53bc862c0475318a978abe78e6d0214a955e397e22add1aa83ba63a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
