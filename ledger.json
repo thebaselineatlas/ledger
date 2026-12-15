@@ -42964,9 +42964,9 @@
   },
   {
    "name": "limoges-2026-friedsam-vs-korpatsch-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1549d1d15b524411fa0355b784c9b1bc7be567f844aa7c3e4ebb77365dac46f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
