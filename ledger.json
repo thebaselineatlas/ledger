@@ -42994,9 +42994,9 @@
   },
   {
    "name": "limoges-2026-alexandrova-vs-falkowska-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5c54b884cf19f7b62030c24bcf140350a9bd77e999e4e05e86b2f52f54a64c67",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
