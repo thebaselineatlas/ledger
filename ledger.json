@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1519,
+ "count": 1523,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45543,6 +45543,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-3-2026-rivera-vs-ahouda-r1",
+   "state": "tba-locked",
+   "sha256": "3a7b337bdbc549e781878480fd3e7272a1ac4bd6d1a87530702407ed9fdc7603",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T01:10:51Z",
+    "match": "itf-m25-punta-cana-3-2026-rivera-vs-ahouda",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ahouda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.19475,
+     0.80525
+    ],
+    "players": [
+     "leyton-rivera",
+     "walid-ahouda"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w50-tauranga-2026-das-vs-barry-r1",
    "state": "tba-locked",
    "sha256": "dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab",
@@ -45569,6 +45599,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-de-la-cruz-champagne-vs-mettraux-r1",
+   "state": "tba-locked",
+   "sha256": "560ad419d872f6bd72e02edafaceb36b294100879ea2289163f90ee9e8395cef",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T01:10:51Z",
+    "match": "itf-w50-punta-cana-3-2026-de-la-cruz-champagne-vs-mettraux",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mettraux in 2",
+    "most_likely_score": "",
+    "p": [
+     0.214126,
+     0.785874
+    ],
+    "players": [
+     "julianny-de-la-cruz-champagne",
+     "marie-mettraux"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-rus-vs-berecoechea-r1",
+   "state": "tba-locked",
+   "sha256": "5fc844e4b655966b7bb770c206f67c8cf08894666610588b4618b495160f4786",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T01:10:51Z",
+    "match": "itf-w50-punta-cana-3-2026-rus-vs-berecoechea",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rus in 2",
+    "most_likely_score": "",
+    "p": [
+     0.815293,
+     0.184707
+    ],
+    "players": [
+     "arantxa-rus",
+     "nahia-berecoechea"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-yesypchuk-vs-brockmann-r1",
+   "state": "tba-locked",
+   "sha256": "f087f655f01e8ec5c1e0ced89dd6bdcd294c5c40799ac3724b953443c2f2883a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T01:10:50Z",
+    "match": "itf-w50-punta-cana-3-2026-yesypchuk-vs-brockmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johanna Brockmann in 2",
+    "most_likely_score": "",
+    "p": [
+     0.303481,
+     0.696519
+    ],
+    "players": [
+     "daria-yesypchuk",
+     "tessa-johanna-brockmann"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T13:00:00Z",
     "tour": "wta"
    }
   }

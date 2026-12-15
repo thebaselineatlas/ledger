@@ -733,6 +733,7 @@ af7792744be831e882951bb8cbfcc006628c0a4e23ef9db5f456d31313837836  records/itf-m2
 70feadbf00f56de8b90a86b1ef67df83458752a32a7682c8d810aa0b05f010bf  records/itf-m25-punta-cana-2026-torres-vs-dlimi-r1.json
 76e29ac879a38887f1781e4fa35f3f4ee932ae0ac7489f6839df6c6b3bcd1b91  records/itf-m25-punta-cana-2026-torres-vs-gomez-osorio-r1.json
 ac3c80a7e596a2ca68cf7a72be1d1abc8ec158792317123a28d40f5de1d3d2f7  records/itf-m25-punta-cana-2026-torres-vs-nagel-r1.json
+3a7b337bdbc549e781878480fd3e7272a1ac4bd6d1a87530702407ed9fdc7603  records/itf-m25-punta-cana-3-2026-rivera-vs-ahouda-r1.json
 984d79b96279280466d0576b1c95d16770c41dceafdce9e017beaa834fbbfe56  records/itf-m25-singapore-2026-abd-hazli-vs-rifqi-fitriadi-r1.json
 4a828c8e3cb42bd8c60476ac2a8002d012d5b7f6b8e2beb146f8e09219e2bf3d  records/itf-m25-singapore-2026-bailly-vs-gogineni-r1.json
 a11d84cc1ef1908be2cd3a040333bafea313551698f839a008a787b747775aaa  records/itf-m25-singapore-2026-bailly-vs-koizumi-r1.json
@@ -1152,6 +1153,9 @@ cb62773d60c4d6f6885335573577277e021fb6b9aeea30ff244f3c98d8a92a9e  records/itf-w5
 84b1644cabcd45c6318b4b5b74b0b86c81213533b7ecf20a3d7759d512b2a797  records/itf-w50-punta-cana-2026-zamburek-vs-ce-r1.json
 38aeee913a8939630ce40366ee45ed855bf6e2dfb2190db6f15dc330fb2b1360  records/itf-w50-punta-cana-2026-zantedeschi-vs-ce-r1.json
 65d7020f618e1e90ed6dda8411c38528aa78990777e93ff09e8733946f4c9533  records/itf-w50-punta-cana-2026-zantedeschi-vs-pulchartova-r1.json
+560ad419d872f6bd72e02edafaceb36b294100879ea2289163f90ee9e8395cef  records/itf-w50-punta-cana-3-2026-de-la-cruz-champagne-vs-mettraux-r1.json
+5fc844e4b655966b7bb770c206f67c8cf08894666610588b4618b495160f4786  records/itf-w50-punta-cana-3-2026-rus-vs-berecoechea-r1.json
+f087f655f01e8ec5c1e0ced89dd6bdcd294c5c40799ac3724b953443c2f2883a  records/itf-w50-punta-cana-3-2026-yesypchuk-vs-brockmann-r1.json
 55c7d4996d7798c16b677f6a2162337e89acd4dbc8f0d63cc3e13e5b9f6fed58  records/itf-w50-selva-gardena-2026-esquiva-banuls-vs-urgesi-r1.json
 b9117e4a6d09344d8bfab0778dd09e1b83090ad320b062f97dae4a98ee944ff2  records/itf-w50-selva-gardena-2026-esquiva-banuls-vs-zaar-r1.json
 a70fdaa1231c0a4aed425fa6106880e26367f39c0584c1bba483a6a2b8b60a5a  records/itf-w50-selva-gardena-2026-kovinic-vs-urgesi-r1.json
