@@ -318,6 +318,7 @@ d231addc4c24f52dc7d95fee0f81fb061ae8ece2f3640f423b0019a8e6464ef2  records/itf-m1
 93199af005274be473c4fcedab947cb325406658cd2298e16db1916dc92b459f  records/itf-m15-antalya-11-2026-vavassori-vs-miletich-r1.json
 adf3cd9ae2efd3ede03081b00d2f9aa92252c1e83f82e51a897596f9db8de7c7  records/itf-m15-antalya-11-2026-wagner-vs-pennaforti-r1.json
 d32a4b2d109604c99c1ff20aa4c4bf32aeba957e5226ff038614078dd5934639  records/itf-m15-antalya-11-2026-wagner-vs-vanta-r1.json
+0b36f983a7b8c804a60e6f46d0a1d6981ba10356002eb661d1fbca7ca656e731  records/itf-m15-antalya-12-2026-jovic-vs-mazza-r1.json
 e570523f0521b5e64c19ded7d9a2d1ba36c264f64aa387975785c8284bb26888  records/itf-m15-antalya-12-2026-radjenovic-vs-perez-socas-r1.json
 f43bbde19e9b61935a9ebef2c6eef6753f3c84a510b315e65457d2b2aadc3fde  records/itf-m15-antalya-12-2026-sancilio-vs-noce-r1.json
 820dcdfd75780075ca989194878f08e4801311118e864290ca6f69794079a2dc  records/itf-m15-antalya-12-2026-shylov-vs-madaras-r1.json
@@ -721,6 +722,7 @@ e2a0426d7962716fbc13b60fe56e0ce3b843abde279883eca7320b9257209635  records/itf-m2
 066a3d70635ed40f3617ed3f10b45e8d757d073f24bc392f935e7f3ae2370fdf  records/itf-m25-monastir-9-2026-doig-vs-d-agostino-r1.json
 23841f3869c506c61627fdac200cf7287a31e3b73caff517925df355227a2b2c  records/itf-m25-monastir-9-2026-echeverria-vs-nurlanuly-r1.json
 10957bad306ebbbd1a44d00abc5307243498c04ee74b6f176e70808c81a9beb3  records/itf-m25-monastir-9-2026-frydrych-vs-antoni-r1.json
+22a6204507c34b343826af645215b750e2b273b88ceca66a2a5f501038c33526  records/itf-m25-monastir-9-2026-gales-vs-ovcharenko-r1.json
 9dda9d46cdb9f34f605b4fa05a155ff6fd5fe87ec59f03de7e35e423aa92e7fd  records/itf-m25-monastir-9-2026-lagutin-vs-brancatelli-r1.json
 052b0b617e649a5ee72f84ae3e46ce8a90cbfb3b68e916292f9fca2bcb38f51f  records/itf-m25-monastir-9-2026-rahmani-vs-radu-r1.json
 775d70cecb67d2d93dc27a05f7b6e4e81289ab5ed26d2d72df5d3557d8ffdb3a  records/itf-m25-monastir-9-2026-shah-vs-manuel-r1.json
@@ -866,6 +868,7 @@ c4585ab34892895421c90170b0007211041b3b6fd682a0318852b7d008a5be97  records/itf-w1
 6432656498678ca5836ee112239fca5b76d1df905d863fc40ff69fe9b68823d5  records/itf-w15-antalya-11-2026-yoruk-vs-balan-r1.json
 b2455f4ab47765bfe413c2ebceb0bbcc2203f420ed696e9476f30ca22661666a  records/itf-w15-antalya-11-2026-yoruk-vs-cirpanli-r1.json
 faa4056711bdea3e33ed2c2fe551b1c018b96cedd24404808a64e8e249d14cab  records/itf-w15-antalya-11-2026-yoruk-vs-valente-r1.json
+e2107e72571cb779b76a53089cd89e29e27a84db6db140ae9bf01d5af6f92126  records/itf-w15-antalya-12-2026-eigelsbach-vs-pawlak-r1.json
 ff27c2515530ae7a917afb591d59bb82988474d26b8b001fce162c75185c4e31  records/itf-w15-antalya-12-2026-ivanova-vs-balan-r1.json
 79e42ea5e6e208513f1f5fdcd5b44ab166366feefd459e1f4b66e1b6a2f7ada1  records/itf-w15-antalya-12-2026-lekomtseva-vs-yoruk-r1.json
 ab98d3b6b48839c9aa60ab84c68643fdc965edba026a9dfbda5010b191f5fdb3  records/itf-w15-antalya-12-2026-sviglerova-vs-argyrokastriti-r1.json
@@ -1062,10 +1065,13 @@ eff68bd940fe4964b4ecc37380e2b589d2a1ef336d5b408eb7c2fb2389b225dd  records/itf-w1
 4f5ba3472265117f28d89c1153dfb6dc1ae1a0c4a05b823ca824412eb2982d2d  records/itf-w15-monastir-35-2026-vosloo-vs-ben-ezzedine-r1.json
 5a0efc1041c27b5b004dc987ea788cd12958c5383b3eeb82389779989f90ed72  records/itf-w15-monastir-36-2026-artemeva-vs-lukosiute-r1.json
 41d9be45d2ccc2650b7ef7b031ae32322b23fddfb856f8b42a6b1ba6df541cc5  records/itf-w15-monastir-36-2026-ben-ezzedine-vs-luciano-r1.json
+743ac3e29237e598aa95a0a3c5717ce7772cd0f0aba5d5e301cbeec05aa68636  records/itf-w15-monastir-36-2026-bertacchi-vs-anikina-r1.json
 a062fddbbf696e6bcb2fdd297f642e51aace33d77a172eb86dc0bbe387253c96  records/itf-w15-monastir-36-2026-boussaffir-vs-pieroni-r1.json
+e89243f67601095fe173e4f8d8883809589fa09cdbfb0d1b75fa0752a4fc5090  records/itf-w15-monastir-36-2026-ezzat-vs-ivanovic-r1.json
 347925a2e28bac1fd9fb050fe9b59b8801eb1a213f3a7652bc8dca9918dd1162  records/itf-w15-monastir-36-2026-milic-vs-sakellaridi-r1.json
 247911887bd55d56d33b2fba1e06f68a1c659280db61c168cc0d3e25171959d8  records/itf-w15-monastir-36-2026-paoletti-vs-husar-r1.json
 b7466edb571872a415e4e57338641b91c4d51e3abfbe43627961947113cb669a  records/itf-w15-monastir-36-2026-pawelska-vs-pascual-montalvo-r1.json
+ea9b7347d70bf955fbfdccea660c4eef2a84ddc992c1727a5fa3c1ca7c480848  records/itf-w15-monastir-36-2026-sahnoun-vs-gasparini-r1.json
 aceeac6b054020631a97ee8bb352bdc5084348fa75014cc807f3ef326389d575  records/itf-w15-monastir-36-2026-vosloo-vs-kujovic-r1.json
 770e4828bc4b5c7da05ee78e2e5bc38f9a33807631982f035d95a2d57e0c0b34  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-sedysheva-r1.json
 45d15ae533bc1ede123fdfa70280e1992b7132b201e06ee60704eb24af969bb9  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher-r1.json
