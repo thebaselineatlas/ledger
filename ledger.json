@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1627,
+ "count": 1630,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46654,9 +46654,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-hollender-vs-claverie-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ea12ac2f3f728bb11e0032544c2dc526d7ce7291c0a6950fd71cb5f096ae15ac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -48479,6 +48479,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-deng-vs-arifullina-r1",
+   "state": "tba-locked",
+   "sha256": "8b90654fff976a8a0a66609a283683277ec83f4683647aa88c3eb0a037550055",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T16:40:17Z",
+    "match": "itf-w15-hua-hin-2-2026-deng-vs-arifullina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tian Deng in 2",
+    "most_likely_score": "",
+    "p": [
+     0.687244,
+     0.312756
+    ],
+    "players": [
+     "tiana-tian-deng",
+     "arina-arifullina"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-hoedt-vs-meshcheryakova-r1",
+   "state": "tba-locked",
+   "sha256": "0d615bc75ad7bb650d0eb7f7f12aa04cac494dc1c7f5af3fb896a6573abc994b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T16:40:17Z",
+    "match": "itf-w15-hua-hin-2-2026-hoedt-vs-meshcheryakova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hoedt in 2",
+    "most_likely_score": "",
+    "p": [
+     0.943577,
+     0.056423
+    ],
+    "players": [
+     "merel-hoedt",
+     "ksenia-meshcheryakova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-wu-vs-yoshida-r1",
+   "state": "tba-locked",
+   "sha256": "a28eb7fa2586bb71bdb6fb23971545cfbb02ba80c302326c9543fca5bc1449ff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T16:40:17Z",
+    "match": "itf-w15-hua-hin-2-2026-wu-vs-yoshida",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoshida in 2",
+    "most_likely_score": "",
+    "p": [
+     0.265226,
+     0.734774
+    ],
+    "players": [
+     "ru-xi-wu",
+     "sara-yoshida"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T04:30:00Z",
     "tour": "wta"
    }
   },
