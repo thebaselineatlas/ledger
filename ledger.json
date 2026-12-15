@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1542,
+ "count": 1546,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46143,6 +46143,66 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-cinalli-vs-hernandez-r1",
+   "state": "tba-locked",
+   "sha256": "9d9b9769b37d49eaae199d64f6065ec4cc9a39c88fd3976cf21a1f96500abc4d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:40:50Z",
+    "match": "itf-w35-lima-2026-cinalli-vs-hernandez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maria Cinalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.832366,
+     0.167634
+    ],
+    "players": [
+     "luna-maria-cinalli",
+     "miranda-judith-hernandez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-madrid-rocca-vs-ce-r1",
+   "state": "tba-locked",
+   "sha256": "44f54ae31526f937b22d5fe702bed8b108ddec0393ebfa949ec0593f22bdf6e3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:40:50Z",
+    "match": "itf-w35-lima-2026-madrid-rocca-vs-ce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.025571,
+     0.974429
+    ],
+    "players": [
+     "maria-sofia-madrid-rocca",
+     "gabriela-ce"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-liu-vs-vaissaud-r1",
    "state": "tba-locked",
    "sha256": "8ca160ee1e5a1147cee25112961965f8e100cac3e6d426e4938092ad51c37099",
@@ -46259,6 +46319,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-darderi-vs-monge-r1",
+   "state": "tba-locked",
+   "sha256": "1672c1ca53bc862c0475318a978abe78e6d0214a955e397e22add1aa83ba63a8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:40:50Z",
+    "match": "itf-m25-lima-2026-darderi-vs-monge",
+    "model": "v1.1-2026-12",
+    "most_likely": "Antonio Darderi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.699992,
+     0.300008
+    ],
+    "players": [
+     "vito-antonio-darderi",
+     "vicente-monge"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-grippo-vs-de-camargo-silva-r1",
+   "state": "tba-locked",
+   "sha256": "18675cdad8baa3ab2d5642b1b64329bfbfd3449548aa0cc9c1426ee15acfa24f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T03:40:50Z",
+    "match": "itf-m25-lima-2026-grippo-vs-de-camargo-silva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Grippo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.623609,
+     0.376391
+    ],
+    "players": [
+     "valentino-grippo",
+     "de-camargo-silva-a"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T15:30:00Z",
     "tour": "atp"
    }
   }
