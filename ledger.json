@@ -46714,9 +46714,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-bernardes-vs-sigrist-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "663c28f30d48dd8221edbf0cc5228dab466e52f5fa723a2a2fcbcf147196f323",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -47014,9 +47014,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-fabre-vs-lynch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3fa0e255ab96dbb3f0abaf91b034c4b0a658cc8d7db733712b1726371d4fb59e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -47674,9 +47674,9 @@
   },
   {
    "name": "itf-w35-lima-2026-cinalli-vs-hernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9d9b9769b37d49eaae199d64f6065ec4cc9a39c88fd3976cf21a1f96500abc4d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -47734,9 +47734,9 @@
   },
   {
    "name": "itf-w35-lima-2026-portoman-vs-gabriel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "195e3b83204ff4b83da9f8110145500113e5c1f01a6ed063d0f11872bc2c0974",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
