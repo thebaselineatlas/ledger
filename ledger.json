@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1516,
+ "count": 1518,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43564,9 +43564,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-dong-vs-mcleod-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3d918e15c4140c8287f27667246d52031b952fec7bd6845a4f8cd2a3a96f3041",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -43624,9 +43624,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-vickery-vs-jovanovski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "37d4dfcc0941f9be04f98239595c27c9b049f406188fe377f4e0b03bd2a693fd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -44699,6 +44699,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-14T18:15:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-almazan-valiente-vs-sanchez-quilez-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a201780a5ac571500043084f9ad286fa380be47e44ce13cb3facd51968ecf77a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T00:10:19Z",
+    "match": "guanzate-challenger-2026-almazan-valiente-vs-sanchez-quilez-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sanchez Quilez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.359776,
+     0.640224
+    ],
+    "players": [
+     "izan-almazan-valiente",
+     "alejo-sanchez-quilez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-krutykh-vs-rincon-r32-r1",
+   "state": "tba-locked",
+   "sha256": "4f844afca29380430275eac34a55faafe5ba3fd492860fc6c6b2b88f7499915c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T00:10:19Z",
+    "match": "guanzate-challenger-2026-krutykh-vs-rincon-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rincon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.296494,
+     0.703506
+    ],
+    "players": [
+     "oleksii-krutykh",
+     "daniel-rincon"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T12:00:00Z",
     "tour": "atp"
    }
   },
