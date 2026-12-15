@@ -46054,9 +46054,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-van-wyk-vs-carboni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d41697fdb33f97f64fa7e76f323e11dcdadb6bb59ae7df4973074c87e7c31ca0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
