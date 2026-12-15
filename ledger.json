@@ -45724,9 +45724,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-dungs-vs-makhlouf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3103dcb4f72c0cf1c52118e9a625717910215fba28387f58d08e0a4b1f3177f2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -45754,9 +45754,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-jones-vs-batsabaken-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6070f86ff11eb98c5f7fd5d512c1a560e4e4fe50c0778a6d73afbb5e804a7192",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -45844,9 +45844,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-oueslati-vs-berkieta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "96d0d9c5732303754d7382d00d82a1db6bb411ec150fe81b808f8f7236d1e9c0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -46024,9 +46024,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-rahmani-vs-radu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "052b0b617e649a5ee72f84ae3e46ce8a90cbfb3b68e916292f9fca2bcb38f51f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -46204,9 +46204,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-paoletti-vs-husar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "247911887bd55d56d33b2fba1e06f68a1c659280db61c168cc0d3e25171959d8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
