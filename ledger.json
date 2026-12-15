@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1601,
+ "count": 1605,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45064,9 +45064,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-chetouane-vs-bosio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "14ae5607aff75024df7f8795f20af052db5d3f4b5ca3844b3bc8ccbbf0c1f57b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -45814,9 +45814,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-montana-vs-rohseano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b4a5e3e5dbcb9fa217b4adb70140617a274d9e578c92f3e0885a71a29f404c48",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -45874,9 +45874,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-teglas-vs-livet-novkirichka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c3a868a94770c009529d589a79f3d99ccc380390af156dbb3d7e0bfa9a999f7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -46144,9 +46144,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-ben-ezzedine-vs-luciano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "41d9be45d2ccc2650b7ef7b031ae32322b23fddfb856f8b42a6b1ba6df541cc5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -46174,9 +46174,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-milic-vs-sakellaridi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "347925a2e28bac1fd9fb050fe9b59b8801eb1a213f3a7652bc8dca9918dd1162",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -47164,9 +47164,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-rus-vs-berecoechea-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5fc844e4b655966b7bb770c206f67c8cf08894666610588b4618b495160f4786",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -47194,9 +47194,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-yesypchuk-vs-brockmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f087f655f01e8ec5c1e0ced89dd6bdcd294c5c40799ac3724b953443c2f2883a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -47820,6 +47820,126 @@
     "season": 2026,
     "start_utc": "2026-12-15T15:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-naklo-vs-ha-r1",
+   "state": "tba-locked",
+   "sha256": "032b546e2e2dc968c7fe123353609f279f353d963632f9490ba821b28581fe95",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:10:17Z",
+    "match": "itf-w15-hua-hin-2-2026-naklo-vs-ha",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.88318,
+     0.11682
+    ],
+    "players": [
+     "thasaporn-naklo",
+     "sun-min-ha"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-son-vs-chanta-r1",
+   "state": "tba-locked",
+   "sha256": "adc5940d51c9cee31743e5a893bb134a9f7ba1d961e477b65a159560b61bc825",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:10:17Z",
+    "match": "itf-w15-hua-hin-2-2026-son-vs-chanta",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chanta in 2",
+    "most_likely_score": "",
+    "p": [
+     0.205888,
+     0.794112
+    ],
+    "players": [
+     "ha-yoon-son",
+     "aunchisa-chanta"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-varaksina-vs-cheapchandej-r1",
+   "state": "tba-locked",
+   "sha256": "487c7d400dac9e34eb42ca5703dff3f49364d73e33edf7a52dda0ac52f0eef63",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:10:17Z",
+    "match": "itf-w15-hua-hin-2-2026-varaksina-vs-cheapchandej",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cheapchandej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.077164,
+     0.922836
+    ],
+    "players": [
+     "arina-varaksina",
+     "patcharin-cheapchandej"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-yodpetch-vs-yuldasheva-r1",
+   "state": "tba-locked",
+   "sha256": "e87af4cfca5c0a3c56a3b38b4b8bfe5ce030991f9b51f172b16aa5bfd86d73a0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T15:10:17Z",
+    "match": "itf-w15-hua-hin-2-2026-yodpetch-vs-yuldasheva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yodpetch in 2",
+    "most_likely_score": "",
+    "p": [
+     0.821869,
+     0.178131
+    ],
+    "players": [
+     "kamonwan-yodpetch",
+     "sevil-yuldasheva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T03:00:00Z",
+    "tour": "wta"
    }
   },
   {
