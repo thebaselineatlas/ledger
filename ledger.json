@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1672,
+ "count": 1676,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44434,9 +44434,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-atkinson-vs-baker-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8799c31375d66031aac15b5f55a312fd90ba8a3f5f7162781c3cc5b45390373b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -44464,9 +44464,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-beamish-vs-falck-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0634197990a680d98f73a369344f8e92151ec2090bd871328fbd4ef283b83a79",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -44524,9 +44524,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-jones-vs-ibraimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bc6cb0fd446148f5bea4375282624c3b3660462dda06824fbc736e07edbce9f3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -44854,9 +44854,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-naito-vs-tse-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "970bac72f7cb6ecbe37c6fb8533afea31146f6c281b01d9061d607f0353a176f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -49559,6 +49559,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-cazacu-vs-yazdani-r1",
+   "state": "tba-locked",
+   "sha256": "c6e760ec0e20a92f1b6e697bca5a99b75aa2d2f9e9212f385fe0f206d97150ca",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:10:18Z",
+    "match": "itf-m15-antalya-12-2026-cazacu-vs-yazdani",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yazdani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.460983,
+     0.539017
+    ],
+    "players": [
+     "dragos-nicolae-cazacu",
+     "ali-yazdani"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-duran-vs-hausberger-r1",
+   "state": "tba-locked",
+   "sha256": "299aa4680ebd0f3318fda5e114ebbf2dbcb93e77d2572ffa30851d61155b094e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:10:18Z",
+    "match": "itf-m15-antalya-12-2026-duran-vs-hausberger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hausberger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.317493,
+     0.682507
+    ],
+    "players": [
+     "cemil-tugra-duran",
+     "gregor-hausberger"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-jianu-vs-tufekci-r1",
+   "state": "tba-locked",
+   "sha256": "0808afdb378a430a073347a64b106f5c1b5dcc4255f83532eca842d603962b90",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:10:18Z",
+    "match": "itf-m15-antalya-12-2026-jianu-vs-tufekci",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.957389,
+     0.042611
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "cagan-efe-tufekci"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-spadola-vs-misasi-r1",
+   "state": "tba-locked",
+   "sha256": "f418666778a093765a8050801b1ce4066c8630613dc6b86ab5cf62593e7c64c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T23:10:18Z",
+    "match": "itf-m15-antalya-12-2026-spadola-vs-misasi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Spadola in 2",
+    "most_likely_score": "",
+    "p": [
+     0.527877,
+     0.472123
+    ],
+    "players": [
+     "alessandro-spadola",
+     "giannicola-misasi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T11:00:00Z",
     "tour": "atp"
    }
   },
