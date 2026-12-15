@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1641,
+ "count": 1642,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -48959,6 +48959,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-lim-vs-arakawa-r1",
+   "state": "tba-locked",
+   "sha256": "a74e0aaaa683c1771aebbbaaabcd4b0d6b1ea2218c82177a956c9953edead863",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T18:40:50Z",
+    "match": "itf-w15-singapore-5-2026-lim-vs-arakawa",
+    "model": "v1.1-2026-12",
+    "most_likely": "Arakawa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.07155,
+     0.92845
+    ],
+    "players": [
+     "lynelle-en-tong-lim",
+     "haruna-arakawa"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T06:30:00Z",
     "tour": "wta"
    }
   },
