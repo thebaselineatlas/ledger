@@ -43984,9 +43984,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-p-c-vs-sun-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "283482f8c0f4989f1030db0cd7c3d064fbdb6af3d44ebb287a8ed9e8c728b0e7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -44104,9 +44104,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-delage-vs-castelnuovo-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3d85f808e91d26d3e7c41af1fa6c9019b4b04ec4ae39abf1993e2968562f8231",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
