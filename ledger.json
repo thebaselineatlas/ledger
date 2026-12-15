@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1555,
+ "count": 1558,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -45033,6 +45033,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-chopra-vs-carlos-alvarez-valdes-r32-r1",
+   "state": "tba-locked",
+   "sha256": "07a799333a2a56aa4b884609361b0c35c7dcdfb1963cec383435271ee14d22b0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T05:10:14Z",
+    "match": "la-paz-2-challenger-2026-chopra-vs-carlos-alvarez-valdes-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carlos Alvarez Valdes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.160996,
+     0.839004
+    ],
+    "players": [
+     "keshav-chopra",
+     "luis-carlos-alvarez-valdes"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-2-challenger-2026-dellien-vs-emanuel-ambrogi-r32-r1",
    "state": "tba-locked",
    "sha256": "b17beb446b25e2e7d793f44777066b81a2cd83d62c3c7120254660d3362ff5a6",
@@ -45903,6 +45933,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-zeballos-vs-da-silva-r32-r1",
+   "state": "tba-locked",
+   "sha256": "ae9ff4459bafa069359d7a2dced30440946f90e62fa209d0678cf238dd5aa32e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T05:10:14Z",
+    "match": "la-paz-2-challenger-2026-zeballos-vs-da-silva-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zeballos in 2",
+    "most_likely_score": "",
+    "p": [
+     0.74578,
+     0.25422
+    ],
+    "players": [
+     "federico-zeballos",
+     "lucas-da-silva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T17:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-2-challenger-2026-hollender-vs-claverie-r32-r1",
    "state": "tba-locked",
    "sha256": "ea12ac2f3f728bb11e0032544c2dc526d7ce7291c0a6950fd71cb5f096ae15ac",
@@ -46409,6 +46469,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-portoman-vs-gabriel-r1",
+   "state": "tba-locked",
+   "sha256": "195e3b83204ff4b83da9f8110145500113e5c1f01a6ed063d0f11872bc2c0974",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T05:10:14Z",
+    "match": "itf-w35-lima-2026-portoman-vs-gabriel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gabriel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.084954,
+     0.915046
+    ],
+    "players": [
+     "angela-portoman",
+     "anais-gabriel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T17:00:00Z",
     "tour": "wta"
    }
   },
