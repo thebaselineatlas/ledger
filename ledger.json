@@ -45184,9 +45184,9 @@
   },
   {
    "name": "blumenau-challenger-2026-dutra-da-silva-vs-rodriguez-taverna-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e22d424f0224fd4e23fea4ea18b5c426307dd711964b65c5d9732ea0b1732d7c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -45214,9 +45214,9 @@
   },
   {
    "name": "blumenau-challenger-2026-aguilar-cardozo-vs-estevez-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1d987606b15f477e88eed6f3bbbda275ced88ea073b661933fd55ae69f31c992",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -46504,9 +46504,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-teramo-vs-zapp-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0aa64fb14b6579c59cf0979e651f44670796b3271678a23b761866770cd7c500",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -46534,9 +46534,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-beckles-vs-meneo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "85b915eae589df2981ec64484bf63ce3bb63f0943e1f3171920bb5f830f39880",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
