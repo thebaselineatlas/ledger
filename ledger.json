@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1597,
+ "count": 1601,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -47853,6 +47853,36 @@
    }
   },
   {
+   "name": "itf-w15-singapore-5-2026-easwaramurthi-vs-yang-r1",
+   "state": "tba-locked",
+   "sha256": "87ef42a8a1871c52cabb2aefabef1ede087ef88fa627525c5aef909c7815f52a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T14:40:15Z",
+    "match": "itf-w15-singapore-5-2026-easwaramurthi-vs-yang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yi Yang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.015344,
+     0.984656
+    ],
+    "players": [
+     "ashmitha-easwaramurthi",
+     "ya-yi-yang"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-singapore-5-2026-jeong-vs-jimenez-r1",
    "state": "tba-locked",
    "sha256": "941fd8b4506c04153caccc625260ec1e5c3d21d6d3976ec61ac7fa06ff021ea8",
@@ -47909,6 +47939,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-host-vs-koizumi-r1",
+   "state": "tba-locked",
+   "sha256": "d9d230e06dc02df9966f351aee30990a4c220ccdc14eb3d37a4e06c477c9495c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T14:40:15Z",
+    "match": "itf-m15-singapore-5-2026-host-vs-koizumi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Koizumi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.381104,
+     0.618896
+    ],
+    "players": [
+     "ty-host",
+     "noritaka-koizumi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-marterer-vs-barki-r1",
+   "state": "tba-locked",
+   "sha256": "fdc98f284eba190ea092e87cde86b826557e6cef6f5abafed71dadf615d1cd01",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T14:40:15Z",
+    "match": "itf-m15-singapore-5-2026-marterer-vs-barki",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.955267,
+     0.044733
+    ],
+    "players": [
+     "maximilian-marterer",
+     "nathan-anthony-barki"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-statham-vs-chang-r1",
+   "state": "tba-locked",
+   "sha256": "31dc07947619465c1ef04bef24a631c01e3f4bee438bd2957e49cc3cfe451603",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T14:40:15Z",
+    "match": "itf-m15-singapore-5-2026-statham-vs-chang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.177807,
+     0.822193
+    ],
+    "players": [
+     "mikal-statham",
+     "alexander-chang"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T02:30:00Z",
     "tour": "atp"
    }
   }
