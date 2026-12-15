@@ -44014,9 +44014,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-aikawa-vs-messerli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6a92a79a7199823c33b2f250a2cc7a0d208024315e172ef103f357184d1dce03",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
