@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1568,
+ "count": 1570,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46890,6 +46890,66 @@
     "season": 2026,
     "start_utc": "2026-12-15T16:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-cigarran-vs-fu-wong-r32-r1",
+   "state": "tba-locked",
+   "sha256": "de29525591263b6cfb950d4dd6fe69a5d898c964e8a82bbf15b74b9777095612",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T07:40:17Z",
+    "match": "blumenau-challenger-2026-cigarran-vs-fu-wong-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cigarran in 2",
+    "most_likely_score": "",
+    "p": [
+     0.842355,
+     0.157645
+    ],
+    "players": [
+     "thiago-cigarran",
+     "tsz-fu-wong"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T19:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-martinez-vs-ribero-r32-r1",
+   "state": "tba-locked",
+   "sha256": "1e274dc68db4e8a8dfaa8fd7991dd1b94e68d11513f77466558800d3553b20b3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T07:40:17Z",
+    "match": "blumenau-challenger-2026-martinez-vs-ribero-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Martinez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.599995,
+     0.400005
+    ],
+    "players": [
+     "tomas-martinez",
+     "franco-ribero"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T19:30:00Z",
+    "tour": "atp"
    }
   },
   {
