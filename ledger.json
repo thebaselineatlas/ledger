@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1570,
+ "count": 1571,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46199,6 +46199,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-lora-vs-ganesan-r32-r1",
+   "state": "tba-locked",
+   "sha256": "adfa512ccc5901326777fd0e065483fd49d93038f525ed844efad898fb2a90c3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T08:40:50Z",
+    "match": "la-paz-2-challenger-2026-lora-vs-ganesan-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ganesan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.337412,
+     0.662588
+    ],
+    "players": [
+     "santiago-lora",
+     "adhithya-ganesan"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T20:30:00Z",
     "tour": "atp"
    }
   },
