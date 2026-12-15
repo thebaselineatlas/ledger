@@ -791,6 +791,7 @@ c37fb2d975edcdaafb87b5b544bc2dd16046ea45d9239faee5fda1e424d3b29a  records/itf-m2
 3d918e15c4140c8287f27667246d52031b952fec7bd6845a4f8cd2a3a96f3041  records/itf-m25-tauranga-2026-dong-vs-mcleod-r1.json
 1044b304f1eda5ecc6aeea3cd135c264a7c9cdff4caefd6f589fe68e5d465094  records/itf-m25-tauranga-2026-fu-vs-storch-r1.json
 bc6cb0fd446148f5bea4375282624c3b3660462dda06824fbc736e07edbce9f3  records/itf-m25-tauranga-2026-jones-vs-ibraimi-r1.json
+02223c405194ab2f1670f292c75f565c156ba7ce9e83b315b50f6eaa381bab2b  records/itf-m25-tauranga-2026-milburn-vs-loutit-r1.json
 ebf0e6ae7ff24712e2061f191bc21b4f15fe12b46d58e055881f09cc791d8f2a  records/itf-m25-tauranga-2026-stewart-vs-sik-r1.json
 d44abfc8d01830143db7c4523142cd0d007f53cacb6db797f1a007c01d62c09f  records/itf-m25-tauranga-2026-tripathi-vs-karigyo-r1.json
 9730d00caec6df50c725909b5fb6c8a8d7eb6889360caf7f178d3b75aaca9d2e  records/itf-m25-tauranga-2026-van-sambeek-vs-nicholls-r1.json
@@ -1211,9 +1212,13 @@ a70fdaa1231c0a4aed425fa6106880e26367f39c0584c1bba483a6a2b8b60a5a  records/itf-w5
 4a8fd90ed756af045e05207a0237bd81b43be67dfa4a1159cafe67a1b9bd2d6e  records/itf-w50-selva-gardena-2026-laboutkova-vs-urgesi-r1.json
 0cdc05355a59115a246c0622c08ff6ea3f63d008bafc9beac7d6f40910ee2e5f  records/itf-w50-selva-gardena-2026-shymanovich-vs-laboutkova-r1.json
 75142fa4c352288570dec6e47a87be0927f3662afa50b1ad2ef469245b1cd3a4  records/itf-w50-selva-gardena-2026-shymanovich-vs-mazzola-r1.json
+fc0cf97218b60fc06012e430a53f8e22f5081446c2d2309067083a825b5c23d9  records/itf-w50-tauranga-2026-buchnik-vs-lahey-r1.json
 dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab  records/itf-w50-tauranga-2026-das-vs-barry-r1.json
 9bafc978511339778e2494ab782124ddea9e532e0b6b7a4e17ce0b48822b4b95  records/itf-w50-tauranga-2026-eto-vs-russell-r1.json
+a50c4c748ff893eeb73b7d1cf6d249606815cc41b05e7c5599ef87df7d9ab947  records/itf-w50-tauranga-2026-gale-vs-ito-r1.json
 78d88df8b0a59caa65d28b1efe3b438155e6044b231a6da8c57234547aa6f6ab  records/itf-w50-tauranga-2026-hou-vs-yang-r1.json
+40b48350ed8bf675028dd3b12b21ea26f670a751db85bd230d5f3857c2a9750d  records/itf-w50-tauranga-2026-lu-vs-ohashi-r1.json
+aed0033471b89e72894affa54ba620b46209f8ddda900fc01ef5cd35a95162a0  records/itf-w50-tauranga-2026-misic-vs-nishimura-r1.json
 93e6c275340a9155e1d8a3bcf06ec2b603dbd099e65e7427a0a9265d8837b16e  records/itf-w50-tauranga-2026-muramatsu-vs-arakawa-r1.json
 970bac72f7cb6ecbe37c6fb8533afea31146f6c281b01d9061d607f0353a176f  records/itf-w50-tauranga-2026-naito-vs-tse-r1.json
 f7de7042ff51432fc041953157e9f8d1602a94afa70723ec5b750fba8350b003  records/itf-w50-tauranga-2026-stevens-vs-simes-r1.json
