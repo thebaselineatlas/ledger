@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1558,
+ "count": 1561,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -42933,6 +42933,36 @@
    }
   },
   {
+   "name": "limoges-2026-minnen-vs-feistel-r32-r1",
+   "state": "tba-locked",
+   "sha256": "a694e788b334cb1ea253ccdd221f55e206935ebedfe812083c6be5b56682674d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T05:40:17Z",
+    "match": "limoges-2026-minnen-vs-feistel-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Minnen in 2",
+    "most_likely_score": "",
+    "p": [
+     0.812715,
+     0.187285
+    ],
+    "players": [
+     "greet-minnen",
+     "gina-feistel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T17:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "limoges-2026-friedsam-vs-korpatsch-r32-r1",
    "state": "tba-locked",
    "sha256": "f1549d1d15b524411fa0355b784c9b1bc7be567f844aa7c3e4ebb77365dac46f",
@@ -43834,9 +43864,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-chimchum-vs-suvirdjonkova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7f9acd1eed3c4173db652928b5566dc169c9f38d330798090c5f05f83ed4159d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -43864,9 +43894,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-onozawa-vs-koyama-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a4bc99fdd6ac9cac8f05c7197acca560a7d18143b13155457979d43f1ca634fd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -43894,9 +43924,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-podgorichani-vs-nishimoto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cb43177754ba54fc31bd0e0ffc5b0440788a2ea9a4767b42721b1fb431b5ca5d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -43924,9 +43954,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-krywoj-vs-apisah-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "205b2c1c89c2bef11fdbca326047d00d4d4231f9196f4d8faf0f65a1d1398511",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -44014,9 +44044,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-chan-hong-vs-johnson-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c964e515adf51ca482e6bb918b7b71c678077abb277289b1a3a30e7a519886f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -44134,9 +44164,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-alam-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2a0fea97583afecb3f9986fbc269e7bedbd8a5ec2e2a07dc8554d9db5266908b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -44254,9 +44284,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-suksumrarn-vs-inui-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "60775e1d342336f27228668ef96d32358c490b65898fd88fc7a8185ecaad3556",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -44284,9 +44314,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-taguchi-vs-chen-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "de5991e7486da522180c49a26d15f53aecdd406a6a0108a385acdaa7d82d4730",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -44314,9 +44344,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-tan-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c3e1b3f3a46a18375daf4ba4fe7421682041fca2e743455d237af2f6d2a11ed",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -46049,6 +46079,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-15T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-dourado-vs-larraya-guidi-r1",
+   "state": "tba-locked",
+   "sha256": "b4fade9d5768e0fdf2e1618d9af8210b50341e46e9969c8cf57b309a4fe76251",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T05:40:17Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-dourado-vs-larraya-guidi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ailin Larraya Guidi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.202157,
+     0.797843
+    ],
+    "players": [
+     "zimermman-jennifer-rosa-dourado",
+     "sol-ailin-larraya-guidi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T17:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-higuita-barraza-r1",
+   "state": "tba-locked",
+   "sha256": "6b467a59b97ace2a0f2447e0d75cea63d36e65bd856b911033da9e1c011f0a78",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-15T05:40:17Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-higuita-barraza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Isabel Higuita Barraza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.404596,
+     0.595404
+    ],
+    "players": [
+     "beatriz-nahmias-melo-rodrigues",
+     "mariana-isabel-higuita-barraza"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-15T17:30:00Z",
     "tour": "wta"
    }
   },

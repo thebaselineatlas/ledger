@@ -926,7 +926,9 @@ cb006fbd006a158840d044d5fd18238fadefa9e2f944f8899b335941a9953aeb  records/itf-w1
 a96536e6e3b4263db93880773d15b02ffb54b78630d642397b4a62e639aa12e7  records/itf-w15-melilla-2026-schaedel-vs-teixido-garcia-r1.json
 7d9108dc65539e7f78f3290cf61997f5e8a16d194203eaba4ac26e6afe5b2f9b  records/itf-w15-melilla-2026-vazquez-alcudia-vs-corvi-r1.json
 663c28f30d48dd8221edbf0cc5228dab466e52f5fa723a2a2fcbcf147196f323  records/itf-w15-mogi-das-cruzes-2-2026-bernardes-vs-sigrist-r1.json
+b4fade9d5768e0fdf2e1618d9af8210b50341e46e9969c8cf57b309a4fe76251  records/itf-w15-mogi-das-cruzes-2-2026-dourado-vs-larraya-guidi-r1.json
 65a8947b8ccc081aa0fded83e74334707d5e0ea90b59dce93e26de96f70390f5  records/itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-schincariol-delatorre-barbosa-r1.json
+6b467a59b97ace2a0f2447e0d75cea63d36e65bd856b911033da9e1c011f0a78  records/itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-higuita-barraza-r1.json
 fc6068511e86ef9817c9a0d2b5f4ac3a7014054d53d12e2199d48cd23c4d7616  records/itf-w15-mogi-das-cruzes-2026-bernardes-vs-rivoli-r1.json
 7a1fdf9e2619c6abc2fb4bd4a26ff0e3153f62fd3023f191cec80fa7b2fb431b  records/itf-w15-mogi-das-cruzes-2026-garcia-vidal-vs-rivoli-r1.json
 34e7c313a0a5e4ae9e57e3319a14fd3285d87efc0652be21ee966217cefac2f8  records/itf-w15-mogi-das-cruzes-2026-gobbi-monllau-vs-candiotto-r1.json
@@ -1242,6 +1244,7 @@ f1549d1d15b524411fa0355b784c9b1bc7be567f844aa7c3e4ebb77365dac46f  records/limoge
 8c7164b0ea83b2bbd4ccf38b09c4cfe6b0de8b4dd95d2c6463cfb5a58d1179fc  records/limoges-2026-garland-vs-nguyen-tan-r32-r1.json
 0d2ddcb9eafeaf98e8a6ec35f9efd7d7bec7dc0fd81d973f22ffaa76794f5955  records/limoges-2026-lene-vs-timofeeva-r32-r1.json
 5d4604377d06352b951fccd66eaad5f01c0054aa80b2f7b1acd6d93e14a4c32d  records/limoges-2026-lim-vs-stefanini-r32-r1.json
+a694e788b334cb1ea253ccdd221f55e206935ebedfe812083c6be5b56682674d  records/limoges-2026-minnen-vs-feistel-r32-r1.json
 b4c3c3ab65f96a83dac7d32697a6ef1f08ca61fb431b6c13680c3d70c0300952  records/limoges-2026-pigato-vs-laboutkova-r32-r1.json
 bedb98ecb25e781b66a9a776b59203cfc6b41e494d1e082e2cfe0aa5039ca2c1  records/limoges-2026-ristic-vs-iatcenko-r32-r1.json
 eae0f1d89984a9c3dfe50af44d36b69f65db03e05d366f9fcc1d63b7de2165fe  records/limoges-2026-tubello-vs-teichmann-r32-r1.json
