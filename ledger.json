@@ -45394,9 +45394,9 @@
   },
   {
    "name": "blumenau-challenger-2026-roca-batalla-vs-oliveira-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5ef6379c2191ec5342ed548452fa1eeec0c2b3f921352a549a968eb18f79265",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -48814,9 +48814,9 @@
   },
   {
    "name": "itf-m25-lima-2026-rico-arias-vs-lopez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d71fd93a0b81f99cc9b44664aaf8ce2a4b26710637bf5cf777ee83f451c0efcc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -50434,9 +50434,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-brown-vs-carlos-alvarez-valdes-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "82c0c0cc0d9009f2f3c7d85f2070e0f959b1082d6993dcc2619de7ceda612857",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -51004,9 +51004,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-correa-beguerie-vs-de-la-pena-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b50301cb79f93c9a0bf07b4b3fd444306ee66c92751a30a3fbb71be270aada24",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
