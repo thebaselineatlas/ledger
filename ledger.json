@@ -48904,9 +48904,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-boogaard-vs-castelnuovo-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a43a58f85deaff255f8ce98e90fd21b83eb0e4f21a75dc60286cfc0fb6b93ae0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -49114,9 +49114,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-wu-vs-yoshida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a28eb7fa2586bb71bdb6fb23971545cfbb02ba80c302326c9543fca5bc1449ff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -49294,9 +49294,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-easwaramurthi-vs-yang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "87ef42a8a1871c52cabb2aefabef1ede087ef88fa627525c5aef909c7815f52a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -49534,9 +49534,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-bailly-vs-wong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f411e79d66d011caa019039460f1dc2cef9bc06f600bac3d9e943465688d62c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -49564,9 +49564,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-car-vs-funk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9a203e1ea6bf155c1f5240ab91f656bd202af4897d49d7d249c6cc4b52c0d88b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -49594,9 +49594,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-karthik-vs-chan-yeong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "490e4b0fc7e3a7f86a95b5bb38f2f7d081dd4bfbe711d61aa893071794c1432b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
