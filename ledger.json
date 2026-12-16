@@ -43144,9 +43144,9 @@
   },
   {
    "name": "limoges-2026-sorribes-tormo-vs-jacquemot-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "429c54f6a5590d663d9510736d4ded7046e24846e0096a3c57662b364a53a789",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -45364,9 +45364,9 @@
   },
   {
    "name": "blumenau-challenger-2026-villanueva-vs-zanellato-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff0d1ef870ed8f24c6151ebc78dcbb3d644eb583437ed758edc57ef98d89b0f1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -47374,9 +47374,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-alonso-vs-bertran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "25cdf83e5d4ac9a3edeb6e70a6c7214e845b896d141b8beb9ff430cb471139df",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -48394,9 +48394,9 @@
   },
   {
    "name": "itf-w35-lima-2026-sanchez-vs-zharkikh-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cd644a50383478274162bdfb6f996ec63651125a707a269c97ebf6ce97c37f9e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -48784,9 +48784,9 @@
   },
   {
    "name": "itf-m25-lima-2026-nakamine-vs-plunger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4dcb187018b6752c27d7ca28af29bd051fb65bdec22ed14f16992f14049086a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -50584,9 +50584,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-bertacchi-vs-anikina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "743ac3e29237e598aa95a0a3c5717ce7772cd0f0aba5d5e301cbeec05aa68636",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50704,9 +50704,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-shaikh-vs-hays-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "551194975c146d0ad7ccfe91839023fdf2a400f7562a6faf392bf02de8280779",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
