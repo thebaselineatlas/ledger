@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1750,
+ "count": 1752,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51243,6 +51243,36 @@
    }
   },
   {
+   "name": "nonthaburi-4-challenger-2026-harris-vs-milic-r16-r1",
+   "state": "tba-locked",
+   "sha256": "53474ee8b4c771eb18689cb09ac97cd5e78f20f19b9b144863dde22052209070",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T17:40:18Z",
+    "match": "nonthaburi-4-challenger-2026-harris-vs-milic-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Harris in 2",
+    "most_likely_score": "",
+    "p": [
+     0.681351,
+     0.318649
+    ],
+    "players": [
+     "billy-harris",
+     "ognjen-milic"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T05:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-matsuoka-vs-purcell-r16-r1",
    "state": "tba-locked",
    "sha256": "2440ac6daeae4e1cc354b27a243868015238ebeacc231b3b4e7c719c5c5ac209",
@@ -51269,6 +51299,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-sornlaksup-vs-cui-r16-r1",
+   "state": "tba-locked",
+   "sha256": "8cb43e5bfac74163b9da5abe73d624081e84625e71f84cc7f3eb5d28f23f4f29",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T17:40:18Z",
+    "match": "nonthaburi-4-challenger-2026-sornlaksup-vs-cui-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.211519,
+     0.788481
+    ],
+    "players": [
+     "pawit-sornlaksup",
+     "jie-cui"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T05:30:00Z",
     "tour": "atp"
    }
   },
