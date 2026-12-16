@@ -47584,9 +47584,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-weis-vs-liu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f49ce5234c267f40698ff57aab1147a888bc502f6037c8e2ff19c033d3f7c099",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -50074,9 +50074,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-ambarzumjan-vs-potenza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "07906a0fca7ed4636e29f904622f3803f5451457fcfd5b1bff73f278b8111ff5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -50764,9 +50764,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-fernandez-badia-vs-gschwendtner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "32cdad4ce7a00c81bd6175ba554e89a8ece5851695523f1612c436614bf39bc4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -50884,9 +50884,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-valente-vs-barreiro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "11238c7dbf331c4ec868aaa56e03cd93078ed93a326df3d097ea3cfd0ec636c0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
