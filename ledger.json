@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1746,
+ "count": 1750,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46624,9 +46624,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-teixido-garcia-vs-spasova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d7c64f03caa07339d9bb8f0cc613234d21bd345e7bde35f4249ff5377c8e817c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -47794,9 +47794,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-johnson-vs-gatica-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "19f40f5985cf2b821df3abcffd0c123fe501bf7dea551b3e485b22ab9f024594",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -48274,9 +48274,9 @@
   },
   {
    "name": "itf-w35-lima-2026-korpanec-davies-vs-moyano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "88ddbeab2ed269c3408e6316a2541ab68dfa969bdeb55b07a4a511b3d52cd827",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -48364,9 +48364,9 @@
   },
   {
    "name": "itf-w35-lima-2026-rodriguez-vs-castro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ed58cc7728f072879b5b507ecfeafdeacd0bfc1272ff85c5b4f56cc4f4ddce1b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -50674,9 +50674,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-rodriguez-vs-mansouri-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8225a89f312abf0098ea9f72feadaabef20788bdfc3e3db39e6221abce1db9c8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50794,9 +50794,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-garcia-longo-vs-rivadeneira-gallegos-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0163d9850e00b3c92715ac24f8c1ddf27489ed748faf56ba794ed71700a75c2c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -50854,9 +50854,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-st-hilaire-vs-jarvis-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "284bdb138a10908772212fc4591cb3eb4266b8ed7b8ad770993dbbc94acdd851",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -50944,9 +50944,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-gay-vs-torrealba-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c5b69be0d39be34805657b2285794c00c43d8bd4ed4374b2957cb0c63b9cdc8a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -51959,6 +51959,126 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-hoedt-vs-yoshida-r1",
+   "state": "tba-locked",
+   "sha256": "e78f4bb1ac934f90bdce5bba841d465ae0dc20f234b1ac17ffe5590ef7802cb1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:40:18Z",
+    "match": "itf-w15-hua-hin-2-2026-hoedt-vs-yoshida",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoshida in 2",
+    "most_likely_score": "",
+    "p": [
+     0.410332,
+     0.589668
+    ],
+    "players": [
+     "merel-hoedt",
+     "sara-yoshida"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-lan-vs-matsumoto-r1",
+   "state": "tba-locked",
+   "sha256": "22754778e05c8b7493b1d8e5f57e2ddb19d27b009086df990c5571e630a67eb7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:40:18Z",
+    "match": "itf-w15-hua-hin-2-2026-lan-vs-matsumoto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.56776,
+     0.43224
+    ],
+    "players": [
+     "xiran-lan",
+     "yuka-matsumoto"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-lee-vs-chanta-r1",
+   "state": "tba-locked",
+   "sha256": "6aaadae54a0a20595917ef5b781dc0fd7255edff8b0fdc3742d9bdf1d71963cf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:40:18Z",
+    "match": "itf-w15-hua-hin-2-2026-lee-vs-chanta",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seo Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.60678,
+     0.39322
+    ],
+    "players": [
+     "gyeong-seo-lee",
+     "aunchisa-chanta"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-naklo-vs-nishimoto-r1",
+   "state": "tba-locked",
+   "sha256": "d0b976a3664be066c305ddd1fcdec0d133a47469ca05d54acd4b01a6a5e56cd7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:40:18Z",
+    "match": "itf-w15-hua-hin-2-2026-naklo-vs-nishimoto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.846469,
+     0.153531
+    ],
+    "players": [
+     "thasaporn-naklo",
+     "sera-nishimoto"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:30:00Z",
     "tour": "wta"
    }
   },
