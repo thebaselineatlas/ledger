@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1772,
+ "count": 1775,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -49623,6 +49623,36 @@
    }
   },
   {
+   "name": "limoges-2026-garland-vs-gorgodze-r16-r1",
+   "state": "tba-locked",
+   "sha256": "e819b88a1d6657e3b177c36995b48c4640233ebacd484c3b1a08f31d77ce2383",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:10:17Z",
+    "match": "limoges-2026-garland-vs-gorgodze-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Garland in 2",
+    "most_likely_score": "",
+    "p": [
+     0.759513,
+     0.240487
+    ],
+    "players": [
+     "joanna-garland",
+     "ekaterine-gorgodze"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-antalya-12-2026-ivanova-vs-balan-r1",
    "state": "tba-graded",
    "sha256": "ff27c2515530ae7a917afb591d59bb82988474d26b8b001fce162c75185c4e31",
@@ -50159,6 +50189,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-iannaccone-vs-sanchez-quilez-r16-r1",
+   "state": "tba-locked",
+   "sha256": "1f72c9318cb20f02328a1cdb919449388461fef26348c41f9fcb5d83c35bb197",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:10:17Z",
+    "match": "guanzate-challenger-2026-iannaccone-vs-sanchez-quilez-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sanchez Quilez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.426316,
+     0.573684
+    ],
+    "players": [
+     "federico-iannaccone",
+     "alejo-sanchez-quilez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T09:00:00Z",
     "tour": "atp"
    }
   },
@@ -51454,9 +51514,9 @@
   },
   {
    "name": "itf-m25-lima-2026-bocchi-vs-alvarado-berrospi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9683711a7a903ff8e068d0faf1fce8244cdd5d44c078179e130910adec382176",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -51574,9 +51634,9 @@
   },
   {
    "name": "itf-m25-lima-2026-varillas-vs-weekes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "246ba3766202addac4dad681e49c6d81ebd102efb1fc682f75919fff0a571dfb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -51900,6 +51960,36 @@
     "season": 2026,
     "start_utc": "2026-12-16T23:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-rossi-vs-rincon-r16-r1",
+   "state": "tba-locked",
+   "sha256": "1de77a8975396d537fd68695170aa1ad1d93ea4c8e9d19ab598b9e0b4f2b1ab1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:10:17Z",
+    "match": "guanzate-challenger-2026-rossi-vs-rincon-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rincon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.233073,
+     0.766927
+    ],
+    "players": [
+     "leonardo-rossi",
+     "daniel-rincon"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T09:00:00Z",
+    "tour": "atp"
    }
   },
   {
