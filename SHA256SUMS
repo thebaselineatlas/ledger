@@ -233,14 +233,17 @@ b7a5c5780ab617b1b4692a6f41ff2cfa4aec5084ab7bf4215962b9321b0a168d  records/guanza
 9c6c74a28d23060ef00a4bdc2048eba2a27246fba71c5f25b2439291dceda52a  records/guanzate-challenger-2026-debru-vs-bobichon-r16-r1.json
 a702065d91256126afc7674eb8f870f7362d3358a6cd59bfaf3a286541be10e2  records/guanzate-challenger-2026-deckers-vs-bertola-r32-r1.json
 f13ff767da5434068cf25e97c8ef54d52f49e650c8f384e14899430ffb7fdb80  records/guanzate-challenger-2026-grenier-vs-iannaccone-r32-r1.json
+80d1144ab06d9573993bb85af67e0617ce53684da7d13f1366bf93080baecbb7  records/guanzate-challenger-2026-gulin-vs-makk-r16-r1.json
 3cabc84f3d727127ba472f69cb294869245ac79de4a5212b47f92f0f6e7dd109  records/guanzate-challenger-2026-gulin-vs-tabacco-r32-r1.json
 4f844afca29380430275eac34a55faafe5ba3fd492860fc6c6b2b88f7499915c  records/guanzate-challenger-2026-krutykh-vs-rincon-r32-r1.json
 596c6c5d994669fa81ef8fde882a849cbead85ee774565b7dae41a0e31440c4b  records/guanzate-challenger-2026-makk-vs-perego-r32-r1.json
 4572fe2706a9aede5c72bbfc296a67ca5f53b810efd44ad16c7eda289c3d3c12  records/guanzate-challenger-2026-martin-vs-colombo-r32-r1.json
 b59c0b00e3809ef1752c9a62bf1b178cd38d829bded3734ef4cf21c85af5ab49  records/guanzate-challenger-2026-milev-vs-debru-r32-r1.json
+5900143d5755de3c51ea860782e97cbedb8dbfe9a7a85d0dc0f065ea4ad64863  records/guanzate-challenger-2026-rossi-vs-ghibaudo-r32-r1.json
 3de19f14f5d09343c799ebd51e2199f8a0d3355fc7a08608d951055f4555f3ea  records/guanzate-challenger-2026-sheyngezikht-vs-tabacco-r32-r1.json
 64929cc5cf7e6c2a11db3322e39476d037f163b19d6cd45650545d583da24bbe  records/guanzate-challenger-2026-travaglia-vs-miyoshi-r32-r1.json
 685f7e895705d35f4e7f73ba2d84eaa1d9073e0451f5b8b0179c099ca14d65d4  records/guanzate-challenger-2026-ursu-vs-ghibaudo-r32-r1.json
+aeafaf582a8e060b2b14a9dee6f365f2ffdbbcedf489673f2506ce35bc9327a3  records/guanzate-challenger-2026-willwerth-vs-gadamauri-r16-r1.json
 a52f473eea14ce3341b7ac9aa6029ba3a2e267be99176457f8ffcb0e14cd677e  records/hersonissos-4-challenger-2026-arnaud-bailly-vs-henning-sf-r1.json
 68f4a0850ba315262da1df580415268340d9e7fa16158e8fa90983ef0c2332c6  records/hersonissos-4-challenger-2026-arnaud-bailly-vs-pietri-qf-r1.json
 9bab1259b9978eac1c2bae773c9b78fab49c7cd691a41bd0f1c129857daa2e70  records/hersonissos-4-challenger-2026-demin-vs-pietri-r16-r1.json
@@ -1364,6 +1367,7 @@ bedb98ecb25e781b66a9a776b59203cfc6b41e494d1e082e2cfe0aa5039ca2c1  records/limoge
 7e277da964f0ab6b5499c0188dcc9131d26bcbaec4d551eb4596394f1fc00b36  records/limoges-2026-shuai-vs-avdeeva-r32-r1.json
 28098e562ea709b657ec3b0f9fdd7b38ca9528069fdb03c283ba0cf7172abf1e  records/limoges-2026-smith-vs-valdmannova-r32-2-r1.json
 df6f661b7b6733a8bedc9e611c3c87ffca6793e1bd1cbcd247e5b5e6917e2595  records/limoges-2026-smith-vs-valdmannova-r32-r1.json
+429c54f6a5590d663d9510736d4ded7046e24846e0096a3c57662b364a53a789  records/limoges-2026-sorribes-tormo-vs-jacquemot-r32-r1.json
 eae0f1d89984a9c3dfe50af44d36b69f65db03e05d366f9fcc1d63b7de2165fe  records/limoges-2026-tubello-vs-teichmann-r32-r1.json
 c94e0fbb604725b464c5659b4779fae77dd498f338619fdb856a88e4468316df  records/monastir-2-challenger-2026-barroso-campos-vs-tabacco-r32-r1.json
 e6515945be605502233c9fce57816934e2be8ae1e43aedbd5e4276d12cf354d9  records/monastir-2-challenger-2026-bondioli-vs-pankin-qf-r1.json

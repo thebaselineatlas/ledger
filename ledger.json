@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1681,
+ "count": 1685,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -43113,6 +43113,36 @@
    }
   },
   {
+   "name": "limoges-2026-sorribes-tormo-vs-jacquemot-r32-r1",
+   "state": "tba-locked",
+   "sha256": "429c54f6a5590d663d9510736d4ded7046e24846e0096a3c57662b364a53a789",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T00:10:19Z",
+    "match": "limoges-2026-sorribes-tormo-vs-jacquemot-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jacquemot in 2",
+    "most_likely_score": "",
+    "p": [
+     0.46154,
+     0.53846
+    ],
+    "players": [
+     "sara-sorribes-tormo",
+     "elsa-jacquemot"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T12:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2026-tona-vs-candiotto-r1",
    "state": "tba-graded",
    "sha256": "9b25acb4ca370bef86be82d6a509fa13cb8cf59e59a5158e92492f486ca62c6f",
@@ -49053,6 +49083,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-willwerth-vs-gadamauri-r16-r1",
+   "state": "tba-locked",
+   "sha256": "aeafaf582a8e060b2b14a9dee6f365f2ffdbbcedf489673f2506ce35bc9327a3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T00:10:19Z",
+    "match": "guanzate-challenger-2026-willwerth-vs-gadamauri-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gadamauri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.171829,
+     0.828171
+    ],
+    "players": [
+     "benjamin-willwerth",
+     "buvaysar-gadamauri"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-singapore-5-2026-ng-vs-jani-r1",
    "state": "tba-locked",
    "sha256": "2a853a1189d339053c9eaa23b79fa85ecc42dfc2c1be84718821c0af959fc067",
@@ -49529,6 +49589,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-16T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-gulin-vs-makk-r16-r1",
+   "state": "tba-locked",
+   "sha256": "80d1144ab06d9573993bb85af67e0617ce53684da7d13f1366bf93080baecbb7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T00:10:19Z",
+    "match": "guanzate-challenger-2026-gulin-vs-makk-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gulin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.687756,
+     0.312244
+    ],
+    "players": [
+     "svyatoslav-gulin",
+     "peter-makk"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T12:00:00Z",
     "tour": "atp"
    }
   },
@@ -50430,6 +50520,36 @@
     "season": 2026,
     "start_utc": "2026-12-16T11:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-rossi-vs-ghibaudo-r32-r1",
+   "state": "tba-locked",
+   "sha256": "5900143d5755de3c51ea860782e97cbedb8dbfe9a7a85d0dc0f065ea4ad64863",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T00:10:19Z",
+    "match": "guanzate-challenger-2026-rossi-vs-ghibaudo-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ghibaudo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.352194,
+     0.647806
+    ],
+    "players": [
+     "leonardo-rossi",
+     "antoine-ghibaudo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T09:00:00Z",
+    "tour": "atp"
    }
   }
  ]
