@@ -46654,9 +46654,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-zyryanova-vs-ferro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab1f508eb6419fde8d2721983c552719ecd0b33c875fe5674df0f54b0fa26f17",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -47074,9 +47074,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-hamza-reguig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e2a0426d7962716fbc13b60fe56e0ce3b843abde279883eca7320b9257209635",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -50134,9 +50134,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-gales-vs-ovcharenko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "22a6204507c34b343826af645215b750e2b273b88ceca66a2a5f501038c33526",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
