@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1713,
+ "count": 1714,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51030,6 +51030,36 @@
     "season": 2026,
     "start_utc": "2026-12-16T16:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "limoges-2026-minnen-vs-timofeeva-r16-r1",
+   "state": "tba-locked",
+   "sha256": "c1848c8fa95eca5beffa7623d30e1a27f91978fd26340348288c680af3ddbee1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T06:10:16Z",
+    "match": "limoges-2026-minnen-vs-timofeeva-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Timofeeva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.419814,
+     0.580186
+    ],
+    "players": [
+     "greet-minnen",
+     "maria-timofeeva"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T18:00:00Z",
+    "tour": "wta"
    }
   },
   {
