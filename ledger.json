@@ -42904,9 +42904,9 @@
   },
   {
    "name": "limoges-2026-shuai-vs-avdeeva-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7e277da964f0ab6b5499c0188dcc9131d26bcbaec4d551eb4596394f1fc00b36",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
