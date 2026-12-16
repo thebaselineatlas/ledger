@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1708,
+ "count": 1709,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46683,6 +46683,36 @@
    }
   },
   {
+   "name": "limoges-2026-pigato-vs-boulard-r16-r1",
+   "state": "tba-locked",
+   "sha256": "a6b7fd2bd05b0f1514e58ddae132d424a4bd76eb09cab20aeae5f2bfae61790d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:40:53Z",
+    "match": "limoges-2026-pigato-vs-boulard-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pigato in 2",
+    "most_likely_score": "",
+    "p": [
+     0.929137,
+     0.070863
+    ],
+    "players": [
+     "lisa-pigato",
+     "liv-boulard"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-santiago-2-2026-teramo-vs-zapp-r1",
    "state": "tba-graded",
    "sha256": "0aa64fb14b6579c59cf0979e651f44670796b3271678a23b761866770cd7c500",
@@ -48994,9 +49024,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-yodpetch-vs-yuldasheva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e87af4cfca5c0a3c56a3b38b4b8bfe5ce030991f9b51f172b16aa5bfd86d73a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
