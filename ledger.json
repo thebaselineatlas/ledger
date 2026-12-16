@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1787,
+ "count": 1788,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44704,9 +44704,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-visaya-vs-satara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "052424a353273c9b8bd3dbf77bb4269c44facf7622c3601dff4e8a9cd94ecb6f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -51394,9 +51394,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-becroft-vs-storch-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e7c9b54d498361ed1463e25c21b910a56f7236968a020e13896ee9c58c8862d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -53609,6 +53609,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T00:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-stewart-vs-satara-r1",
+   "state": "tba-locked",
+   "sha256": "192cc4487f05ab3aa294d4f44d8cb042e3e5b8832d552af60d5045095b609b12",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:55:17Z",
+    "match": "itf-m25-tauranga-2026-stewart-vs-satara",
+    "model": "v1.1-2026-12",
+    "most_likely": "Stewart in 2",
+    "most_likely_score": "",
+    "p": [
+     0.624623,
+     0.375377
+    ],
+    "players": [
+     "archie-stewart",
+     "harrison-satara"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T23:30:00Z",
     "tour": "atp"
    }
   }
