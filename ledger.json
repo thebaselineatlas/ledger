@@ -48994,9 +48994,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-varaksina-vs-cheapchandej-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "487c7d400dac9e34eb42ca5703dff3f49364d73e33edf7a52dda0ac52f0eef63",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -49414,9 +49414,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-host-vs-koizumi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d9d230e06dc02df9966f351aee30990a4c220ccdc14eb3d37a4e06c477c9495c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
