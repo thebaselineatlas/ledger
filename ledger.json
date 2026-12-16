@@ -47434,9 +47434,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-davidov-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ae777b6e5248f4046eb7b8d179732d7021bee8336d3832e905a1444cb3eb0cef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -48484,9 +48484,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-niemeier-vs-fu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5616b8d6b90125d17e984dde8f44381897154ce2683db8bfc2d94722dbca509b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -48544,9 +48544,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-smith-vs-bohrer-martins-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4b5e92c920f99024e6b6cf0579f00f39574299b6e2a35e59fa28c1c51d528cf4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
