@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1685,
+ "count": 1691,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44644,9 +44644,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-van-sambeek-vs-nicholls-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9730d00caec6df50c725909b5fb6c8a8d7eb6889360caf7f178d3b75aaca9d2e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -47494,9 +47494,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-das-vs-barry-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dd43a05e91074c7b3d5e42f6d5195d31630272fcd336ce0308ddad825b5baeab",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -50519,6 +50519,186 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-fernandez-badia-vs-gschwendtner-r1",
+   "state": "tba-locked",
+   "sha256": "32cdad4ce7a00c81bd6175ba554e89a8ece5851695523f1612c436614bf39bc4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T01:10:15Z",
+    "match": "itf-m15-santiago-2-2026-fernandez-badia-vs-gschwendtner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gschwendtner in 2",
+    "most_likely_score": "",
+    "p": [
+     0.283476,
+     0.716524
+    ],
+    "players": [
+     "agustin-fernandez-badia",
+     "jeremy-gschwendtner"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-garcia-longo-vs-rivadeneira-gallegos-r1",
+   "state": "tba-locked",
+   "sha256": "0163d9850e00b3c92715ac24f8c1ddf27489ed748faf56ba794ed71700a75c2c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T01:10:15Z",
+    "match": "itf-m15-santiago-2-2026-garcia-longo-vs-rivadeneira-gallegos",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jose Rivadeneira Gallegos in 2",
+    "most_likely_score": "",
+    "p": [
+     0.477327,
+     0.522673
+    ],
+    "players": [
+     "nicolas-garcia-longo",
+     "felipe-jose-rivadeneira-gallegos"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-grandinetti-vs-fernandez-flores-r1",
+   "state": "tba-locked",
+   "sha256": "519c09fccc03aec7823cb82c1f74149bfc286d73ef0741c27b0b9696ab49e794",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T01:10:15Z",
+    "match": "itf-m15-santiago-2-2026-grandinetti-vs-fernandez-flores",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fernandez Flores in 2",
+    "most_likely_score": "",
+    "p": [
+     0.174834,
+     0.825166
+    ],
+    "players": [
+     "tobia-grandinetti",
+     "diego-fernandez-flores"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-st-hilaire-vs-jarvis-r1",
+   "state": "tba-locked",
+   "sha256": "284bdb138a10908772212fc4591cb3eb4266b8ed7b8ad770993dbbc94acdd851",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T01:10:15Z",
+    "match": "itf-m15-santiago-2-2026-st-hilaire-vs-jarvis",
+    "model": "v1.1-2026-12",
+    "most_likely": "St. Hilaire in 2",
+    "most_likely_score": "",
+    "p": [
+     0.859322,
+     0.140678
+    ],
+    "players": [
+     "maxime-st-hilaire",
+     "reid-jarvis"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-valente-vs-barreiro-r1",
+   "state": "tba-locked",
+   "sha256": "11238c7dbf331c4ec868aaa56e03cd93078ed93a326df3d097ea3cfd0ec636c0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T01:10:15Z",
+    "match": "itf-m15-santiago-2-2026-valente-vs-barreiro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valente in 2",
+    "most_likely_score": "",
+    "p": [
+     0.897512,
+     0.102488
+    ],
+    "players": [
+     "rocco-valente",
+     "joel-alan-barreiro"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-dias-vs-estevez-r1",
+   "state": "tba-locked",
+   "sha256": "4ca2b072764b0b998de6788b5818250a6d03e8cb08001679d2ebe71412ac3a48",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T01:10:15Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-dias-vs-estevez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Estevez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.173289,
+     0.826711
+    ],
+    "players": [
+     "sabrina-dias",
+     "josefina-estevez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T13:00:00Z",
     "tour": "wta"
    }
   },
