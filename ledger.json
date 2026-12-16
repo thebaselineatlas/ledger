@@ -49054,9 +49054,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-deng-vs-arifullina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8b90654fff976a8a0a66609a283683277ec83f4683647aa88c3eb0a037550055",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -49084,9 +49084,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-hoedt-vs-meshcheryakova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d615bc75ad7bb650d0eb7f7f12aa04cac494dc1c7f5af3fb896a6573abc994b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -49204,9 +49204,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-zhang-vs-wang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f14c203e24455b34ac28d2ea1fee56cdf0c1369a8852ee59a92b629238b01d30",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -49504,9 +49504,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-abd-hazli-vs-vishenchuk-vishenko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b27ede67a6042c1af1a6c3a0367ba02721ec9cc66fc7a9a4dcf547dcfe9c83ba",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
