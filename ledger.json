@@ -47494,9 +47494,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-gakhov-vs-weber-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5c8d4a825ad12265ee07b6171f6cc8d8a13b9652dbacf46ebcf17510aca96aa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -47554,9 +47554,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-nagel-vs-lefevre-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5e45e4c61151889e95ec56b37f6d5890978aac281b91833228b4b3db317e2a04",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -48514,9 +48514,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-sharabura-vs-pedretti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5d350a6a8bcd04ba371d0d4c4feca7940297dc979f9fc502ae5b41173502c38b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -50104,9 +50104,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-matas-ortega-vs-domingos-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b4a9e12b36385cc42b0b93e96e204c4cff3bf477d06f146cc36d36728b7d3da3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -50644,9 +50644,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-sahnoun-vs-gasparini-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ea9b7347d70bf955fbfdccea660c4eef2a84ddc992c1727a5fa3c1ca7c480848",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50734,9 +50734,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-villet-vs-claeys-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "570a20e10369ae6afeb22f7adffe8a1df968dbd5762bfe005afb650b7497bdc7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50824,9 +50824,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-grandinetti-vs-fernandez-flores-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "519c09fccc03aec7823cb82c1f74149bfc286d73ef0741c27b0b9696ab49e794",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
