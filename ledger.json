@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1694,
+ "count": 1698,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -50733,6 +50733,96 @@
    }
   },
   {
+   "name": "itf-m15-santiago-2-2026-alujas-vs-rocha-r1",
+   "state": "tba-locked",
+   "sha256": "114c704bd72bbc77033aa84d29d4399eb7da2dbe7390f7441fc484eaea7c2f27",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T02:40:14Z",
+    "match": "itf-m15-santiago-2-2026-alujas-vs-rocha",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alujas in 2",
+    "most_likely_score": "",
+    "p": [
+     0.773458,
+     0.226542
+    ],
+    "players": [
+     "rodrigo-alujas",
+     "lautaroerocha-lautaro-rocha"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-gay-vs-torrealba-r1",
+   "state": "tba-locked",
+   "sha256": "c5b69be0d39be34805657b2285794c00c43d8bd4ed4374b2957cb0c63b9cdc8a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T02:40:14Z",
+    "match": "itf-m15-santiago-2-2026-gay-vs-torrealba",
+    "model": "v1.1-2026-12",
+    "most_likely": "Torrealba in 2",
+    "most_likely_score": "",
+    "p": [
+     0.440252,
+     0.559748
+    ],
+    "players": [
+     "francisco-gay",
+     "benjamin-torrealba"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-re-vs-de-pellegrin-r1",
+   "state": "tba-locked",
+   "sha256": "fb1463792012b591c12929ade2bdcaf0251422947a51bdb21371f3fedce8a64a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T02:40:14Z",
+    "match": "itf-m15-santiago-2-2026-re-vs-de-pellegrin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Re in 2",
+    "most_likely_score": "",
+    "p": [
+     0.767349,
+     0.232651
+    ],
+    "players": [
+     "tomas-re",
+     "valentino-de-pellegrin"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2-2026-dias-vs-estevez-r1",
    "state": "tba-locked",
    "sha256": "4ca2b072764b0b998de6788b5818250a6d03e8cb08001679d2ebe71412ac3a48",
@@ -50789,6 +50879,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-soto-neira-vs-gomes-ferreira-r1",
+   "state": "tba-locked",
+   "sha256": "2491fa192b556ddee38ca5c752bc92a36a66701426235f251cdc25e432ff6623",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T02:40:14Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-soto-neira-vs-gomes-ferreira",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gomes Ferreira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.374942,
+     0.625058
+    ],
+    "players": [
+     "agustina-soto-neira",
+     "giulia-gomes-ferreira"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T14:30:00Z",
     "tour": "wta"
    }
   },
