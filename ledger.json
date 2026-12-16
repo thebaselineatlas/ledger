@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1725,
+ "count": 1727,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51603,6 +51603,36 @@
    }
   },
   {
+   "name": "itf-w50-tauranga-2026-wan-i-vs-ivanov-r1",
+   "state": "tba-locked",
+   "sha256": "a1fbb968e6b257531fd2180d94e815c50aeaff32338caad0e9969b26f754f049",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:10:17Z",
+    "match": "itf-w50-tauranga-2026-wan-i-vs-ivanov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wan I in 2",
+    "most_likely_score": "",
+    "p": [
+     0.500004,
+     0.499996
+    ],
+    "players": [
+     "wan-wan-i",
+     "valentina-ivanov"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-tauranga-2026-das-vs-ito-r1",
    "state": "tba-locked",
    "sha256": "cae83476b334a2622739c8f59b46fb74dd135d112ac858be1fba684a2e71d147",
@@ -51629,6 +51659,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-16T23:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-lu-vs-russell-r1",
+   "state": "tba-locked",
+   "sha256": "d3ef227dc1faa205182ca9869709f14d8b6e6b071f91c040eca4d0de0a16c135",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:10:17Z",
+    "match": "itf-w50-tauranga-2026-lu-vs-russell",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jing Lu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.841099,
+     0.158901
+    ],
+    "players": [
+     "jia-jing-lu",
+     "tori-russell"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:00:00Z",
     "tour": "wta"
    }
   },
