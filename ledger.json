@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1727,
+ "count": 1732,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -47134,9 +47134,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-trainauskas-vs-jamji-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4274ed9d087e9c76324f624bafb016fe0e0b9b7f83f283e9369da04b1bfa3311",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -47164,9 +47164,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-trifi-vs-marques-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9bd1e14e72c9b9c448ecf3bb5b6b4d78ae26ed05cd3f862e0b3c239334f2c67a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -49654,9 +49654,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-lekomtseva-vs-yoruk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "79e42ea5e6e208513f1f5fdcd5b44ab166366feefd459e1f4b66e1b6a2f7ada1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -51810,6 +51810,156 @@
     "season": 2026,
     "start_utc": "2026-12-16T23:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-chang-vs-mueller-r1",
+   "state": "tba-locked",
+   "sha256": "51a38f601b16b1081a39e6f58a1898dc53d6b9c907809c7caedf066bb6b93fd2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:40:22Z",
+    "match": "itf-m15-singapore-5-2026-chang-vs-mueller",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.554986,
+     0.445014
+    ],
+    "players": [
+     "alexander-chang",
+     "calvin-mueller"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-gogineni-vs-taguchi-r1",
+   "state": "tba-locked",
+   "sha256": "61644665799fccd11dbd5c473d3363eb3726ca69047a4e89ab734ff069597238",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:40:22Z",
+    "match": "itf-m15-singapore-5-2026-gogineni-vs-taguchi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gogineni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.762858,
+     0.237142
+    ],
+    "players": [
+     "vignesh-gogineni",
+     "taguchi-r"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-lee-vs-host-r1",
+   "state": "tba-locked",
+   "sha256": "cdac11d07d443f01e46844a99ed0f4daa358a03c2dce18b5dcbfd898e8c3f35d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:40:22Z",
+    "match": "itf-m15-singapore-5-2026-lee-vs-host",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kazuma Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.666153,
+     0.333847
+    ],
+    "players": [
+     "karl-kazuma-lee",
+     "ty-host"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-marterer-vs-jeong-r1",
+   "state": "tba-locked",
+   "sha256": "d0f537df295542074b128a89f9e241fad789d703bb2b49476a3701eb803f21a9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:40:22Z",
+    "match": "itf-m15-singapore-5-2026-marterer-vs-jeong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.953079,
+     0.046921
+    ],
+    "players": [
+     "maximilian-marterer",
+     "yeongseok-jeong"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-weber-vs-inui-r1",
+   "state": "tba-locked",
+   "sha256": "5eeb196a30901808c3adef16d6f195f8dfe1229753c8d683dfa77b1448a993d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T13:40:22Z",
+    "match": "itf-m15-singapore-5-2026-weber-vs-inui",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.899855,
+     0.100145
+    ],
+    "players": [
+     "arthur-weber",
+     "yuichiro-inui"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:30:00Z",
+    "tour": "atp"
    }
   }
  ]
