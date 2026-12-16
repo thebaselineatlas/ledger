@@ -657,11 +657,13 @@ e3b7371b7c7da5e0798524ba1934b29aab89b43a3f5f70b0ef3f72fb5778d372  records/itf-m1
 61644665799fccd11dbd5c473d3363eb3726ca69047a4e89ab734ff069597238  records/itf-m15-singapore-5-2026-gogineni-vs-taguchi-r1.json
 d9d230e06dc02df9966f351aee30990a4c220ccdc14eb3d37a4e06c477c9495c  records/itf-m15-singapore-5-2026-host-vs-koizumi-r1.json
 941fd8b4506c04153caccc625260ec1e5c3d21d6d3976ec61ac7fa06ff021ea8  records/itf-m15-singapore-5-2026-jeong-vs-jimenez-r1.json
+cf4374a93ecf6ac05761d436d3662dd4c52aca428efff57cbcf7b8048c99451b  records/itf-m15-singapore-5-2026-karthik-vs-car-r1.json
 490e4b0fc7e3a7f86a95b5bb38f2f7d081dd4bfbe711d61aa893071794c1432b  records/itf-m15-singapore-5-2026-karthik-vs-chan-yeong-r1.json
 cdac11d07d443f01e46844a99ed0f4daa358a03c2dce18b5dcbfd898e8c3f35d  records/itf-m15-singapore-5-2026-lee-vs-host-r1.json
 773d94d4f904d8dcdd08a82cfa44c00eaa416dc11351aba06275af5aa4cdc1fe  records/itf-m15-singapore-5-2026-lee-vs-mueller-r1.json
 fdc98f284eba190ea092e87cde86b826557e6cef6f5abafed71dadf615d1cd01  records/itf-m15-singapore-5-2026-marterer-vs-barki-r1.json
 d0f537df295542074b128a89f9e241fad789d703bb2b49476a3701eb803f21a9  records/itf-m15-singapore-5-2026-marterer-vs-jeong-r1.json
+80a46088dac2bcad006e64ddc9a5f6327a00825885be63c2602edb285b6859cc  records/itf-m15-singapore-5-2026-matsuoka-vs-sasikumar-r1.json
 cf9c2a83843e3fbbe0313ee01fe2688c67f400200ebabe68742ccda0f5393f91  records/itf-m15-singapore-5-2026-nishiwaki-vs-matsuoka-r1.json
 31dc07947619465c1ef04bef24a631c01e3f4bee438bd2957e49cc3cfe451603  records/itf-m15-singapore-5-2026-statham-vs-chang-r1.json
 60775e1d342336f27228668ef96d32358c490b65898fd88fc7a8185ecaad3556  records/itf-m15-singapore-5-2026-suksumrarn-vs-inui-r1.json
@@ -1147,8 +1149,10 @@ e766d7426de80132d43e4d44850efa7085741c8e077f76bbf54e7da4aca34beb  records/itf-w1
 a74e0aaaa683c1771aebbbaaabcd4b0d6b1ea2218c82177a956c9953edead863  records/itf-w15-singapore-5-2026-lim-vs-arakawa-r1.json
 d9f2ef68e2880577c3a5fc5854bb4766c4105ffd3a085d1931835ccc9a5209cf  records/itf-w15-singapore-5-2026-lin-vs-apisah-r1.json
 2a853a1189d339053c9eaa23b79fa85ecc42dfc2c1be84718821c0af959fc067  records/itf-w15-singapore-5-2026-ng-vs-jani-r1.json
+5431d54831f9679c96db5c52cbec1ff7e2cf87c27c6db5b429962e00e6fd5de9  records/itf-w15-singapore-5-2026-ng-vs-yang-r1.json
 283482f8c0f4989f1030db0cd7c3d064fbdb6af3d44ebb287a8ed9e8c728b0e7  records/itf-w15-singapore-5-2026-p-c-vs-sun-r1.json
 f59120d410b5d25ffeca838cf968d792e0cd83ba37017a03a8608381d2e699b5  records/itf-w15-singapore-5-2026-shek-vs-desvignes-r1.json
+c558e512f2db7236edc06022d392fabd8fb55192f5d704e9f44a9b75e080907b  records/itf-w15-singapore-5-2026-uchijima-vs-danilova-r1.json
 f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-rowinska-r1.json
 04261aac13152ed87a815e0cedab4c8603b52f294f09c457de2e44d7ea8385d2  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig-r1.json
 1d34a5dd4e0bf3f437005ae8559871aff2709c42d6c786b2fa0f28329d713dbc  records/itf-w35-boca-raton-fl-4-2026-chang-vs-djoubri-r1.json
@@ -1516,6 +1520,7 @@ a43a58f85deaff255f8ce98e90fd21b83eb0e4f21a75dc60286cfc0fb6b93ae0  records/nontha
 0147b4fdd8d98f6e9efc36bb96eaa8257d77d26049f3f8c22b78cc053d12ae16  records/nonthaburi-4-challenger-2026-kent-trotter-vs-demin-r16-r1.json
 e8f135e9f2cf6fc3f04e0a20a695f30fe7922a1aec8ed1382b213e502891ff16  records/nonthaburi-4-challenger-2026-kent-trotter-vs-vales-r32-r1.json
 7fd12a5fde000eec0d5c296d262b76ef6146100a5b600f53da1552e42407fd26  records/nonthaburi-4-challenger-2026-malaszszak-vs-sharipov-r32-r1.json
+2440ac6daeae4e1cc354b27a243868015238ebeacc231b3b4e7c719c5c5ac209  records/nonthaburi-4-challenger-2026-matsuoka-vs-purcell-r16-r1.json
 b8d71df932195daaf5c5c4b1b392e6ccb3f897d42c8a7c587a990ea7cf58acc8  records/nonthaburi-4-challenger-2026-milic-vs-bouzige-r32-r1.json
 b5ee2d501512a0bb83e6ab97f762fa66f9049fcb64601650c9639b4f88a5f7f0  records/nonthaburi-4-challenger-2026-purcell-vs-prihodko-r32-r1.json
 005b4cfb61485af7109aec9f085fb6e7e90bf3a6c9f47644afbae3bee3048e44  records/nonthaburi-4-challenger-2026-singh-vs-strombachs-r32-r1.json

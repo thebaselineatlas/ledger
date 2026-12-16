@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1741,
+ "count": 1746,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51243,6 +51243,36 @@
    }
   },
   {
+   "name": "nonthaburi-4-challenger-2026-matsuoka-vs-purcell-r16-r1",
+   "state": "tba-locked",
+   "sha256": "2440ac6daeae4e1cc354b27a243868015238ebeacc231b3b4e7c719c5c5ac209",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:10:17Z",
+    "match": "nonthaburi-4-challenger-2026-matsuoka-vs-purcell-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Purcell in 2",
+    "most_likely_score": "",
+    "p": [
+     0.27876,
+     0.72124
+    ],
+    "players": [
+     "hayato-matsuoka",
+     "max-purcell"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-tauranga-2026-becroft-vs-storch-r1",
    "state": "tba-locked",
    "sha256": "e7c9b54d498361ed1463e25c21b910a56f7236968a020e13896ee9c58c8862d1",
@@ -52053,6 +52083,66 @@
    }
   },
   {
+   "name": "itf-w15-singapore-5-2026-ng-vs-yang-r1",
+   "state": "tba-locked",
+   "sha256": "5431d54831f9679c96db5c52cbec1ff7e2cf87c27c6db5b429962e00e6fd5de9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:10:17Z",
+    "match": "itf-w15-singapore-5-2026-ng-vs-yang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yi Yang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.121488,
+     0.878512
+    ],
+    "players": [
+     "kai-ning-chanya-ng",
+     "ya-yi-yang"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-uchijima-vs-danilova-r1",
+   "state": "tba-locked",
+   "sha256": "c558e512f2db7236edc06022d392fabd8fb55192f5d704e9f44a9b75e080907b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:10:17Z",
+    "match": "itf-w15-singapore-5-2026-uchijima-vs-danilova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Uchijima in 2",
+    "most_likely_score": "",
+    "p": [
+     0.953936,
+     0.046064
+    ],
+    "players": [
+     "maiko-uchijima",
+     "olga-danilova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-singapore-5-2026-chang-vs-mueller-r1",
    "state": "tba-locked",
    "sha256": "51a38f601b16b1081a39e6f58a1898dc53d6b9c907809c7caedf066bb6b93fd2",
@@ -52229,6 +52319,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-karthik-vs-car-r1",
+   "state": "tba-locked",
+   "sha256": "cf4374a93ecf6ac05761d436d3662dd4c52aca428efff57cbcf7b8048c99451b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:10:17Z",
+    "match": "itf-m15-singapore-5-2026-karthik-vs-car",
+    "model": "v1.1-2026-12",
+    "most_likely": "Car in 2",
+    "most_likely_score": "",
+    "p": [
+     0.477078,
+     0.522922
+    ],
+    "players": [
+     "pranav-karthik",
+     "hugo-car"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-matsuoka-vs-sasikumar-r1",
+   "state": "tba-locked",
+   "sha256": "80a46088dac2bcad006e64ddc9a5f6327a00825885be63c2602edb285b6859cc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T16:10:17Z",
+    "match": "itf-m15-singapore-5-2026-matsuoka-vs-sasikumar",
+    "model": "v1.1-2026-12",
+    "most_likely": "M. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.448897,
+     0.551103
+    ],
+    "players": [
+     "shu-matsuoka",
+     "sasikumar-m"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T04:00:00Z",
     "tour": "atp"
    }
   }
