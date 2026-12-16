@@ -48844,9 +48844,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-chan-hong-vs-sharipov-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "38cd0e368e709a49527fcf1708083a09223721e517476e96da1b9e25f22c65c8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -48874,9 +48874,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-kent-trotter-vs-demin-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0147b4fdd8d98f6e9efc36bb96eaa8257d77d26049f3f8c22b78cc053d12ae16",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
