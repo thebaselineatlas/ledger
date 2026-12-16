@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1757,
+ "count": 1761,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -46684,9 +46684,9 @@
   },
   {
    "name": "limoges-2026-pigato-vs-boulard-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a6b7fd2bd05b0f1514e58ddae132d424a4bd76eb09cab20aeae5f2bfae61790d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -52560,6 +52560,126 @@
     "season": 2026,
     "start_utc": "2026-12-17T04:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-krastenova-vs-babel-r1",
+   "state": "tba-locked",
+   "sha256": "a10e92901f873472107b12ae8ac836ae63038aa05d9e0488c3d5d9e07063c082",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T20:10:23Z",
+    "match": "itf-w15-antalya-12-2026-krastenova-vs-babel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Babel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.235936,
+     0.764064
+    ],
+    "players": [
+     "galena-krastenova",
+     "oceane-babel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-popa-vs-cirpanli-r1",
+   "state": "tba-locked",
+   "sha256": "8cdbcd688e8f1f8ae9045e85fddc4ac7bc5e3d9c39de1c962a4878dd8b0d27bb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T20:10:23Z",
+    "match": "itf-w15-antalya-12-2026-popa-vs-cirpanli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sara Popa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.967873,
+     0.032127
+    ],
+    "players": [
+     "maria-sara-popa",
+     "defne-cirpanli"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-szabo-vs-agureeva-r1",
+   "state": "tba-locked",
+   "sha256": "abdc3667ee74a12955beccf25df2e378fac47a9096f56c5fabb4873e17319b70",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T20:10:23Z",
+    "match": "itf-w15-antalya-12-2026-szabo-vs-agureeva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Szabo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.666801,
+     0.333199
+    ],
+    "players": [
+     "briana-szabo",
+     "ekaterina-agureeva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-kartseva-vs-boehner-r1",
+   "state": "tba-locked",
+   "sha256": "8226c355ce15a915446a72355cf592b80860fee5d43644a6526708e787d8cc28",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T20:10:23Z",
+    "match": "itf-w15-antalya-12-2026-kartseva-vs-boehner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kartseva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.522661,
+     0.477339
+    ],
+    "players": [
+     "anna-kartseva",
+     "laura-boehner"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T08:00:00Z",
+    "tour": "wta"
    }
   },
   {
