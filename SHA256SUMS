@@ -765,6 +765,7 @@ a8a2805b5726dd686bd153fede9e56b79a1014f0697c706ee1928676d30c7d57  records/itf-m2
 a46c8be440b92d31f1e436fa88c873a250d1fb46f59720a54f3ced1ccd8a4139  records/itf-m25-monastir-8-2026-sahtali-vs-rahmani-r1.json
 07906a0fca7ed4636e29f904622f3803f5451457fcfd5b1bff73f278b8111ff5  records/itf-m25-monastir-9-2026-ambarzumjan-vs-potenza-r1.json
 e2a0426d7962716fbc13b60fe56e0ce3b843abde279883eca7320b9257209635  records/itf-m25-monastir-9-2026-bouchelaghem-vs-hamza-reguig-r1.json
+92bbd7f3b0632446dc66ef2556627864901ee2c102f56a20773af06c6fc8d655  records/itf-m25-monastir-9-2026-de-felipe-garcia-vs-bertrand-r1.json
 066a3d70635ed40f3617ed3f10b45e8d757d073f24bc392f935e7f3ae2370fdf  records/itf-m25-monastir-9-2026-doig-vs-d-agostino-r1.json
 23841f3869c506c61627fdac200cf7287a31e3b73caff517925df355227a2b2c  records/itf-m25-monastir-9-2026-echeverria-vs-nurlanuly-r1.json
 10957bad306ebbbd1a44d00abc5307243498c04ee74b6f176e70808c81a9beb3  records/itf-m25-monastir-9-2026-frydrych-vs-antoni-r1.json
@@ -772,7 +773,9 @@ e2a0426d7962716fbc13b60fe56e0ce3b843abde279883eca7320b9257209635  records/itf-m2
 c4616406c88e46b0d1dbf41ef76030ce2aa7fd4bfd305bf92893a394afc2db86  records/itf-m25-monastir-9-2026-jamji-vs-carboni-r1.json
 9dda9d46cdb9f34f605b4fa05a155ff6fd5fe87ec59f03de7e35e423aa92e7fd  records/itf-m25-monastir-9-2026-lagutin-vs-brancatelli-r1.json
 b0d3bf3873eba5f2de41bbd28f50009423ecb05d88d96f212b531338767c3335  records/itf-m25-monastir-9-2026-lagutin-vs-elamin-r1.json
+60ca5122d3b509557dbd93f2a55a2898738a7a7c9f2c7c5fb569cb13c7c2ca40  records/itf-m25-monastir-9-2026-marques-vs-ovcharenko-r1.json
 b4a9e12b36385cc42b0b93e96e204c4cff3bf477d06f146cc36d36728b7d3da3  records/itf-m25-monastir-9-2026-matas-ortega-vs-domingos-r1.json
+0924fc63842371da0a763fee3de907c136d6cb685765dc7405e7097f3863c1e7  records/itf-m25-monastir-9-2026-matas-ortega-vs-potenza-r1.json
 48f39bed635f4fdaee389b4aa67cceb294daf5933f4244428feab6c61f8c4b6b  records/itf-m25-monastir-9-2026-nurlanuly-vs-antoni-r1.json
 2b2f858a3fe300122763ab821dccd601dd93899bfb392b666f8e547e715c6177  records/itf-m25-monastir-9-2026-rahmani-vs-d-agostino-r1.json
 052b0b617e649a5ee72f84ae3e46ce8a90cbfb3b68e916292f9fca2bcb38f51f  records/itf-m25-monastir-9-2026-rahmani-vs-radu-r1.json
@@ -1146,11 +1149,14 @@ eff68bd940fe4964b4ecc37380e2b589d2a1ef336d5b408eb7c2fb2389b225dd  records/itf-w1
 588f0dfca1e491f1488f0854f9d388e6684b60d1ee2e986c5197602f822ed26f  records/itf-w15-monastir-36-2026-bertacchi-vs-villet-r1.json
 a062fddbbf696e6bcb2fdd297f642e51aace33d77a172eb86dc0bbe387253c96  records/itf-w15-monastir-36-2026-boussaffir-vs-pieroni-r1.json
 e89243f67601095fe173e4f8d8883809589fa09cdbfb0d1b75fa0752a4fc5090  records/itf-w15-monastir-36-2026-ezzat-vs-ivanovic-r1.json
+986cc6dd6d228807121be20e6de0112ea370ad42f829eba68b150f8ecce172d7  records/itf-w15-monastir-36-2026-kujovic-vs-mansouri-r1.json
+87ddf85c73572ca8a51e1f21f4184de0898deda6ad50121664fcfd88d5cb9496  records/itf-w15-monastir-36-2026-luciano-vs-andrienko-r1.json
 347925a2e28bac1fd9fb050fe9b59b8801eb1a213f3a7652bc8dca9918dd1162  records/itf-w15-monastir-36-2026-milic-vs-sakellaridi-r1.json
 247911887bd55d56d33b2fba1e06f68a1c659280db61c168cc0d3e25171959d8  records/itf-w15-monastir-36-2026-paoletti-vs-husar-r1.json
 cc1820e9f28e2410dcdfc154512c5be55c7e76452996999fa9b08f6636e68f60  records/itf-w15-monastir-36-2026-paoletti-vs-pawelska-r1.json
 b7466edb571872a415e4e57338641b91c4d51e3abfbe43627961947113cb669a  records/itf-w15-monastir-36-2026-pawelska-vs-pascual-montalvo-r1.json
 8225a89f312abf0098ea9f72feadaabef20788bdfc3e3db39e6221abce1db9c8  records/itf-w15-monastir-36-2026-rodriguez-vs-mansouri-r1.json
+d444b0e130c579b0b3e0b29b94b0c3305df88d53ca804ad4124ae684dccaf1fe  records/itf-w15-monastir-36-2026-ruoxi-vs-lukosiute-r1.json
 ea9b7347d70bf955fbfdccea660c4eef2a84ddc992c1727a5fa3c1ca7c480848  records/itf-w15-monastir-36-2026-sahnoun-vs-gasparini-r1.json
 b10e4b309a579926108682bc8166fff56e10fede677eb0388d6671f9b84e03ca  records/itf-w15-monastir-36-2026-shaikh-vs-boussaffir-r1.json
 551194975c146d0ad7ccfe91839023fdf2a400f7562a6faf392bf02de8280779  records/itf-w15-monastir-36-2026-shaikh-vs-hays-r1.json

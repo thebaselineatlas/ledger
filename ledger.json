@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1779,
+ "count": 1785,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51483,6 +51483,36 @@
    }
   },
   {
+   "name": "itf-m25-monastir-9-2026-de-felipe-garcia-vs-bertrand-r1",
+   "state": "tba-locked",
+   "sha256": "92bbd7f3b0632446dc66ef2556627864901ee2c102f56a20773af06c6fc8d655",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:10:52Z",
+    "match": "itf-m25-monastir-9-2026-de-felipe-garcia-vs-bertrand",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bertrand in 2",
+    "most_likely_score": "",
+    "p": [
+     0.067985,
+     0.932015
+    ],
+    "players": [
+     "samuel-de-felipe-garcia",
+     "robin-bertrand"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-lima-2026-albuquerque-dietrich-vs-monges-r1",
    "state": "tba-graded",
    "sha256": "3ad3ae29bef55094da73fec46cf2283dad1ffe691f5fa562a3eeb500f265aca3",
@@ -52743,6 +52773,36 @@
    }
   },
   {
+   "name": "itf-m25-monastir-9-2026-marques-vs-ovcharenko-r1",
+   "state": "tba-locked",
+   "sha256": "60ca5122d3b509557dbd93f2a55a2898738a7a7c9f2c7c5fb569cb13c7c2ca40",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:10:52Z",
+    "match": "itf-m25-monastir-9-2026-marques-vs-ovcharenko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ovcharenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.123996,
+     0.876004
+    ],
+    "players": [
+     "diogo-marques",
+     "oleksandr-ovcharenko"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-12-2026-krastenova-vs-babel-r1",
    "state": "tba-locked",
    "sha256": "a10e92901f873472107b12ae8ac836ae63038aa05d9e0488c3d5d9e07063c082",
@@ -52979,6 +53039,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-17T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-matas-ortega-vs-potenza-r1",
+   "state": "tba-locked",
+   "sha256": "0924fc63842371da0a763fee3de907c136d6cb685765dc7405e7097f3863c1e7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:10:52Z",
+    "match": "itf-m25-monastir-9-2026-matas-ortega-vs-potenza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Potenza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.059804,
+     0.940196
+    ],
+    "players": [
+     "xavi-matas-ortega",
+     "luca-potenza"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:00:00Z",
     "tour": "atp"
    }
   },
@@ -53279,6 +53369,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-kujovic-vs-mansouri-r1",
+   "state": "tba-locked",
+   "sha256": "986cc6dd6d228807121be20e6de0112ea370ad42f829eba68b150f8ecce172d7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:10:52Z",
+    "match": "itf-w15-monastir-36-2026-kujovic-vs-mansouri",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mansouri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.271294,
+     0.728706
+    ],
+    "players": [
+     "katarina-kujovic",
+     "yasmine-mansouri"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-luciano-vs-andrienko-r1",
+   "state": "tba-locked",
+   "sha256": "87ddf85c73572ca8a51e1f21f4184de0898deda6ad50121664fcfd88d5cb9496",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:10:52Z",
+    "match": "itf-w15-monastir-36-2026-luciano-vs-andrienko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Andrienko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.368859,
+     0.631141
+    ],
+    "players": [
+     "lavinia-luciano",
+     "maria-andrienko"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-ruoxi-vs-lukosiute-r1",
+   "state": "tba-locked",
+   "sha256": "d444b0e130c579b0b3e0b29b94b0c3305df88d53ca804ad4124ae684dccaf1fe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:10:52Z",
+    "match": "itf-w15-monastir-36-2026-ruoxi-vs-lukosiute",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lukosiute in 2",
+    "most_likely_score": "",
+    "p": [
+     0.237017,
+     0.762983
+    ],
+    "players": [
+     "ma-ruoxi",
+     "andre-lukosiute"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:00:00Z",
     "tour": "wta"
    }
   },
