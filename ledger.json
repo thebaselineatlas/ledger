@@ -44824,9 +44824,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-gale-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a50c4c748ff893eeb73b7d1cf6d249606815cc41b05e7c5599ef87df7d9ab947",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -46564,9 +46564,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-stevens-vs-simes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f7de7042ff51432fc041953157e9f8d1602a94afa70723ec5b750fba8350b003",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
