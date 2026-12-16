@@ -47044,9 +47044,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-chepelev-vs-fernandez-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "eb987291f5d8e677538d352f9cb92af595ca31c6a59fbf18a67475c4abfdfdbc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -49954,9 +49954,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-claverie-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8cf5c0d98f8578c45e2199609ab3cd89e59452a23030ce2c76e4842ad39b5cc6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
