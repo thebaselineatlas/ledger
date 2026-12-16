@@ -44614,9 +44614,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-milburn-vs-loutit-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "02223c405194ab2f1670f292c75f565c156ba7ce9e83b315b50f6eaa381bab2b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -44644,9 +44644,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-shearer-vs-brown-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b53745ad27814f58a39928e4dab4fdd3d4f990e58e4ffe7422bf3b5e23a34f42",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -44884,9 +44884,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-mio-vs-mckenzie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "58d24a504c5b445fbb0dda382c6c37b83a9ecd00b6c544da60e1791e220de2ac",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -49294,9 +49294,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-jeong-vs-jimenez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "941fd8b4506c04153caccc625260ec1e5c3d21d6d3976ec61ac7fa06ff021ea8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
