@@ -47404,9 +47404,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-cox-vs-dlimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "be1b06b8265f733a9b28459de725c688e185d1f714acbeefa5f38f54b2154d05",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -47764,9 +47764,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-herazo-gonzalez-vs-efremova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c3e99abfa3ae325b5498de2a1320d0d1264eaf47430be3960373bc660b91a1b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -48724,9 +48724,9 @@
   },
   {
    "name": "itf-m25-lima-2026-connel-vs-sanchez-rojas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "31d6874a9158c1bca8a34544bf4c24f0f3baae381c3e07a4c4c2c39460c39510",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
