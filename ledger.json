@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1788,
+ "count": 1789,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -53579,6 +53579,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-coppez-vs-lekomtseva-r1",
+   "state": "tba-locked",
+   "sha256": "4b58555b3b6cca41d54e074a3ddab8f52cb82f55cf8fb50ca5c2216d0174bf33",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T23:10:16Z",
+    "match": "itf-w15-antalya-12-2026-coppez-vs-lekomtseva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Coppez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.602992,
+     0.397008
+    ],
+    "players": [
+     "kaat-coppez",
+     "ustiniya-lekomtseva"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T11:00:00Z",
     "tour": "wta"
    }
   },
