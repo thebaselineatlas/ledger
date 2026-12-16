@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1698,
+ "count": 1702,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -48753,6 +48753,36 @@
    }
   },
   {
+   "name": "itf-m25-lima-2026-rico-arias-vs-lopez-r1",
+   "state": "tba-locked",
+   "sha256": "d71fd93a0b81f99cc9b44664aaf8ce2a4b26710637bf5cf777ee83f451c0efcc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T03:10:15Z",
+    "match": "itf-m25-lima-2026-rico-arias-vs-lopez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lopez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.064071,
+     0.935929
+    ],
+    "players": [
+     "nicolas-esteban-rico-arias",
+     "noah-lopez"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-chan-hong-vs-sharipov-r16-r1",
    "state": "tba-locked",
    "sha256": "38cd0e368e709a49527fcf1708083a09223721e517476e96da1b9e25f22c65c8",
@@ -50939,6 +50969,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-albuquerque-dietrich-vs-monges-r1",
+   "state": "tba-locked",
+   "sha256": "3ad3ae29bef55094da73fec46cf2283dad1ffe691f5fa562a3eeb500f265aca3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T03:10:15Z",
+    "match": "itf-m25-lima-2026-albuquerque-dietrich-vs-monges",
+    "model": "v1.1-2026-12",
+    "most_likely": "Monges in 2",
+    "most_likely_score": "",
+    "p": [
+     0.463202,
+     0.536798
+    ],
+    "players": [
+     "albuquerque-dietrich-p",
+     "sergio-monges"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-bocchi-vs-alvarado-berrospi-r1",
+   "state": "tba-locked",
+   "sha256": "9683711a7a903ff8e068d0faf1fce8244cdd5d44c078179e130910adec382176",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T03:10:15Z",
+    "match": "itf-m25-lima-2026-bocchi-vs-alvarado-berrospi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bocchi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.892986,
+     0.107014
+    ],
+    "players": [
+     "lorenzo-bocchi",
+     "alberto-odiseo-alvarado-berrospi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-giangrasso-vs-pesino-r1",
+   "state": "tba-locked",
+   "sha256": "98757dc13b878833afce60d7ef13f10cd1cd42ad1b1100125e27ebaa1ab3ea26",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T03:10:15Z",
+    "match": "itf-m25-lima-2026-giangrasso-vs-pesino",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pesino in 2",
+    "most_likely_score": "",
+    "p": [
+     0.256306,
+     0.743694
+    ],
+    "players": [
+     "tomas-giangrasso",
+     "santiago-pesino"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T15:00:00Z",
     "tour": "atp"
    }
   }
