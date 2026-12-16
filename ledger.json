@@ -49924,9 +49924,9 @@
   },
   {
    "name": "limoges-2026-smith-vs-valdmannova-r32-2-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "28098e562ea709b657ec3b0f9fdd7b38ca9528069fdb03c283ba0cf7172abf1e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
