@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1752,
+ "count": 1757,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -48214,9 +48214,9 @@
   },
   {
    "name": "blumenau-challenger-2026-martinez-vs-ribero-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1e274dc68db4e8a8dfaa8fd7991dd1b94e68d11513f77466558800d3553b20b3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -50404,9 +50404,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-da-silva-vs-emanuel-ambrogi-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "58c24c39f9716ba7c60c83529039ce04168b825c7a3e87e905bbcca60c367f77",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -52559,6 +52559,156 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-bellifemine-vs-mir-anglada-r1",
+   "state": "tba-locked",
+   "sha256": "ba7635705bda38c0c559870af37f0dd9b5c4f51269fc13d17f26bf2185fd6a92",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T18:40:22Z",
+    "match": "itf-m15-antalya-12-2026-bellifemine-vs-mir-anglada",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bellifemine in 2",
+    "most_likely_score": "",
+    "p": [
+     0.899984,
+     0.100016
+    ],
+    "players": [
+     "alessandro-bellifemine",
+     "lluc-mir-anglada"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-belozertsev-vs-macchione-r1",
+   "state": "tba-locked",
+   "sha256": "a07db129a34d45cd34496fc6a57ab78d219418cc205d96913c15428391ceac1f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T18:40:22Z",
+    "match": "itf-m15-antalya-12-2026-belozertsev-vs-macchione",
+    "model": "v1.1-2026-12",
+    "most_likely": "Belozertsev in 2",
+    "most_likely_score": "",
+    "p": [
+     0.915814,
+     0.084186
+    ],
+    "players": [
+     "nikita-belozertsev",
+     "simone-macchione"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-marigliano-vs-spinolo-r1",
+   "state": "tba-locked",
+   "sha256": "32dceca437657c710591fbd8c14935d17f9c9e62595e4545ecd684bfb949d8c8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T18:40:22Z",
+    "match": "itf-m15-antalya-12-2026-marigliano-vs-spinolo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Spinolo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.491558,
+     0.508442
+    ],
+    "players": [
+     "antonio-marigliano",
+     "romeo-spinolo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-miletich-vs-rosenkranz-konig-r1",
+   "state": "tba-locked",
+   "sha256": "02bf2719d2d9924b31665b3e2c8490ec832604d6c00810a08d627103da4e9837",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T18:40:22Z",
+    "match": "itf-m15-antalya-12-2026-miletich-vs-rosenkranz-konig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.904523,
+     0.095477
+    ],
+    "players": [
+     "iannis-miletich",
+     "rosenkranz-konig-t"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-pennaforti-vs-gschiel-r1",
+   "state": "tba-locked",
+   "sha256": "9a3535392a49ad84dbea4115d6e46f3672345ff52d5d1e9ae54b41abd4771de8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T18:40:22Z",
+    "match": "itf-m15-antalya-12-2026-pennaforti-vs-gschiel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pennaforti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.911682,
+     0.088318
+    ],
+    "players": [
+     "gabriele-pennaforti",
+     "alexander-gschiel"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T06:30:00Z",
     "tour": "atp"
    }
   }
