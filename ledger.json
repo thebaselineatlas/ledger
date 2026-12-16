@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1732,
+ "count": 1736,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51813,6 +51813,96 @@
    }
   },
   {
+   "name": "itf-w15-singapore-5-2026-arakawa-vs-shao-r1",
+   "state": "tba-locked",
+   "sha256": "6a3cb4ed81575a8992959dd0405efc860329c124dd952be1d16d645ab0f7ad78",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T14:40:58Z",
+    "match": "itf-w15-singapore-5-2026-arakawa-vs-shao",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shao in 2",
+    "most_likely_score": "",
+    "p": [
+     0.259998,
+     0.740002
+    ],
+    "players": [
+     "haruna-arakawa",
+     "yushan-shao"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-shek-vs-desvignes-r1",
+   "state": "tba-locked",
+   "sha256": "f59120d410b5d25ffeca838cf968d792e0cd83ba37017a03a8608381d2e699b5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T14:40:58Z",
+    "match": "itf-w15-singapore-5-2026-shek-vs-desvignes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ying Shek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.703566,
+     0.296434
+    ],
+    "players": [
+     "cheuk-ying-shek",
+     "eva-marie-desvignes"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-hong-vs-sun-r1",
+   "state": "tba-locked",
+   "sha256": "e766d7426de80132d43e4d44850efa7085741c8e077f76bbf54e7da4aca34beb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T14:40:58Z",
+    "match": "itf-w15-singapore-5-2026-hong-vs-sun",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sun in 2",
+    "most_likely_score": "",
+    "p": [
+     0.448971,
+     0.551029
+    ],
+    "players": [
+     "yeri-hong",
+     "yingqun-sun"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T02:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-singapore-5-2026-chang-vs-mueller-r1",
    "state": "tba-locked",
    "sha256": "51a38f601b16b1081a39e6f58a1898dc53d6b9c907809c7caedf066bb6b93fd2",
@@ -51959,6 +52049,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-bailly-vs-abd-hazli-r1",
+   "state": "tba-locked",
+   "sha256": "8e2c31e2fded4dd6ae50539d3397fc5318a14e09afb467d49402701c02e2e8e1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T14:40:58Z",
+    "match": "itf-m15-singapore-5-2026-bailly-vs-abd-hazli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yves Bailly in 2",
+    "most_likely_score": "",
+    "p": [
+     0.878076,
+     0.121924
+    ],
+    "players": [
+     "pierre-yves-bailly",
+     "imran-daniel-abd-hazli"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T02:30:00Z",
     "tour": "atp"
    }
   }

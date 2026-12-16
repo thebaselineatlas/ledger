@@ -649,6 +649,7 @@ a028ed6d2a2ddecc41abcbd0ccce38af792acf7224c05f95150acd061f745a56  records/itf-m1
 ac0248807a4f3512be869fb0a11c1ec9ea2feb44874b8f89955d47722f50345f  records/itf-m15-sharm-elsheikh-21-2026-zakaria-vs-werblinski-r1.json
 b27ede67a6042c1af1a6c3a0367ba02721ec9cc66fc7a9a4dcf547dcfe9c83ba  records/itf-m15-singapore-5-2026-abd-hazli-vs-vishenchuk-vishenko-r1.json
 2a0fea97583afecb3f9986fbc269e7bedbd8a5ec2e2a07dc8554d9db5266908b  records/itf-m15-singapore-5-2026-alam-vs-sasikumar-r1.json
+8e2c31e2fded4dd6ae50539d3397fc5318a14e09afb467d49402701c02e2e8e1  records/itf-m15-singapore-5-2026-bailly-vs-abd-hazli-r1.json
 f411e79d66d011caa019039460f1dc2cef9bc06f600bac3d9e943465688d62c2  records/itf-m15-singapore-5-2026-bailly-vs-wong-r1.json
 9a203e1ea6bf155c1f5240ab91f656bd202af4897d49d7d249c6cc4b52c0d88b  records/itf-m15-singapore-5-2026-car-vs-funk-r1.json
 51a38f601b16b1081a39e6f58a1898dc53d6b9c907809c7caedf066bb6b93fd2  records/itf-m15-singapore-5-2026-chang-vs-mueller-r1.json
@@ -1135,11 +1136,14 @@ a79573b9991c48d56bfcbc980cfaf0f812eba11d417e134246e447a55530862d  records/itf-w1
 840ce232057ddea014727a7d2d333febba7a9dd2542d9495952e3e904d6ae6c4  records/itf-w15-sharm-elsheikh-22-2026-terentyeva-vs-perapekhina-r1.json
 a0b15ab5e3a6ad75aa215791cc1ac608c04bc2e2dc4c2f6378196e1d18331024  records/itf-w15-sharm-elsheikh-22-2026-zelinskaya-vs-visscher-r1.json
 6a92a79a7199823c33b2f250a2cc7a0d208024315e172ef103f357184d1dce03  records/itf-w15-singapore-5-2026-aikawa-vs-messerli-r1.json
+6a3cb4ed81575a8992959dd0405efc860329c124dd952be1d16d645ab0f7ad78  records/itf-w15-singapore-5-2026-arakawa-vs-shao-r1.json
 87ef42a8a1871c52cabb2aefabef1ede087ef88fa627525c5aef909c7815f52a  records/itf-w15-singapore-5-2026-easwaramurthi-vs-yang-r1.json
+e766d7426de80132d43e4d44850efa7085741c8e077f76bbf54e7da4aca34beb  records/itf-w15-singapore-5-2026-hong-vs-sun-r1.json
 205b2c1c89c2bef11fdbca326047d00d4d4231f9196f4d8faf0f65a1d1398511  records/itf-w15-singapore-5-2026-krywoj-vs-apisah-r1.json
 a74e0aaaa683c1771aebbbaaabcd4b0d6b1ea2218c82177a956c9953edead863  records/itf-w15-singapore-5-2026-lim-vs-arakawa-r1.json
 2a853a1189d339053c9eaa23b79fa85ecc42dfc2c1be84718821c0af959fc067  records/itf-w15-singapore-5-2026-ng-vs-jani-r1.json
 283482f8c0f4989f1030db0cd7c3d064fbdb6af3d44ebb287a8ed9e8c728b0e7  records/itf-w15-singapore-5-2026-p-c-vs-sun-r1.json
+f59120d410b5d25ffeca838cf968d792e0cd83ba37017a03a8608381d2e699b5  records/itf-w15-singapore-5-2026-shek-vs-desvignes-r1.json
 f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-rowinska-r1.json
 04261aac13152ed87a815e0cedab4c8603b52f294f09c457de2e44d7ea8385d2  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig-r1.json
 1d34a5dd4e0bf3f437005ae8559871aff2709c42d6c786b2fa0f28329d713dbc  records/itf-w35-boca-raton-fl-4-2026-chang-vs-djoubri-r1.json
