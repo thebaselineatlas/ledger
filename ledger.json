@@ -47284,9 +47284,9 @@
   },
   {
    "name": "guanzate-challenger-2026-martin-vs-colombo-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4572fe2706a9aede5c72bbfc296a67ca5f53b810efd44ad16c7eda289c3d3c12",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -51214,9 +51214,9 @@
   },
   {
    "name": "guanzate-challenger-2026-rossi-vs-ghibaudo-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5900143d5755de3c51ea860782e97cbedb8dbfe9a7a85d0dc0f065ea4ad64863",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
