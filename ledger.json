@@ -47464,9 +47464,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-figl-vs-angeloni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a3e6c19bc74ce7a08b1be2ff03214baf73cfce17a64351b72c4e3a35a331ba8f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -47524,9 +47524,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-markovski-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a1b5afbca001b0ed1193bfba53f9b17ed8fbabd4fbd8e162d6840f46f4894634",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -48754,9 +48754,9 @@
   },
   {
    "name": "itf-m25-lima-2026-crivellaro-vs-rubini-garcia-belaunde-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "970860a76fd6b067fbb54c9cf9dbde46724001ce0112c3a6d272b4073eccc23e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -50914,9 +50914,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-alujas-vs-rocha-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "114c704bd72bbc77033aa84d29d4399eb7da2dbe7390f7441fc484eaea7c2f27",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -51424,9 +51424,9 @@
   },
   {
    "name": "itf-m25-lima-2026-albuquerque-dietrich-vs-monges-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3ad3ae29bef55094da73fec46cf2283dad1ffe691f5fa562a3eeb500f265aca3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
