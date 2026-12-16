@@ -49984,9 +49984,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-frydrych-vs-antoni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "10957bad306ebbbd1a44d00abc5307243498c04ee74b6f176e70808c81a9beb3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -50014,9 +50014,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-lagutin-vs-brancatelli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9dda9d46cdb9f34f605b4fa05a155ff6fd5fe87ec59f03de7e35e423aa92e7fd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -50164,9 +50164,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-dugardin-vs-berkieta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8d8df440897446e052ad2a610388e17103be20829c0b59ce547fc66c36b0e330",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -50254,9 +50254,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-jones-vs-rohseano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3d8bd2de4e58484776e96ee323a33638b3264c1945e39e43ea0820039f99610",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -50284,9 +50284,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-peniston-vs-herrmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6dc818247ee20cac454a6473355a610e4557be3be00b58c950a3c52a6833352a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
