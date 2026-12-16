@@ -46594,9 +46594,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-sviglerova-vs-argyrokastriti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab98d3b6b48839c9aa60ab84c68643fdc965edba026a9dfbda5010b191f5fdb3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -49624,9 +49624,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-ivanova-vs-balan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff27c2515530ae7a917afb591d59bb82988474d26b8b001fce162c75185c4e31",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -50344,9 +50344,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-kukasian-vs-livet-novkirichka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8577792d2e61d231ee5a3baf360c114650692f460b5bd9304a9bb06f1c654e7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -50374,9 +50374,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-smiej-vs-makhlouf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2a961ffa62077960c58f695c7e71b9e0996512045c2c20a8164462532229d556",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -50524,9 +50524,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-pawelska-vs-pascual-montalvo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b7466edb571872a415e4e57338641b91c4d51e3abfbe43627961947113cb669a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50554,9 +50554,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-vosloo-vs-kujovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aceeac6b054020631a97ee8bb352bdc5084348fa75014cc807f3ef326389d575",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50614,9 +50614,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-ezzat-vs-ivanovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e89243f67601095fe173e4f8d8883809589fa09cdbfb0d1b75fa0752a4fc5090",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
