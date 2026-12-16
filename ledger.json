@@ -47344,9 +47344,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-echeverria-vs-nurlanuly-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "23841f3869c506c61627fdac200cf7287a31e3b73caff517925df355227a2b2c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -50224,9 +50224,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-hooper-vs-picard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "77d912df70bda1f653f2e5d5772d8d3dc0418b58a681813a27708b50aaed61df",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -50314,9 +50314,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-tepmahc-vs-nortey-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a09fd3efa7908850d942e290b47a334c94e9ef6694f1a6aab88b7238c13c6657",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -50464,9 +50464,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-artemeva-vs-lukosiute-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5a0efc1041c27b5b004dc987ea788cd12958c5383b3eeb82389779989f90ed72",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -50494,9 +50494,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-boussaffir-vs-pieroni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a062fddbbf696e6bcb2fdd297f642e51aace33d77a172eb86dc0bbe387253c96",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
