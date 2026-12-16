@@ -45574,9 +45574,9 @@
   },
   {
    "name": "guanzate-challenger-2026-travaglia-vs-miyoshi-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "64929cc5cf7e6c2a11db3322e39476d037f163b19d6cd45650545d583da24bbe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -49714,9 +49714,9 @@
   },
   {
    "name": "guanzate-challenger-2026-debru-vs-bobichon-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9c6c74a28d23060ef00a4bdc2048eba2a27246fba71c5f25b2439291dceda52a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
