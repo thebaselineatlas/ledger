@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1714,
+ "count": 1717,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51243,6 +51243,66 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-becroft-vs-storch-r1",
+   "state": "tba-locked",
+   "sha256": "e7c9b54d498361ed1463e25c21b910a56f7236968a020e13896ee9c58c8862d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T09:10:17Z",
+    "match": "itf-m25-tauranga-2026-becroft-vs-storch",
+    "model": "v1.1-2026-12",
+    "most_likely": "Becroft in 2",
+    "most_likely_score": "",
+    "p": [
+     0.923206,
+     0.076794
+    ],
+    "players": [
+     "isaac-becroft",
+     "stefan-storch"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-jovanovski-vs-falck-r1",
+   "state": "tba-locked",
+   "sha256": "0eb0aa0f4edeeb12c8917a588c87b3ccaca34b1993f87daa36e98ab83d6cb6e2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T09:10:17Z",
+    "match": "itf-m25-tauranga-2026-jovanovski-vs-falck",
+    "model": "v1.1-2026-12",
+    "most_likely": "Falck in 2",
+    "most_likely_score": "",
+    "p": [
+     0.446131,
+     0.553869
+    ],
+    "players": [
+     "daniel-jovanovski",
+     "reece-falck"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-lima-2026-albuquerque-dietrich-vs-monges-r1",
    "state": "tba-locked",
    "sha256": "3ad3ae29bef55094da73fec46cf2283dad1ffe691f5fa562a3eeb500f265aca3",
@@ -51419,6 +51479,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-jones-vs-loutit-r1",
+   "state": "tba-locked",
+   "sha256": "9f76f24ecaf16399c00a7ed3e3e9933d12d9dc51f2c60867d6f6edd81dcf9b7d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T09:10:17Z",
+    "match": "itf-m25-tauranga-2026-jones-vs-loutit",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.59035,
+     0.40965
+    ],
+    "players": [
+     "hayden-jones",
+     "jack-loutit"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T21:00:00Z",
     "tour": "atp"
    }
   }
