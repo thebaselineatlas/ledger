@@ -48304,9 +48304,9 @@
   },
   {
    "name": "itf-w35-lima-2026-lizarazo-vs-fernandez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "de5230fb2b6e7d694f84ddbcb41c1de92f979d831202a05e7e0699730caf1c35",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -48334,9 +48334,9 @@
   },
   {
    "name": "itf-w35-lima-2026-rodriguez-vs-maguina-bunikowska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4798f47e41a2bd02f23848bba95c6b8494963a5fe36d50d3db9424b0bd200f6d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -51484,9 +51484,9 @@
   },
   {
    "name": "itf-m25-lima-2026-giangrasso-vs-pesino-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "98757dc13b878833afce60d7ef13f10cd1cd42ad1b1100125e27ebaa1ab3ea26",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
