@@ -44794,9 +44794,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-buchnik-vs-lahey-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc0cf97218b60fc06012e430a53f8e22f5081446c2d2309067083a825b5c23d9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -44854,9 +44854,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-lu-vs-ohashi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "40b48350ed8bf675028dd3b12b21ea26f670a751db85bd230d5f3857c2a9750d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -44944,9 +44944,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-misic-vs-nishimura-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aed0033471b89e72894affa54ba620b46209f8ddda900fc01ef5cd35a95162a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
