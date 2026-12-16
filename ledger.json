@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1717,
+ "count": 1722,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51303,6 +51303,36 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-van-sambeek-vs-tripathi-r1",
+   "state": "tba-locked",
+   "sha256": "9dd9e87a90fb4bdbdbe1ab13b127da50aeb0dd9de4fa0c2e7863d24a946c1569",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T10:10:15Z",
+    "match": "itf-m25-tauranga-2026-van-sambeek-vs-tripathi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Van Sambeek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.827744,
+     0.172256
+    ],
+    "players": [
+     "fons-van-sambeek",
+     "eric-tripathi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-lima-2026-albuquerque-dietrich-vs-monges-r1",
    "state": "tba-locked",
    "sha256": "3ad3ae29bef55094da73fec46cf2283dad1ffe691f5fa562a3eeb500f265aca3",
@@ -51480,6 +51510,126 @@
     "season": 2026,
     "start_utc": "2026-12-16T17:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-dong-vs-crowther-r1",
+   "state": "tba-locked",
+   "sha256": "a3fa5c71774c16dc1f67bca834777ba1bf36cd993c7a9d870bd8ead4c9422d89",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T10:10:15Z",
+    "match": "itf-m25-tauranga-2026-dong-vs-crowther",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dong in 2",
+    "most_likely_score": "",
+    "p": [
+     0.684572,
+     0.315428
+    ],
+    "players": [
+     "chen-dong",
+     "corban-crowther"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-kokkinis-vs-simes-r1",
+   "state": "tba-locked",
+   "sha256": "f2d157390632a60532cf39fb9b44e97d556c0bf39373ca481054771f99b5b203",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T10:10:15Z",
+    "match": "itf-w50-tauranga-2026-kokkinis-vs-simes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kokkinis in 2",
+    "most_likely_score": "",
+    "p": [
+     0.703206,
+     0.296794
+    ],
+    "players": [
+     "tahlia-kokkinis",
+     "ashleigh-simes"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-naito-vs-lahey-r1",
+   "state": "tba-locked",
+   "sha256": "e28cb49a8efbb53537cd5b5a671382fc0ab89748234ba7b1d5c7355482fd71c4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T10:10:15Z",
+    "match": "itf-w50-tauranga-2026-naito-vs-lahey",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.665608,
+     0.334392
+    ],
+    "players": [
+     "yuki-naito",
+     "ashley-lahey"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T22:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-yang-vs-nishimura-r1",
+   "state": "tba-locked",
+   "sha256": "340e589ae442cc31c23914f663bce066eb519d4665a3af35aa0fd36c43d0afb6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T10:10:15Z",
+    "match": "itf-w50-tauranga-2026-yang-vs-nishimura",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nishimura in 2",
+    "most_likely_score": "",
+    "p": [
+     0.248768,
+     0.751232
+    ],
+    "players": [
+     "vivian-yang",
+     "kayo-nishimura"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T22:00:00Z",
+    "tour": "wta"
    }
   },
   {
