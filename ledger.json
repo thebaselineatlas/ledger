@@ -43114,9 +43114,9 @@
   },
   {
    "name": "limoges-2026-monnot-vs-ponchet-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "68b1c554c7acad51332b3b70aa100556a0cd9ff07fa0d9c1a4178389f21aeea8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
