@@ -49144,9 +49144,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-choi-vs-jang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e0efc4d0078ac5dab3f95e73cb94c13e44ddc41861b1303a780bcae81daa8a63",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -49324,9 +49324,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-lim-vs-arakawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a74e0aaaa683c1771aebbbaaabcd4b0d6b1ea2218c82177a956c9953edead863",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
