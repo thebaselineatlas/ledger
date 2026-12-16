@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1785,
+ "count": 1787,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -48244,9 +48244,9 @@
   },
   {
    "name": "blumenau-challenger-2026-malacarne-vs-ribeiro-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "80938b495083bd3cdf409853b8cf16a53a624f67144e091c2aac925077baf26f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -52053,6 +52053,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-martin-vs-deckers-r16-r1",
+   "state": "tba-locked",
+   "sha256": "f9f7ef93e0f108e3367e2a30c7d2e122297ff3b131dc09657e646fe7eeb2d3c1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:40:18Z",
+    "match": "guanzate-challenger-2026-martin-vs-deckers-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Deckers in 2",
+    "most_likely_score": "",
+    "p": [
+     0.069985,
+     0.930015
+    ],
+    "players": [
+     "juan-martin",
+     "alec-deckers"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2-2026-choi-vs-cheapchandej-r1",
    "state": "tba-locked",
    "sha256": "b845597df02754d115f51e78d8f18c3afe4b27b49a2ae54826b45db676efe8bd",
@@ -53070,6 +53100,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T10:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "limoges-2026-shuai-vs-valdmannova-r16-r1",
+   "state": "tba-locked",
+   "sha256": "e110c926ab4a25da20fa15f4c256e184efe746061d39cd53c0c5a8cc33b813d9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T22:40:18Z",
+    "match": "limoges-2026-shuai-vs-valdmannova-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shuai in 2",
+    "most_likely_score": "",
+    "p": [
+     0.587115,
+     0.412885
+    ],
+    "players": [
+     "zhang-shuai",
+     "vendula-valdmannova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T10:30:00Z",
+    "tour": "wta"
    }
   },
   {
