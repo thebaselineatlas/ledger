@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1789,
+ "count": 1790,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44764,9 +44764,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-werner-vs-bradshaw-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ab52aa9f165f085c84166218ff3ffe014d3c69c574ffcae8214bb1851b8c9235",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -51424,9 +51424,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-jovanovski-vs-falck-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0eb0aa0f4edeeb12c8917a588c87b3ccaca34b1993f87daa36e98ab83d6cb6e2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -51904,9 +51904,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-yang-vs-nishimura-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "340e589ae442cc31c23914f663bce066eb519d4665a3af35aa0fd36c43d0afb6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -51934,9 +51934,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-jones-vs-loutit-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9f76f24ecaf16399c00a7ed3e3e9933d12d9dc51f2c60867d6f6edd81dcf9b7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -53669,6 +53669,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-16T23:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-atkinson-vs-bradshaw-r1",
+   "state": "tba-locked",
+   "sha256": "8cd4abcf208860ba84126b2bc6a6a2c00981de29ca6d3c9d89024201bb5b14ab",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T23:25:56Z",
+    "match": "itf-m25-tauranga-2026-atkinson-vs-bradshaw",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bradshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.158929,
+     0.841071
+    ],
+    "players": [
+     "cody-atkinson",
+     "jacob-bradshaw"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T01:00:00Z",
     "tour": "atp"
    }
   }
