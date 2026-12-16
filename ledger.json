@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1775,
+ "count": 1779,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -44734,9 +44734,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-wensley-vs-arcon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "408456f6fd6c45cc724bcca691b81e723260f089e0d989d5542fc091f4376f53",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -48424,9 +48424,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-burgic-vs-zantedeschi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0a0e97132d3ce9523d4cc5da785f87e3da6abfeb830eb2bb383ad1d207f46080",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -51574,9 +51574,9 @@
   },
   {
    "name": "itf-m25-lima-2026-claro-vs-nannelli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1b30b3650c24975d0cc6915ddc23581b455e366e70e4853953c6ad5f67620d8a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -51604,9 +51604,9 @@
   },
   {
    "name": "itf-m25-lima-2026-echazu-vs-kapasi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aec5357abd84d4403cbf730f2d038d39923314078b6bfbc15510f5d301a2f168",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -53163,6 +53163,36 @@
    }
   },
   {
+   "name": "itf-m15-antalya-12-2026-pop-vs-dinev-r1",
+   "state": "tba-locked",
+   "sha256": "41f24893cd7cc09151232ebb3ff6da94d2781d8a4839950dc4bb1549c424020c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:40:20Z",
+    "match": "itf-m15-antalya-12-2026-pop-vs-dinev",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dinev in 2",
+    "most_likely_score": "",
+    "p": [
+     0.177662,
+     0.822338
+    ],
+    "players": [
+     "darius-florin-pop",
+     "dinko-dinev"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-17T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-36-2026-bertacchi-vs-villet-r1",
    "state": "tba-locked",
    "sha256": "588f0dfca1e491f1488f0854f9d388e6684b60d1ee2e986c5197602f822ed26f",
@@ -53250,6 +53280,96 @@
     "season": 2026,
     "start_utc": "2026-12-17T08:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-teixido-garcia-vs-valente-r1",
+   "state": "tba-locked",
+   "sha256": "487659fa97cb762d09d3ae938778dfdfae21c2fa14bd5456e137c18100eafe06",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:40:20Z",
+    "match": "itf-w15-antalya-12-2026-teixido-garcia-vs-valente",
+    "model": "v1.1-2026-12",
+    "most_likely": "Teixido Garcia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.611872,
+     0.388128
+    ],
+    "players": [
+     "meritxell-teixido-garcia",
+     "denise-valente"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-zyryanova-vs-argyrokastriti-r1",
+   "state": "tba-locked",
+   "sha256": "8b7f411e2994ae43071be5c7bf30a63fcb85cffebd9a5b56c09e7781b3a63f42",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:40:20Z",
+    "match": "itf-w15-antalya-12-2026-zyryanova-vs-argyrokastriti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Argyrokastriti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.18126,
+     0.81874
+    ],
+    "players": [
+     "anna-zyryanova",
+     "marianne-argyrokastriti"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-wensley-vs-brown-r1",
+   "state": "tba-locked",
+   "sha256": "2d7a9215da1da05c547f72436bf006e2b63da3b3ce894173fc861fc6200f9be4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T21:40:20Z",
+    "match": "itf-m25-tauranga-2026-wensley-vs-brown",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brown in 2",
+    "most_likely_score": "",
+    "p": [
+     0.119669,
+     0.880331
+    ],
+    "players": [
+     "sam-wensley",
+     "oscar-brown"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T00:00:00Z",
+    "tour": "atp"
    }
   }
  ]
