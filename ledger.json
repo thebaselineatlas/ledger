@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1702,
+ "count": 1708,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -47013,6 +47013,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-chepelev-vs-fernandez-r16-r1",
+   "state": "tba-locked",
+   "sha256": "eb987291f5d8e677538d352f9cb92af595ca31c6a59fbf18a67475c4abfdfdbc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:10:16Z",
+    "match": "la-paz-2-challenger-2026-chepelev-vs-fernandez-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chepelev in 2",
+    "most_likely_score": "",
+    "p": [
+     0.614991,
+     0.385009
+    ],
+    "players": [
+     "andrey-chepelev",
+     "bruno-fernandez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-hamza-reguig-r1",
    "state": "tba-locked",
    "sha256": "e2a0426d7962716fbc13b60fe56e0ce3b843abde279883eca7320b9257209635",
@@ -49324,9 +49354,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-lee-vs-mueller-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "773d94d4f904d8dcdd08a82cfa44c00eaa416dc11351aba06275af5aa4cdc1fe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -49893,6 +49923,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-claverie-r16-r1",
+   "state": "tba-locked",
+   "sha256": "8cf5c0d98f8578c45e2199609ab3cd89e59452a23030ce2c76e4842ad39b5cc6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:10:16Z",
+    "match": "la-paz-2-challenger-2026-pablo-ficovich-vs-claverie-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pablo Ficovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.58187,
+     0.41813
+    ],
+    "players": [
+     "juan-pablo-ficovich",
+     "lorenzo-claverie"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-monastir-9-2026-frydrych-vs-antoni-r1",
    "state": "tba-locked",
    "sha256": "10957bad306ebbbd1a44d00abc5307243498c04ee74b6f176e70808c81a9beb3",
@@ -50309,6 +50369,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-16T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-da-silva-vs-emanuel-ambrogi-r16-r1",
+   "state": "tba-locked",
+   "sha256": "58c24c39f9716ba7c60c83529039ce04168b825c7a3e87e905bbcca60c367f77",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:10:16Z",
+    "match": "la-paz-2-challenger-2026-da-silva-vs-emanuel-ambrogi-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Emanuel Ambrogi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.083606,
+     0.916394
+    ],
+    "players": [
+     "lucas-da-silva",
+     "luciano-emanuel-ambrogi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:00:00Z",
     "tour": "atp"
    }
   },
@@ -50853,6 +50943,36 @@
    }
   },
   {
+   "name": "itf-m15-santiago-2-2026-correa-beguerie-vs-de-la-pena-r1",
+   "state": "tba-locked",
+   "sha256": "b50301cb79f93c9a0bf07b4b3fd444306ee66c92751a30a3fbb71be270aada24",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:10:16Z",
+    "match": "itf-m15-santiago-2-2026-correa-beguerie-vs-de-la-pena",
+    "model": "v1.1-2026-12",
+    "most_likely": "de la Pena in 2",
+    "most_likely_score": "",
+    "p": [
+     0.455746,
+     0.544254
+    ],
+    "players": [
+     "lautaro-correa-beguerie",
+     "bautista-de-la-pena"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-mogi-das-cruzes-2-2026-dias-vs-estevez-r1",
    "state": "tba-locked",
    "sha256": "4ca2b072764b0b998de6788b5818250a6d03e8cb08001679d2ebe71412ac3a48",
@@ -50939,6 +51059,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-16T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-soares-vs-mediorreal-arias-r1",
+   "state": "tba-locked",
+   "sha256": "e5982eec70813a23e8b8c40bf65ac9f676279b7709860ae284d0cde66f6ad24e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:10:16Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-soares-vs-mediorreal-arias",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mediorreal Arias in 2",
+    "most_likely_score": "",
+    "p": [
+     0.177618,
+     0.822382
+    ],
+    "players": [
+     "mariana-soares",
+     "valentina-mediorreal-arias"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-tona-vs-melleiro-r1",
+   "state": "tba-locked",
+   "sha256": "f3eebaac1656a1376c7cd01a364267067dd070f020b55e6483adaa60d3b86cb6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-16T04:10:16Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-tona-vs-melleiro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tona in 2",
+    "most_likely_score": "",
+    "p": [
+     0.925136,
+     0.074864
+    ],
+    "players": [
+     "miriana-tona",
+     "ibiraba-melleiro-junior-catarina-melleiro"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-16T16:00:00Z",
     "tour": "wta"
    }
   },
