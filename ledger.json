@@ -47104,9 +47104,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-doig-vs-d-agostino-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "066a3d70635ed40f3617ed3f10b45e8d757d073f24bc392f935e7f3ae2370fdf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -47824,9 +47824,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-maduzzi-vs-rouvroy-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6df702487bd0151ffd6aa2c02bda6f65d6b2020c4ba799aec66824e4d3f69c46",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -48184,9 +48184,9 @@
   },
   {
    "name": "blumenau-challenger-2026-cigarran-vs-fu-wong-r32-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "de29525591263b6cfb950d4dd6fe69a5d898c964e8a82bbf15b74b9777095612",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -48454,9 +48454,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-egorova-vs-meyer-auf-der-heide-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "32f3957dbde2a97cbea00bfaf81e63177b2393dbc84f28f96f73e3f10862c4c7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -50974,9 +50974,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-re-vs-de-pellegrin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fb1463792012b591c12929ade2bdcaf0251422947a51bdb21371f3fedce8a64a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
