@@ -55534,9 +55534,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-van-sambeek-vs-brown-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1f87e1c523bf2588ad1b463a1b13d8bf5ac45c6d04241892e280436662117891",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
