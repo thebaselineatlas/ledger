@@ -51874,9 +51874,9 @@
   },
   {
    "name": "itf-w35-lima-2026-rain-contreras-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1932d13eb69e548c421b5e940795383a218c40dcde78bb14f7d69eed274f91fa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -54424,9 +54424,9 @@
   },
   {
    "name": "blumenau-challenger-2026-roca-batalla-vs-henrique-chabalgoity-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e3363d17cb472d3c8fdc82fc891fdaa2aede6f7e60103e2777d5dcc42308d9f4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
