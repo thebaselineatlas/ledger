@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1857,
+ "count": 1865,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -53614,9 +53614,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-nagel-vs-chunduru-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0827bd1d70064a82152d946415b0eb69a2cbe8b0b1f4c44d68ae92c0db757979",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -54214,9 +54214,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-weis-vs-figl-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cef9e02e0149e06a42c40b0c92bd2f5c01a0293d1b6fbe66727a47fac428a86d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -54784,9 +54784,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-bianchi-vs-cox-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc7eaebb3146429480db7df4de7894e5bacabfb6345af935af756ab53cc9ca9e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -54934,9 +54934,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-ferrari-vs-meneo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "58d23eea25a5afff990270e71f5a238aed382da1509d3e2e2835df008a6e4f92",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -54964,9 +54964,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-garcia-longo-vs-perez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "41c44632c44ad6e0ee9fa3008c58785227f47057257fd6cc391eee570f130c17",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -55443,6 +55443,36 @@
    }
   },
   {
+   "name": "itf-w50-tauranga-2026-naito-vs-sharma-r1",
+   "state": "tba-locked",
+   "sha256": "236fe5415a2a3cf125295bc8b6de65aa055f4d683fe315176cf1bf091f85784a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w50-tauranga-2026-naito-vs-sharma",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sharma in 2",
+    "most_likely_score": "",
+    "p": [
+     0.359476,
+     0.640524
+    ],
+    "players": [
+     "yuki-naito",
+     "astra-sharma"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-tauranga-2026-becroft-vs-satara-r1",
    "state": "tba-locked",
    "sha256": "fc988acf8b4793b607425e912ea8fb1123648b8d715d27d6fe1226b10557b37c",
@@ -55563,6 +55593,66 @@
    }
   },
   {
+   "name": "itf-w15-hua-hin-2-2026-onozawa-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "147e572c9d1862234dd1f876feb56df322ae5a53f68e7b83ac8f6edb38d7ee94",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w15-hua-hin-2-2026-onozawa-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seo Lee in 2",
+    "most_likely_score": "",
+    "p": [
+     0.356905,
+     0.643095
+    ],
+    "players": [
+     "nana-onozawa",
+     "gyeong-seo-lee"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-yodpetch-vs-wang-r1",
+   "state": "tba-locked",
+   "sha256": "f90c0dc0ee064062d34e5be59e50ab8d5ad261f6315bb70d6eaf4e69d98a84be",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w15-hua-hin-2-2026-yodpetch-vs-wang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.397549,
+     0.602451
+    ],
+    "players": [
+     "kamonwan-yodpetch",
+     "jiaqi-wang"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-singapore-5-2026-gogineni-vs-lee-r1",
    "state": "tba-locked",
    "sha256": "a136601e8a94d9d493f5edd88f6e6b5c70e95674b5d97b2f5f28520cae817ce5",
@@ -55653,6 +55743,96 @@
    }
   },
   {
+   "name": "itf-m15-singapore-5-2026-bailly-vs-sasikumar-r1",
+   "state": "tba-locked",
+   "sha256": "59d33b4fb0ae8279248ae7fb22541c95b5adb858b0f86b20fcf3ae7baf1a2d40",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-m15-singapore-5-2026-bailly-vs-sasikumar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yves Bailly in 2",
+    "most_likely_score": "",
+    "p": [
+     0.657633,
+     0.342367
+    ],
+    "players": [
+     "pierre-yves-bailly",
+     "sasikumar-m"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-hoedt-vs-cheapchandej-r1",
+   "state": "tba-locked",
+   "sha256": "22611c1a25adb411f8c9e1927ef82b91a2194d1ab834baaa4a5073271e3878a8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w15-hua-hin-2-2026-hoedt-vs-cheapchandej",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cheapchandej in 2",
+    "most_likely_score": "",
+    "p": [
+     0.19939,
+     0.80061
+    ],
+    "players": [
+     "merel-hoedt",
+     "patcharin-cheapchandej"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-hua-hin-2-2026-naklo-vs-matsumoto-r1",
+   "state": "tba-locked",
+   "sha256": "89cee18227481841e66ecd22bc63ac775b3f91980ce1e4d5b3d38b384b4ca975",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-hua-hin-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w15-hua-hin-2-2026-naklo-vs-matsumoto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.770733,
+     0.229267
+    ],
+    "players": [
+     "thasaporn-naklo",
+     "yuka-matsumoto"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-singapore-5-2026-aikawa-vs-shao-r1",
    "state": "tba-locked",
    "sha256": "deae62d5c66e8e7b775437147b559c86209411f0ee8014838acff2ed1b365e2f",
@@ -55709,6 +55889,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-lin-vs-hong-r1",
+   "state": "tba-locked",
+   "sha256": "62ecf459d7a254d05fe60c93c4de94ed39742709b469af29b3c7c811e3ce09d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w15-singapore-5-2026-lin-vs-hong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jun Lin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.765249,
+     0.234751
+    ],
+    "players": [
+     "yu-jun-lin",
+     "yeri-hong"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-tsao-vs-danilova-r1",
+   "state": "tba-locked",
+   "sha256": "27ec4ba7778737282638cccbe088d6c1be6e003cf743f9c98d85422018b0289a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T15:10:21Z",
+    "match": "itf-w15-singapore-5-2026-tsao-vs-danilova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yi Tsao in 2",
+    "most_likely_score": "",
+    "p": [
+     0.764828,
+     0.235172
+    ],
+    "players": [
+     "chia-yi-tsao",
+     "olga-danilova"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T03:00:00Z",
     "tour": "wta"
    }
   }
