@@ -46714,9 +46714,9 @@
   },
   {
    "name": "limoges-2026-kucmova-vs-lim-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5ceff43be3a078d03d335f0bb7347bcbce24683e4a247ebb1c0a655b5974d304",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -49954,9 +49954,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-spadola-vs-misasi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f418666778a093765a8050801b1ce4066c8630613dc6b86ab5cf62593e7c64c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
