@@ -52534,9 +52534,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-nepliy-vs-onozawa-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "26860f5c0d204b8007cbfb2e8150da186a0115345c06318d5fa6e003bfb4795f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52594,9 +52594,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-yodpetch-vs-arifullina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0cea6342ecbf7b0183bc0df1872fe1c8b7bf0d9881b6845d0ef48d4fdc9dd64c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52684,9 +52684,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-lee-vs-chanta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6aaadae54a0a20595917ef5b781dc0fd7255edff8b0fdc3742d9bdf1d71963cf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52864,9 +52864,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-ng-vs-yang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5431d54831f9679c96db5c52cbec1ff7e2cf87c27c6db5b429962e00e6fd5de9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
