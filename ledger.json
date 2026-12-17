@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1843,
+ "count": 1845,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55289,6 +55289,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T01:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-van-sambeek-vs-brown-r1",
+   "state": "tba-locked",
+   "sha256": "1f87e1c523bf2588ad1b463a1b13d8bf5ac45c6d04241892e280436662117891",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T09:10:14Z",
+    "match": "itf-m25-tauranga-2026-van-sambeek-vs-brown",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brown in 2",
+    "most_likely_score": "",
+    "p": [
+     0.469061,
+     0.530939
+    ],
+    "players": [
+     "fons-van-sambeek",
+     "oscar-brown"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-17T21:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-becroft-vs-satara-r1",
+   "state": "tba-locked",
+   "sha256": "fc988acf8b4793b607425e912ea8fb1123648b8d715d27d6fe1226b10557b37c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T09:10:14Z",
+    "match": "itf-m25-tauranga-2026-becroft-vs-satara",
+    "model": "v1.1-2026-12",
+    "most_likely": "Becroft in 2",
+    "most_likely_score": "",
+    "p": [
+     0.768472,
+     0.231528
+    ],
+    "players": [
+     "isaac-becroft",
+     "harrison-satara"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-17T21:00:00Z",
     "tour": "atp"
    }
   }
