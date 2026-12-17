@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1793,
+ "count": 1802,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -53163,6 +53163,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-3-2026-nagel-vs-chunduru-r1",
+   "state": "tba-locked",
+   "sha256": "0827bd1d70064a82152d946415b0eb69a2cbe8b0b1f4c44d68ae92c0db757979",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m25-punta-cana-3-2026-nagel-vs-chunduru",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nagel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.970054,
+     0.029946
+    ],
+    "players": [
+     "arthur-nagel",
+     "prathinav-chunduru"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "limoges-2026-shuai-vs-valdmannova-r16-r1",
    "state": "tba-locked",
    "sha256": "e110c926ab4a25da20fa15f4c256e184efe746061d39cd53c0c5a8cc33b813d9",
@@ -53189,6 +53219,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "limoges-2026-ponchet-vs-friedsam-r16-r1",
+   "state": "tba-locked",
+   "sha256": "88b2bcb87ecad1a83bf917256dfe9d3b77eb826f0e11e812b7684455762bce87",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "limoges-2026-ponchet-vs-friedsam-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ponchet in 2",
+    "most_likely_score": "",
+    "p": [
+     0.552716,
+     0.447284
+    ],
+    "players": [
+     "jessika-ponchet",
+     "anna-lena-friedsam"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
     "tour": "wta"
    }
   },
@@ -53399,6 +53459,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-17T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-fullana-vs-rouvroy-r1",
+   "state": "tba-locked",
+   "sha256": "cf378aed4f3ab0fb8f2e2a710e8a98379593984daf6adb072a0a914d6efee58a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-w50-punta-cana-3-2026-fullana-vs-rouvroy",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rouvroy in 2",
+    "most_likely_score": "",
+    "p": [
+     0.189351,
+     0.810649
+    ],
+    "players": [
+     "luiza-fullana",
+     "margaux-rouvroy"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-3-2026-weis-vs-figl-r1",
+   "state": "tba-locked",
+   "sha256": "cef9e02e0149e06a42c40b0c92bd2f5c01a0293d1b6fbe66727a47fac428a86d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m25-punta-cana-3-2026-weis-vs-figl",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weis in 2",
+    "most_likely_score": "",
+    "p": [
+     0.804366,
+     0.195634
+    ],
+    "players": [
+     "alexander-weis",
+     "maximilian-figl"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
     "tour": "atp"
    }
   },
@@ -53729,6 +53849,156 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T00:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-ferrari-vs-meneo-r1",
+   "state": "tba-locked",
+   "sha256": "58d23eea25a5afff990270e71f5a238aed382da1509d3e2e2835df008a6e4f92",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m15-santiago-2-2026-ferrari-vs-meneo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ferrari in 2",
+    "most_likely_score": "",
+    "p": [
+     0.859326,
+     0.140674
+    ],
+    "players": [
+     "francesco-ferrari",
+     "tadeo-meneo"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-garcia-longo-vs-perez-r1",
+   "state": "tba-locked",
+   "sha256": "41c44632c44ad6e0ee9fa3008c58785227f47057257fd6cc391eee570f130c17",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m15-santiago-2-2026-garcia-longo-vs-perez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Garcia Longo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.548779,
+     0.451221
+    ],
+    "players": [
+     "nicolas-garcia-longo",
+     "benjamin-perez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-rocha-vs-branchetti-r1",
+   "state": "tba-locked",
+   "sha256": "7e9defd543c687aef15e87be93c98277cfb8af093852a99233048e182bc9672c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m15-santiago-2-2026-rocha-vs-branchetti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Branchetti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.498601,
+     0.501399
+    ],
+    "players": [
+     "lautaroerocha-lautaro-rocha",
+     "giovanni-branchetti"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-valente-vs-st-hilaire-r1",
+   "state": "tba-locked",
+   "sha256": "62d5a3ffa6fb3e86df2ed642e64d50856dbf572860d7abd2ab8db36118847154",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m15-santiago-2-2026-valente-vs-st-hilaire",
+    "model": "v1.1-2026-12",
+    "most_likely": "Valente in 2",
+    "most_likely_score": "",
+    "p": [
+     0.556438,
+     0.443562
+    ],
+    "players": [
+     "rocco-valente",
+     "maxime-st-hilaire"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-santiago-2-2026-zapp-vs-fernandez-flores-r1",
+   "state": "tba-locked",
+   "sha256": "78a4b699e95f2bd34947de77e948b1e9c5774eb118cd0a7276daff31675f582c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:10:16Z",
+    "match": "itf-m15-santiago-2-2026-zapp-vs-fernandez-flores",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fernandez Flores in 2",
+    "most_likely_score": "",
+    "p": [
+     0.38647,
+     0.61353
+    ],
+    "players": [
+     "logan-zapp",
+     "diego-fernandez-flores"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
     "tour": "atp"
    }
   },
