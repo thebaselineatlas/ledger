@@ -52894,9 +52894,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-lee-vs-host-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cdac11d07d443f01e46844a99ed0f4daa358a03c2dce18b5dcbfd898e8c3f35d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -52954,9 +52954,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-weber-vs-inui-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5eeb196a30901808c3adef16d6f195f8dfe1229753c8d683dfa77b1448a993d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -54994,9 +54994,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-atkinson-vs-bradshaw-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8cd4abcf208860ba84126b2bc6a6a2c00981de29ca6d3c9d89024201bb5b14ab",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
