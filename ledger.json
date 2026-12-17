@@ -46174,9 +46174,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-ujvary-vs-verbeek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cd0467541aad09b3db642a8250876a77777f94fad8dc17413d79e7d698fe7d41",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -53434,9 +53434,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-kartseva-vs-boehner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8226c355ce15a915446a72355cf592b80860fee5d43644a6526708e787d8cc28",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -53524,9 +53524,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-peniston-vs-bosio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e0e232da54000ceb8738b9d4a026b6e179eccb0cd0b0b269101f5c9172aa9836",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -54454,9 +54454,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-bertacchi-vs-villet-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "588f0dfca1e491f1488f0854f9d388e6684b60d1ee2e986c5197602f822ed26f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
