@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1893,
+ "count": 1895,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51364,9 +51364,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-soares-vs-mediorreal-arias-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e5982eec70813a23e8b8c40bf65ac9f676279b7709860ae284d0cde66f6ad24e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -51784,9 +51784,9 @@
   },
   {
    "name": "itf-w35-lima-2026-cinalli-vs-xu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "01cdade3f53d8691dd7c2fe62e0351e46b0bd057b8671492f4b5ae4b7b04e78b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -54304,9 +54304,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-puello-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0281aff47f376d9e078fba7a77626f03742ab18b822064fe24050b3ef915c647",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -54364,9 +54364,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-niemeier-vs-pedretti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0be4f95a4b58515f5e45dde8532a3b184eae6a1fafd8de49893e670dfa581913",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -55233,6 +55233,36 @@
    }
   },
   {
+   "name": "limoges-2026-pigato-vs-minnen-qf-r1",
+   "state": "tba-locked",
+   "sha256": "f84216210e2113f4f28972484e5fbc23daff93d43603a56f4806541a4c5e7b72",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T22:40:18Z",
+    "match": "limoges-2026-pigato-vs-minnen-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Minnen in 2",
+    "most_likely_score": "",
+    "p": [
+     0.437854,
+     0.562146
+    ],
+    "players": [
+     "lisa-pigato",
+     "greet-minnen"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-vaissaud-vs-zantedeschi-r1",
    "state": "tba-graded",
    "sha256": "ba5045cbca2f5ac7cd83fac94e9e195155511f1a2ecfb7c207f0f4b31c1a5707",
@@ -55353,6 +55383,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-gulin-vs-gadamauri-qf-r1",
+   "state": "tba-locked",
+   "sha256": "6417993e73b784a04344117355e943c2746d420ba37c8ad3c5a4a2f0eb0d7b41",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T22:40:18Z",
+    "match": "guanzate-challenger-2026-gulin-vs-gadamauri-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gulin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.517178,
+     0.482822
+    ],
+    "players": [
+     "svyatoslav-gulin",
+     "buvaysar-gadamauri"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-castelnuovo-vs-sharipov-qf-r1",
    "state": "tba-locked",
    "sha256": "500f8a3a67d463305e11bb3bde5dd5bf3a0a3160a52f94a268b7d9d5011bba2f",
@@ -55414,9 +55474,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-jones-vs-jovanovski-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "008c4341bfc44c9da10afcf8e9f7e635ed7820c62dcd468e1069519d646e6a89",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -55534,9 +55594,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-becroft-vs-satara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc988acf8b4793b607425e912ea8fb1123648b8d715d27d6fe1226b10557b37c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
