@@ -51934,9 +51934,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-garcia-vs-yesypchuk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ca91309b37af040637d683715721dc294f06f7efc5e501634c4a924cb3cbf2dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -54124,9 +54124,9 @@
   },
   {
    "name": "itf-m25-lima-2026-crivellaro-vs-price-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c9401d9ac59bcbd9ca406ab49d0595c977f0b80b2c3558e4b0e5f2a9961d33be",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -54184,9 +54184,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-alonso-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "918363c354fbb2d5e26076b317e6a9595d674d30a9f788f83331e23e594c282f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -55234,9 +55234,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-vaissaud-vs-zantedeschi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ba5045cbca2f5ac7cd83fac94e9e195155511f1a2ecfb7c207f0f4b31c1a5707",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
