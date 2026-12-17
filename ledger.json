@@ -51574,9 +51574,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-sornlaksup-vs-cui-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8cb43e5bfac74163b9da5abe73d624081e84625e71f84cc7f3eb5d28f23f4f29",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -52444,9 +52444,9 @@
   },
   {
    "name": "guanzate-challenger-2026-rossi-vs-rincon-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1de77a8975396d537fd68695170aa1ad1d93ea4c8e9d19ab598b9e0b4f2b1ab1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
