@@ -51994,9 +51994,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-muramatsu-vs-sharma-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c404cca20c9f3fc044c3226edaf734c474b66c0ffcc95792119995429854d9ce",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -52834,9 +52834,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-gogineni-vs-taguchi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "61644665799fccd11dbd5c473d3363eb3726ca69047a4e89ab734ff069597238",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
