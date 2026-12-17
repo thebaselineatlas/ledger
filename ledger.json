@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1887,
+ "count": 1889,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55683,6 +55683,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-tabacco-vs-rincon-qf-r1",
+   "state": "tba-locked",
+   "sha256": "cde1d5a26909769376c050a7118f6ed7bddcf8a1cfb7468711e293ff8654f92f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T21:10:18Z",
+    "match": "guanzate-challenger-2026-tabacco-vs-rincon-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rincon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.372201,
+     0.627799
+    ],
+    "players": [
+     "giorgio-tabacco",
+     "daniel-rincon"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-milic-vs-cui-qf-r1",
    "state": "tba-locked",
    "sha256": "bb4b5271b3d12baf07ea3199899ee298ca5cc8f0c6ac42de066690cf2530d2d6",
@@ -56099,6 +56129,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-debru-vs-deckers-qf-r1",
+   "state": "tba-locked",
+   "sha256": "844c035af961e53feaa8ee0915dbd914eb585e8b1b200d7d4e11e6832865f816",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T21:10:18Z",
+    "match": "guanzate-challenger-2026-debru-vs-deckers-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Debru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.595777,
+     0.404223
+    ],
+    "players": [
+     "gabriel-debru",
+     "alec-deckers"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T09:00:00Z",
     "tour": "atp"
    }
   },
