@@ -52054,9 +52054,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-wan-i-vs-ivanov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a1fbb968e6b257531fd2180d94e815c50aeaff32338caad0e9969b26f754f049",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -52114,9 +52114,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-lu-vs-russell-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3ef227dc1faa205182ca9869709f14d8b6e6b071f91c040eca4d0de0a16c135",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -54904,9 +54904,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-stewart-vs-satara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "192cc4487f05ab3aa294d4f44d8cb042e3e5b8832d552af60d5045095b609b12",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
