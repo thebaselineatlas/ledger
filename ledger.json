@@ -51514,9 +51514,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-matsuoka-vs-purcell-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2440ac6daeae4e1cc354b27a243868015238ebeacc231b3b4e7c719c5c5ac209",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
