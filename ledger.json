@@ -51904,9 +51904,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-bartashevich-vs-mettraux-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "05540777fe5e80acba57dabb2a04dab081171ff784855323f7043d880d2c2f8e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -54844,9 +54844,9 @@
   },
   {
    "name": "itf-m25-lima-2026-alvarado-berrospi-vs-barreiros-reyes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b017f1b3a2f1e64186446e19ff2abfc970f06a2baa000b2d50243ca467cbb721",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
