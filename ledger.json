@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1833,
+ "count": 1834,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -53519,6 +53519,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T10:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "limoges-2026-tubello-vs-sorribes-tormo-r16-r1",
+   "state": "tba-locked",
+   "sha256": "d77d82c69378060f4b4b7a8b87f3aff2506d75f2723d601adf85ca5ed3b65832",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T04:10:28Z",
+    "match": "limoges-2026-tubello-vs-sorribes-tormo-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sorribes Tormo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.404614,
+     0.595386
+    ],
+    "players": [
+     "alice-tubello",
+     "sara-sorribes-tormo"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T16:00:00Z",
     "tour": "wta"
    }
   },
