@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1792,
+ "count": 1793,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51754,9 +51754,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-kokkinis-vs-simes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f2d157390632a60532cf39fb9b44e97d556c0bf39373ca481054771f99b5b203",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -52530,6 +52530,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T04:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-travaglia-vs-bonding-r16-r1",
+   "state": "tba-locked",
+   "sha256": "4babfbb596fd5346e455aa0b89e2a20f1fcb2623cadf3119a88948d2a9b8f5d9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T00:10:19Z",
+    "match": "guanzate-challenger-2026-travaglia-vs-bonding-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Travaglia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.760419,
+     0.239581
+    ],
+    "players": [
+     "stefano-travaglia",
+     "oliver-bonding"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T12:00:00Z",
+    "tour": "atp"
    }
   },
   {
