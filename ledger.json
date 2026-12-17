@@ -51424,9 +51424,9 @@
   },
   {
    "name": "blumenau-challenger-2026-boscardin-dias-vs-schenekenberg-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a09311ffebb7b8854d61900edda9e0378fd6aff5b2d8edc4c35575ba65b4dabb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
