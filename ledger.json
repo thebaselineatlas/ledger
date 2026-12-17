@@ -54574,9 +54574,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-luciano-vs-andrienko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "87ddf85c73572ca8a51e1f21f4184de0898deda6ad50121664fcfd88d5cb9496",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -54754,9 +54754,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-coppez-vs-lekomtseva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4b58555b3b6cca41d54e074a3ddab8f52cb82f55cf8fb50ca5c2216d0174bf33",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
