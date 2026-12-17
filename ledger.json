@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1830,
+ "count": 1833,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -50523,6 +50523,36 @@
    }
   },
   {
+   "name": "blumenau-challenger-2026-orlov-vs-kicker-r16-r1",
+   "state": "tba-locked",
+   "sha256": "4011a70b6ca670010f12279523e69028e616a4e144e245cda9f763804af5fcbd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:40:15Z",
+    "match": "blumenau-challenger-2026-orlov-vs-kicker-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kicker in 2",
+    "most_likely_score": "",
+    "p": [
+     0.249791,
+     0.750209
+    ],
+    "players": [
+     "vladyslav-orlov",
+     "nicolas-kicker"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "la-paz-2-challenger-2026-da-silva-vs-emanuel-ambrogi-r16-r1",
    "state": "tba-graded",
    "sha256": "58c24c39f9716ba7c60c83529039ce04168b825c7a3e87e905bbcca60c367f77",
@@ -54063,6 +54093,36 @@
    }
   },
   {
+   "name": "blumenau-challenger-2026-roca-batalla-vs-henrique-chabalgoity-r16-r1",
+   "state": "tba-locked",
+   "sha256": "e3363d17cb472d3c8fdc82fc891fdaa2aede6f7e60103e2777d5dcc42308d9f4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:40:15Z",
+    "match": "blumenau-challenger-2026-roca-batalla-vs-henrique-chabalgoity-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Roca Batalla in 2",
+    "most_likely_score": "",
+    "p": [
+     0.888073,
+     0.111927
+    ],
+    "players": [
+     "oriol-roca-batalla",
+     "pedro-henrique-chabalgoity"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-36-2026-bertacchi-vs-villet-r1",
    "state": "tba-locked",
    "sha256": "588f0dfca1e491f1488f0854f9d388e6684b60d1ee2e986c5197602f822ed26f",
@@ -54869,6 +54929,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-16T23:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-ribero-vs-ribeiro-r16-r1",
+   "state": "tba-locked",
+   "sha256": "d32d237a02fbb1040dd70fd009877bcc5711ba171799660a6e7e07c2e204dc29",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:40:15Z",
+    "match": "blumenau-challenger-2026-ribero-vs-ribeiro-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ribeiro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.199777,
+     0.800223
+    ],
+    "players": [
+     "franco-ribero",
+     "eduardo-ribeiro"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:30:00Z",
     "tour": "atp"
    }
   },
