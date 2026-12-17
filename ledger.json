@@ -52504,9 +52504,9 @@
   },
   {
    "name": "guanzate-challenger-2026-martin-vs-deckers-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f9f7ef93e0f108e3367e2a30c7d2e122297ff3b131dc09657e646fe7eeb2d3c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
