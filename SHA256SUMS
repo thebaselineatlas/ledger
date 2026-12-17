@@ -756,6 +756,7 @@ bf078ee354952d575af7b4f9b9809554205e5c15ea435b4065480106b5ed54c5  records/itf-m2
 1b30b3650c24975d0cc6915ddc23581b455e366e70e4853953c6ad5f67620d8a  records/itf-m25-lima-2026-claro-vs-nannelli-r1.json
 31d6874a9158c1bca8a34544bf4c24f0f3baae381c3e07a4c4c2c39460c39510  records/itf-m25-lima-2026-connel-vs-sanchez-rojas-r1.json
 d5a3290851cbd0b5603a83c123e106ba79b650beb3ebed08ba80a774de44999b  records/itf-m25-lima-2026-connel-vs-varillas-r1.json
+c9401d9ac59bcbd9ca406ab49d0595c977f0b80b2c3558e4b0e5f2a9961d33be  records/itf-m25-lima-2026-crivellaro-vs-price-r1.json
 970860a76fd6b067fbb54c9cf9dbde46724001ce0112c3a6d272b4073eccc23e  records/itf-m25-lima-2026-crivellaro-vs-rubini-garcia-belaunde-r1.json
 2a5168679a1cdbf60a66ab174350cfbbc427651c2acce79b947781327906028d  records/itf-m25-lima-2026-darderi-vs-kohlmann-r1.json
 1672c1ca53bc862c0475318a978abe78e6d0214a955e397e22add1aa83ba63a8  records/itf-m25-lima-2026-darderi-vs-monge-r1.json
@@ -1240,6 +1241,7 @@ c121096dacbe760e94ba9723a05d3ce8debf28b430c3ba44d74fc855de4a3727  records/itf-w3
 548e1cf702ab99a2aec2f0b5828f41e7cc1f1b87b39186f1a45fb48db1059082  records/itf-w35-boca-raton-fl-4-2026-vozniak-vs-sahdiieva-r1.json
 feac09f26ce2877d8064212cd6c489b1916b891f66a511c4274b54b706edeb82  records/itf-w35-lima-2026-barrera-aguirre-vs-rain-contreras-r1.json
 9d9b9769b37d49eaae199d64f6065ec4cc9a39c88fd3976cf21a1f96500abc4d  records/itf-w35-lima-2026-cinalli-vs-hernandez-r1.json
+01cdade3f53d8691dd7c2fe62e0351e46b0bd057b8671492f4b5ae4b7b04e78b  records/itf-w35-lima-2026-cinalli-vs-xu-r1.json
 5fc067925a05848ddaf85c2b331efe44e43c5f0c3c5510659900921374cf4c92  records/itf-w35-lima-2026-clarke-vs-rodero-r1.json
 fcc608b138b01115c68f9e5262234e5a11f20b751272467c873764beb04f9d71  records/itf-w35-lima-2026-fajardo-vs-vogt-r1.json
 f8caf13f265a7d8e979d9fd3b898137843721db9e2ac79a361acf433fb7eacfa  records/itf-w35-lima-2026-fernandez-vs-korpanec-davies-r1.json
@@ -1459,7 +1461,9 @@ eb987291f5d8e677538d352f9cb92af595ca31c6a59fbf18a67475c4abfdfdbc  records/la-paz
 9aea67ae4b89e2eea2576ca0ad594c1edcc986a0667040c763d88788299c263a  records/la-paz-2-challenger-2026-david-turcanu-vs-magadan-r32-r1.json
 b17beb446b25e2e7d793f44777066b81a2cd83d62c3c7120254660d3362ff5a6  records/la-paz-2-challenger-2026-dellien-vs-emanuel-ambrogi-r32-r1.json
 a853b50f4da9a695b92c686b6827eaa6fae3114ba2208d7a1ed355e265086a35  records/la-paz-2-challenger-2026-fernandez-vs-farjat-r32-r1.json
+ff6f5ee6a2f0ddb073c575a98d0f1c4b4958e751b153dc3789499dc486abb518  records/la-paz-2-challenger-2026-ganesan-vs-magadan-r16-r1.json
 17461f7256d9d5aba0ca40d8a4756b1f6082cd2db4d97db4c016a6a13fd42593  records/la-paz-2-challenger-2026-heredia-vs-brown-r32-r1.json
+669af1d099cc2852b3fb31db94d06354cac97f7b8f5966b27467db68582909a7  records/la-paz-2-challenger-2026-hernandez-vs-sebastian-osorio-r16-r1.json
 ea12ac2f3f728bb11e0032544c2dc526d7ce7291c0a6950fd71cb5f096ae15ac  records/la-paz-2-challenger-2026-hollender-vs-claverie-r32-r1.json
 adfa512ccc5901326777fd0e065483fd49d93038f525ed844efad898fb2a90c3  records/la-paz-2-challenger-2026-lora-vs-ganesan-r32-r1.json
 8cf5c0d98f8578c45e2199609ab3cd89e59452a23030ce2c76e4842ad39b5cc6  records/la-paz-2-challenger-2026-pablo-ficovich-vs-claverie-r16-r1.json

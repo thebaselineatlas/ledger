@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1839,
+ "count": 1843,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -50943,6 +50943,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-hernandez-vs-sebastian-osorio-r16-r1",
+   "state": "tba-locked",
+   "sha256": "669af1d099cc2852b3fb31db94d06354cac97f7b8f5966b27467db68582909a7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T05:40:58Z",
+    "match": "la-paz-2-challenger-2026-hernandez-vs-sebastian-osorio-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sebastian Osorio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.344218,
+     0.655782
+    ],
+    "players": [
+     "alex-hernandez",
+     "juan-sebastian-osorio"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-santiago-2-2026-fernandez-badia-vs-gschwendtner-r1",
    "state": "tba-graded",
    "sha256": "32cdad4ce7a00c81bd6175ba554e89a8ece5851695523f1612c436614bf39bc4",
@@ -51423,6 +51453,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-ganesan-vs-magadan-r16-r1",
+   "state": "tba-locked",
+   "sha256": "ff6f5ee6a2f0ddb073c575a98d0f1c4b4958e751b153dc3789499dc486abb518",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T05:40:58Z",
+    "match": "la-paz-2-challenger-2026-ganesan-vs-magadan-r16",
+    "model": "v1.1-2026-12",
+    "most_likely": "Magadan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.375997,
+     0.624003
+    ],
+    "players": [
+     "adhithya-ganesan",
+     "alan-magadan"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T17:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-harris-vs-milic-r16-r1",
    "state": "tba-locked",
    "sha256": "53474ee8b4c771eb18689cb09ac97cd5e78f20f19b9b144863dde22052209070",
@@ -51690,6 +51750,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T14:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-cinalli-vs-xu-r1",
+   "state": "tba-locked",
+   "sha256": "01cdade3f53d8691dd7c2fe62e0351e46b0bd057b8671492f4b5ae4b7b04e78b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T05:40:58Z",
+    "match": "itf-w35-lima-2026-cinalli-vs-xu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Xu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.492523,
+     0.507477
+    ],
+    "players": [
+     "luna-maria-cinalli",
+     "annabele-xu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T17:30:00Z",
+    "tour": "wta"
    }
   },
   {
@@ -53970,6 +54060,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T13:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-crivellaro-vs-price-r1",
+   "state": "tba-locked",
+   "sha256": "c9401d9ac59bcbd9ca406ab49d0595c977f0b80b2c3558e4b0e5f2a9961d33be",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T05:40:58Z",
+    "match": "itf-m25-lima-2026-crivellaro-vs-price",
+    "model": "v1.1-2026-12",
+    "most_likely": "Crivellaro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.882546,
+     0.117454
+    ],
+    "players": [
+     "gabriele-crivellaro",
+     "salvador-price"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T17:30:00Z",
+    "tour": "atp"
    }
   },
   {
