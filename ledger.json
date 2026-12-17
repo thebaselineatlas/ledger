@@ -52954,9 +52954,9 @@
   },
   {
    "name": "guanzate-challenger-2026-travaglia-vs-bonding-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4babfbb596fd5346e455aa0b89e2a20f1fcb2623cadf3119a88948d2a9b8f5d9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -53764,9 +53764,9 @@
   },
   {
    "name": "limoges-2026-ponchet-vs-friedsam-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "88b2bcb87ecad1a83bf917256dfe9d3b77eb826f0e11e812b7684455762bce87",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
