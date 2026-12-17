@@ -46144,9 +46144,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-shylov-vs-madaras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "820dcdfd75780075ca989194878f08e4801311118e864290ca6f69794079a2dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -52624,9 +52624,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-hoedt-vs-yoshida-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e78f4bb1ac934f90bdce5bba841d465ae0dc20f234b1ac17ffe5590ef7802cb1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52714,9 +52714,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-naklo-vs-nishimoto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d0b976a3664be066c305ddd1fcdec0d133a47469ca05d54acd4b01a6a5e56cd7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -53824,9 +53824,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-bellifemine-vs-mir-anglada-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ba7635705bda38c0c559870af37f0dd9b5c4f51269fc13d17f26bf2185fd6a92",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
