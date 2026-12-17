@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1865,
+ "count": 1867,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55353,6 +55353,36 @@
    }
   },
   {
+   "name": "nonthaburi-4-challenger-2026-castelnuovo-vs-sharipov-qf-r1",
+   "state": "tba-locked",
+   "sha256": "500f8a3a67d463305e11bb3bde5dd5bf3a0a3160a52f94a268b7d9d5011bba2f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T16:10:16Z",
+    "match": "nonthaburi-4-challenger-2026-castelnuovo-vs-sharipov-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sharipov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.226932,
+     0.773068
+    ],
+    "players": [
+     "luca-castelnuovo",
+     "marat-sharipov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-tauranga-2026-jones-vs-jovanovski-r1",
    "state": "tba-locked",
    "sha256": "008c4341bfc44c9da10afcf8e9f7e635ed7820c62dcd468e1069519d646e6a89",
@@ -55589,6 +55619,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T00:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-matsuoka-vs-moriya-qf-r1",
+   "state": "tba-locked",
+   "sha256": "7e61066b1b4a36b30b4d9ea4ec4cf7183d1dc8af5edb47f035f100c8b12f2063",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T16:10:16Z",
+    "match": "nonthaburi-4-challenger-2026-matsuoka-vs-moriya-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Matsuoka in 2",
+    "most_likely_score": "",
+    "p": [
+     0.666326,
+     0.333674
+    ],
+    "players": [
+     "hayato-matsuoka",
+     "hiroki-moriya"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T04:00:00Z",
     "tour": "atp"
    }
   },
