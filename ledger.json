@@ -51274,9 +51274,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-dias-vs-estevez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4ca2b072764b0b998de6788b5818250a6d03e8cb08001679d2ebe71412ac3a48",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -51754,9 +51754,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-munoz-vs-ahouda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dab0bdb9362b82bc835f1fb4ae9d781c25d7f4d2bb91a4e16a85a933df277d47",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -53644,9 +53644,9 @@
   },
   {
    "name": "itf-m25-lima-2026-darderi-vs-kohlmann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2a5168679a1cdbf60a66ab174350cfbbc427651c2acce79b947781327906028d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -53734,9 +53734,9 @@
   },
   {
    "name": "limoges-2026-tubello-vs-sorribes-tormo-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d77d82c69378060f4b4b7a8b87f3aff2506d75f2723d601adf85ca5ed3b65832",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -54154,9 +54154,9 @@
   },
   {
    "name": "itf-m25-lima-2026-gallego-vs-monges-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9ff32ccd0b0c39d828f137fb552079c2f6366568a3267c0787b6a0451fb4b108",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -54664,9 +54664,9 @@
   },
   {
    "name": "itf-w35-lima-2026-fajardo-vs-vogt-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fcc608b138b01115c68f9e5262234e5a11f20b751272467c873764beb04f9d71",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -54814,9 +54814,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-rus-vs-efremova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0c1b494796cb628cb284759a5147ce8f77f561261f953f1371ace460549f0c02",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -55084,9 +55084,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-de-la-pena-vs-gay-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f2122765500db46071c797b9a7580f4117e36f4c5713509ea00532cfb36913c7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -55114,9 +55114,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-de-pellegrin-vs-gschwendtner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "583be163a1284a7647525c38c29ae7e7cee9fb1acb73c6b7e49c97d2858b81b6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -55204,9 +55204,9 @@
   },
   {
    "name": "itf-m25-lima-2026-pesino-vs-nannelli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c1fc2d256c13f514d60a0d61dfa156647d9fc2b8eecba819fdf95c049b61125a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
