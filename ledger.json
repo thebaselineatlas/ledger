@@ -52654,9 +52654,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-lan-vs-matsumoto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "22754778e05c8b7493b1d8e5f57e2ddb19d27b009086df990c5571e630a67eb7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52804,9 +52804,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-hong-vs-sun-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e766d7426de80132d43e4d44850efa7085741c8e077f76bbf54e7da4aca34beb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -52834,9 +52834,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-lin-vs-apisah-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d9f2ef68e2880577c3a5fc5854bb4766c4105ffd3a085d1931835ccc9a5209cf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -53134,9 +53134,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-bailly-vs-abd-hazli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8e2c31e2fded4dd6ae50539d3397fc5318a14e09afb467d49402701c02e2e8e1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
