@@ -51484,9 +51484,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-van-sambeek-vs-tripathi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9dd9e87a90fb4bdbdbe1ab13b127da50aeb0dd9de4fa0c2e7863d24a946c1569",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
