@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1846,
+ "count": 1848,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -49744,9 +49744,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-eigelsbach-vs-pawlak-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e2107e72571cb779b76a53089cd89e29e27a84db6db140ae9bf01d5af6f92126",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -49834,9 +49834,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-jovic-vs-mazza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0b36f983a7b8c804a60e6f46d0a1d6981ba10356002eb661d1fbca7ca656e731",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -53224,9 +53224,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-matsuoka-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "80a46088dac2bcad006e64ddc9a5f6327a00825885be63c2602edb285b6859cc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -53344,9 +53344,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-popa-vs-cirpanli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8cdbcd688e8f1f8ae9045e85fddc4ac7bc5e3d9c39de1c962a4878dd8b0d27bb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -53374,9 +53374,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-szabo-vs-agureeva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "abdc3667ee74a12955beccf25df2e378fac47a9096f56c5fabb4873e17319b70",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -53884,9 +53884,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-belozertsev-vs-macchione-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a07db129a34d45cd34496fc6a57ab78d219418cc205d96913c15428391ceac1f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -53944,9 +53944,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-miletich-vs-rosenkranz-konig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "02bf2719d2d9924b31665b3e2c8490ec832604d6c00810a08d627103da4e9837",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -53974,9 +53974,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-pennaforti-vs-gschiel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9a3535392a49ad84dbea4115d6e46f3672345ff52d5d1e9ae54b41abd4771de8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -55323,6 +55323,36 @@
    }
   },
   {
+   "name": "itf-m25-tauranga-2026-jones-vs-jovanovski-r1",
+   "state": "tba-locked",
+   "sha256": "008c4341bfc44c9da10afcf8e9f7e635ed7820c62dcd468e1069519d646e6a89",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T10:10:17Z",
+    "match": "itf-m25-tauranga-2026-jones-vs-jovanovski",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.747584,
+     0.252416
+    ],
+    "players": [
+     "hayden-jones",
+     "daniel-jovanovski"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-17T22:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-tauranga-2026-van-sambeek-vs-brown-r1",
    "state": "tba-locked",
    "sha256": "1f87e1c523bf2588ad1b463a1b13d8bf5ac45c6d04241892e280436662117891",
@@ -55380,6 +55410,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T21:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-lu-vs-yang-r1",
+   "state": "tba-locked",
+   "sha256": "af6dce006d97f3da8d89c0d81bff339d18a6652fbab33dce48ace75927d1cd18",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T10:10:17Z",
+    "match": "itf-w50-tauranga-2026-lu-vs-yang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jing Lu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.743123,
+     0.256877
+    ],
+    "players": [
+     "jia-jing-lu",
+     "vivian-yang"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-17T22:00:00Z",
+    "tour": "wta"
    }
   }
  ]
