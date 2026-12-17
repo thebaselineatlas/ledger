@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1891,
+ "count": 1893,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56369,6 +56369,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-paoletti-vs-luciano-r1",
+   "state": "tba-locked",
+   "sha256": "2bedd554f2381aec8c3ccd2520135131d3f1f78abfbd713cc06ee9d9db71bc62",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T22:10:16Z",
+    "match": "itf-w15-monastir-36-2026-paoletti-vs-luciano",
+    "model": "v1.1-2026-12",
+    "most_likely": "Paoletti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.83122,
+     0.16878
+    ],
+    "players": [
+     "matilde-paoletti",
+     "lavinia-luciano"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-villet-vs-mansouri-r1",
+   "state": "tba-locked",
+   "sha256": "7516f4a9ba521759d046eb815bb482a5e809158a2a00e891c8e5a1d7bdb3f218",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T22:10:16Z",
+    "match": "itf-w15-monastir-36-2026-villet-vs-mansouri",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mansouri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.374041,
+     0.625959
+    ],
+    "players": [
+     "marie-villet",
+     "yasmine-mansouri"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T10:00:00Z",
     "tour": "wta"
    }
   },
