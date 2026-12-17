@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1889,
+ "count": 1891,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55743,6 +55743,36 @@
    }
   },
   {
+   "name": "itf-m25-monastir-9-2026-lagutin-vs-carboni-r1",
+   "state": "tba-locked",
+   "sha256": "5719cc413c82b6724a0f5bebe57b454bad1f2fea40c87f256f20f775f89a09db",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T21:40:15Z",
+    "match": "itf-m25-monastir-9-2026-lagutin-vs-carboni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lagutin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.709283,
+     0.290717
+    ],
+    "players": [
+     "pavel-lagutin",
+     "lorenzo-carboni"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2-2026-onozawa-vs-lee-r1",
    "state": "tba-locked",
    "sha256": "147e572c9d1862234dd1f876feb56df322ae5a53f68e7b83ac8f6edb38d7ee94",
@@ -56100,6 +56130,36 @@
     "season": 2026,
     "start_utc": "2026-12-18T03:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-antoni-vs-potenza-r1",
+   "state": "tba-locked",
+   "sha256": "2e2e399c0300e359e94787aa6030dfffd84d65b3c2d0f75683917bd050ef682a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T21:40:15Z",
+    "match": "itf-m25-monastir-9-2026-antoni-vs-potenza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Potenza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.065088,
+     0.934912
+    ],
+    "players": [
+     "richard-antoni",
+     "luca-potenza"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T09:30:00Z",
+    "tour": "atp"
    }
   },
   {
