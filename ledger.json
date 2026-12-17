@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1849,
+ "count": 1850,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -49654,9 +49654,9 @@
   },
   {
    "name": "limoges-2026-garland-vs-gorgodze-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e819b88a1d6657e3b177c36995b48c4640233ebacd484c3b1a08f31d77ce2383",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -50224,9 +50224,9 @@
   },
   {
    "name": "guanzate-challenger-2026-iannaccone-vs-sanchez-quilez-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1f72c9318cb20f02328a1cdb919449388461fef26348c41f9fcb5d83c35bb197",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -53279,6 +53279,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-manuel-r1",
+   "state": "tba-locked",
+   "sha256": "b10621447062184030f9de7363ba12b16b905011e4d748c5f4fbfb1b5e854440",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T11:10:18Z",
+    "match": "itf-m25-monastir-9-2026-bouchelaghem-vs-manuel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bouchelaghem in 2",
+    "most_likely_score": "",
+    "p": [
+     0.918914,
+     0.081086
+    ],
+    "players": [
+     "cesar-bouchelaghem",
+     "josh-manuel"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T23:00:00Z",
     "tour": "atp"
    }
   },
