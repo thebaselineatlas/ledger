@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1881,
+ "count": 1887,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -50524,9 +50524,9 @@
   },
   {
    "name": "blumenau-challenger-2026-orlov-vs-kicker-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4011a70b6ca670010f12279523e69028e616a4e144e245cda9f763804af5fcbd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -50944,9 +50944,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-hernandez-vs-sebastian-osorio-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "669af1d099cc2852b3fb31db94d06354cac97f7b8f5966b27467db68582909a7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -56069,6 +56069,186 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T03:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-rahmani-vs-ovcharenko-r1",
+   "state": "tba-locked",
+   "sha256": "84f6ef7c8d00eb8c71e4c9e6afd16aa56fad37e1b725fc4d18cf8b3f5d76071e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:40:55Z",
+    "match": "itf-m25-monastir-9-2026-rahmani-vs-ovcharenko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ovcharenko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.43096,
+     0.56904
+    ],
+    "players": [
+     "kasra-rahmani",
+     "oleksandr-ovcharenko"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-berkieta-vs-peniston-r1",
+   "state": "tba-locked",
+   "sha256": "7abb374cb75e062d5c9c1a5755248f078f704795c4363d64250ea8fa10c6085f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:40:55Z",
+    "match": "itf-m15-monastir-44-2026-berkieta-vs-peniston",
+    "model": "v1.1-2026-12",
+    "most_likely": "Peniston in 2",
+    "most_likely_score": "",
+    "p": [
+     0.274126,
+     0.725874
+    ],
+    "players": [
+     "tomasz-berkieta",
+     "ryan-peniston"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-44-2026-tepmahc-vs-livet-novkirichka-r1",
+   "state": "tba-locked",
+   "sha256": "3d5a97cd55257a6d09e41b89b8945d7ef7656d563457374947ba03dc416adadd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:40:55Z",
+    "match": "itf-m15-monastir-44-2026-tepmahc-vs-livet-novkirichka",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tepmahc in 2",
+    "most_likely_score": "",
+    "p": [
+     0.560706,
+     0.439294
+    ],
+    "players": [
+     "nicolas-tepmahc",
+     "ferdinand-livet-novkirichka"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-bertrand-r1",
+   "state": "tba-locked",
+   "sha256": "61a1a464aa5d77aabdc69f6ff6425a0f1695eafce051fb09ce122c492d2f68b1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:40:55Z",
+    "match": "itf-m25-monastir-9-2026-bouchelaghem-vs-bertrand",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bertrand in 2",
+    "most_likely_score": "",
+    "p": [
+     0.441077,
+     0.558923
+    ],
+    "players": [
+     "cesar-bouchelaghem",
+     "robin-bertrand"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-boussaffir-vs-lukosiute-r1",
+   "state": "tba-locked",
+   "sha256": "cb2382125cc11d4d99a5368b079745715fa404b992976d990d3c83144be8f482",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:40:55Z",
+    "match": "itf-w15-monastir-36-2026-boussaffir-vs-lukosiute",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lukosiute in 2",
+    "most_likely_score": "",
+    "p": [
+     0.086127,
+     0.913873
+    ],
+    "players": [
+     "sarah-boussaffir",
+     "andre-lukosiute"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-ivanovic-vs-sakellaridi-r1",
+   "state": "tba-locked",
+   "sha256": "834456441f5b2b9aed18a61cec8f7287e16aa12fcdd1c1bd1e32fcd66c3d42fc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:40:55Z",
+    "match": "itf-w15-monastir-36-2026-ivanovic-vs-sakellaridi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sakellaridi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.410859,
+     0.589141
+    ],
+    "players": [
+     "gala-ivanovic",
+     "sapfo-sakellaridi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:30:00Z",
     "tour": "wta"
    }
   },
