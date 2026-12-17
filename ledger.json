@@ -55294,9 +55294,9 @@
   },
   {
    "name": "blumenau-challenger-2026-ribero-vs-ribeiro-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d32d237a02fbb1040dd70fd009877bcc5711ba171799660a6e7e07c2e204dc29",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
