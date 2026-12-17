@@ -51484,9 +51484,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-ganesan-vs-magadan-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff6f5ee6a2f0ddb073c575a98d0f1c4b4958e751b153dc3789499dc486abb518",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
