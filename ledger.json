@@ -54604,9 +54604,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-ruoxi-vs-lukosiute-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d444b0e130c579b0b3e0b29b94b0c3305df88d53ca804ad4124ae684dccaf1fe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -54634,9 +54634,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-gasparini-vs-sakellaridi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1ec56e0f1bd3e07ffd3c93400291e8709ad60d53e3e0d902e6ecc1df97fd067e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
