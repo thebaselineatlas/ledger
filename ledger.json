@@ -50494,9 +50494,9 @@
   },
   {
    "name": "blumenau-challenger-2026-rodriguez-taverna-vs-aguilar-cardozo-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f489be95fbb83219549516eba2e5170b2a7181bf624c233fbd6d3fe210204ae5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -51814,9 +51814,9 @@
   },
   {
    "name": "itf-w35-lima-2026-gabriel-vs-tran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "18cf74d5aadfc6770477a0f3b03791a679c8e9ff62434ed3606a933deba7bfdf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -53284,9 +53284,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-manuel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b10621447062184030f9de7363ba12b16b905011e4d748c5f4fbfb1b5e854440",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -54274,9 +54274,9 @@
   },
   {
    "name": "itf-w35-lima-2026-rodriguez-vs-rodriguez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "94294aeaf32cb343a2e5de4fc5e42e28d140fa9fa1a1a3a6ec76b42dd3ec0e92",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -54394,9 +54394,9 @@
   },
   {
    "name": "itf-w35-lima-2026-sanchez-vs-o-brien-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8910c75529d642f94573d11d580810a86bb5a164bffd2638c1184b8998aeb47a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -54874,9 +54874,9 @@
   },
   {
    "name": "itf-m25-lima-2026-connel-vs-varillas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d5a3290851cbd0b5603a83c123e106ba79b650beb3ebed08ba80a774de44999b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -54994,9 +54994,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-rocha-vs-branchetti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7e9defd543c687aef15e87be93c98277cfb8af093852a99233048e182bc9672c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -55024,9 +55024,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-valente-vs-st-hilaire-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "62d5a3ffa6fb3e86df2ed642e64d50856dbf572860d7abd2ab8db36118847154",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -55054,9 +55054,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-zapp-vs-fernandez-flores-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "78a4b699e95f2bd34947de77e948b1e9c5774eb118cd0a7276daff31675f582c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
