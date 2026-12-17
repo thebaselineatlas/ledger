@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1851,
+ "count": 1857,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55473,6 +55473,36 @@
    }
   },
   {
+   "name": "itf-w50-tauranga-2026-kokkinis-vs-ivanov-r1",
+   "state": "tba-locked",
+   "sha256": "bf83b92c58a3ef7df5585975af9694dd9f94bf8d453b5dded627a3f0e79ad0e1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T13:40:17Z",
+    "match": "itf-w50-tauranga-2026-kokkinis-vs-ivanov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.485053,
+     0.514947
+    ],
+    "players": [
+     "tahlia-kokkinis",
+     "valentina-ivanov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-tauranga-2026-lu-vs-yang-r1",
    "state": "tba-locked",
    "sha256": "af6dce006d97f3da8d89c0d81bff339d18a6652fbab33dce48ace75927d1cd18",
@@ -55530,6 +55560,156 @@
     "season": 2026,
     "start_utc": "2026-12-18T00:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-gogineni-vs-lee-r1",
+   "state": "tba-locked",
+   "sha256": "a136601e8a94d9d493f5edd88f6e6b5c70e95674b5d97b2f5f28520cae817ce5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T13:40:17Z",
+    "match": "itf-m15-singapore-5-2026-gogineni-vs-lee",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gogineni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.673438,
+     0.326562
+    ],
+    "players": [
+     "vignesh-gogineni",
+     "karl-kazuma-lee"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-inui-vs-chang-r1",
+   "state": "tba-locked",
+   "sha256": "3bbd30e6f8fd9a005462af327bbef17f6ea166ca2a35c638eb93d4f1cdce297b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T13:40:17Z",
+    "match": "itf-m15-singapore-5-2026-inui-vs-chang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chang in 2",
+    "most_likely_score": "",
+    "p": [
+     0.203862,
+     0.796138
+    ],
+    "players": [
+     "yuichiro-inui",
+     "alexander-chang"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-marterer-vs-car-r1",
+   "state": "tba-locked",
+   "sha256": "99ffbb4e744020da5c965a64587030622ec171388e3f868f3d73392c8cfdf63c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T13:40:17Z",
+    "match": "itf-m15-singapore-5-2026-marterer-vs-car",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.905318,
+     0.094682
+    ],
+    "players": [
+     "maximilian-marterer",
+     "hugo-car"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-aikawa-vs-shao-r1",
+   "state": "tba-locked",
+   "sha256": "deae62d5c66e8e7b775437147b559c86209411f0ee8014838acff2ed1b365e2f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T13:40:17Z",
+    "match": "itf-w15-singapore-5-2026-aikawa-vs-shao",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shao in 2",
+    "most_likely_score": "",
+    "p": [
+     0.376674,
+     0.623326
+    ],
+    "players": [
+     "mayuka-aikawa",
+     "yushan-shao"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-shek-vs-yang-r1",
+   "state": "tba-locked",
+   "sha256": "00ec4dd8087589c79d2878fa8ababf7dd5d792647d19e3de3cee9795c178f20e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T13:40:16Z",
+    "match": "itf-w15-singapore-5-2026-shek-vs-yang",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ying Shek in 2",
+    "most_likely_score": "",
+    "p": [
+     0.606256,
+     0.393744
+    ],
+    "players": [
+     "cheuk-ying-shek",
+     "ya-yi-yang"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T01:30:00Z",
+    "tour": "wta"
    }
   }
  ]
