@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1850,
+ "count": 1851,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55500,6 +55500,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T22:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-dong-vs-bradshaw-r1",
+   "state": "tba-locked",
+   "sha256": "8ad47c7deaae922ea2eed5828818161d3095594b57697fac123c3bf2d74b597c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T12:10:19Z",
+    "match": "itf-m25-tauranga-2026-dong-vs-bradshaw",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bradshaw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.272657,
+     0.727343
+    ],
+    "players": [
+     "chen-dong",
+     "jacob-bradshaw"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T00:00:00Z",
+    "tour": "atp"
    }
   }
  ]
