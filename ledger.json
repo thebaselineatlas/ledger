@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1877,
+ "count": 1881,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -54064,9 +54064,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-egorova-vs-zamburek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9ca7d76d7cf1a6a67f48ed64220bdff23143cd09b66d2aa1cbe5e01f21941fd8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -54244,9 +54244,9 @@
   },
   {
    "name": "itf-w35-lima-2026-fernandez-vs-korpanec-davies-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f8caf13f265a7d8e979d9fd3b898137843721db9e2ac79a361acf433fb7eacfa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -56073,6 +56073,96 @@
    }
   },
   {
+   "name": "itf-w15-antalya-12-2026-balan-vs-argyrokastriti-r1",
+   "state": "tba-locked",
+   "sha256": "5a4e278b78c12e5a321aebed9505fd5e4e0dcc213b54beb53cea80e2ab216c86",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:10:17Z",
+    "match": "itf-w15-antalya-12-2026-balan-vs-argyrokastriti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Argyrokastriti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.375872,
+     0.624128
+    ],
+    "players": [
+     "sara-victoria-balan",
+     "marianne-argyrokastriti"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-popa-vs-lekomtseva-r1",
+   "state": "tba-locked",
+   "sha256": "f6366d655df7a19e9bcfec9151bdd74165b71ffe12b2e2aab326c8b375d186a5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:10:17Z",
+    "match": "itf-w15-antalya-12-2026-popa-vs-lekomtseva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sara Popa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.888064,
+     0.111936
+    ],
+    "players": [
+     "maria-sara-popa",
+     "ustiniya-lekomtseva"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-valente-vs-eigelsbach-r1",
+   "state": "tba-locked",
+   "sha256": "2cf608eb890046528c08888abb1ce6ff3572c45db34c73745d21b9a6f8ab527f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:10:17Z",
+    "match": "itf-w15-antalya-12-2026-valente-vs-eigelsbach",
+    "model": "v1.1-2026-12",
+    "most_likely": "Victoria Eigelsbach in 2",
+    "most_likely_score": "",
+    "p": [
+     0.199889,
+     0.800111
+    ],
+    "players": [
+     "denise-valente",
+     "emily-victoria-eigelsbach"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-antalya-12-2026-baldisserri-vs-misasi-r1",
    "state": "tba-locked",
    "sha256": "22cf4b5cbd860e58ed6762cf187c566fd99f62bed9b89d7e8ef9cd59989800d3",
@@ -56310,6 +56400,36 @@
     "season": 2026,
     "start_utc": "2026-12-18T06:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-snigireva-vs-babel-r1",
+   "state": "tba-locked",
+   "sha256": "153a13fb5c30aac0680631bd47b9c6a5d15e2ec69dc69e7e01fb2284cac34c31",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T20:10:17Z",
+    "match": "itf-w15-antalya-12-2026-snigireva-vs-babel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Babel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.329345,
+     0.670655
+    ],
+    "players": [
+     "anna-snigireva",
+     "oceane-babel"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T08:00:00Z",
+    "tour": "wta"
    }
   }
  ]
