@@ -50914,9 +50914,9 @@
   },
   {
    "name": "limoges-2026-alexandrova-vs-ristic-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "be26a88fc88fdcd3a4d7ad99682df54011698927edec2bc9be708db67cf6b580",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -51844,9 +51844,9 @@
   },
   {
    "name": "itf-w35-lima-2026-mi-vs-rodero-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "58ee4318baf6d60cbdfc4a1c13fe8f96d3ab586caab20aa0240990f07da12797",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -53674,9 +53674,9 @@
   },
   {
    "name": "itf-m25-lima-2026-grippo-vs-plunger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7732aa632ca7a6ddff91751c52a3236a74bf7fec4fe751d660cc44af23f00ecb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -53794,9 +53794,9 @@
   },
   {
    "name": "blumenau-challenger-2026-fontes-d-amorim-vs-cigarran-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6db759f9569701c2eaa4a84a9ed9be8a56eb1041feeab143c8d2e40a0834a3cc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -53824,9 +53824,9 @@
   },
   {
    "name": "blumenau-challenger-2026-villanueva-vs-de-la-fuente-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a643bf3a1ac92ee1a4723662928eb73d1b66f9f96540352bcbcff867dead93bc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -55174,9 +55174,9 @@
   },
   {
    "name": "itf-m25-lima-2026-echazu-vs-lopez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e29572085d719d4c4dca9b3f92499d52ec4a04ee4edff3b6c7c637829c0a7585",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
