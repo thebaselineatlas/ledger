@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1869,
+ "count": 1877,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56070,6 +56070,246 @@
     "season": 2026,
     "start_utc": "2026-12-18T03:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-baldisserri-vs-misasi-r1",
+   "state": "tba-locked",
+   "sha256": "22cf4b5cbd860e58ed6762cf187c566fd99f62bed9b89d7e8ef9cd59989800d3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-baldisserri-vs-misasi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Misasi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.09028,
+     0.90972
+    ],
+    "players": [
+     "enrico-baldisserri",
+     "giannicola-misasi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-belozertsev-vs-hausberger-r1",
+   "state": "tba-locked",
+   "sha256": "fe53916926d12e10d497726bc7a5ff1b0a11103e407e8dd2469b77856185eb13",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-belozertsev-vs-hausberger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Belozertsev in 2",
+    "most_likely_score": "",
+    "p": [
+     0.808499,
+     0.191501
+    ],
+    "players": [
+     "nikita-belozertsev",
+     "gregor-hausberger"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-jianu-vs-pennaforti-r1",
+   "state": "tba-locked",
+   "sha256": "9f4d650fdd7cf7725a2c782e2382574f5130a1eaeb60c9aff5b97a8f42a291a5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-jianu-vs-pennaforti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.749772,
+     0.250228
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "gabriele-pennaforti"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-marigliano-vs-madaras-r1",
+   "state": "tba-locked",
+   "sha256": "302f6499320fd897dce33838abc362f9d803080aae430afce6895c68860513d1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-marigliano-vs-madaras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nicolae Madaras in 2",
+    "most_likely_score": "",
+    "p": [
+     0.113473,
+     0.886527
+    ],
+    "players": [
+     "antonio-marigliano",
+     "dragos-nicolae-madaras"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-miletich-vs-ujvary-r1",
+   "state": "tba-locked",
+   "sha256": "db1500238deee93a23f1c07562fef8d193a5ddd0290a4feffd8da1a416d3a3d0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-miletich-vs-ujvary",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.554873,
+     0.445127
+    ],
+    "players": [
+     "iannis-miletich",
+     "matthias-ujvary"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-pop-vs-noce-r1",
+   "state": "tba-locked",
+   "sha256": "677a103dff3fa04353df08abac7fdfd7dabf64fbf709faa03ed325896e98ae2d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-pop-vs-noce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Maria Noce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.226693,
+     0.773307
+    ],
+    "players": [
+     "darius-florin-pop",
+     "gabriele-maria-noce"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-radjenovic-vs-mazza-r1",
+   "state": "tba-locked",
+   "sha256": "c2b55d25e473754a3dd929a46d988294e9ed6240967471352bbfc72b2bda7ea4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-radjenovic-vs-mazza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mazza in 2",
+    "most_likely_score": "",
+    "p": [
+     0.166589,
+     0.833411
+    ],
+    "players": [
+     "vuk-radjenovic",
+     "manuel-mazza"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-yazdani-vs-bellifemine-r1",
+   "state": "tba-locked",
+   "sha256": "2fc4a2338fff588edbeb4e32795c708d8f8a656a5cbbdb63054ae3ff1b366de4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T18:40:17Z",
+    "match": "itf-m15-antalya-12-2026-yazdani-vs-bellifemine",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yazdani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.685505,
+     0.314495
+    ],
+    "players": [
+     "ali-yazdani",
+     "alessandro-bellifemine"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T06:30:00Z",
+    "tour": "atp"
    }
   }
  ]
