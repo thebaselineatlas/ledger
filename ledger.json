@@ -52414,9 +52414,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-choi-vs-cheapchandej-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b845597df02754d115f51e78d8f18c3afe4b27b49a2ae54826b45db676efe8bd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52474,9 +52474,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-suvirdjonkova-vs-wang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "aac2436dd64ae5e3ee7feb02b48c35d9166689af3044cb7975bc64ebfe631a32",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -52684,9 +52684,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-shek-vs-desvignes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f59120d410b5d25ffeca838cf968d792e0cd83ba37017a03a8608381d2e699b5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -52894,9 +52894,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-chang-vs-mueller-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "51a38f601b16b1081a39e6f58a1898dc53d6b9c907809c7caedf066bb6b93fd2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
