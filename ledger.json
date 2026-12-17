@@ -52744,9 +52744,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-arakawa-vs-shao-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6a3cb4ed81575a8992959dd0405efc860329c124dd952be1d16d645ab0f7ad78",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -53164,9 +53164,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-karthik-vs-car-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf4374a93ecf6ac05761d436d3662dd4c52aca428efff57cbcf7b8048c99451b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -54634,9 +54634,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-teixido-garcia-vs-valente-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "487659fa97cb762d09d3ae938778dfdfae21c2fa14bd5456e137c18100eafe06",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
