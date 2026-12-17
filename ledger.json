@@ -51304,9 +51304,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-hrda-vs-zuccon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9cda97cb17f08dbecbf46e4dcbb33702c300cc04d5fa98d221cc366584d24182",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -51394,9 +51394,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-tona-vs-melleiro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f3eebaac1656a1376c7cd01a364267067dd070f020b55e6483adaa60d3b86cb6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
