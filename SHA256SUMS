@@ -586,6 +586,8 @@ f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m1
 7ed7f6a496e772177584fa79c5f6b0a60867b289b369ceb07a8861b53d67293b  records/itf-m15-santiago-2-2026-becerra-otarola-vs-malla-r1.json
 85b915eae589df2981ec64484bf63ce3bb63f0943e1f3171920bb5f830f39880  records/itf-m15-santiago-2-2026-beckles-vs-meneo-r1.json
 b50301cb79f93c9a0bf07b4b3fd444306ee66c92751a30a3fbb71be270aada24  records/itf-m15-santiago-2-2026-correa-beguerie-vs-de-la-pena-r1.json
+f2122765500db46071c797b9a7580f4117e36f4c5713509ea00532cfb36913c7  records/itf-m15-santiago-2-2026-de-la-pena-vs-gay-r1.json
+583be163a1284a7647525c38c29ae7e7cee9fb1acb73c6b7e49c97d2858b81b6  records/itf-m15-santiago-2-2026-de-pellegrin-vs-gschwendtner-r1.json
 32cdad4ce7a00c81bd6175ba554e89a8ece5851695523f1612c436614bf39bc4  records/itf-m15-santiago-2-2026-fernandez-badia-vs-gschwendtner-r1.json
 58d23eea25a5afff990270e71f5a238aed382da1509d3e2e2835df008a6e4f92  records/itf-m15-santiago-2-2026-ferrari-vs-meneo-r1.json
 84303260ba5b2368c5ae937d951480460c4acc09617e069701496d04800c93e5  records/itf-m15-santiago-2-2026-garay-vs-menzel-r1.json
@@ -593,6 +595,7 @@ b50301cb79f93c9a0bf07b4b3fd444306ee66c92751a30a3fbb71be270aada24  records/itf-m1
 0163d9850e00b3c92715ac24f8c1ddf27489ed748faf56ba794ed71700a75c2c  records/itf-m15-santiago-2-2026-garcia-longo-vs-rivadeneira-gallegos-r1.json
 c5b69be0d39be34805657b2285794c00c43d8bd4ed4374b2957cb0c63b9cdc8a  records/itf-m15-santiago-2-2026-gay-vs-torrealba-r1.json
 519c09fccc03aec7823cb82c1f74149bfc286d73ef0741c27b0b9696ab49e794  records/itf-m15-santiago-2-2026-grandinetti-vs-fernandez-flores-r1.json
+1bece79b6c8826281871fe18b70f1fd92c3769adce028d8f49a6ccc0bade9d50  records/itf-m15-santiago-2-2026-menzel-vs-malla-r1.json
 fb1463792012b591c12929ade2bdcaf0251422947a51bdb21371f3fedce8a64a  records/itf-m15-santiago-2-2026-re-vs-de-pellegrin-r1.json
 7e9defd543c687aef15e87be93c98277cfb8af093852a99233048e182bc9672c  records/itf-m15-santiago-2-2026-rocha-vs-branchetti-r1.json
 284bdb138a10908772212fc4591cb3eb4266b8ed7b8ad770993dbbc94acdd851  records/itf-m15-santiago-2-2026-st-hilaire-vs-jarvis-r1.json
@@ -1478,6 +1481,7 @@ c4e99b430a30f0b29981ebdd364684d6e1283d2a3aba8336fce45e2e690f9b9a  records/la-paz
 caa282f813a690d669b385f58341a4b4c7708d01f5895c756f27bb35dddc723c  records/la-paz-challenger-2026-voelzke-vs-hollender-r32-r1.json
 84f965207c703311701d7ec046de64ce9ff8da9e47e11ac2752ac5b273ddcb9d  records/la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32-r1.json
 5c54b884cf19f7b62030c24bcf140350a9bd77e999e4e05e86b2f52f54a64c67  records/limoges-2026-alexandrova-vs-falkowska-r32-r1.json
+be26a88fc88fdcd3a4d7ad99682df54011698927edec2bc9be708db67cf6b580  records/limoges-2026-alexandrova-vs-ristic-r16-r1.json
 943c73480a3cc1a532af5da9a0b6cadcb9d7e58c3686bee95334bea96189e2b9  records/limoges-2026-bolkvadze-vs-boulard-r32-r1.json
 cf092e2127b1329792dc0cbb22de79951495c96a17fc08d53f420df9b604c19b  records/limoges-2026-cengiz-vs-kucmova-r32-r1.json
 529e5138078bfa8fc9c845bb0849b7fde77bb06ce5e655930be7681804a1ca37  records/limoges-2026-de-stefano-vs-gorgodze-r32-r1.json
