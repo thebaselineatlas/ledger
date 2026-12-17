@@ -51484,9 +51484,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-harris-vs-milic-r16-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53474ee8b4c771eb18689cb09ac97cd5e78f20f19b9b144863dde22052209070",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
