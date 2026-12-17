@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1834,
+ "count": 1839,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51633,6 +51633,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-3-2026-fabre-vs-tavarez-r1",
+   "state": "tba-locked",
+   "sha256": "860b4f4a904a5b0b063f28ba13a052e704821f073bea7b629add8382ce2643ff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T04:40:14Z",
+    "match": "itf-m25-punta-cana-3-2026-fabre-vs-tavarez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fabre in 2",
+    "most_likely_score": "",
+    "p": [
+     0.594085,
+     0.405915
+    ],
+    "players": [
+     "antoni-fabre",
+     "junior-tavarez"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-3-2026-munoz-vs-ahouda-r1",
    "state": "tba-locked",
    "sha256": "dab0bdb9362b82bc835f1fb4ae9d781c25d7f4d2bb91a4e16a85a933df277d47",
@@ -51779,6 +51809,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-garcia-vs-yesypchuk-r1",
+   "state": "tba-locked",
+   "sha256": "ca91309b37af040637d683715721dc294f06f7efc5e501634c4a924cb3cbf2dc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T04:40:14Z",
+    "match": "itf-w50-punta-cana-3-2026-garcia-vs-yesypchuk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yesypchuk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.297041,
+     0.702959
+    ],
+    "players": [
+     "julia-garcia",
+     "daria-yesypchuk"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T16:30:00Z",
     "tour": "wta"
    }
   },
@@ -54063,6 +54123,36 @@
    }
   },
   {
+   "name": "itf-m25-punta-cana-3-2026-puello-vs-mashtakov-r1",
+   "state": "tba-locked",
+   "sha256": "0281aff47f376d9e078fba7a77626f03742ab18b822064fe24050b3ef915c647",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T04:40:14Z",
+    "match": "itf-m25-punta-cana-3-2026-puello-vs-mashtakov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mashtakov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.058287,
+     0.941713
+    ],
+    "players": [
+     "alberto-puello",
+     "nikita-mashtakov"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T16:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-johnson-vs-bohrer-martins-r1",
    "state": "tba-locked",
    "sha256": "a5e7585fc30d11fef54f01252a15fcf131c4035add77bcaaad7d26fe4b269397",
@@ -54089,6 +54179,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-niemeier-vs-pedretti-r1",
+   "state": "tba-locked",
+   "sha256": "0be4f95a4b58515f5e45dde8532a3b184eae6a1fafd8de49893e670dfa581913",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T04:40:14Z",
+    "match": "itf-w50-punta-cana-3-2026-niemeier-vs-pedretti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Niemeier in 2",
+    "most_likely_score": "",
+    "p": [
+     0.648264,
+     0.351736
+    ],
+    "players": [
+     "jule-niemeier",
+     "grana-thaisa-pedretti"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T16:30:00Z",
     "tour": "wta"
    }
   },
@@ -54930,6 +55050,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T15:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-vaissaud-vs-zantedeschi-r1",
+   "state": "tba-locked",
+   "sha256": "ba5045cbca2f5ac7cd83fac94e9e195155511f1a2ecfb7c207f0f4b31c1a5707",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T04:40:14Z",
+    "match": "itf-w50-punta-cana-3-2026-vaissaud-vs-zantedeschi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zantedeschi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.21675,
+     0.78325
+    ],
+    "players": [
+     "dune-vaissaud",
+     "aurora-zantedeschi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T16:30:00Z",
+    "tour": "wta"
    }
   },
   {
