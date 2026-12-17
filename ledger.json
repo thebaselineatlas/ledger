@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1802,
+ "count": 1804,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51724,9 +51724,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-dong-vs-crowther-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a3fa5c71774c16dc1f67bca834777ba1bf36cd993c7a9d870bd8ead4c9422d89",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -51904,9 +51904,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-naito-vs-lahey-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e28cb49a8efbb53537cd5b5a671382fc0ab89748234ba7b1d5c7355482fd71c4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -53819,6 +53819,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-3-2026-bianchi-vs-cox-r1",
+   "state": "tba-locked",
+   "sha256": "fc7eaebb3146429480db7df4de7894e5bacabfb6345af935af756ab53cc9ca9e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:25:16Z",
+    "match": "itf-m25-punta-cana-3-2026-bianchi-vs-cox",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cox in 2",
+    "most_likely_score": "",
+    "p": [
+     0.336993,
+     0.663007
+    ],
+    "players": [
+     "joaquin-bianchi",
+     "nathan-cox"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-rus-vs-efremova-r1",
+   "state": "tba-locked",
+   "sha256": "0c1b494796cb628cb284759a5147ce8f77f561261f953f1371ace460549f0c02",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T01:25:16Z",
+    "match": "itf-w50-punta-cana-3-2026-rus-vs-efremova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rus in 2",
+    "most_likely_score": "",
+    "p": [
+     0.771338,
+     0.228662
+    ],
+    "players": [
+     "arantxa-rus",
+     "ksenia-efremova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T13:00:00Z",
     "tour": "wta"
    }
   },
