@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1823,
+ "count": 1830,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -51693,6 +51693,36 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-rain-contreras-vs-ce-r1",
+   "state": "tba-locked",
+   "sha256": "1932d13eb69e548c421b5e940795383a218c40dcde78bb14f7d69eed274f91fa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-w35-lima-2026-rain-contreras-vs-ce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.022876,
+     0.977124
+    ],
+    "players": [
+     "fernanda-rain-contreras",
+     "gabriela-ce"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-bartashevich-vs-mettraux-r1",
    "state": "tba-locked",
    "sha256": "05540777fe5e80acba57dabb2a04dab081171ff784855323f7043d880d2c2f8e",
@@ -53373,6 +53403,36 @@
    }
   },
   {
+   "name": "itf-m25-lima-2026-darderi-vs-kohlmann-r1",
+   "state": "tba-locked",
+   "sha256": "2a5168679a1cdbf60a66ab174350cfbbc427651c2acce79b947781327906028d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-m25-lima-2026-darderi-vs-kohlmann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kohlmann in 2",
+    "most_likely_score": "",
+    "p": [
+     0.221083,
+     0.778917
+    ],
+    "players": [
+     "vito-antonio-darderi",
+     "enzo-kohlmann"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-lima-2026-grippo-vs-plunger-r1",
    "state": "tba-locked",
    "sha256": "7732aa632ca7a6ddff91751c52a3236a74bf7fec4fe751d660cc44af23f00ecb",
@@ -53793,6 +53853,36 @@
    }
   },
   {
+   "name": "itf-m25-lima-2026-gallego-vs-monges-r1",
+   "state": "tba-locked",
+   "sha256": "9ff32ccd0b0c39d828f137fb552079c2f6366568a3267c0787b6a0451fb4b108",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-m25-lima-2026-gallego-vs-monges",
+    "model": "v1.1-2026-12",
+    "most_likely": "Monges in 2",
+    "most_likely_score": "",
+    "p": [
+     0.441673,
+     0.558327
+    ],
+    "players": [
+     "juan-ignacio-gallego",
+     "sergio-monges"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-3-2026-alonso-vs-johns-r1",
    "state": "tba-locked",
    "sha256": "918363c354fbb2d5e26076b317e6a9595d674d30a9f788f83331e23e594c282f",
@@ -53850,6 +53940,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T13:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-fernandez-vs-korpanec-davies-r1",
+   "state": "tba-locked",
+   "sha256": "f8caf13f265a7d8e979d9fd3b898137843721db9e2ac79a361acf433fb7eacfa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-w35-lima-2026-fernandez-vs-korpanec-davies",
+    "model": "v1.1-2026-12",
+    "most_likely": "Korpanec Davies in 2",
+    "most_likely_score": "",
+    "p": [
+     0.300212,
+     0.699788
+    ],
+    "players": [
+     "bianca-jolie-fernandez",
+     "allegra-korpanec-davies"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
+    "tour": "wta"
    }
   },
   {
@@ -54153,6 +54273,36 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-fajardo-vs-vogt-r1",
+   "state": "tba-locked",
+   "sha256": "fcc608b138b01115c68f9e5262234e5a11f20b751272467c873764beb04f9d71",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-w35-lima-2026-fajardo-vs-vogt",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vogt in 2",
+    "most_likely_score": "",
+    "p": [
+     0.194098,
+     0.805902
+    ],
+    "players": [
+     "silvana-fajardo",
+     "marie-vogt"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-antalya-12-2026-teixido-garcia-vs-valente-r1",
    "state": "tba-locked",
    "sha256": "487659fa97cb762d09d3ae938778dfdfae21c2fa14bd5456e137c18100eafe06",
@@ -54300,6 +54450,36 @@
     "season": 2026,
     "start_utc": "2026-12-17T13:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-alvarado-berrospi-vs-barreiros-reyes-r1",
+   "state": "tba-locked",
+   "sha256": "b017f1b3a2f1e64186446e19ff2abfc970f06a2baa000b2d50243ca467cbb721",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-m25-lima-2026-alvarado-berrospi-vs-barreiros-reyes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Barreiros Reyes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.252033,
+     0.747967
+    ],
+    "players": [
+     "alberto-odiseo-alvarado-berrospi",
+     "mateo-barreiros-reyes"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -54629,6 +54809,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-17T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-pesino-vs-nannelli-r1",
+   "state": "tba-locked",
+   "sha256": "c1fc2d256c13f514d60a0d61dfa156647d9fc2b8eecba819fdf95c049b61125a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-17T03:10:49Z",
+    "match": "itf-m25-lima-2026-pesino-vs-nannelli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nannelli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.234463,
+     0.765537
+    ],
+    "players": [
+     "santiago-pesino",
+     "mattia-nannelli"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-17T15:00:00Z",
     "tour": "atp"
    }
   },
