@@ -51334,9 +51334,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-soto-neira-vs-gomes-ferreira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2491fa192b556ddee38ca5c752bc92a36a66701426235f251cdc25e432ff6623",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -51724,9 +51724,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-fabre-vs-tavarez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "860b4f4a904a5b0b063f28ba13a052e704821f073bea7b629add8382ce2643ff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -54334,9 +54334,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-johnson-vs-bohrer-martins-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5e7585fc30d11fef54f01252a15fcf131c4035add77bcaaad7d26fe4b269397",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
