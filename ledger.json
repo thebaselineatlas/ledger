@@ -55654,9 +55654,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-lu-vs-yang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "af6dce006d97f3da8d89c0d81bff339d18a6652fbab33dce48ace75927d1cd18",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
