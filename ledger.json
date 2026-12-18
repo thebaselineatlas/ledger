@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1897,
+ "count": 1898,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56340,6 +56340,36 @@
     "season": 2026,
     "start_utc": "2026-12-18T08:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "limoges-2026-shuai-vs-lim-qf-r1",
+   "state": "tba-locked",
+   "sha256": "3ceb5fd68a8c274e14dac87fa1d23addccb04173bad0002a80f07d268b571ff0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T01:10:15Z",
+    "match": "limoges-2026-shuai-vs-lim-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shuai in 2",
+    "most_likely_score": "",
+    "p": [
+     0.87491,
+     0.12509
+    ],
+    "players": [
+     "zhang-shuai",
+     "jenny-lim"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T13:00:00Z",
+    "tour": "wta"
    }
   },
   {
