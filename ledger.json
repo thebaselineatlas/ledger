@@ -57634,9 +57634,9 @@
   },
   {
    "name": "itf-w35-lima-2026-cinalli-vs-vogt-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a96920edcf85934e646026703dca6a3b61b2e267706ec02a795abbae829d4978",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
