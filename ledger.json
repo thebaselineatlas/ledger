@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1953,
+ "count": 1954,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58589,6 +58589,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-candiotto-r1",
+   "state": "tba-locked",
+   "sha256": "b92fe32415ba951772771ebea300f764b6ef5a240b8ef4a54296c757e9304496",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:55:15Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-candiotto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Candiotto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.252948,
+     0.747052
+    ],
+    "players": [
+     "garcia-vidal-l",
+     "ana-candiotto"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T22:30:00Z",
     "tour": "wta"
    }
   }
