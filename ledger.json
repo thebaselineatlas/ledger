@@ -55684,9 +55684,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-dong-vs-bradshaw-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8ad47c7deaae922ea2eed5828818161d3095594b57697fac123c3bf2d74b597c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
