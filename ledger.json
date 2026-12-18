@@ -55864,9 +55864,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-lagutin-vs-carboni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5719cc413c82b6724a0f5bebe57b454bad1f2fea40c87f256f20f775f89a09db",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
