@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1934,
+ "count": 1935,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55474,9 +55474,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-castelnuovo-vs-sharipov-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "500f8a3a67d463305e11bb3bde5dd5bf3a0a3160a52f94a268b7d9d5011bba2f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -57960,6 +57960,36 @@
     "season": 2026,
     "start_utc": "2026-12-18T15:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-brown-vs-dong-r1",
+   "state": "tba-locked",
+   "sha256": "5bfb89d5283fef47adc300c09d098da6144b7a2e3a1626780242ce439d0b7539",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T12:10:21Z",
+    "match": "itf-m25-tauranga-2026-brown-vs-dong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Brown in 2",
+    "most_likely_score": "",
+    "p": [
+     0.632614,
+     0.367386
+    ],
+    "players": [
+     "oscar-brown",
+     "chen-dong"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T00:00:00Z",
+    "tour": "atp"
    }
   },
   {
