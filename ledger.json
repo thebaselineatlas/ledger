@@ -56254,9 +56254,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-antoni-vs-potenza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2e2e399c0300e359e94787aa6030dfffd84d65b3c2d0f75683917bd050ef682a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -56704,9 +56704,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-balan-vs-argyrokastriti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5a4e278b78c12e5a321aebed9505fd5e4e0dcc213b54beb53cea80e2ab216c86",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
