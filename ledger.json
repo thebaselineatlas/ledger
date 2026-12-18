@@ -56434,9 +56434,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-nagel-vs-cox-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "98112e50498b4dce2898635d27129e0b3ba4f08fbcfca9c301d5f6b8142653dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -56794,9 +56794,9 @@
   },
   {
    "name": "blumenau-challenger-2026-de-la-fuente-vs-fontes-d-amorim-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "300096bdb1b309adc135239b4b4922d582f08c9be4c3394d4756a5828e82c7b5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
@@ -57574,9 +57574,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-johnson-vs-yesypchuk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "048fc579e1e41b68208c05059a92caf83d87605b5e3bed334b05cd0aa26e0b0e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
