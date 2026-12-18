@@ -55474,9 +55474,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-strombachs-vs-kent-trotter-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0240f986bf456a791aafdc2acb87790b52597cdad331e9934ac69761ee091deb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -55744,9 +55744,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-matsuoka-vs-moriya-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7e61066b1b4a36b30b4d9ea4ec4cf7183d1dc8af5edb47f035f100c8b12f2063",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
