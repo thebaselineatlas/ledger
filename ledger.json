@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1933,
+ "count": 1934,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56284,9 +56284,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-rahmani-vs-ovcharenko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "84f6ef7c8d00eb8c71e4c9e6afd16aa56fad37e1b725fc4d18cf8b3f5d76071e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -56764,9 +56764,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-valente-vs-eigelsbach-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2cf608eb890046528c08888abb1ce6ff3572c45db34c73745d21b9a6f8ab527f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
@@ -57959,6 +57959,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-18T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w50-tauranga-2026-ivanov-vs-ito-r1",
+   "state": "tba-locked",
+   "sha256": "182fb5addd8bf2fd7bad66498bf4d769b8139db74d3d883c3469ee6a20a53baf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T11:40:51Z",
+    "match": "itf-w50-tauranga-2026-ivanov-vs-ito",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ito in 2",
+    "most_likely_score": "",
+    "p": [
+     0.302045,
+     0.697955
+    ],
+    "players": [
+     "valentina-ivanov",
+     "aoi-ito"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-18T23:30:00Z",
     "tour": "wta"
    }
   },
