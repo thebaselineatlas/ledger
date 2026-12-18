@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1931,
+ "count": 1932,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55443,6 +55443,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-carlos-alvarez-valdes-qf-r1",
+   "state": "tba-locked",
+   "sha256": "231d601ba749dbdc975e0c53348c19e8a1bb39292a9cc4aa53a6c2a98abcca99",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T06:10:20Z",
+    "match": "la-paz-2-challenger-2026-pablo-ficovich-vs-carlos-alvarez-valdes-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carlos Alvarez Valdes in 2",
+    "most_likely_score": "",
+    "p": [
+     0.349184,
+     0.650816
+    ],
+    "players": [
+     "juan-pablo-ficovich",
+     "luis-carlos-alvarez-valdes"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T18:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-castelnuovo-vs-sharipov-qf-r1",
    "state": "tba-locked",
    "sha256": "500f8a3a67d463305e11bb3bde5dd5bf3a0a3160a52f94a268b7d9d5011bba2f",
@@ -55594,9 +55624,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-naito-vs-sharma-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "236fe5415a2a3cf125295bc8b6de65aa055f4d683fe315176cf1bf091f85784a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -56014,9 +56044,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-bailly-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "59d33b4fb0ae8279248ae7fb22541c95b5adb858b0f86b20fcf3ae7baf1a2d40",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -56074,9 +56104,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-naklo-vs-matsumoto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "89cee18227481841e66ecd22bc63ac775b3f91980ce1e4d5b3d38b384b4ca975",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
