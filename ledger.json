@@ -57304,9 +57304,9 @@
   },
   {
    "name": "itf-w35-lima-2026-mi-vs-korpanec-davies-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff42a23a9704544be0a8267a9b5024c373bbde07534d6544becd6d335ed986e2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
