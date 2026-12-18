@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1955,
+ "count": 1956,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58233,6 +58233,36 @@
    }
   },
   {
+   "name": "guanzate-challenger-2026-tabacco-vs-debru-sf-r1",
+   "state": "tba-locked",
+   "sha256": "2e8a1e8f7b68cb115de25bd39bbf14257022cead5f17b657914d2e24c0db1df8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T23:40:16Z",
+    "match": "guanzate-challenger-2026-tabacco-vs-debru-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Debru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.451098,
+     0.548902
+    ],
+    "players": [
+     "giorgio-tabacco",
+     "gabriel-debru"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-monastir-9-2026-rahmani-vs-bouchelaghem-r1",
    "state": "tba-locked",
    "sha256": "da81ebabc38b82307b6e2c29a283f53aef51d6299ea5f115ae0e079ee31a86b8",
@@ -58594,9 +58624,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b92fe32415ba951772771ebea300f764b6ef5a240b8ef4a54296c757e9304496",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
