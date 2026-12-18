@@ -55414,9 +55414,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-fernandez-vs-emanuel-ambrogi-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "df74ae738ca70709fead5d276d552d4a6cf10a3c8aa3178daaff910c31336696",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
@@ -57364,9 +57364,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-hernandez-vs-magadan-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe14a5b24746d65a451b10b8de8683d2af7afaf6f93f0af31ea282d3e1dd0d1e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
