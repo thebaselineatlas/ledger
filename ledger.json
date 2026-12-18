@@ -57154,9 +57154,9 @@
   },
   {
    "name": "itf-m25-lima-2026-gallego-vs-plunger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6491d0b65d207db968f995c49dc074431bbeff65c7e27663c10fac8b2b49f3b8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -57394,9 +57394,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-branchetti-vs-zapp-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d0ca77cddf67022a3121315f48da9875520c998439031d98be66bae6841d1fb8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -57514,9 +57514,9 @@
   },
   {
    "name": "itf-m25-lima-2026-crivellaro-vs-nannelli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "531ec8ea6eeaec66c58d8ea58325f2992c803994da8789579e9a3b7832aada16",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -57904,9 +57904,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-hrda-vs-albieri-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d462549c97b6c729c64dcf13f64645610b43c0ae9ce0da00a983040e111602b6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -57934,9 +57934,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-konishi-silva-vs-bernardes-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8e5197e572928d549409e050f2bee39c5e72edb5923451097b28f49339c1183c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
