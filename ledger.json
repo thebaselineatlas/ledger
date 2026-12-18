@@ -56494,9 +56494,9 @@
   },
   {
    "name": "limoges-2026-garland-vs-ponchet-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f4e63e44596dc365c0740cb6d50cdb3a664d4ad27ccc68d10ef390ff7409ff7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
