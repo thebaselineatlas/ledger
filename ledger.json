@@ -55444,9 +55444,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-carlos-alvarez-valdes-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "231d601ba749dbdc975e0c53348c19e8a1bb39292a9cc4aa53a6c2a98abcca99",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
