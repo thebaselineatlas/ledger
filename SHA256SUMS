@@ -67,6 +67,7 @@ d1494d29c2398310510821ca6b900d3eb4a1ab4753ae7c18c35bae9e260f5989  records/atp-fi
 c1129a772f559c02be07a7ca32cac7ffae7e37b6ccd28ac386682f140c8a61e3  records/atp-finals-2026-zverev-vs-shelton-rr-r1.json
 1d987606b15f477e88eed6f3bbbda275ced88ea073b661933fd55ae69f31c992  records/blumenau-challenger-2026-aguilar-cardozo-vs-estevez-r32-r1.json
 32d544bdeca57e6fc4e5442cdc33e978f6d8d0b7588b474790ac56d3b7858fa7  records/blumenau-challenger-2026-aguilar-cardozo-vs-joaquin-rodriguez-r32-r1.json
+79510041065e014f9c8b36189371697ea083f546ee3699cf12b23b4bc6da72ff  records/blumenau-challenger-2026-boscardin-dias-vs-kicker-qf-r1.json
 a09311ffebb7b8854d61900edda9e0378fd6aff5b2d8edc4c35575ba65b4dabb  records/blumenau-challenger-2026-boscardin-dias-vs-schenekenberg-r16-r1.json
 7120e0ada436f4315a7fee5adf00705ffb06849c5d73fdcad2f9b4e7008fcc46  records/blumenau-challenger-2026-boscardin-dias-vs-tosetto-r32-r1.json
 de29525591263b6cfb950d4dd6fe69a5d898c964e8a82bbf15b74b9777095612  records/blumenau-challenger-2026-cigarran-vs-fu-wong-r32-r1.json
@@ -1158,8 +1159,11 @@ b4fade9d5768e0fdf2e1618d9af8210b50341e46e9969c8cf57b309a4fe76251  records/itf-w1
 369fc492f6e7071005f2be26500114c845b13fcf413d2908bebb40680119c003  records/itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-gobbi-monllau-r1.json
 65a8947b8ccc081aa0fded83e74334707d5e0ea90b59dce93e26de96f70390f5  records/itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-schincariol-delatorre-barbosa-r1.json
 43dbd43ab1508fe202c10c66e8b1f7a67e02384b2594be42b122ec41225397c0  records/itf-w15-mogi-das-cruzes-2-2026-guapindaia-soares-vs-candiotto-r1.json
+d462549c97b6c729c64dcf13f64645610b43c0ae9ce0da00a983040e111602b6  records/itf-w15-mogi-das-cruzes-2-2026-hrda-vs-albieri-r1.json
 9cda97cb17f08dbecbf46e4dcbb33702c300cc04d5fa98d221cc366584d24182  records/itf-w15-mogi-das-cruzes-2-2026-hrda-vs-zuccon-r1.json
+8e5197e572928d549409e050f2bee39c5e72edb5923451097b28f49339c1183c  records/itf-w15-mogi-das-cruzes-2-2026-konishi-silva-vs-bernardes-r1.json
 6b467a59b97ace2a0f2447e0d75cea63d36e65bd856b911033da9e1c011f0a78  records/itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-higuita-barraza-r1.json
+09e3bb79f4314767a3f8e737e9224bc6d90063b4f83870b8d29d98ace7127709  records/itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-larraya-guidi-r1.json
 e5982eec70813a23e8b8c40bf65ac9f676279b7709860ae284d0cde66f6ad24e  records/itf-w15-mogi-das-cruzes-2-2026-soares-vs-mediorreal-arias-r1.json
 2491fa192b556ddee38ca5c752bc92a36a66701426235f251cdc25e432ff6623  records/itf-w15-mogi-das-cruzes-2-2026-soto-neira-vs-gomes-ferreira-r1.json
 add7da96dd1e906461b1c0bb76af239ddcf1ea13a815c2d2ed0457760c2adbe3  records/itf-w15-mogi-das-cruzes-2-2026-soto-neira-vs-mediorreal-arias-r1.json

@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1922,
+ "count": 1926,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55624,9 +55624,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-kokkinis-vs-ivanov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bf83b92c58a3ef7df5585975af9694dd9f94bf8d453b5dded627a3f0e79ad0e1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
@@ -55834,9 +55834,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-onozawa-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "147e572c9d1862234dd1f876feb56df322ae5a53f68e7b83ac8f6edb38d7ee94",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
@@ -55894,9 +55894,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-gogineni-vs-lee-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a136601e8a94d9d493f5edd88f6e6b5c70e95674b5d97b2f5f28520cae817ce5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -56074,9 +56074,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-aikawa-vs-shao-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "deae62d5c66e8e7b775437147b559c86209411f0ee8014838acff2ed1b365e2f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -56104,9 +56104,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-shek-vs-yang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "00ec4dd8087589c79d2878fa8ababf7dd5d792647d19e3de3cee9795c178f20e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -57513,6 +57513,36 @@
    }
   },
   {
+   "name": "blumenau-challenger-2026-boscardin-dias-vs-kicker-qf-r1",
+   "state": "tba-locked",
+   "sha256": "79510041065e014f9c8b36189371697ea083f546ee3699cf12b23b4bc6da72ff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T03:40:19Z",
+    "match": "blumenau-challenger-2026-boscardin-dias-vs-kicker-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kicker in 2",
+    "most_likely_score": "",
+    "p": [
+     0.369003,
+     0.630997
+    ],
+    "players": [
+     "pedro-boscardin-dias",
+     "nicolas-kicker"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-punta-cana-3-2026-gakhov-vs-ahouda-r1",
    "state": "tba-locked",
    "sha256": "69afc74a5ac6fe6550b7dda610e704dbe6d89ab847bbd6605ab5dd6deeca3960",
@@ -57659,6 +57689,96 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-18T14:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-hrda-vs-albieri-r1",
+   "state": "tba-locked",
+   "sha256": "d462549c97b6c729c64dcf13f64645610b43c0ae9ce0da00a983040e111602b6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T03:40:19Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-hrda-vs-albieri",
+    "model": "v1.1-2026-12",
+    "most_likely": "Omati Albieri in 2",
+    "most_likely_score": "",
+    "p": [
+     0.437743,
+     0.562257
+    ],
+    "players": [
+     "luisa-hrda",
+     "sofia-omati-albieri"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-konishi-silva-vs-bernardes-r1",
+   "state": "tba-locked",
+   "sha256": "8e5197e572928d549409e050f2bee39c5e72edb5923451097b28f49339c1183c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T03:40:19Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-konishi-silva-vs-bernardes",
+    "model": "v1.1-2026-12",
+    "most_likely": "Silva J. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.905144,
+     0.094856
+    ],
+    "players": [
+     "konishi-silva-j",
+     "bia-bernardes-bianca-mendonca-bernardes"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T15:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-larraya-guidi-r1",
+   "state": "tba-locked",
+   "sha256": "09e3bb79f4314767a3f8e737e9224bc6d90063b4f83870b8d29d98ace7127709",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T03:40:19Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-larraya-guidi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ailin Larraya Guidi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.23899,
+     0.76101
+    ],
+    "players": [
+     "beatriz-nahmias-melo-rodrigues",
+     "sol-ailin-larraya-guidi"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-18T15:30:00Z",
     "tour": "wta"
    }
   }
