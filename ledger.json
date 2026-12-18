@@ -57214,9 +57214,9 @@
   },
   {
    "name": "blumenau-challenger-2026-roca-batalla-vs-ribeiro-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f31da5de5b4a3cf6ebb92a3392a980ecb20c8e0249809e5b2df8241877b7fd50",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
