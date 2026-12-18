@@ -56824,9 +56824,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-baldisserri-vs-misasi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "22cf4b5cbd860e58ed6762cf187c566fd99f62bed9b89d7e8ef9cd59989800d3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -57004,9 +57004,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-radjenovic-vs-mazza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c2b55d25e473754a3dd929a46d988294e9ed6240967471352bbfc72b2bda7ea4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -57064,9 +57064,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-snigireva-vs-babel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "153a13fb5c30aac0680631bd47b9c6a5d15e2ec69dc69e7e01fb2284cac34c31",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
