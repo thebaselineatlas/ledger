@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1935,
+ "count": 1936,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55234,9 +55234,9 @@
   },
   {
    "name": "limoges-2026-pigato-vs-minnen-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f84216210e2113f4f28972484e5fbc23daff93d43603a56f4806541a4c5e7b72",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -57719,6 +57719,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T15:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-becroft-vs-jones-r1",
+   "state": "tba-locked",
+   "sha256": "c34a11e2aaf0c80745e03d8c98b58771ab74e6a26fece1cef615ddab434774f5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T12:40:18Z",
+    "match": "itf-m25-tauranga-2026-becroft-vs-jones",
+    "model": "v1.1-2026-12",
+    "most_likely": "Becroft in 2",
+    "most_likely_score": "",
+    "p": [
+     0.68216,
+     0.31784
+    ],
+    "players": [
+     "isaac-becroft",
+     "hayden-jones"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T00:30:00Z",
     "tour": "atp"
    }
   },
