@@ -56674,9 +56674,9 @@
   },
   {
    "name": "itf-w35-lima-2026-sanchez-vs-tran-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "36082986f5cb2436d4118134a3fbd9aaaddfcf05db96fff2a34fc4851a3db668",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -57124,9 +57124,9 @@
   },
   {
    "name": "itf-m25-lima-2026-connel-vs-darderi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "baabce908bc7db599dfca046fe0a19704efd9ce69f61accd0cffafed037c7ae0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -57454,9 +57454,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-garcia-longo-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "74ac5d6efc359fe864ba49b843a8fc0847ba8b22fb7795276454de5f987e80e5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -57664,9 +57664,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-pedretti-vs-vaissaud-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6bc49196f1f75edd100e87419ded8fcefb949a9912fd1a280d577cbaa27e7390",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -57814,9 +57814,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-guapindaia-soares-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "43dbd43ab1508fe202c10c66e8b1f7a67e02384b2594be42b122ec41225397c0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -57844,9 +57844,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-soto-neira-vs-mediorreal-arias-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "add7da96dd1e906461b1c0bb76af239ddcf1ea13a815c2d2ed0457760c2adbe3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -57874,9 +57874,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-tona-vs-anghel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6c8a5e2876440fa919e1d410c73e633ee510db7f37ac07efeb28e23492ada029",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
