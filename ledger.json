@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1943,
+ "count": 1944,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -57274,9 +57274,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-efremova-vs-mettraux-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3eedc29518d0fcbd137638af2131703665a59dc1b2f291d178faeb0566089a36",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -57544,9 +57544,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-tavarez-vs-johns-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "29a83e1ff132ad48e94688ec3a0d1669ab2b107ac22c7ca7a024f1f19a5a1a6e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -57784,9 +57784,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-garcia-vidal-vs-gobbi-monllau-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "369fc492f6e7071005f2be26500114c845b13fcf413d2908bebb40680119c003",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -57964,9 +57964,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-nahmias-melo-rodrigues-vs-larraya-guidi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "09e3bb79f4314767a3f8e737e9224bc6d90063b4f83870b8d29d98ace7127709",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
@@ -58290,6 +58290,36 @@
     "season": 2026,
     "start_utc": "2026-12-19T04:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-sharipov-vs-kent-trotter-sf-r1",
+   "state": "tba-locked",
+   "sha256": "25e1de991d427db36b3e649abc0f9ea03d038f4382c2385bacaa3d27476594df",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T18:40:17Z",
+    "match": "nonthaburi-4-challenger-2026-sharipov-vs-kent-trotter-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sharipov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.630605,
+     0.369395
+    ],
+    "players": [
+     "marat-sharipov",
+     "james-kent-trotter"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T06:30:00Z",
+    "tour": "atp"
    }
   }
  ]
