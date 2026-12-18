@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1942,
+ "count": 1943,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58140,6 +58140,36 @@
     "season": 2026,
     "start_utc": "2026-12-19T02:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-milic-vs-moriya-sf-r1",
+   "state": "tba-locked",
+   "sha256": "87145e07dfce11e82df085b5a4e7c3f075e3ecf0649417a6f97a12dfae15f60d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T18:10:17Z",
+    "match": "nonthaburi-4-challenger-2026-milic-vs-moriya-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.627949,
+     0.372051
+    ],
+    "players": [
+     "ognjen-milic",
+     "hiroki-moriya"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T06:00:00Z",
+    "tour": "atp"
    }
   },
   {
