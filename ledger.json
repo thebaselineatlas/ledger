@@ -56854,9 +56854,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-belozertsev-vs-hausberger-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe53916926d12e10d497726bc7a5ff1b0a11103e407e8dd2469b77856185eb13",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -56884,9 +56884,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-jianu-vs-pennaforti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9f4d650fdd7cf7725a2c782e2382574f5130a1eaeb60c9aff5b97a8f42a291a5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -56944,9 +56944,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-miletich-vs-ujvary-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "db1500238deee93a23f1c07562fef8d193a5ddd0290a4feffd8da1a416d3a3d0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -57034,9 +57034,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-yazdani-vs-bellifemine-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2fc4a2338fff588edbeb4e32795c708d8f8a656a5cbbdb63054ae3ff1b366de4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
