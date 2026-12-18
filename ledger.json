@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1926,
+ "count": 1930,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -55413,6 +55413,36 @@
    }
   },
   {
+   "name": "la-paz-2-challenger-2026-fernandez-vs-emanuel-ambrogi-qf-r1",
+   "state": "tba-locked",
+   "sha256": "df74ae738ca70709fead5d276d552d4a6cf10a3c8aa3178daaff910c31336696",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T04:10:49Z",
+    "match": "la-paz-2-challenger-2026-fernandez-vs-emanuel-ambrogi-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Emanuel Ambrogi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.264008,
+     0.735992
+    ],
+    "players": [
+     "bruno-fernandez",
+     "luciano-emanuel-ambrogi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "nonthaburi-4-challenger-2026-castelnuovo-vs-sharipov-qf-r1",
    "state": "tba-locked",
    "sha256": "500f8a3a67d463305e11bb3bde5dd5bf3a0a3160a52f94a268b7d9d5011bba2f",
@@ -57213,6 +57243,36 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-mi-vs-korpanec-davies-r1",
+   "state": "tba-locked",
+   "sha256": "ff42a23a9704544be0a8267a9b5024c373bbde07534d6544becd6d335ed986e2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T04:10:49Z",
+    "match": "itf-w35-lima-2026-mi-vs-korpanec-davies",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.541546,
+     0.458454
+    ],
+    "players": [
+     "lan-mi",
+     "allegra-korpanec-davies"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T16:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-egorova-vs-fullana-r1",
    "state": "tba-locked",
    "sha256": "b24700e3d6b9a63e4b1d8fc1f2b23e6a8fafc00b6daf41961ff471ef5bd916b1",
@@ -57240,6 +57300,36 @@
     "season": 2026,
     "start_utc": "2026-12-18T14:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-hernandez-vs-magadan-qf-r1",
+   "state": "tba-locked",
+   "sha256": "fe14a5b24746d65a451b10b8de8683d2af7afaf6f93f0af31ea282d3e1dd0d1e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T04:10:49Z",
+    "match": "la-paz-2-challenger-2026-hernandez-vs-magadan-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Magadan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.239791,
+     0.760209
+    ],
+    "players": [
+     "alex-hernandez",
+     "alan-magadan"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T16:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -57480,6 +57570,36 @@
     "season": 2026,
     "start_utc": "2026-12-18T14:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-cinalli-vs-vogt-r1",
+   "state": "tba-locked",
+   "sha256": "a96920edcf85934e646026703dca6a3b61b2e267706ec02a795abbae829d4978",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T04:10:49Z",
+    "match": "itf-w35-lima-2026-cinalli-vs-vogt",
+    "model": "v1.1-2026-12",
+    "most_likely": "Vogt in 2",
+    "most_likely_score": "",
+    "p": [
+     0.251122,
+     0.748878
+    ],
+    "players": [
+     "luna-maria-cinalli",
+     "marie-vogt"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T16:00:00Z",
+    "tour": "wta"
    }
   },
   {
