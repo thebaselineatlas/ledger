@@ -56074,9 +56074,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-hoedt-vs-cheapchandej-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "22611c1a25adb411f8c9e1927ef82b91a2194d1ab834baaa4a5073271e3878a8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
