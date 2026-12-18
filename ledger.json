@@ -55384,9 +55384,9 @@
   },
   {
    "name": "guanzate-challenger-2026-gulin-vs-gadamauri-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6417993e73b784a04344117355e943c2746d420ba37c8ad3c5a4a2f0eb0d7b41",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -56554,9 +56554,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-boussaffir-vs-lukosiute-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cb2382125cc11d4d99a5368b079745715fa404b992976d990d3c83144be8f482",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -56614,9 +56614,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-paoletti-vs-luciano-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2bedd554f2381aec8c3ccd2520135131d3f1f78abfbd713cc06ee9d9db71bc62",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
