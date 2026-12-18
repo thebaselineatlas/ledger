@@ -55924,9 +55924,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-inui-vs-chang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3bbd30e6f8fd9a005462af327bbef17f6ea166ca2a35c638eb93d4f1cdce297b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
@@ -55954,9 +55954,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-marterer-vs-car-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "99ffbb4e744020da5c965a64587030622ec171388e3f868f3d73392c8cfdf63c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
