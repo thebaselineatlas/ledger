@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1915,
+ "count": 1922,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56613,6 +56613,36 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-sanchez-vs-tran-r1",
+   "state": "tba-locked",
+   "sha256": "36082986f5cb2436d4118134a3fbd9aaaddfcf05db96fff2a34fc4851a3db668",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "itf-w35-lima-2026-sanchez-vs-tran",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sofia Sanchez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.839077,
+     0.160923
+    ],
+    "players": [
+     "ana-sofia-sanchez",
+     "demi-tran"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-antalya-12-2026-balan-vs-argyrokastriti-r1",
    "state": "tba-locked",
    "sha256": "5a4e278b78c12e5a321aebed9505fd5e4e0dcc213b54beb53cea80e2ab216c86",
@@ -57003,6 +57033,156 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-rodriguez-vs-ce-r1",
+   "state": "tba-locked",
+   "sha256": "fe41fe5ed8ce76303b849de9709bbcbd62c5feeecc929ef47200aa204434fde3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "itf-w35-lima-2026-rodriguez-vs-ce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.361624,
+     0.638376
+    ],
+    "players": [
+     "victoria-rodriguez",
+     "gabriela-ce"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-connel-vs-darderi-r1",
+   "state": "tba-locked",
+   "sha256": "baabce908bc7db599dfca046fe0a19704efd9ce69f61accd0cffafed037c7ae0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "itf-m25-lima-2026-connel-vs-darderi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Connel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.760703,
+     0.239297
+    ],
+    "players": [
+     "james-connel",
+     "vito-antonio-darderi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-gallego-vs-plunger-r1",
+   "state": "tba-locked",
+   "sha256": "6491d0b65d207db968f995c49dc074431bbeff65c7e27663c10fac8b2b49f3b8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "itf-m25-lima-2026-gallego-vs-plunger",
+    "model": "v1.1-2026-12",
+    "most_likely": "Plunger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.218399,
+     0.781601
+    ],
+    "players": [
+     "juan-ignacio-gallego",
+     "manuel-plunger"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "limoges-2026-alexandrova-vs-tubello-qf-r1",
+   "state": "tba-locked",
+   "sha256": "d41ea214a15f9f9f9c5ecf7e1b9cbc2ab080da47fd6566952420a0adb80861b0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "limoges-2026-alexandrova-vs-tubello-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Alexandrova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.85547,
+     0.14453
+    ],
+    "players": [
+     "ekaterina-alexandrova",
+     "alice-tubello"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-barreiros-reyes-vs-lopez-r1",
+   "state": "tba-locked",
+   "sha256": "b487c28ab19b8b351e9ef72a87766dc35f51c04cc2de7d6a6c511df5c7655e88",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "itf-m25-lima-2026-barreiros-reyes-vs-lopez",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lopez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.268319,
+     0.731681
+    ],
+    "players": [
+     "mateo-barreiros-reyes",
+     "noah-lopez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w50-punta-cana-3-2026-efremova-vs-mettraux-r1",
    "state": "tba-locked",
    "sha256": "3eedc29518d0fcbd137638af2131703665a59dc1b2f291d178faeb0566089a36",
@@ -57179,6 +57359,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-18T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-crivellaro-vs-nannelli-r1",
+   "state": "tba-locked",
+   "sha256": "531ec8ea6eeaec66c58d8ea58325f2992c803994da8789579e9a3b7832aada16",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T02:40:14Z",
+    "match": "itf-m25-lima-2026-crivellaro-vs-nannelli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Crivellaro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.706779,
+     0.293221
+    ],
+    "players": [
+     "gabriele-crivellaro",
+     "mattia-nannelli"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T14:30:00Z",
     "tour": "atp"
    }
   },

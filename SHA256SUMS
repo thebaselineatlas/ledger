@@ -775,11 +775,14 @@ cd64644b868c2c8a33914b7f1937ad4d96bce158f4d431b3ab56e9e1d592637d  records/itf-m2
 b6dbf1e52ed4ed746ce57803128e711b4c4bf65fe1a4f797edfa8f1f65d5fdd3  records/itf-m25-islamabad-2026-vishenchuk-vishenko-vs-hamza-reguig-r1.json
 3ad3ae29bef55094da73fec46cf2283dad1ffe691f5fa562a3eeb500f265aca3  records/itf-m25-lima-2026-albuquerque-dietrich-vs-monges-r1.json
 b017f1b3a2f1e64186446e19ff2abfc970f06a2baa000b2d50243ca467cbb721  records/itf-m25-lima-2026-alvarado-berrospi-vs-barreiros-reyes-r1.json
+b487c28ab19b8b351e9ef72a87766dc35f51c04cc2de7d6a6c511df5c7655e88  records/itf-m25-lima-2026-barreiros-reyes-vs-lopez-r1.json
 bf078ee354952d575af7b4f9b9809554205e5c15ea435b4065480106b5ed54c5  records/itf-m25-lima-2026-barreiros-reyes-vs-van-noord-r1.json
 9683711a7a903ff8e068d0faf1fce8244cdd5d44c078179e130910adec382176  records/itf-m25-lima-2026-bocchi-vs-alvarado-berrospi-r1.json
 1b30b3650c24975d0cc6915ddc23581b455e366e70e4853953c6ad5f67620d8a  records/itf-m25-lima-2026-claro-vs-nannelli-r1.json
+baabce908bc7db599dfca046fe0a19704efd9ce69f61accd0cffafed037c7ae0  records/itf-m25-lima-2026-connel-vs-darderi-r1.json
 31d6874a9158c1bca8a34544bf4c24f0f3baae381c3e07a4c4c2c39460c39510  records/itf-m25-lima-2026-connel-vs-sanchez-rojas-r1.json
 d5a3290851cbd0b5603a83c123e106ba79b650beb3ebed08ba80a774de44999b  records/itf-m25-lima-2026-connel-vs-varillas-r1.json
+531ec8ea6eeaec66c58d8ea58325f2992c803994da8789579e9a3b7832aada16  records/itf-m25-lima-2026-crivellaro-vs-nannelli-r1.json
 c9401d9ac59bcbd9ca406ab49d0595c977f0b80b2c3558e4b0e5f2a9961d33be  records/itf-m25-lima-2026-crivellaro-vs-price-r1.json
 970860a76fd6b067fbb54c9cf9dbde46724001ce0112c3a6d272b4073eccc23e  records/itf-m25-lima-2026-crivellaro-vs-rubini-garcia-belaunde-r1.json
 2a5168679a1cdbf60a66ab174350cfbbc427651c2acce79b947781327906028d  records/itf-m25-lima-2026-darderi-vs-kohlmann-r1.json
@@ -787,6 +790,7 @@ c9401d9ac59bcbd9ca406ab49d0595c977f0b80b2c3558e4b0e5f2a9961d33be  records/itf-m2
 aec5357abd84d4403cbf730f2d038d39923314078b6bfbc15510f5d301a2f168  records/itf-m25-lima-2026-echazu-vs-kapasi-r1.json
 e29572085d719d4c4dca9b3f92499d52ec4a04ee4edff3b6c7c637829c0a7585  records/itf-m25-lima-2026-echazu-vs-lopez-r1.json
 9ff32ccd0b0c39d828f137fb552079c2f6366568a3267c0787b6a0451fb4b108  records/itf-m25-lima-2026-gallego-vs-monges-r1.json
+6491d0b65d207db968f995c49dc074431bbeff65c7e27663c10fac8b2b49f3b8  records/itf-m25-lima-2026-gallego-vs-plunger-r1.json
 10acaa44be1f0940555009d24c085dd00595d960aea070061e21f8864712162e  records/itf-m25-lima-2026-gallego-vs-zavalaga-uculmana-r1.json
 98757dc13b878833afce60d7ef13f10cd1cd42ad1b1100125e27ebaa1ab3ea26  records/itf-m25-lima-2026-giangrasso-vs-pesino-r1.json
 18675cdad8baa3ab2d5642b1b64329bfbfd3449548aa0cc9c1426ee15acfa24f  records/itf-m25-lima-2026-grippo-vs-de-camargo-silva-r1.json
@@ -1312,9 +1316,11 @@ de5230fb2b6e7d694f84ddbcb41c1de92f979d831202a05e7e0699730caf1c35  records/itf-w3
 195e3b83204ff4b83da9f8110145500113e5c1f01a6ed063d0f11872bc2c0974  records/itf-w35-lima-2026-portoman-vs-gabriel-r1.json
 1932d13eb69e548c421b5e940795383a218c40dcde78bb14f7d69eed274f91fa  records/itf-w35-lima-2026-rain-contreras-vs-ce-r1.json
 ed58cc7728f072879b5b507ecfeafdeacd0bfc1272ff85c5b4f56cc4f4ddce1b  records/itf-w35-lima-2026-rodriguez-vs-castro-r1.json
+fe41fe5ed8ce76303b849de9709bbcbd62c5feeecc929ef47200aa204434fde3  records/itf-w35-lima-2026-rodriguez-vs-ce-r1.json
 4798f47e41a2bd02f23848bba95c6b8494963a5fe36d50d3db9424b0bd200f6d  records/itf-w35-lima-2026-rodriguez-vs-maguina-bunikowska-r1.json
 94294aeaf32cb343a2e5de4fc5e42e28d140fa9fa1a1a3a6ec76b42dd3ec0e92  records/itf-w35-lima-2026-rodriguez-vs-rodriguez-r1.json
 8910c75529d642f94573d11d580810a86bb5a164bffd2638c1184b8998aeb47a  records/itf-w35-lima-2026-sanchez-vs-o-brien-r1.json
+36082986f5cb2436d4118134a3fbd9aaaddfcf05db96fff2a34fc4851a3db668  records/itf-w35-lima-2026-sanchez-vs-tran-r1.json
 cd644a50383478274162bdfb6f996ec63651125a707a269c97ebf6ce97c37f9e  records/itf-w35-lima-2026-sanchez-vs-zharkikh-r1.json
 3bccfa3994b433f85b7bf2402be95dc3f370c1e80dcf1118ed8f3e5e72bfd91f  records/itf-w35-lima-2026-xu-vs-sousa-salazar-r1.json
 e43076fa9451953adda5251355e7eb3d1d3f4bba4a8444859be3e08077119b98  records/itf-w35-sharm-elsheikh-3-2026-alhussein-abdel-aziz-vs-ma-r1.json
@@ -1566,6 +1572,7 @@ caa282f813a690d669b385f58341a4b4c7708d01f5895c756f27bb35dddc723c  records/la-paz
 84f965207c703311701d7ec046de64ce9ff8da9e47e11ac2752ac5b273ddcb9d  records/la-paz-challenger-2026-zeballos-vs-cardoso-alves-r32-r1.json
 5c54b884cf19f7b62030c24bcf140350a9bd77e999e4e05e86b2f52f54a64c67  records/limoges-2026-alexandrova-vs-falkowska-r32-r1.json
 be26a88fc88fdcd3a4d7ad99682df54011698927edec2bc9be708db67cf6b580  records/limoges-2026-alexandrova-vs-ristic-r16-r1.json
+d41ea214a15f9f9f9c5ecf7e1b9cbc2ab080da47fd6566952420a0adb80861b0  records/limoges-2026-alexandrova-vs-tubello-qf-r1.json
 943c73480a3cc1a532af5da9a0b6cadcb9d7e58c3686bee95334bea96189e2b9  records/limoges-2026-bolkvadze-vs-boulard-r32-r1.json
 cf092e2127b1329792dc0cbb22de79951495c96a17fc08d53f420df9b604c19b  records/limoges-2026-cengiz-vs-kucmova-r32-r1.json
 529e5138078bfa8fc9c845bb0849b7fde77bb06ce5e655930be7681804a1ca37  records/limoges-2026-de-stefano-vs-gorgodze-r32-r1.json
