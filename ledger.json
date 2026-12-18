@@ -56464,9 +56464,9 @@
   },
   {
    "name": "guanzate-challenger-2026-travaglia-vs-sanchez-quilez-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8dc1a97ac41dd555077e1cd2d72e53f2027c7e8e7e86c05ef9cb4f6be01c631b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
