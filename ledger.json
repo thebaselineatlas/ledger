@@ -57184,9 +57184,9 @@
   },
   {
    "name": "limoges-2026-alexandrova-vs-tubello-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d41ea214a15f9f9f9c5ecf7e1b9cbc2ab080da47fd6566952420a0adb80861b0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
