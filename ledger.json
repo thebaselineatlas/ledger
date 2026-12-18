@@ -55834,9 +55834,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-milic-vs-cui-qf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bb4b5271b3d12baf07ea3199899ee298ca5cc8f0c6ac42de066690cf2530d2d6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
@@ -56374,9 +56374,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-tepmahc-vs-livet-novkirichka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3d5a97cd55257a6d09e41b89b8945d7ef7656d563457374947ba03dc416adadd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -56524,9 +56524,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-bouchelaghem-vs-bertrand-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "61a1a464aa5d77aabdc69f6ff6425a0f1695eafce051fb09ce122c492d2f68b1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
