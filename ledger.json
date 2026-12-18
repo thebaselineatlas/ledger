@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1895,
+ "count": 1897,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56340,6 +56340,66 @@
     "season": 2026,
     "start_utc": "2026-12-18T08:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-travaglia-vs-sanchez-quilez-qf-r1",
+   "state": "tba-locked",
+   "sha256": "8dc1a97ac41dd555077e1cd2d72e53f2027c7e8e7e86c05ef9cb4f6be01c631b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T00:10:16Z",
+    "match": "guanzate-challenger-2026-travaglia-vs-sanchez-quilez-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Travaglia in 2",
+    "most_likely_score": "",
+    "p": [
+     0.58548,
+     0.41452
+    ],
+    "players": [
+     "stefano-travaglia",
+     "alejo-sanchez-quilez"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T12:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "limoges-2026-garland-vs-ponchet-qf-r1",
+   "state": "tba-locked",
+   "sha256": "f4e63e44596dc365c0740cb6d50cdb3a664d4ad27ccc68d10ef390ff7409ff7d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T00:10:15Z",
+    "match": "limoges-2026-garland-vs-ponchet-qf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Garland in 2",
+    "most_likely_score": "",
+    "p": [
+     0.738306,
+     0.261694
+    ],
+    "players": [
+     "joanna-garland",
+     "jessika-ponchet"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-18T12:00:00Z",
+    "tour": "wta"
    }
   },
   {
