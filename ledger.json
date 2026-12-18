@@ -57244,9 +57244,9 @@
   },
   {
    "name": "itf-m25-lima-2026-barreiros-reyes-vs-lopez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b487c28ab19b8b351e9ef72a87766dc35f51c04cc2de7d6a6c511df5c7655e88",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -57424,9 +57424,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-ferrari-vs-gay-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "924a39ef0b58107315231b7f712b975795782c9a3dd26bc0e166d7525fe061e4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -57604,9 +57604,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-weis-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b200e94cbd781d79dcb369d8e00fc07e5dd014d101e7b5dce0a62f935d2fea6d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -57754,9 +57754,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-gakhov-vs-ahouda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "69afc74a5ac6fe6550b7dda610e704dbe6d89ab847bbd6605ab5dd6deeca3960",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
