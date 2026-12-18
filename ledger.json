@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1946,
+ "count": 1953,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58233,6 +58233,36 @@
    }
   },
   {
+   "name": "itf-m25-monastir-9-2026-rahmani-vs-bouchelaghem-r1",
+   "state": "tba-locked",
+   "sha256": "da81ebabc38b82307b6e2c29a283f53aef51d6299ea5f115ae0e079ee31a86b8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-m25-monastir-9-2026-rahmani-vs-bouchelaghem",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rahmani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.548892,
+     0.451108
+    ],
+    "players": [
+     "kasra-rahmani",
+     "cesar-bouchelaghem"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-hua-hin-2-2026-cheapchandej-vs-wang-r1",
    "state": "tba-locked",
    "sha256": "4e7ce3a3b9ad2c253ce6d37a67bc1456fa421a98ee8fdc3ca3f89ba07e824cf8",
@@ -58323,6 +58353,66 @@
    }
   },
   {
+   "name": "itf-m15-monastir-44-2026-tepmahc-vs-peniston-r1",
+   "state": "tba-locked",
+   "sha256": "c1b511c4c770dadee0b89d8d18fae7a8d763e2a4d829c796b525205f5d4451fd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-44",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-m15-monastir-44-2026-tepmahc-vs-peniston",
+    "model": "v1.1-2026-12",
+    "most_likely": "Peniston in 2",
+    "most_likely_score": "",
+    "p": [
+     0.212574,
+     0.787426
+    ],
+    "players": [
+     "nicolas-tepmahc",
+     "ryan-peniston"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-monastir-9-2026-carboni-vs-potenza-r1",
+   "state": "tba-locked",
+   "sha256": "c104ef218daeb65ed53d703b5031c8f328ae22052b9f0f6931af4f1cbdcdcbb6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-monastir-9",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-m25-monastir-9-2026-carboni-vs-potenza",
+    "model": "v1.1-2026-12",
+    "most_likely": "Carboni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.539568,
+     0.460432
+    ],
+    "players": [
+     "lorenzo-carboni",
+     "luca-potenza"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-antalya-12-2026-belozertsev-vs-miletich-r1",
    "state": "tba-locked",
    "sha256": "1e5db2d1205545c2b2cb94af69f19ccfc46ad27778acb464fba63d97c1f2bd55",
@@ -58353,6 +58443,36 @@
    }
   },
   {
+   "name": "itf-m15-antalya-12-2026-jianu-vs-noce-r1",
+   "state": "tba-locked",
+   "sha256": "38d2c7c82e125edd3dce1925a6c196b932a1f0bd3769218baa8d93126632f3f6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-m15-antalya-12-2026-jianu-vs-noce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.838417,
+     0.161583
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "gabriele-maria-noce"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-12-2026-babel-vs-eigelsbach-r1",
    "state": "tba-locked",
    "sha256": "51c98dbd99340e08f7f81b622f18bd65368d47e01346f8839cb4981659e6fb0b",
@@ -58379,6 +58499,96 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-19T07:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-popa-vs-balan-r1",
+   "state": "tba-locked",
+   "sha256": "1c1ba932fff87b8780a2ec37e4f9c2b64d32e562151b2c2cb3522bcd4fee5f5c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-w15-antalya-12-2026-popa-vs-balan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sara Popa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.663929,
+     0.336071
+    ],
+    "players": [
+     "maria-sara-popa",
+     "sara-victoria-balan"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-boussaffir-vs-paoletti-r1",
+   "state": "tba-locked",
+   "sha256": "15d1664ff12f2c5bf9b4e82c98b35837cc74f848951f2f9d13393d19445c09a3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-w15-monastir-36-2026-boussaffir-vs-paoletti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Paoletti in 2",
+    "most_likely_score": "",
+    "p": [
+     0.059436,
+     0.940564
+    ],
+    "players": [
+     "sarah-boussaffir",
+     "matilde-paoletti"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-36-2026-villet-vs-ivanovic-r1",
+   "state": "tba-locked",
+   "sha256": "bc4bd88971485ad872dbd8d1438ea5496e9e4d38ebf9148b12d7bd6a2d788210",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-36",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T21:10:17Z",
+    "match": "itf-w15-monastir-36-2026-villet-vs-ivanovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.383664,
+     0.616336
+    ],
+    "players": [
+     "marie-villet",
+     "gala-ivanovic"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T09:00:00Z",
     "tour": "wta"
    }
   }
