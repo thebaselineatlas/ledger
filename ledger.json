@@ -56914,9 +56914,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-marigliano-vs-madaras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "302f6499320fd897dce33838abc362f9d803080aae430afce6895c68860513d1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
@@ -56974,9 +56974,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-pop-vs-noce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "677a103dff3fa04353df08abac7fdfd7dabf64fbf709faa03ed325896e98ae2d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
