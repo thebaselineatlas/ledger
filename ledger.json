@@ -55504,9 +55504,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-mckenzie-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1fe3fbf9325c0f83987393d65b5a9365474c794492260dc7c41feb00a5c5798",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
