@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1936,
+ "count": 1939,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -56644,9 +56644,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-villet-vs-mansouri-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7516f4a9ba521759d046eb815bb482a5e809158a2a00e891c8e5a1d7bdb3f218",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -58080,6 +58080,96 @@
     "season": 2026,
     "start_utc": "2026-12-18T23:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-shao-vs-shek-r1",
+   "state": "tba-locked",
+   "sha256": "a15954b203007b91de4ded4771f7b68d62c16d4f4c1ceacaffaf0882893de2e1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T14:10:52Z",
+    "match": "itf-w15-singapore-5-2026-shao-vs-shek",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shao in 2",
+    "most_likely_score": "",
+    "p": [
+     0.548232,
+     0.451768
+    ],
+    "players": [
+     "yushan-shao",
+     "cheuk-ying-shek"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-singapore-5-2026-tsao-vs-hong-r1",
+   "state": "tba-locked",
+   "sha256": "fa8624331872f862d96134df4e2194d2da198a0c7cd514d7b2ecc4a3226d8c06",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T14:10:52Z",
+    "match": "itf-w15-singapore-5-2026-tsao-vs-hong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yi Tsao in 2",
+    "most_likely_score": "",
+    "p": [
+     0.565034,
+     0.434966
+    ],
+    "players": [
+     "chia-yi-tsao",
+     "yeri-hong"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-inui-vs-gogineni-r1",
+   "state": "tba-locked",
+   "sha256": "0e65002a7c1711203d7d6bbdb2e677917df931dad3567834099e25b5e65fe589",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-18T14:10:52Z",
+    "match": "itf-m15-singapore-5-2026-inui-vs-gogineni",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gogineni in 2",
+    "most_likely_score": "",
+    "p": [
+     0.14241,
+     0.85759
+    ],
+    "players": [
+     "yuichiro-inui",
+     "vignesh-gogineni"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T02:00:00Z",
+    "tour": "atp"
    }
   }
  ]

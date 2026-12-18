@@ -709,6 +709,7 @@ e3b7371b7c7da5e0798524ba1934b29aab89b43a3f5f70b0ef3f72fb5778d372  records/itf-m1
 61644665799fccd11dbd5c473d3363eb3726ca69047a4e89ab734ff069597238  records/itf-m15-singapore-5-2026-gogineni-vs-taguchi-r1.json
 d9d230e06dc02df9966f351aee30990a4c220ccdc14eb3d37a4e06c477c9495c  records/itf-m15-singapore-5-2026-host-vs-koizumi-r1.json
 3bbd30e6f8fd9a005462af327bbef17f6ea166ca2a35c638eb93d4f1cdce297b  records/itf-m15-singapore-5-2026-inui-vs-chang-r1.json
+0e65002a7c1711203d7d6bbdb2e677917df931dad3567834099e25b5e65fe589  records/itf-m15-singapore-5-2026-inui-vs-gogineni-r1.json
 941fd8b4506c04153caccc625260ec1e5c3d21d6d3976ec61ac7fa06ff021ea8  records/itf-m15-singapore-5-2026-jeong-vs-jimenez-r1.json
 cf4374a93ecf6ac05761d436d3662dd4c52aca428efff57cbcf7b8048c99451b  records/itf-m15-singapore-5-2026-karthik-vs-car-r1.json
 490e4b0fc7e3a7f86a95b5bb38f2f7d081dd4bfbe711d61aa893071794c1432b  records/itf-m15-singapore-5-2026-karthik-vs-chan-yeong-r1.json
@@ -1288,9 +1289,11 @@ d9f2ef68e2880577c3a5fc5854bb4766c4105ffd3a085d1931835ccc9a5209cf  records/itf-w1
 2a853a1189d339053c9eaa23b79fa85ecc42dfc2c1be84718821c0af959fc067  records/itf-w15-singapore-5-2026-ng-vs-jani-r1.json
 5431d54831f9679c96db5c52cbec1ff7e2cf87c27c6db5b429962e00e6fd5de9  records/itf-w15-singapore-5-2026-ng-vs-yang-r1.json
 283482f8c0f4989f1030db0cd7c3d064fbdb6af3d44ebb287a8ed9e8c728b0e7  records/itf-w15-singapore-5-2026-p-c-vs-sun-r1.json
+a15954b203007b91de4ded4771f7b68d62c16d4f4c1ceacaffaf0882893de2e1  records/itf-w15-singapore-5-2026-shao-vs-shek-r1.json
 f59120d410b5d25ffeca838cf968d792e0cd83ba37017a03a8608381d2e699b5  records/itf-w15-singapore-5-2026-shek-vs-desvignes-r1.json
 00ec4dd8087589c79d2878fa8ababf7dd5d792647d19e3de3cee9795c178f20e  records/itf-w15-singapore-5-2026-shek-vs-yang-r1.json
 27ec4ba7778737282638cccbe088d6c1be6e003cf743f9c98d85422018b0289a  records/itf-w15-singapore-5-2026-tsao-vs-danilova-r1.json
+fa8624331872f862d96134df4e2194d2da198a0c7cd514d7b2ecc4a3226d8c06  records/itf-w15-singapore-5-2026-tsao-vs-hong-r1.json
 c558e512f2db7236edc06022d392fabd8fb55192f5d704e9f44a9b75e080907b  records/itf-w15-singapore-5-2026-uchijima-vs-danilova-r1.json
 f6a358775b9767fbb2193fadcf6dc3e60104bd4269179d21f497d48f2667f12a  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-rowinska-r1.json
 04261aac13152ed87a815e0cedab4c8603b52f294f09c457de2e44d7ea8385d2  records/itf-w35-boca-raton-fl-4-2026-bulatova-vs-tanguilig-r1.json
