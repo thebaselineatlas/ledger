@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1956,
+ "count": 1957,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58439,6 +58439,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "guanzate-challenger-2026-travaglia-vs-gulin-sf-r1",
+   "state": "tba-locked",
+   "sha256": "c8199f9b4bc932e0b43976470e228b41dbd7475dad3052d06d18158c05f0ec91",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "guanzate-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T01:10:13Z",
+    "match": "guanzate-challenger-2026-travaglia-vs-gulin-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gulin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.49522,
+     0.50478
+    ],
+    "players": [
+     "stefano-travaglia",
+     "svyatoslav-gulin"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T13:00:00Z",
     "tour": "atp"
    }
   },
