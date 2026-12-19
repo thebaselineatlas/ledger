@@ -58234,9 +58234,9 @@
   },
   {
    "name": "guanzate-challenger-2026-tabacco-vs-debru-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2e8a1e8f7b68cb115de25bd39bbf14257022cead5f17b657914d2e24c0db1df8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
