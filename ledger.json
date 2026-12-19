@@ -58714,9 +58714,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-boussaffir-vs-paoletti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "15d1664ff12f2c5bf9b4e82c98b35837cc74f848951f2f9d13393d19445c09a3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
@@ -58744,9 +58744,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-villet-vs-ivanovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bc4bd88971485ad872dbd8d1438ea5496e9e4d38ebf9148b12d7bd6a2d788210",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
