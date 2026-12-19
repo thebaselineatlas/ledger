@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1978,
+ "count": 1979,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59310,6 +59310,36 @@
     "season": 2026,
     "start_utc": "2026-12-20T03:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "nonthaburi-4-challenger-2026-moriya-vs-sharipov-f-r1",
+   "state": "tba-locked",
+   "sha256": "0e16942b7f21908048a8b169bf36e2cb91b654d5d656e97c768deafb5ee7101f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "nonthaburi-4-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T16:10:18Z",
+    "match": "nonthaburi-4-challenger-2026-moriya-vs-sharipov-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sharipov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.240677,
+     0.759323
+    ],
+    "players": [
+     "hiroki-moriya",
+     "marat-sharipov"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T04:00:00Z",
+    "tour": "atp"
    }
   },
   {
