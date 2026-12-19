@@ -58684,9 +58684,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-konishi-silva-vs-larraya-guidi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "553bfd377c62cbbe8c14e093824b375d3eba0ad4c0c4b7c9ace8bcb93d375908",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
