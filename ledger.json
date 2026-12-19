@@ -58264,9 +58264,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-rahmani-vs-bouchelaghem-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "da81ebabc38b82307b6e2c29a283f53aef51d6299ea5f115ae0e079ee31a86b8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -58384,9 +58384,9 @@
   },
   {
    "name": "itf-m15-monastir-44-2026-tepmahc-vs-peniston-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c1b511c4c770dadee0b89d8d18fae7a8d763e2a4d829c796b525205f5d4451fd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-44",
@@ -58414,9 +58414,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-carboni-vs-potenza-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c104ef218daeb65ed53d703b5031c8f328ae22052b9f0f6931af4f1cbdcdcbb6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
