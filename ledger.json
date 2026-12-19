@@ -58804,9 +58804,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-nagel-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "337c68e8aa9d4448f7d6a48115f673e9275ebc80e5852a3333120ac0093b9f57",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -58834,9 +58834,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-johns-vs-weis-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d6ca211732aaacb10493060a4b983aa0f6d0e9483c0f2bf9ee90f0efd7903aff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -58984,9 +58984,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-branchetti-vs-gschwendtner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b27f0525e9016ac9624aac8efd2bf8ebbdf2a8df7f18972a84c4d8d67c465896",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -59014,9 +59014,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-gay-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f099a3a131a714e6aeb4391e4c2c21a5350d7deda9e8beda934b57ae319e505a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -59194,9 +59194,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-estevez-vs-candiotto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ac4bad4fec99186c0df604ec9415b0655e3fafc1c63b9299a1c943ec849efb6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
