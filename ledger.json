@@ -58174,9 +58174,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-inui-vs-gogineni-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0e65002a7c1711203d7d6bbdb2e677917df931dad3567834099e25b5e65fe589",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
