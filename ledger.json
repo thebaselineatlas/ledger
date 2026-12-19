@@ -59164,9 +59164,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-naito-vs-ito-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "13edb9934c346848be88f48275fb8cb0696028a86db0a167f74d252b4f21db0e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
