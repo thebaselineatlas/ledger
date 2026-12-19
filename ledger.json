@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1965,
+ "count": 1969,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58623,6 +58623,36 @@
    }
   },
   {
+   "name": "itf-m25-lima-2026-darderi-vs-gallego-r1",
+   "state": "tba-locked",
+   "sha256": "d925e412291e14be0bfb5b04f2ddf2120307eff4bb051d025da8d4733d018ee7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T03:10:13Z",
+    "match": "itf-m25-lima-2026-darderi-vs-gallego",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ignacio Gallego in 2",
+    "most_likely_score": "",
+    "p": [
+     0.478432,
+     0.521568
+    ],
+    "players": [
+     "vito-antonio-darderi",
+     "juan-ignacio-gallego"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-36-2026-boussaffir-vs-paoletti-r1",
    "state": "tba-locked",
    "sha256": "15d1664ff12f2c5bf9b4e82c98b35837cc74f848951f2f9d13393d19445c09a3",
@@ -58680,6 +58710,36 @@
     "season": 2026,
     "start_utc": "2026-12-19T09:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-lima-2026-lopez-vs-crivellaro-r1",
+   "state": "tba-locked",
+   "sha256": "42b95fa4330500cc35e9c88bcb90c1fa18e37f58ba5f5cd88148b60168ee51f8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T03:10:13Z",
+    "match": "itf-m25-lima-2026-lopez-vs-crivellaro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Crivellaro in 2",
+    "most_likely_score": "",
+    "p": [
+     0.397535,
+     0.602465
+    ],
+    "players": [
+     "noah-lopez",
+     "gabriele-crivellaro"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T15:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -58773,6 +58833,36 @@
    }
   },
   {
+   "name": "itf-w35-lima-2026-sanchez-vs-mi-r1",
+   "state": "tba-locked",
+   "sha256": "9cf8bcea44bb246ea4fe0c3a992eb4a329400b4dd6c160b9411495cb8312f2dd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T03:10:13Z",
+    "match": "itf-w35-lima-2026-sanchez-vs-mi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sofia Sanchez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.626392,
+     0.373608
+    ],
+    "players": [
+     "ana-sofia-sanchez",
+     "lan-mi"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T15:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "blumenau-challenger-2026-kicker-vs-de-la-fuente-sf-r1",
    "state": "tba-locked",
    "sha256": "fded1e6b383f76966ded644d8194bdb34f071b2d4fe233e268d1bc0698f6ba70",
@@ -58800,6 +58890,36 @@
     "season": 2026,
     "start_utc": "2026-12-19T14:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-cinalli-vs-ce-r1",
+   "state": "tba-locked",
+   "sha256": "f89e2214a7f7945286ba7ed6f61afd5411d10b40ea7ef5a20cbf7f0f500bbf99",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T03:10:13Z",
+    "match": "itf-w35-lima-2026-cinalli-vs-ce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.199364,
+     0.800636
+    ],
+    "players": [
+     "luna-maria-cinalli",
+     "gabriela-ce"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T15:00:00Z",
+    "tour": "wta"
    }
   },
   {
