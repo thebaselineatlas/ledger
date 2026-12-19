@@ -58624,9 +58624,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-popa-vs-balan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c1ba932fff87b8780a2ec37e4f9c2b64d32e562151b2c2cb3522bcd4fee5f5c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
