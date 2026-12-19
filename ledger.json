@@ -58774,9 +58774,9 @@
   },
   {
    "name": "itf-m25-lima-2026-lopez-vs-crivellaro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "42b95fa4330500cc35e9c88bcb90c1fa18e37f58ba5f5cd88148b60168ee51f8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
@@ -58954,9 +58954,9 @@
   },
   {
    "name": "itf-w35-lima-2026-cinalli-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f89e2214a7f7945286ba7ed6f61afd5411d10b40ea7ef5a20cbf7f0f500bbf99",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
