@@ -58054,9 +58054,9 @@
   },
   {
    "name": "itf-w50-tauranga-2026-naito-vs-lu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4d06772376fe3a4fd2d1ee37ef8e7d4e6e9f41ff7621239e1f67b635cf48a665",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-tauranga",
