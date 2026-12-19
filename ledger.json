@@ -58534,9 +58534,9 @@
   },
   {
    "name": "itf-m15-antalya-12-2026-jianu-vs-noce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "38d2c7c82e125edd3dce1925a6c196b932a1f0bd3769218baa8d93126632f3f6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-12",
