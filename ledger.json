@@ -57724,9 +57724,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-becroft-vs-jones-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c34a11e2aaf0c80745e03d8c98b58771ab74e6a26fece1cef615ddab434774f5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -58084,9 +58084,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-shao-vs-shek-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a15954b203007b91de4ded4771f7b68d62c16d4f4c1ceacaffaf0882893de2e1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
@@ -58114,9 +58114,9 @@
   },
   {
    "name": "itf-w15-singapore-5-2026-tsao-vs-hong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fa8624331872f862d96134df4e2194d2da198a0c7cd514d7b2ecc4a3226d8c06",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-singapore-5",
