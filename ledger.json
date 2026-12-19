@@ -58894,9 +58894,9 @@
   },
   {
    "name": "itf-w35-lima-2026-sanchez-vs-mi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9cf8bcea44bb246ea4fe0c3a992eb4a329400b4dd6c160b9411495cb8312f2dd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
@@ -59224,9 +59224,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-tona-vs-larraya-guidi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d4ff19ccc6761865667ae670e97ae1a71b725fca6b5e480bb536e9fd77d0e0c3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
