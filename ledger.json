@@ -58684,9 +58684,9 @@
   },
   {
    "name": "limoges-2026-alexandrova-vs-shuai-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0dc8f22b0f187a827d2db76b5e6a20a8b3745acdc0e84374e79c5d25b912c27c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -58924,9 +58924,9 @@
   },
   {
    "name": "blumenau-challenger-2026-kicker-vs-de-la-fuente-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fded1e6b383f76966ded644d8194bdb34f071b2d4fe233e268d1bc0698f6ba70",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
