@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1975,
+ "count": 1976,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59250,6 +59250,36 @@
     "season": 2026,
     "start_utc": "2026-12-19T15:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-tauranga-2026-becroft-vs-dong-r1",
+   "state": "tba-locked",
+   "sha256": "b1943376ecafd80a5f3dfa103861f9672d9b2751bd526eaddef27e14a88849af",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-tauranga",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T11:10:15Z",
+    "match": "itf-m25-tauranga-2026-becroft-vs-dong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Becroft in 2",
+    "most_likely_score": "",
+    "p": [
+     0.72839,
+     0.27161
+    ],
+    "players": [
+     "isaac-becroft",
+     "chen-dong"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-19T23:00:00Z",
+    "tour": "atp"
    }
   }
  ]
