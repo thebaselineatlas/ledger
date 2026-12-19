@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1979,
+ "count": 1981,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59369,6 +59369,66 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-20T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-12-2026-popa-vs-babel-r1",
+   "state": "tba-locked",
+   "sha256": "769473e21b591dddd6926f412048d6417957e65bdef1e610f6e08ef234e6c8ad",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T20:10:50Z",
+    "match": "itf-w15-antalya-12-2026-popa-vs-babel",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sara Popa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.653999,
+     0.346001
+    ],
+    "players": [
+     "maria-sara-popa",
+     "oceane-babel"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-12-2026-jianu-vs-miletich-r1",
+   "state": "tba-locked",
+   "sha256": "9bf8d3ae8c9990e40d481dd4c9e467530bcb4bac2d279f7b5a44c991b94c6455",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-12",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T20:10:50Z",
+    "match": "itf-m15-antalya-12-2026-jianu-vs-miletich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.728596,
+     0.271404
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "iannis-miletich"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T08:00:00Z",
     "tour": "atp"
    }
   }
