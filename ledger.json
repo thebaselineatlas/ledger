@@ -59134,9 +59134,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-fernandez-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fde4b883d99f96faa999ea83a43eaaedcb2ff1ae7059d1f7638718019acbd975",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
