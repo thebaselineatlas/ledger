@@ -58294,9 +58294,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-cheapchandej-vs-wang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4e7ce3a3b9ad2c253ce6d37a67bc1456fa421a98ee8fdc3ca3f89ba07e824cf8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
