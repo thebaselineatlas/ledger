@@ -58474,9 +58474,9 @@
   },
   {
    "name": "guanzate-challenger-2026-travaglia-vs-gulin-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c8199f9b4bc932e0b43976470e228b41dbd7475dad3052d06d18158c05f0ec91",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
@@ -58564,9 +58564,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-johnson-vs-pedretti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "369ea54927efeb72dc01074fb379f2f6d57a61f90ea03927de863b61caac23b3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -58864,9 +58864,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-efremova-vs-egorova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e784e5c2cceac946f218b7c624e53aad3984e6c50abc0c5b6a6cb72acb9f9168",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
