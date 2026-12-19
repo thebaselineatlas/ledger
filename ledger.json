@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1964,
+ "count": 1965,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -57994,9 +57994,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-brown-vs-dong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5bfb89d5283fef47adc300c09d098da6144b7a2e3a1626780242ce439d0b7539",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
@@ -58919,6 +58919,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-19T00:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-mogi-das-cruzes-2-2026-estevez-vs-candiotto-r1",
+   "state": "tba-locked",
+   "sha256": "6ac4bad4fec99186c0df604ec9415b0655e3fafc1c63b9299a1c943ec849efb6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-mogi-das-cruzes-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T02:40:51Z",
+    "match": "itf-w15-mogi-das-cruzes-2-2026-estevez-vs-candiotto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Estevez in 2",
+    "most_likely_score": "",
+    "p": [
+     0.51713,
+     0.48287
+    ],
+    "players": [
+     "josefina-estevez",
+     "ana-candiotto"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T14:00:00Z",
     "tour": "wta"
    }
   }
