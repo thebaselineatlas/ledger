@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1971,
+ "count": 1972,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59070,6 +59070,36 @@
     "season": 2026,
     "start_utc": "2026-12-19T00:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-cardoso-alves-vs-hernandez-sf-r1",
+   "state": "tba-locked",
+   "sha256": "25b8e62518010eae6744ac93357ded068e162bbd9d0e9a8cb85cff3d18dd8f64",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T04:10:14Z",
+    "match": "la-paz-2-challenger-2026-cardoso-alves-vs-hernandez-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cardoso Alves in 2",
+    "most_likely_score": "",
+    "p": [
+     0.717763,
+     0.282237
+    ],
+    "players": [
+     "mateus-cardoso-alves",
+     "alex-hernandez"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T16:00:00Z",
+    "tour": "atp"
    }
   },
   {
