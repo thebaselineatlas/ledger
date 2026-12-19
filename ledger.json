@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1972,
+ "count": 1974,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58443,6 +58443,36 @@
    }
   },
   {
+   "name": "limoges-2026-garland-vs-minnen-sf-r1",
+   "state": "tba-locked",
+   "sha256": "2a7ce43ffc754dd4d1658ec22df7abbd35656d0dee9e34a14408e0b47d75cc17",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "limoges",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T05:40:13Z",
+    "match": "limoges-2026-garland-vs-minnen-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Garland in 2",
+    "most_likely_score": "",
+    "p": [
+     0.569717,
+     0.430283
+    ],
+    "players": [
+     "joanna-garland",
+     "greet-minnen"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T17:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "guanzate-challenger-2026-travaglia-vs-gulin-sf-r1",
    "state": "tba-locked",
    "sha256": "c8199f9b4bc932e0b43976470e228b41dbd7475dad3052d06d18158c05f0ec91",
@@ -59099,6 +59129,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-19T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "la-paz-2-challenger-2026-pablo-ficovich-vs-fernandez-sf-r1",
+   "state": "tba-locked",
+   "sha256": "fde4b883d99f96faa999ea83a43eaaedcb2ff1ae7059d1f7638718019acbd975",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "la-paz-2-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T05:40:13Z",
+    "match": "la-paz-2-challenger-2026-pablo-ficovich-vs-fernandez-sf",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pablo Ficovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.740063,
+     0.259937
+    ],
+    "players": [
+     "juan-pablo-ficovich",
+     "bruno-fernandez"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T17:30:00Z",
     "tour": "atp"
    }
   },
