@@ -74,6 +74,7 @@ de29525591263b6cfb950d4dd6fe69a5d898c964e8a82bbf15b74b9777095612  records/blumen
 300096bdb1b309adc135239b4b4922d582f08c9be4c3394d4756a5828e82c7b5  records/blumenau-challenger-2026-de-la-fuente-vs-fontes-d-amorim-qf-r1.json
 e22d424f0224fd4e23fea4ea18b5c426307dd711964b65c5d9732ea0b1732d7c  records/blumenau-challenger-2026-dutra-da-silva-vs-rodriguez-taverna-r32-r1.json
 6db759f9569701c2eaa4a84a9ed9be8a56eb1041feeab143c8d2e40a0834a3cc  records/blumenau-challenger-2026-fontes-d-amorim-vs-cigarran-r16-r1.json
+fded1e6b383f76966ded644d8194bdb34f071b2d4fe233e268d1bc0698f6ba70  records/blumenau-challenger-2026-kicker-vs-de-la-fuente-sf-r1.json
 80938b495083bd3cdf409853b8cf16a53a624f67144e091c2aac925077baf26f  records/blumenau-challenger-2026-malacarne-vs-ribeiro-r32-r1.json
 1e274dc68db4e8a8dfaa8fd7991dd1b94e68d11513f77466558800d3553b20b3  records/blumenau-challenger-2026-martinez-vs-ribero-r32-r1.json
 4011a70b6ca670010f12279523e69028e616a4e144e245cda9f763804af5fcbd  records/blumenau-challenger-2026-orlov-vs-kicker-r16-r1.json
@@ -611,6 +612,7 @@ f515b61222fad33844e28dcf12e4fc4a456f9bcaa117a222dd5fc1a3d5407685  records/itf-m1
 114c704bd72bbc77033aa84d29d4399eb7da2dbe7390f7441fc484eaea7c2f27  records/itf-m15-santiago-2-2026-alujas-vs-rocha-r1.json
 7ed7f6a496e772177584fa79c5f6b0a60867b289b369ceb07a8861b53d67293b  records/itf-m15-santiago-2-2026-becerra-otarola-vs-malla-r1.json
 85b915eae589df2981ec64484bf63ce3bb63f0943e1f3171920bb5f830f39880  records/itf-m15-santiago-2-2026-beckles-vs-meneo-r1.json
+b27f0525e9016ac9624aac8efd2bf8ebbdf2a8df7f18972a84c4d8d67c465896  records/itf-m15-santiago-2-2026-branchetti-vs-gschwendtner-r1.json
 d0ca77cddf67022a3121315f48da9875520c998439031d98be66bae6841d1fb8  records/itf-m15-santiago-2-2026-branchetti-vs-zapp-r1.json
 b50301cb79f93c9a0bf07b4b3fd444306ee66c92751a30a3fbb71be270aada24  records/itf-m15-santiago-2-2026-correa-beguerie-vs-de-la-pena-r1.json
 f2122765500db46071c797b9a7580f4117e36f4c5713509ea00532cfb36913c7  records/itf-m15-santiago-2-2026-de-la-pena-vs-gay-r1.json
@@ -622,6 +624,7 @@ f2122765500db46071c797b9a7580f4117e36f4c5713509ea00532cfb36913c7  records/itf-m1
 74ac5d6efc359fe864ba49b843a8fc0847ba8b22fb7795276454de5f987e80e5  records/itf-m15-santiago-2-2026-garcia-longo-vs-malla-r1.json
 41c44632c44ad6e0ee9fa3008c58785227f47057257fd6cc391eee570f130c17  records/itf-m15-santiago-2-2026-garcia-longo-vs-perez-r1.json
 0163d9850e00b3c92715ac24f8c1ddf27489ed748faf56ba794ed71700a75c2c  records/itf-m15-santiago-2-2026-garcia-longo-vs-rivadeneira-gallegos-r1.json
+f099a3a131a714e6aeb4391e4c2c21a5350d7deda9e8beda934b57ae319e505a  records/itf-m15-santiago-2-2026-gay-vs-malla-r1.json
 c5b69be0d39be34805657b2285794c00c43d8bd4ed4374b2957cb0c63b9cdc8a  records/itf-m15-santiago-2-2026-gay-vs-torrealba-r1.json
 519c09fccc03aec7823cb82c1f74149bfc286d73ef0741c27b0b9696ab49e794  records/itf-m15-santiago-2-2026-grandinetti-vs-fernandez-flores-r1.json
 1bece79b6c8826281871fe18b70f1fd92c3769adce028d8f49a6ccc0bade9d50  records/itf-m15-santiago-2-2026-menzel-vs-malla-r1.json
