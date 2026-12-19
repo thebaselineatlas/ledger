@@ -58444,9 +58444,9 @@
   },
   {
    "name": "limoges-2026-garland-vs-minnen-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2a7ce43ffc754dd4d1658ec22df7abbd35656d0dee9e34a14408e0b47d75cc17",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
@@ -58654,9 +58654,9 @@
   },
   {
    "name": "itf-m25-lima-2026-darderi-vs-gallego-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d925e412291e14be0bfb5b04f2ddf2120307eff4bb051d025da8d4733d018ee7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
