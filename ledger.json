@@ -58144,9 +58144,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-milic-vs-moriya-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "87145e07dfce11e82df085b5a4e7c3f075e3ecf0649417a6f97a12dfae15f60d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
