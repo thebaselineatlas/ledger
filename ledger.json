@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1957,
+ "count": 1961,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -58533,6 +58533,36 @@
    }
   },
   {
+   "name": "itf-w50-punta-cana-3-2026-johnson-vs-pedretti-r1",
+   "state": "tba-locked",
+   "sha256": "369ea54927efeb72dc01074fb379f2f6d57a61f90ea03927de863b61caac23b3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T01:40:14Z",
+    "match": "itf-w50-punta-cana-3-2026-johnson-vs-pedretti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Johnson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.715943,
+     0.284057
+    ],
+    "players": [
+     "sofia-johnson",
+     "grana-thaisa-pedretti"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T13:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-antalya-12-2026-babel-vs-eigelsbach-r1",
    "state": "tba-locked",
    "sha256": "51c98dbd99340e08f7f81b622f18bd65368d47e01346f8839cb4981659e6fb0b",
@@ -58649,6 +58679,96 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2026-12-19T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-3-2026-nagel-vs-gakhov-r1",
+   "state": "tba-locked",
+   "sha256": "337c68e8aa9d4448f7d6a48115f673e9275ebc80e5852a3333120ac0093b9f57",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T01:40:14Z",
+    "match": "itf-m25-punta-cana-3-2026-nagel-vs-gakhov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.480678,
+     0.519322
+    ],
+    "players": [
+     "arthur-nagel",
+     "ivan-gakhov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-punta-cana-3-2026-johns-vs-weis-r1",
+   "state": "tba-locked",
+   "sha256": "d6ca211732aaacb10493060a4b983aa0f6d0e9483c0f2bf9ee90f0efd7903aff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T01:40:14Z",
+    "match": "itf-m25-punta-cana-3-2026-johns-vs-weis",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weis in 2",
+    "most_likely_score": "",
+    "p": [
+     0.489008,
+     0.510992
+    ],
+    "players": [
+     "garrett-johns",
+     "alexander-weis"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T13:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w50-punta-cana-3-2026-efremova-vs-egorova-r1",
+   "state": "tba-locked",
+   "sha256": "e784e5c2cceac946f218b7c624e53aad3984e6c50abc0c5b6a6cb72acb9f9168",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w50-punta-cana-3",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T01:40:14Z",
+    "match": "itf-w50-punta-cana-3-2026-efremova-vs-egorova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Egorova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.250662,
+     0.749338
+    ],
+    "players": [
+     "ksenia-efremova",
+     "daria-egorova-neu"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-19T13:30:00Z",
     "tour": "wta"
    }
   },
