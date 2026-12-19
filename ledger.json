@@ -58354,9 +58354,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-sharipov-vs-kent-trotter-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "25e1de991d427db36b3e649abc0f9ea03d038f4382c2385bacaa3d27476594df",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
