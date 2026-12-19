@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1976,
+ "count": 1977,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59279,6 +59279,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-19T23:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-singapore-5-2026-gogineni-vs-marterer-r1",
+   "state": "tba-locked",
+   "sha256": "f300880e852e3a85e1118fa83d783277a37dd5fcf5d90c529af6427d0ed82ec8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-singapore-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-19T14:10:13Z",
+    "match": "itf-m15-singapore-5-2026-gogineni-vs-marterer",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marterer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.228077,
+     0.771923
+    ],
+    "players": [
+     "vignesh-gogineni",
+     "maximilian-marterer"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T02:00:00Z",
     "tour": "atp"
    }
   }
