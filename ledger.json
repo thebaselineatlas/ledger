@@ -58324,9 +58324,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-onozawa-vs-naklo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4f10218bd9689bb670b9173d8d38aeef07b241eb98fd49af3b630007728c6575",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
