@@ -58594,9 +58594,9 @@
   },
   {
    "name": "itf-w15-antalya-12-2026-babel-vs-eigelsbach-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "51c98dbd99340e08f7f81b622f18bd65368d47e01346f8839cb4981659e6fb0b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-12",
