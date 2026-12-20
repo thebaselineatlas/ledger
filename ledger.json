@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1987,
+ "count": 1989,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59553,6 +59553,36 @@
    }
   },
   {
+   "name": "itf-m15-santiago-2-2026-gschwendtner-vs-malla-r1",
+   "state": "tba-locked",
+   "sha256": "4804c99e0a79c58f7cbc8aed2fa2de6078edc299df6bdbe477f6bf5f7c46d93b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-santiago-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-20T02:10:13Z",
+    "match": "itf-m15-santiago-2-2026-gschwendtner-vs-malla",
+    "model": "v1.1-2026-12",
+    "most_likely": "Malla in 2",
+    "most_likely_score": "",
+    "p": [
+     0.396515,
+     0.603485
+    ],
+    "players": [
+     "jeremy-gschwendtner",
+     "bastian-malla"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T14:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-antalya-12-2026-jianu-vs-miletich-r1",
    "state": "tba-locked",
    "sha256": "9bf8d3ae8c9990e40d481dd4c9e467530bcb4bac2d279f7b5a44c991b94c6455",
@@ -59610,6 +59640,36 @@
     "season": 2026,
     "start_utc": "2026-12-20T13:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "blumenau-challenger-2026-roca-batalla-vs-kicker-f-r1",
+   "state": "tba-locked",
+   "sha256": "4274e7dd5af15b5ac9409546f6a10a6ec9fcff903ba2c31bbc554ccbffb3fcad",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "blumenau-challenger",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-20T02:10:12Z",
+    "match": "blumenau-challenger-2026-roca-batalla-vs-kicker-f",
+    "model": "v1.1-2026-12",
+    "most_likely": "Roca Batalla in 2",
+    "most_likely_score": "",
+    "p": [
+     0.590587,
+     0.409413
+    ],
+    "players": [
+     "oriol-roca-batalla",
+     "nicolas-kicker"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T14:00:00Z",
+    "tour": "atp"
    }
   }
  ]
