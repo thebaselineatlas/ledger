@@ -59644,9 +59644,9 @@
   },
   {
    "name": "itf-m25-lima-2026-lopez-vs-darderi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5f929847e9596d0205f3bcce42a60bd99da55a731816b1141662db2c6634cc15",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-lima",
