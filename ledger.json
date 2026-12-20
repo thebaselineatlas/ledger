@@ -59404,9 +59404,9 @@
   },
   {
    "name": "guanzate-challenger-2026-gulin-vs-tabacco-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8725c40d014d92d47f9ba15c9f5b3ea44a81f079e8c67e42a6b6c0e6f7dcc88d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "guanzate-challenger",
