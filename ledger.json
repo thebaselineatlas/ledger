@@ -59254,9 +59254,9 @@
   },
   {
    "name": "itf-m25-tauranga-2026-becroft-vs-dong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b1943376ecafd80a5f3dfa103861f9672d9b2751bd526eaddef27e14a88849af",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-tauranga",
