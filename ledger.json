@@ -59284,9 +59284,9 @@
   },
   {
    "name": "itf-w15-hua-hin-2-2026-naklo-vs-cheapchandej-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ff26eaeac6d7d9c236db5dbb49b83bc6e3704df3447bfd90ef7044b705b8efa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-hua-hin-2",
