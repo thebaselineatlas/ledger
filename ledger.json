@@ -59704,9 +59704,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-cardoso-alves-vs-pablo-ficovich-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "69d1c580c0a501165e6892b1baf5a9bb6dbdcdf6849e59a8d28cb6e87b83f471",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
