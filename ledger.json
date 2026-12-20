@@ -59764,9 +59764,9 @@
   },
   {
    "name": "blumenau-challenger-2026-roca-batalla-vs-kicker-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4274e7dd5af15b5ac9409546f6a10a6ec9fcff903ba2c31bbc554ccbffb3fcad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "blumenau-challenger",
