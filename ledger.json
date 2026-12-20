@@ -59674,9 +59674,9 @@
   },
   {
    "name": "limoges-2026-alexandrova-vs-garland-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "66d90325e77bef798136fd1346a2130a56bfdcc8d8bb503e714811a61858de2c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "limoges",
