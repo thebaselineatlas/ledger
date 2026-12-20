@@ -59554,9 +59554,9 @@
   },
   {
    "name": "itf-w35-lima-2026-sanchez-vs-ce-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "81633280dc0051d1b9775e8c1fda605c961d392178ad7aec23054df2a378a1cc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-lima",
