@@ -59374,9 +59374,9 @@
   },
   {
    "name": "itf-m25-monastir-9-2026-carboni-vs-bouchelaghem-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "67ed7692ab4ada8055b2b09e7d698d532d59da1bc9d5c45f727ff8d3715eee5c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-monastir-9",
@@ -59494,9 +59494,9 @@
   },
   {
    "name": "itf-w15-monastir-36-2026-paoletti-vs-ivanovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c33dca4cec05de0dd459f086bded3db1ce22c0bdddb53a74c235bd0589f5531a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-36",
