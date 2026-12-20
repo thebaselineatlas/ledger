@@ -59314,9 +59314,9 @@
   },
   {
    "name": "nonthaburi-4-challenger-2026-moriya-vs-sharipov-f-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0e16942b7f21908048a8b169bf36e2cb91b654d5d656e97c768deafb5ee7101f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "nonthaburi-4-challenger",
