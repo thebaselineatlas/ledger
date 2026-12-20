@@ -59434,9 +59434,9 @@
   },
   {
    "name": "itf-w50-punta-cana-3-2026-efremova-vs-johnson-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b20325afff4ae51609fdad929a89065ddc2a490845a42ef3b8877b24ac38e4ee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w50-punta-cana-3",
@@ -59464,9 +59464,9 @@
   },
   {
    "name": "itf-m25-punta-cana-3-2026-gakhov-vs-weis-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a0e38d96e3fe520a66bf61b6d051b910dfb20ceeb403bb635a8de3bab9093679",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-punta-cana-3",
@@ -59584,9 +59584,9 @@
   },
   {
    "name": "itf-m15-santiago-2-2026-gschwendtner-vs-malla-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4804c99e0a79c58f7cbc8aed2fa2de6078edc299df6bdbe477f6bf5f7c46d93b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-santiago-2",
@@ -59734,9 +59734,9 @@
   },
   {
    "name": "itf-w15-mogi-das-cruzes-2-2026-larraya-guidi-vs-estevez-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "15f86919dbf2300d0a40deb5eade6bb2e8285457d03c1f5f7d1d8d6f7caf587d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-mogi-das-cruzes-2",
