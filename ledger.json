@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1990,
+ "count": 1991,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59549,6 +59549,36 @@
     "round": "f",
     "season": 2026,
     "start_utc": "2026-12-20T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-lima-2026-sanchez-vs-ce-r1",
+   "state": "tba-locked",
+   "sha256": "81633280dc0051d1b9775e8c1fda605c961d392178ad7aec23054df2a378a1cc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-lima",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-20T03:10:12Z",
+    "match": "itf-w35-lima-2026-sanchez-vs-ce",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ce in 2",
+    "most_likely_score": "",
+    "p": [
+     0.403182,
+     0.596818
+    ],
+    "players": [
+     "ana-sofia-sanchez",
+     "gabriela-ce"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-20T15:00:00Z",
     "tour": "wta"
    }
   },
