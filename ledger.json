@@ -59344,9 +59344,9 @@
   },
   {
    "name": "itf-m15-singapore-5-2026-gogineni-vs-marterer-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f300880e852e3a85e1118fa83d783277a37dd5fcf5d90c529af6427d0ed82ec8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-singapore-5",
