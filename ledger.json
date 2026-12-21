@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2000,
+ "count": 2007,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60000,6 +60000,216 @@
     "season": 2026,
     "start_utc": "2026-12-22T05:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-lacinova-vs-sviglerova-r1",
+   "state": "tba-locked",
+   "sha256": "763cd5e4406c2173366e05b34f41aa9ff71d14c34b1de21e9203187b43d70365",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-w15-antalya-13-2026-lacinova-vs-sviglerova",
+    "model": "v1.1-2026-12",
+    "most_likely": "A. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.705542,
+     0.294458
+    ],
+    "players": [
+     "lacinova-a",
+     "pavla-sviglerova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-prisacariu-vs-kenzhibayeva-r1",
+   "state": "tba-locked",
+   "sha256": "1b4ee26cce7c724412e51dadd2bfdb6cc3b4b6c89fb65cffb46d85a0216419ce",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-w15-antalya-13-2026-prisacariu-vs-kenzhibayeva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Prisacariu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.88366,
+     0.11634
+    ],
+    "players": [
+     "andreea-prisacariu",
+     "sandugash-kenzhibayeva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-spasova-vs-kovacic-r1",
+   "state": "tba-locked",
+   "sha256": "d63b80aea9e9336c2e986f102c97bf9188a384bf27c6ac83eb68bedddf9520f0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-w15-antalya-13-2026-spasova-vs-kovacic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Spasova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.67475,
+     0.32525
+    ],
+    "players": [
+     "beatris-spasova",
+     "nala-kovacic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-vaja-vs-lekomtseva-r1",
+   "state": "tba-locked",
+   "sha256": "394c9d3df4c1b0db441e209bf7682016a747c9a384aee7799dfa48b163911e4c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-w15-antalya-13-2026-vaja-vs-lekomtseva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lekomtseva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.176653,
+     0.823347
+    ],
+    "players": [
+     "klara-vaja",
+     "ustiniya-lekomtseva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-petrovic-vs-madaras-r1",
+   "state": "tba-locked",
+   "sha256": "6e5c8414068f3921d9429b703cf7a2caef8c8e712b7ab7249069c93c58bca675",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-m15-antalya-13-2026-petrovic-vs-madaras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nicolae Madaras in 2",
+    "most_likely_score": "",
+    "p": [
+     0.106897,
+     0.893103
+    ],
+    "players": [
+     "drazen-petrovic",
+     "dragos-nicolae-madaras"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-popko-vs-tufekci-r1",
+   "state": "tba-locked",
+   "sha256": "2a73c69e2c0837099933df91a23d7ebb0e37a5feaa681102af4c206154912ec9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-m15-antalya-13-2026-popko-vs-tufekci",
+    "model": "v1.1-2026-12",
+    "most_likely": "Popko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.955784,
+     0.044216
+    ],
+    "players": [
+     "dmitry-popko",
+     "cagan-efe-tufekci"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-wagner-vs-kypriotis-r1",
+   "state": "tba-locked",
+   "sha256": "4b2f66d3cd02e2d4e20e5c0e52fde57caef68904aa72c111d116046516d25020",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T20:10:15Z",
+    "match": "itf-m15-antalya-13-2026-wagner-vs-kypriotis",
+    "model": "v1.1-2026-12",
+    "most_likely": "Wagner in 2",
+    "most_likely_score": "",
+    "p": [
+     0.764763,
+     0.235237
+    ],
+    "players": [
+     "alexander-wagner",
+     "evangelos-kypriotis"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T08:00:00Z",
+    "tour": "atp"
    }
   }
  ]
