@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1997,
+ "count": 2000,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59909,6 +59909,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-22T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-matsumoto-vs-jadhav-r1",
+   "state": "tba-locked",
+   "sha256": "bc560486044938a22abdfd26a7e170ad5280d75bc1188ae5a96a4882317110e9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T17:40:20Z",
+    "match": "itf-w35-pune-2026-matsumoto-vs-jadhav",
+    "model": "v1.1-2026-12",
+    "most_likely": "Matsumoto in 2",
+    "most_likely_score": "",
+    "p": [
+     0.78448,
+     0.21552
+    ],
+    "players": [
+     "yuka-matsumoto",
+     "aishwarya-jadhav"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T05:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-patil-vs-jakupovic-r1",
+   "state": "tba-locked",
+   "sha256": "9b27cbe6182b12d1f9e2119d249b58719b06fc2b80db911ad07a42abb3c7a8ee",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T17:40:20Z",
+    "match": "itf-w35-pune-2026-patil-vs-jakupovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jakupovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.090411,
+     0.909589
+    ],
+    "players": [
+     "sonal-patil",
+     "dalila-jakupovic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T05:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-seidel-vs-kuharenko-r1",
+   "state": "tba-locked",
+   "sha256": "413d6f935f429ce9f5e2810d94936324290a14dfdf8e53f994f798f9d768036b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T17:40:20Z",
+    "match": "itf-w35-pune-2026-seidel-vs-kuharenko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seidel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.91674,
+     0.08326
+    ],
+    "players": [
+     "ella-seidel",
+     "polina-kuharenko"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T05:30:00Z",
     "tour": "wta"
    }
   }
