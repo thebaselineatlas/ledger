@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 1995,
+ "count": 1997,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -59850,6 +59850,66 @@
     "season": 2026,
     "start_utc": "2026-12-22T02:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-desai-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "85686ad2052863c0d5a0a344955b7264c8ac918c44742af6fbae394715c71d5b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T16:10:13Z",
+    "match": "itf-w35-pune-2026-desai-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milovanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.140358,
+     0.859642
+    ],
+    "players": [
+     "zeel-desai",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-uchijima-vs-sawant-r1",
+   "state": "tba-locked",
+   "sha256": "56dea05712c94787cb8053bf8c08ba533526d0c3d40975d5d3e4c391d3475d91",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-21T16:10:13Z",
+    "match": "itf-w35-pune-2026-uchijima-vs-sawant",
+    "model": "v1.1-2026-12",
+    "most_likely": "Uchijima in 2",
+    "most_likely_score": "",
+    "p": [
+     0.98533,
+     0.01467
+    ],
+    "players": [
+     "maiko-uchijima",
+     "madhurima-sawant"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T04:00:00Z",
+    "tour": "wta"
    }
   }
  ]
