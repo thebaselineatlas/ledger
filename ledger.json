@@ -59884,9 +59884,9 @@
   },
   {
    "name": "itf-w35-pune-2026-uchijima-vs-sawant-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "56dea05712c94787cb8053bf8c08ba533526d0c3d40975d5d3e4c391d3475d91",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
