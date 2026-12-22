@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2032,
+ "count": 2041,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60903,6 +60903,66 @@
    }
   },
   {
+   "name": "itf-m15-antalya-13-2026-klok-vs-saritas-r1",
+   "state": "tba-locked",
+   "sha256": "d45067a0afef3de641cb741582a2f4df63b78bf17b10c6b706373d09752a67d2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-m15-antalya-13-2026-klok-vs-saritas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Klok in 2",
+    "most_likely_score": "",
+    "p": [
+     0.791327,
+     0.208673
+    ],
+    "players": [
+     "denis-klok",
+     "gokberk-saritas"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-yazdani-vs-jovic-r1",
+   "state": "tba-locked",
+   "sha256": "774b57145c79c09c287d593282e40628c8aa6afac8c40978c8126ebf90dea828",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-m15-antalya-13-2026-yazdani-vs-jovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yazdani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.830081,
+     0.169919
+    ],
+    "players": [
+     "ali-yazdani",
+     "nikola-jovic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-13-2026-cirpanli-vs-yoruk-r1",
    "state": "tba-locked",
    "sha256": "45c3e8e97c12d2b49c8b9caa010c48f214418ac523ceefd373596e426a129092",
@@ -60959,6 +61019,216 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-krupenina-vs-soke-r1",
+   "state": "tba-locked",
+   "sha256": "11ca1fbc9997c22beee0c07be5dc42235d9d7b05368c7ac9e91167823e6088dd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-antalya-13-2026-krupenina-vs-soke",
+    "model": "v1.1-2026-12",
+    "most_likely": "Soke in 2",
+    "most_likely_score": "",
+    "p": [
+     0.082283,
+     0.917717
+    ],
+    "players": [
+     "ksenia-krupenina",
+     "duru-soke"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-ksandinov-vs-boehner-r1",
+   "state": "tba-locked",
+   "sha256": "917ac594ef587b70f066a6b25166716064b44177d6421f57f848d81ffe85a8ae",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-antalya-13-2026-ksandinov-vs-boehner",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ksandinov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.555531,
+     0.444469
+    ],
+    "players": [
+     "sophia-ksandinov",
+     "laura-boehner"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-numanoglu-vs-turkmen-r1",
+   "state": "tba-locked",
+   "sha256": "9cf594056fae8db1db437efb79d8356e9d23cdfdd22a3c0d9875e07cca31050e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-antalya-13-2026-numanoglu-vs-turkmen",
+    "model": "v1.1-2026-12",
+    "most_likely": "Turkmen in 2",
+    "most_likely_score": "",
+    "p": [
+     0.092203,
+     0.907797
+    ],
+    "players": [
+     "eda-numanoglu",
+     "doga-turkmen"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-shabanpour-vs-garnevska-r1",
+   "state": "tba-locked",
+   "sha256": "0bbf0924601fecafbff96dc7e51c678599ae2c12b4cb24410f8243bfbcd08cdf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-antalya-13-2026-shabanpour-vs-garnevska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Garnevska in 2",
+    "most_likely_score": "",
+    "p": [
+     0.296088,
+     0.703912
+    ],
+    "players": [
+     "hana-shabanpour",
+     "valeria-garnevska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-ren-vs-kumru-r1",
+   "state": "tba-locked",
+   "sha256": "40b2391fafb019db5c17ce0bda074618734bc0c9124a05680674470bfb39e084",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-monastir-37-2026-ren-vs-kumru",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kumru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.164613,
+     0.835387
+    ],
+    "players": [
+     "ke-ren",
+     "ada-kumru"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-ruoxi-vs-ngijol-carre-r1",
+   "state": "tba-locked",
+   "sha256": "6856f64ef752df1c4c76b35536f5f3a1203e1065352ae93162c4f948b6e45da7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-monastir-37-2026-ruoxi-vs-ngijol-carre",
+    "model": "v1.1-2026-12",
+    "most_likely": "RuoXi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.657991,
+     0.342009
+    ],
+    "players": [
+     "ma-ruoxi",
+     "mathilde-ngijol-carre"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-sakellaridi-vs-pawelska-r1",
+   "state": "tba-locked",
+   "sha256": "7f48dcbf1ebd5e8167bf5f1d907197073dcc36fc8a2c482bdd1cb98007e65370",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:10:13Z",
+    "match": "itf-w15-monastir-37-2026-sakellaridi-vs-pawelska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sakellaridi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.745045,
+     0.254955
+    ],
+    "players": [
+     "sapfo-sakellaridi",
+     "maja-pawelska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
     "tour": "wta"
    }
   }
