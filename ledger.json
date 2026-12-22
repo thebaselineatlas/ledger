@@ -60004,9 +60004,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-lacinova-vs-sviglerova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "763cd5e4406c2173366e05b34f41aa9ff71d14c34b1de21e9203187b43d70365",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -60034,9 +60034,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-prisacariu-vs-kenzhibayeva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1b4ee26cce7c724412e51dadd2bfdb6cc3b4b6c89fb65cffb46d85a0216419ce",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -60064,9 +60064,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-spasova-vs-kovacic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d63b80aea9e9336c2e986f102c97bf9188a384bf27c6ac83eb68bedddf9520f0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -60094,9 +60094,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-vaja-vs-lekomtseva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "394c9d3df4c1b0db441e209bf7682016a747c9a384aee7799dfa48b163911e4c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -60124,9 +60124,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-petrovic-vs-madaras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6e5c8414068f3921d9429b703cf7a2caef8c8e712b7ab7249069c93c58bca675",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -60154,9 +60154,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-popko-vs-tufekci-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2a73c69e2c0837099933df91a23d7ebb0e37a5feaa681102af4c206154912ec9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -60184,9 +60184,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-wagner-vs-kypriotis-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4b2f66d3cd02e2d4e20e5c0e52fde57caef68904aa72c111d116046516d25020",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
