@@ -59944,9 +59944,9 @@
   },
   {
    "name": "itf-w35-pune-2026-patil-vs-jakupovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9b27cbe6182b12d1f9e2119d249b58719b06fc2b80db911ad07a42abb3c7a8ee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
