@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2028,
+ "count": 2029,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60419,6 +60419,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-arifullina-vs-pawlikowska-r1",
+   "state": "tba-locked",
+   "sha256": "bc8ef1a0654f2c50166917157f32c27e48fad16bd688f5edce7fadf9ea88c838",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T17:40:12Z",
+    "match": "itf-w35-pune-2026-arifullina-vs-pawlikowska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pawlikowska in 2",
+    "most_likely_score": "",
+    "p": [
+     0.306418,
+     0.693582
+    ],
+    "players": [
+     "arina-arifullina",
+     "zuzanna-pawlikowska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T05:30:00Z",
     "tour": "wta"
    }
   },
