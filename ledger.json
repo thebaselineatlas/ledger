@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2056,
+ "count": 2057,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -61079,6 +61079,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-gschiel-vs-radjenovic-r1",
+   "state": "tba-locked",
+   "sha256": "1c6275e1f63723dddee1a30fab409de1d69f09eb1f95de0727503fab025f07c4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T22:10:12Z",
+    "match": "itf-m15-antalya-13-2026-gschiel-vs-radjenovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Radjenovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.19102,
+     0.80898
+    ],
+    "players": [
+     "alexander-gschiel",
+     "vuk-radjenovic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T10:00:00Z",
     "tour": "atp"
    }
   },
