@@ -59824,9 +59824,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-oki-vs-tyagi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "30315e4a9994bab2ee64a6dc5afb72baccfb447253dc4f04c74f113a1f710296",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
