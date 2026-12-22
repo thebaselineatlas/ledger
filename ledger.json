@@ -59974,9 +59974,9 @@
   },
   {
    "name": "itf-w35-pune-2026-seidel-vs-kuharenko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "413d6f935f429ce9f5e2810d94936324290a14dfdf8e53f994f798f9d768036b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
