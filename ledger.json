@@ -59854,9 +59854,9 @@
   },
   {
    "name": "itf-w35-pune-2026-desai-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "85686ad2052863c0d5a0a344955b7264c8ac918c44742af6fbae394715c71d5b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
