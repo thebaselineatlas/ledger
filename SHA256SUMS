@@ -578,6 +578,9 @@ e0e232da54000ceb8738b9d4a026b6e179eccb0cd0b0b269101f5c9172aa9836  records/itf-m1
 a09fd3efa7908850d942e290b47a334c94e9ef6694f1a6aab88b7238c13c6657  records/itf-m15-monastir-44-2026-tepmahc-vs-nortey-r1.json
 c1b511c4c770dadee0b89d8d18fae7a8d763e2a4d829c796b525205f5d4451fd  records/itf-m15-monastir-44-2026-tepmahc-vs-peniston-r1.json
 b4dfd9e604c869cf88a013b44515b8947c57df98861f4e4649c1de896d1da3ad  records/itf-m15-monastir-45-2026-jones-vs-robert-r1.json
+ed2da8ee633f53a4045633344c380cb39e96eff1ac891a2a94428d2a64a8c956  records/itf-m15-monastir-45-2026-kukasian-vs-smiej-r1.json
+4c9794852660158f784ca804576ab2204d52973825b14c6af823551a2997d5ea  records/itf-m15-monastir-45-2026-makhlouf-vs-qabazard-r1.json
+7deba64513c02c8858fa19b5b1856cf5152b8ff00123340f904408cc188c11b8  records/itf-m15-monastir-45-2026-ogunsakin-vs-chetouane-r1.json
 3f3b8e023750b2cbb7ac315b8b50a005a9e2b06d559c8bdcb8dacbcf614f9185  records/itf-m15-monastir-45-2026-omarkhanov-vs-grasso-r1.json
 a2cbb85d78d227d37f01ef084e42b1bff2e1f62d879cb97a246298779e3f8cc5  records/itf-m15-monastir-45-2026-zick-vs-tepmahc-r1.json
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
@@ -1340,6 +1343,10 @@ b10e4b309a579926108682bc8166fff56e10fede677eb0388d6671f9b84e03ca  records/itf-w1
 bc4bd88971485ad872dbd8d1438ea5496e9e4d38ebf9148b12d7bd6a2d788210  records/itf-w15-monastir-36-2026-villet-vs-ivanovic-r1.json
 7516f4a9ba521759d046eb815bb482a5e809158a2a00e891c8e5a1d7bdb3f218  records/itf-w15-monastir-36-2026-villet-vs-mansouri-r1.json
 aceeac6b054020631a97ee8bb352bdc5084348fa75014cc807f3ef326389d575  records/itf-w15-monastir-36-2026-vosloo-vs-kujovic-r1.json
+15f1ff31113d0d9666979d8b5a121744a79f6e4c370b5fe1efa38bdd70678b57  records/itf-w15-monastir-37-2026-artemeva-vs-podhajecka-r1.json
+cb15f06522fa68f03669651eeba46026ac3f8558382e98413f475f9b5377cd04  records/itf-w15-monastir-37-2026-dal-vs-levinsky-r1.json
+40fed36fc27e7518e6c01f58af8ef668f0d3d186ab38d99cceef9eb7e847f592  records/itf-w15-monastir-37-2026-iancu-vs-houas-r1.json
+9fd47dd226e9606b5d9a99f8e8a26395206f5b7c6ef08b4593697515ff646ca9  records/itf-w15-monastir-37-2026-ivanovic-vs-semenistaja-r1.json
 40b2391fafb019db5c17ce0bda074618734bc0c9124a05680674470bfb39e084  records/itf-w15-monastir-37-2026-ren-vs-kumru-r1.json
 6856f64ef752df1c4c76b35536f5f3a1203e1065352ae93162c4f948b6e45da7  records/itf-w15-monastir-37-2026-ruoxi-vs-ngijol-carre-r1.json
 7f48dcbf1ebd5e8167bf5f1d907197073dcc36fc8a2c482bdd1cb98007e65370  records/itf-w15-monastir-37-2026-sakellaridi-vs-pawelska-r1.json
