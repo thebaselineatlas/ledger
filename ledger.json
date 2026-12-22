@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2041,
+ "count": 2049,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60963,6 +60963,126 @@
    }
   },
   {
+   "name": "itf-m15-antalya-13-2026-di-vita-vs-miletich-r1",
+   "state": "tba-locked",
+   "sha256": "5d0dde8f964fa903ae95eb6f485f4ee77f943be5075e390685e156a262144c17",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-antalya-13-2026-di-vita-vs-miletich",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.076616,
+     0.923384
+    ],
+    "players": [
+     "riccardo-di-vita",
+     "iannis-miletich"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-gokpinar-vs-shylov-r1",
+   "state": "tba-locked",
+   "sha256": "e34efca077182884ab6d8277cadaf7f53a60eceeec50690654a8cc0380ce5e3a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-antalya-13-2026-gokpinar-vs-shylov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shylov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.214977,
+     0.785023
+    ],
+    "players": [
+     "haydar-cem-gokpinar",
+     "heorhii-shylov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-kartsev-vs-gasanov-r1",
+   "state": "tba-locked",
+   "sha256": "433f49e745f0038bc34e5480e69966a2bcaed96e245c9707ed39782e2464897a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-antalya-13-2026-kartsev-vs-gasanov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kartsev in 2",
+    "most_likely_score": "",
+    "p": [
+     0.680294,
+     0.319706
+    ],
+    "players": [
+     "anton-kartsev",
+     "raffael-gasanov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-kolninov-vs-mashtakov-r1",
+   "state": "tba-locked",
+   "sha256": "f7ba4f616bebab9342c828d7cb42d6fe39a3cc47f39c2b8f03d21fd8a7dae4c5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-antalya-13-2026-kolninov-vs-mashtakov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mashtakov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.035138,
+     0.964862
+    ],
+    "players": [
+     "oleg-kolninov",
+     "nikita-mashtakov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-13-2026-cirpanli-vs-yoruk-r1",
    "state": "tba-locked",
    "sha256": "45c3e8e97c12d2b49c8b9caa010c48f214418ac523ceefd373596e426a129092",
@@ -61143,6 +61263,36 @@
    }
   },
   {
+   "name": "itf-w15-antalya-13-2026-pawlak-vs-zyryanova-r1",
+   "state": "tba-locked",
+   "sha256": "643cc763edd924e25b1866188f6bab0384242e29f5d2bb121a36b6b337b5b857",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-w15-antalya-13-2026-pawlak-vs-zyryanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pawlak in 2",
+    "most_likely_score": "",
+    "p": [
+     0.605054,
+     0.394946
+    ],
+    "players": [
+     "lucie-pawlak",
+     "anna-zyryanova"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w15-monastir-37-2026-ren-vs-kumru-r1",
    "state": "tba-locked",
    "sha256": "40b2391fafb019db5c17ce0bda074618734bc0c9124a05680674470bfb39e084",
@@ -61230,6 +61380,96 @@
     "season": 2026,
     "start_utc": "2026-12-23T08:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-jones-vs-robert-r1",
+   "state": "tba-locked",
+   "sha256": "b4dfd9e604c869cf88a013b44515b8947c57df98861f4e4649c1de896d1da3ad",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-monastir-45-2026-jones-vs-robert",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.698176,
+     0.301824
+    ],
+    "players": [
+     "roan-jones",
+     "nicolas-robert"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-omarkhanov-vs-grasso-r1",
+   "state": "tba-locked",
+   "sha256": "3f3b8e023750b2cbb7ac315b8b50a005a9e2b06d559c8bdcb8dacbcf614f9185",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-monastir-45-2026-omarkhanov-vs-grasso",
+    "model": "v1.1-2026-12",
+    "most_likely": "Omarkhanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.826748,
+     0.173252
+    ],
+    "players": [
+     "amir-omarkhanov",
+     "facundo-grasso"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-zick-vs-tepmahc-r1",
+   "state": "tba-locked",
+   "sha256": "a2cbb85d78d227d37f01ef084e42b1bff2e1f62d879cb97a246298779e3f8cc5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T20:40:17Z",
+    "match": "itf-m15-monastir-45-2026-zick-vs-tepmahc",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tepmahc in 2",
+    "most_likely_score": "",
+    "p": [
+     0.260891,
+     0.739109
+    ],
+    "players": [
+     "sydney-zick",
+     "nicolas-tepmahc"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "atp"
    }
   }
  ]
