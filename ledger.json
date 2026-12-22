@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2029,
+ "count": 2032,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60870,6 +60870,96 @@
     "season": 2026,
     "start_utc": "2026-12-23T05:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-jianu-vs-mujakic-r1",
+   "state": "tba-locked",
+   "sha256": "14206e56ba5ae0a4ec10e682d0b41c350427062199bc3e8298806e2dcf26ed44",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T18:40:16Z",
+    "match": "itf-m15-antalya-13-2026-jianu-vs-mujakic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.910733,
+     0.089267
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "alen-mujakic"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T06:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-cirpanli-vs-yoruk-r1",
+   "state": "tba-locked",
+   "sha256": "45c3e8e97c12d2b49c8b9caa010c48f214418ac523ceefd373596e426a129092",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T18:40:16Z",
+    "match": "itf-w15-antalya-13-2026-cirpanli-vs-yoruk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoruk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.141419,
+     0.858581
+    ],
+    "players": [
+     "defne-cirpanli",
+     "ilay-yoruk"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-glushkova-vs-dogan-r1",
+   "state": "tba-locked",
+   "sha256": "104ecc0f475de3cece079b4eafcef2a085ab1f02579102d0db5ca1791181f603",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T18:40:16Z",
+    "match": "itf-w15-antalya-13-2026-glushkova-vs-dogan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Glushkova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.623013,
+     0.376987
+    ],
+    "players": [
+     "andreya-glushkova",
+     "nehir-dogan"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T06:30:00Z",
+    "tour": "wta"
    }
   }
  ]
