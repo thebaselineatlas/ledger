@@ -59104,9 +59104,9 @@
   },
   {
    "name": "la-paz-2-challenger-2026-cardoso-alves-vs-hernandez-sf-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "25b8e62518010eae6744ac93357ded068e162bbd9d0e9a8cb85cff3d18dd8f64",
-   "grade": "needs_review",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "la-paz-2-challenger",
