@@ -59794,9 +59794,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-dzhavakian-vs-matsuda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "12f39b8aa20726a522c94f17098bdfa38ccf54b36b74a7810960050da5388f06",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
