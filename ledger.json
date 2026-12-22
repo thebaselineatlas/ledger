@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2007,
+ "count": 2014,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60210,6 +60210,216 @@
     "season": 2026,
     "start_utc": "2026-12-22T08:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-mundhe-vs-nepliy-r1",
+   "state": "tba-locked",
+   "sha256": "7a277ea84501f775faf832a0b03550607fb420aabc8d63b62a776b078265ff42",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-mundhe-vs-nepliy",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nepliy in 2",
+    "most_likely_score": "",
+    "p": [
+     0.195582,
+     0.804418
+    ],
+    "players": [
+     "parthsarthi-arun-mundhe",
+     "elina-nepliy"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-chaudhari-vs-kuwata-r1",
+   "state": "tba-locked",
+   "sha256": "099238a251470d9b7a8f44cec2bb9e48157b3968f92746a29200da7a646abd6a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-chaudhari-vs-kuwata",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chaudhari in 2",
+    "most_likely_score": "",
+    "p": [
+     0.769607,
+     0.230393
+    ],
+    "players": [
+     "vaidehi-chaudhari",
+     "hiroko-kuwata"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-mu-jie-vs-yashina-r1",
+   "state": "tba-locked",
+   "sha256": "7da366816719535b6c36e4f22960f50d2e5bef81feba685e9cbf07299d225385",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-mu-jie-vs-yashina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mu-Jie in 2",
+    "most_likely_score": "",
+    "p": [
+     0.585573,
+     0.414427
+    ],
+    "players": [
+     "tzeng-mu-jie",
+     "ekaterina-yashina-neu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-ozeki-vs-bhamidipaty-r1",
+   "state": "tba-locked",
+   "sha256": "4ae8e04f1dd83f196bb1317e595a31f30e9bb91f1efe41835a8479c1149537ec",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-ozeki-vs-bhamidipaty",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rashmikaa Bhamidipaty in 2",
+    "most_likely_score": "",
+    "p": [
+     0.241805,
+     0.758195
+    ],
+    "players": [
+     "michika-ozeki",
+     "shrivalli-rashmikaa-bhamidipaty"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-sziedat-vs-yuldasheva-r1",
+   "state": "tba-locked",
+   "sha256": "6b751e9d2f4032552c0a64bbca738021494746401f15bbf255784834f511cb3b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-sziedat-vs-yuldasheva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sziedat in 2",
+    "most_likely_score": "",
+    "p": [
+     0.692654,
+     0.307346
+    ],
+    "players": [
+     "franziska-sziedat",
+     "sevil-yuldasheva"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-yamalapalli-vs-panwar-r1",
+   "state": "tba-locked",
+   "sha256": "f4275e1ce575e3409e8e0f433578f71229f17415f0ef6cc80e13ee54177c0d1f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-yamalapalli-vs-panwar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamalapalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.95396,
+     0.04604
+    ],
+    "players": [
+     "sahaja-yamalapalli",
+     "panwar-y"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-yamazaki-vs-luikham-r1",
+   "state": "tba-locked",
+   "sha256": "c931d1b2b7d80cabfcc82d192b21df26429c66b416755beab1d2619a0677a1b7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T07:10:12Z",
+    "match": "itf-w35-pune-2026-yamazaki-vs-luikham",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamazaki in 2",
+    "most_likely_score": "",
+    "p": [
+     0.827643,
+     0.172357
+    ],
+    "players": [
+     "ikumi-yamazaki",
+     "jennifer-luikham"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-22T19:00:00Z",
+    "tour": "wta"
    }
   }
  ]
