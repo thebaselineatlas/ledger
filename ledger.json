@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2019,
+ "count": 2024,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60569,6 +60569,156 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-bax-vs-ryan-ziegann-r1",
+   "state": "tba-locked",
+   "sha256": "d83ab29735c0315dcb6199cbcbf649ed2afa23f78266881cf70d5d6911b4c830",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T16:10:24Z",
+    "match": "itf-m15-bali-5-2026-bax-vs-ryan-ziegann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bax in 2",
+    "most_likely_score": "",
+    "p": [
+     0.78209,
+     0.21791
+    ],
+    "players": [
+     "florent-bax",
+     "sam-ryan-ziegann"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-koay-vs-agafonov-r1",
+   "state": "tba-locked",
+   "sha256": "86f88b7765e940540740edc8b48dddac21578181b45a8fa26c74787dca86639d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T16:10:24Z",
+    "match": "itf-m15-bali-5-2026-koay-vs-agafonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Agafonov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.395163,
+     0.604837
+    ],
+    "players": [
+     "hao-shneg-koay",
+     "egor-agafonov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-lee-vs-prihodko-r1",
+   "state": "tba-locked",
+   "sha256": "e8fe88c5ab6877edc3906b7aed79695c38b83c1dea0fe3fad748c4d29d541f93",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T16:10:24Z",
+    "match": "itf-m15-bali-5-2026-lee-vs-prihodko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Prihodko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.343561,
+     0.656439
+    ],
+    "players": [
+     "karl-kazuma-lee",
+     "oleg-prihodko"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-mueller-vs-rifqi-fitriadi-r1",
+   "state": "tba-locked",
+   "sha256": "db7d137b3b3b5a95a55b4ef28099759233f7fe364e439bda4cac7bab569e58d9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T16:10:24Z",
+    "match": "itf-m15-bali-5-2026-mueller-vs-rifqi-fitriadi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rifqi Fitriadi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.298665,
+     0.701335
+    ],
+    "players": [
+     "calvin-mueller",
+     "m-rifqi-fitriadi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T04:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-takahata-vs-susanto-r1",
+   "state": "tba-locked",
+   "sha256": "a5c41a43852cbd9d6652695d625e32834add8ab731004510a35d938c05b5405f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T16:10:24Z",
+    "match": "itf-m15-bali-5-2026-takahata-vs-susanto",
+    "model": "v1.1-2026-12",
+    "most_likely": "Takahata in 2",
+    "most_likely_score": "",
+    "p": [
+     0.725059,
+     0.274941
+    ],
+    "players": [
+     "riku-takahata",
+     "anthony-susanto"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T04:00:00Z",
     "tour": "atp"
    }
   }
