@@ -59914,9 +59914,9 @@
   },
   {
    "name": "itf-w35-pune-2026-matsumoto-vs-jadhav-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bc560486044938a22abdfd26a7e170ad5280d75bc1188ae5a96a4882317110e9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
