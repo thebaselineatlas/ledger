@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2057,
+ "count": 2063,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -61533,6 +61533,96 @@
    }
   },
   {
+   "name": "itf-w15-monastir-37-2026-ben-ezzedine-vs-hays-r1",
+   "state": "tba-locked",
+   "sha256": "821934b23d03eebba5acb282b8284d340eed7c262576b631fae691f3dd16b7b6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T23:10:25Z",
+    "match": "itf-w15-monastir-37-2026-ben-ezzedine-vs-hays",
+    "model": "v1.1-2026-12",
+    "most_likely": "Meriem Ben Ezzedine in 2",
+    "most_likely_score": "",
+    "p": [
+     0.611554,
+     0.388446
+    ],
+    "players": [
+     "meriem-meriem-ben-ezzedine",
+     "georgina-hays"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-garakani-vs-boussaffir-r1",
+   "state": "tba-locked",
+   "sha256": "be1ebe30dc4c1a6657e1f125be6c0fecf91cbfa92e75b0c8cbb778b058636891",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T23:10:25Z",
+    "match": "itf-w15-monastir-37-2026-garakani-vs-boussaffir",
+    "model": "v1.1-2026-12",
+    "most_likely": "Boussaffir in 2",
+    "most_likely_score": "",
+    "p": [
+     0.183727,
+     0.816273
+    ],
+    "players": [
+     "sana-garakani",
+     "sarah-boussaffir"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-michalkova-vs-ezzat-r1",
+   "state": "tba-locked",
+   "sha256": "b93da32e49c675a3f6294d407ad112a0300368071f79218f9ce692071901418b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T23:10:25Z",
+    "match": "itf-w15-monastir-37-2026-michalkova-vs-ezzat",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ezzat in 2",
+    "most_likely_score": "",
+    "p": [
+     0.11469,
+     0.88531
+    ],
+    "players": [
+     "barbora-michalkova",
+     "yasmin-ezzat"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-45-2026-jones-vs-robert-r1",
    "state": "tba-locked",
    "sha256": "b4dfd9e604c869cf88a013b44515b8947c57df98861f4e4649c1de896d1da3ad",
@@ -61709,6 +61799,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-bosio-vs-djonov-r1",
+   "state": "tba-locked",
+   "sha256": "1afd6d3b638433b94a94d1ec42bc9d8775fc5bccb641dc7f884f2d57163b08d5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T23:10:25Z",
+    "match": "itf-m15-monastir-45-2026-bosio-vs-djonov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bosio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.54499,
+     0.45501
+    ],
+    "players": [
+     "gabriele-bosio",
+     "christian-djonov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-collignon-vs-abibsi-r1",
+   "state": "tba-locked",
+   "sha256": "994e4fa48a4cca098eb48369ef07c1a30c46e9f6a31dd02b7159136f6a49682a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T23:10:25Z",
+    "match": "itf-m15-monastir-45-2026-collignon-vs-abibsi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Collignon in 2",
+    "most_likely_score": "",
+    "p": [
+     0.563549,
+     0.436451
+    ],
+    "players": [
+     "kylian-collignon",
+     "mohamed-ali-abibsi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-habib-vs-elamin-r1",
+   "state": "tba-locked",
+   "sha256": "49494345a691b942da18610b8a90eda76ce082708195e41b2ce16caf2d9623fa",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T23:10:25Z",
+    "match": "itf-m15-monastir-45-2026-habib-vs-elamin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Elamin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.463155,
+     0.536845
+    ],
+    "players": [
+     "ali-habib",
+     "ammar-elamin"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T11:00:00Z",
     "tour": "atp"
    }
   }
