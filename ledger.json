@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2014,
+ "count": 2019,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60420,6 +60420,156 @@
     "season": 2026,
     "start_utc": "2026-12-22T19:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-dhamne-vs-alam-r1",
+   "state": "tba-locked",
+   "sha256": "f820994a8caf09d7caebce487eafa9545fbad826063030423c8f551252d29679",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-dhamne-vs-alam",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dhamne in 2",
+    "most_likely_score": "",
+    "p": [
+     0.818566,
+     0.181434
+    ],
+    "players": [
+     "manas-dhamne",
+     "shaheed-alam"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-sornlaksup-vs-funk-r1",
+   "state": "tba-locked",
+   "sha256": "8e98095c9715285ad3e394999c32fb5949ed6756e5cc5823de6779156b520956",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-sornlaksup-vs-funk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sornlaksup in 2",
+    "most_likely_score": "",
+    "p": [
+     0.594155,
+     0.405845
+    ],
+    "players": [
+     "pawit-sornlaksup",
+     "aaron-funk"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-taguchi-vs-sarksian-r1",
+   "state": "tba-locked",
+   "sha256": "3989a4de0cdeab565867e38e83eab0440fc414245538631dbc82b7481f756bc2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-taguchi-vs-sarksian",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sarksian in 2",
+    "most_likely_score": "",
+    "p": [
+     0.363047,
+     0.636953
+    ],
+    "players": [
+     "taguchi-r",
+     "daniil-sarksian"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-visaya-vs-boogaard-r1",
+   "state": "tba-locked",
+   "sha256": "948d3abe9c80a06c08c09951246346fe76fa47ff8b1ddc3f7e5ee2ad8595df4c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-visaya-vs-boogaard",
+    "model": "v1.1-2026-12",
+    "most_likely": "Boogaard in 2",
+    "most_likely_score": "",
+    "p": [
+     0.206409,
+     0.793591
+    ],
+    "players": [
+     "azuma-visaya",
+     "thijs-boogaard"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-weber-vs-delage-r1",
+   "state": "tba-locked",
+   "sha256": "d241a0109d235fded69368b65805c83d9b7427783967be3d88ae5658a327ed88",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-22T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-weber-vs-delage",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.595474,
+     0.404526
+    ],
+    "players": [
+     "arthur-weber",
+     "pierre-delage"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T02:30:00Z",
+    "tour": "atp"
    }
   }
  ]
