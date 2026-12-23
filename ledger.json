@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2063,
+ "count": 2066,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -61889,6 +61889,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-nesterov-vs-batsabaken-r1",
+   "state": "tba-locked",
+   "sha256": "1b1fc03e64e990f1596137b1d5cb21e86029050168377f6613b97ed049950966",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T00:40:12Z",
+    "match": "itf-m15-monastir-45-2026-nesterov-vs-batsabaken",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nesterov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.955773,
+     0.044227
+    ],
+    "players": [
+     "petr-nesterov",
+     "yannis-batsabaken"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T12:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-serazhetdinov-vs-hamza-reguig-r1",
+   "state": "tba-locked",
+   "sha256": "955d5bc65a0ac6e7603f647880d400766dbf76d8e127d88a932e3c59921b45ea",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T00:40:12Z",
+    "match": "itf-m15-monastir-45-2026-serazhetdinov-vs-hamza-reguig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hamza Reguig in 2",
+    "most_likely_score": "",
+    "p": [
+     0.190727,
+     0.809273
+    ],
+    "players": [
+     "ruslan-serazhetdinov",
+     "samir-hamza-reguig"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T12:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-van-wyk-vs-maurice-r1",
+   "state": "tba-locked",
+   "sha256": "6ddcb6df05046c83a941a493ba1416345fe9c97a542a9dbd876054a9bbb2a6cb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T00:40:12Z",
+    "match": "itf-m15-monastir-45-2026-van-wyk-vs-maurice",
+    "model": "v1.1-2026-12",
+    "most_likely": "van Wyk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.921296,
+     0.078704
+    ],
+    "players": [
+     "kris-van-wyk",
+     "hugo-maurice"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T12:30:00Z",
     "tour": "atp"
    }
   }
