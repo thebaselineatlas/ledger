@@ -60754,10 +60754,10 @@
   },
   {
    "name": "itf-m15-bali-5-2026-barki-vs-strombachs-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "96cb45f78315a40e1d6df264bc2ab65b7523f64129e267e98d01e933d9ad1f52",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m15-bali-5",
     "format": "BO3",
