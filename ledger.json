@@ -61324,9 +61324,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-ren-vs-kumru-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "40b2391fafb019db5c17ce0bda074618734bc0c9124a05680674470bfb39e084",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61444,9 +61444,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-dal-vs-levinsky-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cb15f06522fa68f03669651eeba46026ac3f8558382e98413f475f9b5377cd04",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61474,9 +61474,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-iancu-vs-houas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "40fed36fc27e7518e6c01f58af8ef668f0d3d186ab38d99cceef9eb7e847f592",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61504,9 +61504,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-ivanovic-vs-semenistaja-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9fd47dd226e9606b5d9a99f8e8a26395206f5b7c6ef08b4593697515ff646ca9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61654,9 +61654,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-omarkhanov-vs-grasso-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3f3b8e023750b2cbb7ac315b8b50a005a9e2b06d559c8bdcb8dacbcf614f9185",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -61684,9 +61684,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-zick-vs-tepmahc-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a2cbb85d78d227d37f01ef084e42b1bff2e1f62d879cb97a246298779e3f8cc5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
