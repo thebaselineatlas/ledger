@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2079,
+ "count": 2081,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -62100,6 +62100,66 @@
     "season": 2026,
     "start_utc": "2026-12-23T08:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-matsumoto-vs-arifullina-r1",
+   "state": "tba-locked",
+   "sha256": "57c7eb3ab037fbc04a694d8dfade4c4ce3faf9afa7a984e6d53c0f39ae5386d8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T18:10:12Z",
+    "match": "itf-w35-pune-2026-matsumoto-vs-arifullina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Arifullina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.498698,
+     0.501302
+    ],
+    "players": [
+     "yuka-matsumoto",
+     "arina-arifullina"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T06:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-chaudhari-vs-bednarz-r1",
+   "state": "tba-locked",
+   "sha256": "e19076e0c23bf304f41f8d39b65313a409fcb5d9e6a0b348e4e84fea1617bae0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T18:10:12Z",
+    "match": "itf-w35-pune-2026-chaudhari-vs-bednarz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chaudhari in 2",
+    "most_likely_score": "",
+    "p": [
+     0.782177,
+     0.217823
+    ],
+    "players": [
+     "vaidehi-chaudhari",
+     "bednarz-z"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T06:00:00Z",
+    "tour": "wta"
    }
   },
   {
