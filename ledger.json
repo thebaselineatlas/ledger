@@ -61024,9 +61024,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-kartsev-vs-gasanov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "433f49e745f0038bc34e5480e69966a2bcaed96e245c9707ed39782e2464897a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -61294,9 +61294,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-pawlak-vs-zyryanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "643cc763edd924e25b1866188f6bab0384242e29f5d2bb121a36b6b337b5b857",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
