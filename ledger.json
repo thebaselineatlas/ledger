@@ -60394,9 +60394,9 @@
   },
   {
    "name": "itf-w35-pune-2026-yamazaki-vs-luikham-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c931d1b2b7d80cabfcc82d192b21df26429c66b416755beab1d2619a0677a1b7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -60694,9 +60694,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-mueller-vs-rifqi-fitriadi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "db7d137b3b3b5a95a55b4ef28099759233f7fe364e439bda4cac7bab569e58d9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -61144,9 +61144,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-glushkova-vs-dogan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "104ecc0f475de3cece079b4eafcef2a085ab1f02579102d0db5ca1791181f603",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
