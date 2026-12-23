@@ -60334,9 +60334,9 @@
   },
   {
    "name": "itf-w35-pune-2026-sziedat-vs-yuldasheva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6b751e9d2f4032552c0a64bbca738021494746401f15bbf255784834f511cb3b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -60424,9 +60424,9 @@
   },
   {
    "name": "itf-w35-pune-2026-arifullina-vs-pawlikowska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bc8ef1a0654f2c50166917157f32c27e48fad16bd688f5edce7fadf9ea88c838",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
