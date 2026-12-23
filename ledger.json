@@ -60844,9 +60844,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-tiurnev-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b0e3ae64e036c5fb0367423abf07d85004e8fea6cd418bb77fd2cf38afc17c97",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
