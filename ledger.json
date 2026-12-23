@@ -60274,9 +60274,9 @@
   },
   {
    "name": "itf-w35-pune-2026-mu-jie-vs-yashina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7da366816719535b6c36e4f22960f50d2e5bef81feba685e9cbf07299d225385",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -60304,9 +60304,9 @@
   },
   {
    "name": "itf-w35-pune-2026-ozeki-vs-bhamidipaty-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4ae8e04f1dd83f196bb1317e595a31f30e9bb91f1efe41835a8479c1149537ec",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -60364,9 +60364,9 @@
   },
   {
    "name": "itf-w35-pune-2026-yamalapalli-vs-panwar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f4275e1ce575e3409e8e0f433578f71229f17415f0ef6cc80e13ee54177c0d1f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -60514,9 +60514,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-taguchi-vs-sarksian-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3989a4de0cdeab565867e38e83eab0440fc414245538631dbc82b7481f756bc2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60544,9 +60544,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-visaya-vs-boogaard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "948d3abe9c80a06c08c09951246346fe76fa47ff8b1ddc3f7e5ee2ad8595df4c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
