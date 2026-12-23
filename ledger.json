@@ -60664,9 +60664,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-lee-vs-prihodko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e8fe88c5ab6877edc3906b7aed79695c38b83c1dea0fe3fad748c4d29d541f93",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60874,9 +60874,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-jianu-vs-mujakic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "14206e56ba5ae0a4ec10e682d0b41c350427062199bc3e8298806e2dcf26ed44",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -60934,9 +60934,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-yazdani-vs-jovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "774b57145c79c09c287d593282e40628c8aa6afac8c40978c8126ebf90dea828",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
