@@ -60214,9 +60214,9 @@
   },
   {
    "name": "itf-w35-pune-2026-mundhe-vs-nepliy-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7a277ea84501f775faf832a0b03550607fb420aabc8d63b62a776b078265ff42",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -60574,9 +60574,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-weber-vs-delage-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d241a0109d235fded69368b65805c83d9b7427783967be3d88ae5658a327ed88",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
