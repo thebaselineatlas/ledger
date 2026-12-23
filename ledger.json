@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2066,
+ "count": 2067,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -60244,9 +60244,9 @@
   },
   {
    "name": "itf-w35-pune-2026-chaudhari-vs-kuwata-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "099238a251470d9b7a8f44cec2bb9e48157b3968f92746a29200da7a646abd6a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -61979,6 +61979,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T12:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-ionel-vs-strombachs-r1",
+   "state": "tba-locked",
+   "sha256": "5343e2b0989c91fb8f3e2c92908a0d95f600c990186095ca67dad1490c27efdd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T06:40:13Z",
+    "match": "itf-m15-bali-5-2026-ionel-vs-strombachs",
+    "model": "v1.1-2026-12",
+    "most_likely": "Strombachs in 2",
+    "most_likely_score": "",
+    "p": [
+     0.201431,
+     0.798569
+    ],
+    "players": [
+     "nicholas-david-ionel",
+     "robert-strombachs"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-23T08:00:00Z",
     "tour": "atp"
    }
   }
