@@ -60484,9 +60484,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-sornlaksup-vs-funk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8e98095c9715285ad3e394999c32fb5949ed6756e5cc5823de6779156b520956",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60604,9 +60604,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-bax-vs-ryan-ziegann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d83ab29735c0315dcb6199cbcbf649ed2afa23f78266881cf70d5d6911b4c830",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60724,9 +60724,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-takahata-vs-susanto-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a5c41a43852cbd9d6652695d625e32834add8ab731004510a35d938c05b5405f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60814,9 +60814,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-tanaka-vs-bailly-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c32342de367a7a339c6fe8f7e0a99a1720c87fdc1255d7516374d00dac1aec7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60994,9 +60994,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-gokpinar-vs-shylov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e34efca077182884ab6d8277cadaf7f53a60eceeec50690654a8cc0380ce5e3a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
