@@ -62074,10 +62074,10 @@
   },
   {
    "name": "itf-m15-bali-5-2026-ionel-vs-strombachs-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "5343e2b0989c91fb8f3e2c92908a0d95f600c990186095ca67dad1490c27efdd",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m15-bali-5",
     "format": "BO3",
