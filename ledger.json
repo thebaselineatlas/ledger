@@ -60634,9 +60634,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-koay-vs-agafonov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "86f88b7765e940540740edc8b48dddac21578181b45a8fa26c74787dca86639d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -61114,9 +61114,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-cirpanli-vs-yoruk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "45c3e8e97c12d2b49c8b9caa010c48f214418ac523ceefd373596e426a129092",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -61174,9 +61174,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-krupenina-vs-soke-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "11ca1fbc9997c22beee0c07be5dc42235d9d7b05368c7ac9e91167823e6088dd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -61234,9 +61234,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-numanoglu-vs-turkmen-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9cf594056fae8db1db437efb79d8356e9d23cdfdd22a3c0d9875e07cca31050e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -61264,9 +61264,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-shabanpour-vs-garnevska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0bbf0924601fecafbff96dc7e51c678599ae2c12b4cb24410f8243bfbcd08cdf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -61624,9 +61624,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-jones-vs-robert-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b4dfd9e604c869cf88a013b44515b8947c57df98861f4e4649c1de896d1da3ad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
