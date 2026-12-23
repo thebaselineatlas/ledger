@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2067,
+ "count": 2070,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -61054,9 +61054,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-kolninov-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f7ba4f616bebab9342c828d7cb42d6fe39a3cc47f39c2b8f03d21fd8a7dae4c5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -61084,9 +61084,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-gschiel-vs-radjenovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c6275e1f63723dddee1a30fab409de1d69f09eb1f95de0727503fab025f07c4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -62009,6 +62009,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-23T08:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-dhamne-vs-taguchi-r1",
+   "state": "tba-locked",
+   "sha256": "283aa41321f31a3aa99b13ced1bba4fbd5b042fcb9410a5a03a825a89c65a8b1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-dhamne-vs-taguchi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dhamne in 2",
+    "most_likely_score": "",
+    "p": [
+     0.746982,
+     0.253018
+    ],
+    "players": [
+     "manas-dhamne",
+     "taguchi-r"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-ryan-ziegann-vs-matsuda-r1",
+   "state": "tba-locked",
+   "sha256": "23aa0a14adf1c7976f32768da98ffa2c6aac00316fa7bdae77961770e3514cd0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-ryan-ziegann-vs-matsuda",
+    "model": "v1.1-2026-12",
+    "most_likely": "Matsuda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.414586,
+     0.585414
+    ],
+    "players": [
+     "sam-ryan-ziegann",
+     "ryuki-matsuda"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-takahata-vs-prihodko-r1",
+   "state": "tba-locked",
+   "sha256": "2f3dd0f50c32a6a2b6b3914f8cb724fc66fd0f3832a16f23ac027718f919c3f5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T14:40:13Z",
+    "match": "itf-m15-bali-5-2026-takahata-vs-prihodko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Prihodko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.151874,
+     0.848126
+    ],
+    "players": [
+     "riku-takahata",
+     "oleg-prihodko"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T02:30:00Z",
     "tour": "atp"
    }
   }
