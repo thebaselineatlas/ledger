@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2096,
+ "count": 2101,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -62433,6 +62433,96 @@
    }
   },
   {
+   "name": "itf-w15-monastir-37-2026-dal-vs-ivanovic-r1",
+   "state": "tba-locked",
+   "sha256": "b7dd7c98408f9c6cd305e52849f0175b430628c5c2df54ef63974abf2d35dc94",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T23:40:14Z",
+    "match": "itf-w15-monastir-37-2026-dal-vs-ivanovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.485799,
+     0.514201
+    ],
+    "players": [
+     "selina-dal",
+     "gala-ivanovic"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-iancu-vs-kumru-r1",
+   "state": "tba-locked",
+   "sha256": "4cca43783ce593a51f69faf4a03e85c03e899e61daf543e1d4b70a5f121406b6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T23:40:14Z",
+    "match": "itf-w15-monastir-37-2026-iancu-vs-kumru",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kumru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.104782,
+     0.895218
+    ],
+    "players": [
+     "alexia-shara-iancu",
+     "ada-kumru"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-sakellaridi-vs-banks-r1",
+   "state": "tba-locked",
+   "sha256": "1fc605b379990a084719c10c714c5c15654b31664d35498cdcc76ea5492393eb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T23:40:14Z",
+    "match": "itf-w15-monastir-37-2026-sakellaridi-vs-banks",
+    "model": "v1.1-2026-12",
+    "most_likely": "Banks in 2",
+    "most_likely_score": "",
+    "p": [
+     0.410125,
+     0.589875
+    ],
+    "players": [
+     "sapfo-sakellaridi",
+     "amarni-banks"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T11:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-antalya-13-2026-jianu-vs-ciric-r1",
    "state": "tba-locked",
    "sha256": "b121818ae64b1b072b24181a932570b6bd7f8b22f1da409f08ff6d3e8de09b2f",
@@ -62579,6 +62669,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-24T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-jones-vs-zick-r1",
+   "state": "tba-locked",
+   "sha256": "a530c2d7c0960aa42516e23ea6281ac0922b3142b342afc87b6b22475f1cc108",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T23:40:14Z",
+    "match": "itf-m15-monastir-45-2026-jones-vs-zick",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.583766,
+     0.416234
+    ],
+    "players": [
+     "roan-jones",
+     "sydney-zick"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-omarkhanov-vs-dugardin-r1",
+   "state": "tba-locked",
+   "sha256": "da20cef96b8c6398a3cf14d048ed5892a843aedd306d084db63d0346e733cbb0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T23:40:14Z",
+    "match": "itf-m15-monastir-45-2026-omarkhanov-vs-dugardin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dugardin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.457312,
+     0.542688
+    ],
+    "players": [
+     "amir-omarkhanov",
+     "remy-dugardin"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T11:30:00Z",
     "tour": "atp"
    }
   },
