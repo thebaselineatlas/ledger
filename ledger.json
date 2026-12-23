@@ -60784,9 +60784,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-peliwo-vs-dolzhenkov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "035bdb64a78e0cd6b9bdaed92924c95473bdd460d8df5eb4ab588ca376e8846a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -60904,9 +60904,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-klok-vs-saritas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d45067a0afef3de641cb741582a2f4df63b78bf17b10c6b706373d09752a67d2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -61354,9 +61354,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-ruoxi-vs-ngijol-carre-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6856f64ef752df1c4c76b35536f5f3a1203e1065352ae93162c4f948b6e45da7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61384,9 +61384,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-sakellaridi-vs-pawelska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7f48dcbf1ebd5e8167bf5f1d907197073dcc36fc8a2c482bdd1cb98007e65370",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
