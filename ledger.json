@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2070,
+ "count": 2071,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -62099,6 +62099,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-24T02:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-tanaka-vs-strombachs-r1",
+   "state": "tba-locked",
+   "sha256": "e57fa063adab3c3105a6e6c32fd9f7d78e8b7f37943952eb3d1ae729fd9f3023",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T15:10:48Z",
+    "match": "itf-m15-bali-5-2026-tanaka-vs-strombachs",
+    "model": "v1.1-2026-12",
+    "most_likely": "Strombachs in 2",
+    "most_likely_score": "",
+    "p": [
+     0.237219,
+     0.762781
+    ],
+    "players": [
+     "yu-tanaka",
+     "robert-strombachs"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T03:00:00Z",
     "tour": "atp"
    }
   }
