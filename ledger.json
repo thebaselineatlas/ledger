@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2075,
+ "count": 2079,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -61983,6 +61983,96 @@
    }
   },
   {
+   "name": "itf-w35-pune-2026-uchijima-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "b7ecf90ed93b7a15550677d1ced52bf8d476055b1657890ece79bb920cb8ef8a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T16:40:13Z",
+    "match": "itf-w35-pune-2026-uchijima-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Uchijima in 2",
+    "most_likely_score": "",
+    "p": [
+     0.764741,
+     0.235259
+    ],
+    "players": [
+     "maiko-uchijima",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-bhamidipaty-vs-jakupovic-r1",
+   "state": "tba-locked",
+   "sha256": "0179ad31048cf717c990b25ee74294bd1afc6833a10de08c8578c03ab9d4fcdb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T16:40:13Z",
+    "match": "itf-w35-pune-2026-bhamidipaty-vs-jakupovic",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jakupovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.358947,
+     0.641053
+    ],
+    "players": [
+     "shrivalli-rashmikaa-bhamidipaty",
+     "dalila-jakupovic"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-yamalapalli-vs-bartone-r1",
+   "state": "tba-locked",
+   "sha256": "f44772c9cc13d8c8a62853696f1c7307f0c7f338959b5bd7be52097d120fd889",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T16:40:13Z",
+    "match": "itf-w35-pune-2026-yamalapalli-vs-bartone",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamalapalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.53513,
+     0.46487
+    ],
+    "players": [
+     "sahaja-yamalapalli",
+     "kamilla-bartone"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-bali-5-2026-ionel-vs-strombachs-r1",
    "state": "tba-locked",
    "sha256": "5343e2b0989c91fb8f3e2c92908a0d95f600c990186095ca67dad1490c27efdd",
@@ -62010,6 +62100,36 @@
     "season": 2026,
     "start_utc": "2026-12-23T08:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-seidel-vs-yamazaki-r1",
+   "state": "tba-locked",
+   "sha256": "e3e2518885f0ac25bb245c4159fd95e9c4e1f252eca986e64929b2babc873950",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-23T16:40:13Z",
+    "match": "itf-w35-pune-2026-seidel-vs-yamazaki",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seidel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.855304,
+     0.144696
+    ],
+    "players": [
+     "ella-seidel",
+     "ikumi-yamazaki"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T04:30:00Z",
+    "tour": "wta"
    }
   },
   {
