@@ -62014,9 +62014,9 @@
   },
   {
    "name": "itf-w35-pune-2026-bhamidipaty-vs-jakupovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0179ad31048cf717c990b25ee74294bd1afc6833a10de08c8578c03ab9d4fcdb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -62044,9 +62044,9 @@
   },
   {
    "name": "itf-w35-pune-2026-yamalapalli-vs-bartone-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f44772c9cc13d8c8a62853696f1c7307f0c7f338959b5bd7be52097d120fd889",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -62344,9 +62344,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-funk-vs-boogaard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "04877e7474f4acbe28ea6c25973c3f9e51dc6462cde2db11c7a85b9d2da1998f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
