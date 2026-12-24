@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2115,
+ "count": 2118,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63393,6 +63393,36 @@
    }
   },
   {
+   "name": "itf-m15-antalya-13-2026-popko-vs-azkara-r1",
+   "state": "tba-locked",
+   "sha256": "01689777d51bd85f0f13d9da40923b98ea323c28629782afd391f4666b426361",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T20:40:15Z",
+    "match": "itf-m15-antalya-13-2026-popko-vs-azkara",
+    "model": "v1.1-2026-12",
+    "most_likely": "Popko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.648507,
+     0.351493
+    ],
+    "players": [
+     "dmitry-popko",
+     "arda-azkara"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-antalya-13-2026-prisacariu-vs-pawlak-r1",
    "state": "tba-locked",
    "sha256": "c769f71452bf490d7e90c49b87fbd41e415b8adbfe761e4d18a08b44720fefc4",
@@ -63449,6 +63479,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-25T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-balan-vs-garnevska-r1",
+   "state": "tba-locked",
+   "sha256": "00e978b0d60878883b404fe955509ffdb37532b4c31d77b4b4b37679ca84d19e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T20:40:15Z",
+    "match": "itf-w15-antalya-13-2026-balan-vs-garnevska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Victoria Balan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.749364,
+     0.250636
+    ],
+    "players": [
+     "sara-victoria-balan",
+     "valeria-garnevska"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-lacinova-vs-soke-r1",
+   "state": "tba-locked",
+   "sha256": "44db97b77c52072ed6a02e575be035b8a1228dfb0e3d7e6846f58628b1fb6b89",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T20:40:15Z",
+    "match": "itf-w15-antalya-13-2026-lacinova-vs-soke",
+    "model": "v1.1-2026-12",
+    "most_likely": "A. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.54536,
+     0.45464
+    ],
+    "players": [
+     "lacinova-a",
+     "duru-soke"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T08:30:00Z",
     "tour": "wta"
    }
   }
