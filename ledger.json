@@ -62494,9 +62494,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-sakellaridi-vs-banks-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1fc605b379990a084719c10c714c5c15654b31664d35498cdcc76ea5492393eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
