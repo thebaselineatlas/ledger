@@ -61744,9 +61744,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-makhlouf-vs-qabazard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4c9794852660158f784ca804576ab2204d52973825b14c6af823551a2997d5ea",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -61864,9 +61864,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-habib-vs-elamin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "49494345a691b942da18610b8a90eda76ce082708195e41b2ce16caf2d9623fa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -62584,9 +62584,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-mura-vs-madaras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "368f46f50aa5e704de962e4b1cff7ecd97dae641524984f885a522fbe9647f18",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -62914,9 +62914,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-garnevska-vs-snigireva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5115d78ef545ffcd24acd3b856a5749245cc388b42c663bb2bf3b174eaea1686",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
