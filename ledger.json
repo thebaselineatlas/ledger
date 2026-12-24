@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2101,
+ "count": 2106,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -62464,9 +62464,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-iancu-vs-kumru-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4cca43783ce593a51f69faf4a03e85c03e899e61daf543e1d4b70a5f121406b6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -62704,9 +62704,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-omarkhanov-vs-dugardin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "da20cef96b8c6398a3cf14d048ed5892a843aedd306d084db63d0346e733cbb0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -63029,6 +63029,156 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-24T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-matsuda-vs-rifqi-fitriadi-r1",
+   "state": "tba-locked",
+   "sha256": "09496e59f133b38e69d3394a38b410d13d68d98b8b7c9cfeb53fbf9c21d38fe8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T15:10:50Z",
+    "match": "itf-m15-bali-5-2026-matsuda-vs-rifqi-fitriadi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rifqi Fitriadi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.362883,
+     0.637117
+    ],
+    "players": [
+     "ryuki-matsuda",
+     "m-rifqi-fitriadi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-sasikumar-vs-strombachs-r1",
+   "state": "tba-locked",
+   "sha256": "9d0871579913c14d25b73cdc6ede8b4fb5d620daca63e25597674bb57844b7dc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T15:10:49Z",
+    "match": "itf-m15-bali-5-2026-sasikumar-vs-strombachs",
+    "model": "v1.1-2026-12",
+    "most_likely": "Strombachs in 2",
+    "most_likely_score": "",
+    "p": [
+     0.2539,
+     0.7461
+    ],
+    "players": [
+     "sasikumar-m",
+     "robert-strombachs"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-taguchi-vs-boogaard-r1",
+   "state": "tba-locked",
+   "sha256": "51f02f7bc95785dac9d575fa2f2484caca19c5c5d7f429f556cdedffe4573ce7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T15:10:49Z",
+    "match": "itf-m15-bali-5-2026-taguchi-vs-boogaard",
+    "model": "v1.1-2026-12",
+    "most_likely": "Boogaard in 2",
+    "most_likely_score": "",
+    "p": [
+     0.244414,
+     0.755586
+    ],
+    "players": [
+     "taguchi-r",
+     "thijs-boogaard"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-bosio-vs-collignon-r1",
+   "state": "tba-locked",
+   "sha256": "5dcaebba3b19f693a9d41e921bd2557e84f4c00ab20815078b7aacb9ce531b07",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T15:10:49Z",
+    "match": "itf-m15-monastir-45-2026-bosio-vs-collignon",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bosio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.770337,
+     0.229663
+    ],
+    "players": [
+     "gabriele-bosio",
+     "kylian-collignon"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T16:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-nesterov-vs-hamza-reguig-r1",
+   "state": "tba-locked",
+   "sha256": "116335a472733a3599e5801cf736d399b68a796ecad98d2c25f4d42defa9b286",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T15:10:49Z",
+    "match": "itf-m15-monastir-45-2026-nesterov-vs-hamza-reguig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nesterov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.885626,
+     0.114374
+    ],
+    "players": [
+     "petr-nesterov",
+     "samir-hamza-reguig"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-24T16:00:00Z",
     "tour": "atp"
    }
   }

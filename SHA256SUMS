@@ -400,12 +400,15 @@ f820994a8caf09d7caebce487eafa9545fbad826063030423c8f551252d29679  records/itf-m1
 5343e2b0989c91fb8f3e2c92908a0d95f600c990186095ca67dad1490c27efdd  records/itf-m15-bali-5-2026-ionel-vs-strombachs-r1.json
 86f88b7765e940540740edc8b48dddac21578181b45a8fa26c74787dca86639d  records/itf-m15-bali-5-2026-koay-vs-agafonov-r1.json
 e8fe88c5ab6877edc3906b7aed79695c38b83c1dea0fe3fad748c4d29d541f93  records/itf-m15-bali-5-2026-lee-vs-prihodko-r1.json
+09496e59f133b38e69d3394a38b410d13d68d98b8b7c9cfeb53fbf9c21d38fe8  records/itf-m15-bali-5-2026-matsuda-vs-rifqi-fitriadi-r1.json
 db7d137b3b3b5a95a55b4ef28099759233f7fe364e439bda4cac7bab569e58d9  records/itf-m15-bali-5-2026-mueller-vs-rifqi-fitriadi-r1.json
 30315e4a9994bab2ee64a6dc5afb72baccfb447253dc4f04c74f113a1f710296  records/itf-m15-bali-5-2026-oki-vs-tyagi-r1.json
 035bdb64a78e0cd6b9bdaed92924c95473bdd460d8df5eb4ab588ca376e8846a  records/itf-m15-bali-5-2026-peliwo-vs-dolzhenkov-r1.json
 6ecc85da83d6ce487c4bdc9ad937fd18dae8f4415026f2b8b8fce0885043be21  records/itf-m15-bali-5-2026-peliwo-vs-sasikumar-r1.json
 23aa0a14adf1c7976f32768da98ffa2c6aac00316fa7bdae77961770e3514cd0  records/itf-m15-bali-5-2026-ryan-ziegann-vs-matsuda-r1.json
+9d0871579913c14d25b73cdc6ede8b4fb5d620daca63e25597674bb57844b7dc  records/itf-m15-bali-5-2026-sasikumar-vs-strombachs-r1.json
 8e98095c9715285ad3e394999c32fb5949ed6756e5cc5823de6779156b520956  records/itf-m15-bali-5-2026-sornlaksup-vs-funk-r1.json
+51f02f7bc95785dac9d575fa2f2484caca19c5c5d7f429f556cdedffe4573ce7  records/itf-m15-bali-5-2026-taguchi-vs-boogaard-r1.json
 3989a4de0cdeab565867e38e83eab0440fc414245538631dbc82b7481f756bc2  records/itf-m15-bali-5-2026-taguchi-vs-sarksian-r1.json
 2f3dd0f50c32a6a2b6b3914f8cb724fc66fd0f3832a16f23ac027718f919c3f5  records/itf-m15-bali-5-2026-takahata-vs-prihodko-r1.json
 a5c41a43852cbd9d6652695d625e32834add8ab731004510a35d938c05b5405f  records/itf-m15-bali-5-2026-takahata-vs-susanto-r1.json
@@ -595,6 +598,7 @@ e0e232da54000ceb8738b9d4a026b6e179eccb0cd0b0b269101f5c9172aa9836  records/itf-m1
 4ae4edf732b96b7c202128d1eb9535a1ec3a9d37c30ddb3df8c8af9e6d76e871  records/itf-m15-monastir-44-2026-tepmahc-vs-makhlouf-r1.json
 a09fd3efa7908850d942e290b47a334c94e9ef6694f1a6aab88b7238c13c6657  records/itf-m15-monastir-44-2026-tepmahc-vs-nortey-r1.json
 c1b511c4c770dadee0b89d8d18fae7a8d763e2a4d829c796b525205f5d4451fd  records/itf-m15-monastir-44-2026-tepmahc-vs-peniston-r1.json
+5dcaebba3b19f693a9d41e921bd2557e84f4c00ab20815078b7aacb9ce531b07  records/itf-m15-monastir-45-2026-bosio-vs-collignon-r1.json
 1afd6d3b638433b94a94d1ec42bc9d8775fc5bccb641dc7f884f2d57163b08d5  records/itf-m15-monastir-45-2026-bosio-vs-djonov-r1.json
 994e4fa48a4cca098eb48369ef07c1a30c46e9f6a31dd02b7159136f6a49682a  records/itf-m15-monastir-45-2026-collignon-vs-abibsi-r1.json
 49494345a691b942da18610b8a90eda76ce082708195e41b2ce16caf2d9623fa  records/itf-m15-monastir-45-2026-habib-vs-elamin-r1.json
@@ -603,6 +607,7 @@ a530c2d7c0960aa42516e23ea6281ac0922b3142b342afc87b6b22475f1cc108  records/itf-m1
 ed2da8ee633f53a4045633344c380cb39e96eff1ac891a2a94428d2a64a8c956  records/itf-m15-monastir-45-2026-kukasian-vs-smiej-r1.json
 4c9794852660158f784ca804576ab2204d52973825b14c6af823551a2997d5ea  records/itf-m15-monastir-45-2026-makhlouf-vs-qabazard-r1.json
 1b1fc03e64e990f1596137b1d5cb21e86029050168377f6613b97ed049950966  records/itf-m15-monastir-45-2026-nesterov-vs-batsabaken-r1.json
+116335a472733a3599e5801cf736d399b68a796ecad98d2c25f4d42defa9b286  records/itf-m15-monastir-45-2026-nesterov-vs-hamza-reguig-r1.json
 7deba64513c02c8858fa19b5b1856cf5152b8ff00123340f904408cc188c11b8  records/itf-m15-monastir-45-2026-ogunsakin-vs-chetouane-r1.json
 da20cef96b8c6398a3cf14d048ed5892a843aedd306d084db63d0346e733cbb0  records/itf-m15-monastir-45-2026-omarkhanov-vs-dugardin-r1.json
 3f3b8e023750b2cbb7ac315b8b50a005a9e2b06d559c8bdcb8dacbcf614f9185  records/itf-m15-monastir-45-2026-omarkhanov-vs-grasso-r1.json
