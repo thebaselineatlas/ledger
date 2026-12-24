@@ -63244,9 +63244,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-bosio-vs-collignon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5dcaebba3b19f693a9d41e921bd2557e84f4c00ab20815078b7aacb9ce531b07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
