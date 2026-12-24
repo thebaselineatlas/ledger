@@ -61414,9 +61414,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-artemeva-vs-podhajecka-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "15f1ff31113d0d9666979d8b5a121744a79f6e4c370b5fe1efa38bdd70678b57",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61564,9 +61564,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-garakani-vs-boussaffir-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "be1ebe30dc4c1a6657e1f125be6c0fecf91cbfa92e75b0c8cbb778b058636891",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -61894,9 +61894,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-nesterov-vs-batsabaken-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1b1fc03e64e990f1596137b1d5cb21e86029050168377f6613b97ed049950966",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -62974,9 +62974,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-gschiel-vs-azkara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "47079b00362a2d66d6c546bcc29e71851fd184acab741ffef4454a4ada999e7c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -63004,9 +63004,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-stepanov-vs-di-vita-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "01fd272b0e1371a1161304ea22dd50bd832a07f0925f5a9481dc9dcfc3d989fd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
