@@ -62404,9 +62404,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-peliwo-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6ecc85da83d6ce487c4bdc9ad937fd18dae8f4415026f2b8b8fce0885043be21",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
