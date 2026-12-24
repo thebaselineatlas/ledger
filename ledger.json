@@ -62554,9 +62554,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-yazdani-vs-sancilio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c0869e62b838cbdc1db17de988b39cf069d5b941a157497278318467ba4be2cb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -62794,9 +62794,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-pawlak-vs-boehner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "929befb84a61800d7e65d90a596a6ca73cd73b8a7e48118828a40d387c8cf052",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -62854,9 +62854,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-spasova-vs-turkmen-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "94edf8bdfac1f55a4ec5fb07bbdcbff85b3edd6a6ab478ff7fca3f5859b22aa8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -62884,9 +62884,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-dogan-vs-soke-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "109fa8f2ddea3ac2c61c795af00d4c30080c46e7f71143752784180c866765d8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
