@@ -62374,9 +62374,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-tyagi-vs-rifqi-fitriadi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "30568cf3f59bc0c410e75d5cb227c3bd078579ce7bb921925f7472c4a07c8100",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
