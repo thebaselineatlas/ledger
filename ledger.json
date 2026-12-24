@@ -62614,9 +62614,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-popko-vs-wagner-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cd10e3efd610d6c1b8775a97fee3f5b33e841bcbd6c3aec7fa3d212bf94bf298",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -62644,9 +62644,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-saritas-vs-shylov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "39bad61293a554f9b4187d73dd123db674a02d3a7f0fbaac1bfb9c10b9381041",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -62944,9 +62944,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-gasanov-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "53fc5596329d2b8ce9130130bb6a1be664a2ac5362fee21f77d7178664c91ccd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
