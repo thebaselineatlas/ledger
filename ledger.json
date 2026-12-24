@@ -61984,9 +61984,9 @@
   },
   {
    "name": "itf-w35-pune-2026-uchijima-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b7ecf90ed93b7a15550677d1ced52bf8d476055b1657890ece79bb920cb8ef8a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -62164,9 +62164,9 @@
   },
   {
    "name": "itf-w35-pune-2026-seidel-vs-yamazaki-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e3e2518885f0ac25bb245c4159fd95e9c4e1f252eca986e64929b2babc873950",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
