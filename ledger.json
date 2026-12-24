@@ -61714,9 +61714,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-kukasian-vs-smiej-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ed2da8ee633f53a4045633344c380cb39e96eff1ac891a2a94428d2a64a8c956",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
