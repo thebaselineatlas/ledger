@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2109,
+ "count": 2110,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63180,6 +63180,36 @@
     "season": 2026,
     "start_utc": "2026-12-25T04:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-bednarz-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "6f3be2fb9cd73c9d47d593d75b022eda6757eea4c62036ca09786c38805bc5c2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T18:10:12Z",
+    "match": "itf-w35-pune-2026-bednarz-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milovanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.144823,
+     0.855177
+    ],
+    "players": [
+     "bednarz-z",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T06:00:00Z",
+    "tour": "wta"
    }
   },
   {
