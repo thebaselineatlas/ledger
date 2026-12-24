@@ -62134,9 +62134,9 @@
   },
   {
    "name": "itf-w35-pune-2026-chaudhari-vs-bednarz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e19076e0c23bf304f41f8d39b65313a409fcb5d9e6a0b348e4e84fea1617bae0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -62734,9 +62734,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-balan-vs-lekomtseva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4d4aa62f3cecb012eb2340c3c78bfdcf5fd2d236b20fbdc596623312c230d842",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
