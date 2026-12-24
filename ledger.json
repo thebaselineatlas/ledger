@@ -62254,9 +62254,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-takahata-vs-prihodko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2f3dd0f50c32a6a2b6b3914f8cb724fc66fd0f3832a16f23ac027718f919c3f5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -62314,9 +62314,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-weber-vs-agafonov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "37a61ab581f4d54d53eab77aa7923a2c60d3c5f7fe5daa42977ecb679e14ab8d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
