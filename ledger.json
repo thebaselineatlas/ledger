@@ -62764,9 +62764,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-lacinova-vs-agureeva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c67b5b9bca17b29533046ac61222623940142659d176bf76f8e9127a2622afef",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -62824,9 +62824,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-prisacariu-vs-kartseva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "acf8cab021b14479864a1ab5d043000b8e1a5c453f3d3c92f7a4444de10d92f4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
