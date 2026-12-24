@@ -61774,9 +61774,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-ogunsakin-vs-chetouane-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7deba64513c02c8858fa19b5b1856cf5152b8ff00123340f904408cc188c11b8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
