@@ -61534,9 +61534,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-ben-ezzedine-vs-hays-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "821934b23d03eebba5acb282b8284d340eed7c262576b631fae691f3dd16b7b6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -62674,9 +62674,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-jones-vs-zick-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a530c2d7c0960aa42516e23ea6281ac0922b3142b342afc87b6b22475f1cc108",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
