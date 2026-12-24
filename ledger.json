@@ -62434,9 +62434,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-dal-vs-ivanovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b7dd7c98408f9c6cd305e52849f0175b430628c5c2df54ef63974abf2d35dc94",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -63244,9 +63244,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-nesterov-vs-hamza-reguig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "116335a472733a3599e5801cf736d399b68a796ecad98d2c25f4d42defa9b286",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
