@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2110,
+ "count": 2115,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63300,6 +63300,156 @@
     "season": 2026,
     "start_utc": "2026-12-24T16:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-jianu-vs-madaras-r1",
+   "state": "tba-locked",
+   "sha256": "dd2594ab85c14a8495f9579c833bebe3a29beaaaf763fc77cb8d0fd161eb9a94",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T19:10:12Z",
+    "match": "itf-m15-antalya-13-2026-jianu-vs-madaras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.667319,
+     0.332681
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "dragos-nicolae-madaras"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-shylov-vs-stepanov-r1",
+   "state": "tba-locked",
+   "sha256": "4b3ef9701f109132fd04eba65cb5dfebdd752ea6ede6894d61aaf67ab27c60ac",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T19:10:12Z",
+    "match": "itf-m15-antalya-13-2026-shylov-vs-stepanov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shylov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.713561,
+     0.286439
+    ],
+    "players": [
+     "heorhii-shylov",
+     "daniil-stepanov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-yazdani-vs-mashtakov-r1",
+   "state": "tba-locked",
+   "sha256": "82dcc406462a84a134f6057511e0ee6b950c1145e6dd05c3a184ad54042060e9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T19:10:12Z",
+    "match": "itf-m15-antalya-13-2026-yazdani-vs-mashtakov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mashtakov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.283716,
+     0.716284
+    ],
+    "players": [
+     "ali-yazdani",
+     "nikita-mashtakov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-prisacariu-vs-pawlak-r1",
+   "state": "tba-locked",
+   "sha256": "c769f71452bf490d7e90c49b87fbd41e415b8adbfe761e4d18a08b44720fefc4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T19:10:12Z",
+    "match": "itf-w15-antalya-13-2026-prisacariu-vs-pawlak",
+    "model": "v1.1-2026-12",
+    "most_likely": "Prisacariu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.602029,
+     0.397971
+    ],
+    "players": [
+     "andreea-prisacariu",
+     "lucie-pawlak"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-spasova-vs-yoruk-r1",
+   "state": "tba-locked",
+   "sha256": "321abc681c1e055f135ff14759fbc4d1818d0eb50f8f6cfa2fb1cd5e2501a5f3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T19:10:12Z",
+    "match": "itf-w15-antalya-13-2026-spasova-vs-yoruk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yoruk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.30455,
+     0.69545
+    ],
+    "players": [
+     "beatris-spasova",
+     "ilay-yoruk"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T07:00:00Z",
+    "tour": "wta"
    }
   }
  ]
