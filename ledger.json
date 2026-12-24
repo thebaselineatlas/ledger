@@ -62104,9 +62104,9 @@
   },
   {
    "name": "itf-w35-pune-2026-matsumoto-vs-arifullina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "57c7eb3ab037fbc04a694d8dfade4c4ce3faf9afa7a984e6d53c0f39ae5386d8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
