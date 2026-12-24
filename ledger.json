@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2106,
+ "count": 2108,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63033,6 +63033,36 @@
    }
   },
   {
+   "name": "itf-w35-pune-2026-yamalapalli-vs-bhamidipaty-r1",
+   "state": "tba-locked",
+   "sha256": "9634d922a6350cf2ca5d1e3641ed80a0ab34270fee344b7127d1bd785dee0bc2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T16:40:12Z",
+    "match": "itf-w35-pune-2026-yamalapalli-vs-bhamidipaty",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamalapalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.542691,
+     0.457309
+    ],
+    "players": [
+     "sahaja-yamalapalli",
+     "shrivalli-rashmikaa-bhamidipaty"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-bali-5-2026-matsuda-vs-rifqi-fitriadi-r1",
    "state": "tba-locked",
    "sha256": "09496e59f133b38e69d3394a38b410d13d68d98b8b7c9cfeb53fbf9c21d38fe8",
@@ -63119,6 +63149,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-25T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-weber-vs-prihodko-r1",
+   "state": "tba-locked",
+   "sha256": "fe3a592a34927c339a11e5d819c9fa62972760fadd3cd76d964bf57564901050",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T16:40:12Z",
+    "match": "itf-m15-bali-5-2026-weber-vs-prihodko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.535279,
+     0.464721
+    ],
+    "players": [
+     "arthur-weber",
+     "oleg-prihodko"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T04:30:00Z",
     "tour": "atp"
    }
   },
