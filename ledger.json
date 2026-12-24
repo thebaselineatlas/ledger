@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2118,
+ "count": 2126,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63540,6 +63540,246 @@
     "season": 2026,
     "start_utc": "2026-12-25T08:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-artemeva-vs-kumru-r1",
+   "state": "tba-locked",
+   "sha256": "c0fecca5c6b31f20bfb9b05f7ccf856c88f482bfd4f037a5d0565337e9db35a0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:14Z",
+    "match": "itf-w15-monastir-37-2026-artemeva-vs-kumru",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kumru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.339275,
+     0.660725
+    ],
+    "players": [
+     "valeriia-artemeva",
+     "ada-kumru"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-banks-vs-ruoxi-r1",
+   "state": "tba-locked",
+   "sha256": "c6a7d514454ab9fd4e1114a091802b5771bcb9109a089b34d20c6abac5063ec8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:14Z",
+    "match": "itf-w15-monastir-37-2026-banks-vs-ruoxi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Banks in 2",
+    "most_likely_score": "",
+    "p": [
+     0.720579,
+     0.279421
+    ],
+    "players": [
+     "amarni-banks",
+     "ma-ruoxi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-omarkhanov-vs-jones-r1",
+   "state": "tba-locked",
+   "sha256": "151a59e4125ccdb2ea87a23985f1f99a52627d0ace10a6095f4bd471eb00f894",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:14Z",
+    "match": "itf-m15-monastir-45-2026-omarkhanov-vs-jones",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jones in 2",
+    "most_likely_score": "",
+    "p": [
+     0.415003,
+     0.584997
+    ],
+    "players": [
+     "amir-omarkhanov",
+     "roan-jones"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-smiej-vs-nordquist-r1",
+   "state": "tba-locked",
+   "sha256": "35dd1790a9f9a5d89ff44a66d3243b8dbfcfb7528912273c50452e85b2f8e68b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:14Z",
+    "match": "itf-m15-monastir-45-2026-smiej-vs-nordquist",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nordquist in 2",
+    "most_likely_score": "",
+    "p": [
+     0.241228,
+     0.758772
+    ],
+    "players": [
+     "yassine-smiej",
+     "arvid-nordquist"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-van-wyk-vs-elamin-r1",
+   "state": "tba-locked",
+   "sha256": "1d646533af6e1ffc208ada6791c94db28d8135ee8bc28f0d8d8e34c68c2fed5f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:14Z",
+    "match": "itf-m15-monastir-45-2026-van-wyk-vs-elamin",
+    "model": "v1.1-2026-12",
+    "most_likely": "van Wyk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.686441,
+     0.313559
+    ],
+    "players": [
+     "kris-van-wyk",
+     "ammar-elamin"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-biolay-vs-boussaffir-r1",
+   "state": "tba-locked",
+   "sha256": "4500333e92bc7bfbb949dc9826c4fce28bf8358771ae13a9585dbc39ee543e27",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:13Z",
+    "match": "itf-w15-monastir-37-2026-biolay-vs-boussaffir",
+    "model": "v1.1-2026-12",
+    "most_likely": "Biolay in 2",
+    "most_likely_score": "",
+    "p": [
+     0.766092,
+     0.233908
+    ],
+    "players": [
+     "sophia-biolay",
+     "sarah-boussaffir"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-37-2026-ivanovic-vs-hays-r1",
+   "state": "tba-locked",
+   "sha256": "f09343b1e1c630ac55bbb3e39974dadffadf8f09ea1664319d1e0dc8cb2e9f03",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-37",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:13Z",
+    "match": "itf-w15-monastir-37-2026-ivanovic-vs-hays",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ivanovic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.913187,
+     0.086813
+    ],
+    "players": [
+     "gala-ivanovic",
+     "georgina-hays"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-45-2026-collignon-vs-nesterov-r1",
+   "state": "tba-locked",
+   "sha256": "fa2c79104cdcc0f762f914e61b7931f9baaeb0ee80be82dfd2de89e176794504",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-45",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-24T22:10:13Z",
+    "match": "itf-m15-monastir-45-2026-collignon-vs-nesterov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nesterov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.063513,
+     0.936487
+    ],
+    "players": [
+     "kylian-collignon",
+     "petr-nesterov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "atp"
    }
   }
  ]
