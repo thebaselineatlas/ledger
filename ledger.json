@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2128,
+ "count": 2130,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63780,6 +63780,66 @@
     "season": 2026,
     "start_utc": "2026-12-25T10:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-seidel-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "d95d56285d5efd9b1fb94f8e6e43c3b4631fd67a466d6b752489f381a02d208e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T16:40:15Z",
+    "match": "itf-w35-pune-2026-seidel-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seidel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.629462,
+     0.370538
+    ],
+    "players": [
+     "ella-seidel",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T04:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-yamalapalli-vs-sziedat-r1",
+   "state": "tba-locked",
+   "sha256": "d609703fe41324eb7138a5808bd1eabba94aa3747f028c151dc136616c090f47",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T16:40:15Z",
+    "match": "itf-w35-pune-2026-yamalapalli-vs-sziedat",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamalapalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.667666,
+     0.332334
+    ],
+    "players": [
+     "sahaja-yamalapalli",
+     "franziska-sziedat"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T04:30:00Z",
+    "tour": "wta"
    }
   },
   {
