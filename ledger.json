@@ -63514,9 +63514,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-lacinova-vs-soke-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "44db97b77c52072ed6a02e575be035b8a1228dfb0e3d7e6846f58628b1fb6b89",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -63604,9 +63604,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-omarkhanov-vs-jones-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "151a59e4125ccdb2ea87a23985f1f99a52627d0ace10a6095f4bd471eb00f894",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -63634,9 +63634,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-smiej-vs-nordquist-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "35dd1790a9f9a5d89ff44a66d3243b8dbfcfb7528912273c50452e85b2f8e68b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
@@ -63694,9 +63694,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-biolay-vs-boussaffir-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4500333e92bc7bfbb949dc9826c4fce28bf8358771ae13a9585dbc39ee543e27",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
