@@ -63214,9 +63214,9 @@
   },
   {
    "name": "itf-w35-pune-2026-sziedat-vs-arifullina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c7aa08697dc3d9ee781cf596ba1732c9435ce4c8a83c8f846fffed2cdc870866",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
@@ -63304,9 +63304,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-jianu-vs-madaras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dd2594ab85c14a8495f9579c833bebe3a29beaaaf763fc77cb8d0fd161eb9a94",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -63364,9 +63364,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-yazdani-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "82dcc406462a84a134f6057511e0ee6b950c1145e6dd05c3a184ad54042060e9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -63424,9 +63424,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-prisacariu-vs-pawlak-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c769f71452bf490d7e90c49b87fbd41e415b8adbfe761e4d18a08b44720fefc4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
@@ -63454,9 +63454,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-spasova-vs-yoruk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "321abc681c1e055f135ff14759fbc4d1818d0eb50f8f6cfa2fb1cd5e2501a5f3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
