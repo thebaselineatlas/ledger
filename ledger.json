@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2126,
+ "count": 2128,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63779,6 +63779,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2026-12-25T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-matsuda-vs-boogaard-r1",
+   "state": "tba-locked",
+   "sha256": "8cd4df8a8692af5d6ea5504f136a0255b514483a99ee6e2c2942f43823c71c7d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T15:10:11Z",
+    "match": "itf-m15-bali-5-2026-matsuda-vs-boogaard",
+    "model": "v1.1-2026-12",
+    "most_likely": "Boogaard in 2",
+    "most_likely_score": "",
+    "p": [
+     0.344494,
+     0.655506
+    ],
+    "players": [
+     "ryuki-matsuda",
+     "thijs-boogaard"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-bali-5-2026-weber-vs-strombachs-r1",
+   "state": "tba-locked",
+   "sha256": "2ad1efb86ad417a928d75c58b47df86ad494359a0328ed3b61636d4917e2228f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-bali-5",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T15:10:11Z",
+    "match": "itf-m15-bali-5-2026-weber-vs-strombachs",
+    "model": "v1.1-2026-12",
+    "most_likely": "Strombachs in 2",
+    "most_likely_score": "",
+    "p": [
+     0.434498,
+     0.565502
+    ],
+    "players": [
+     "arthur-weber",
+     "robert-strombachs"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T03:00:00Z",
     "tour": "atp"
    }
   }
