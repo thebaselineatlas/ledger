@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2130,
+ "count": 2134,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63900,6 +63900,126 @@
     "season": 2026,
     "start_utc": "2026-12-26T03:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-jianu-vs-popko-r1",
+   "state": "tba-locked",
+   "sha256": "43b31d451b05c319f9d21c00eef9f1863f232ccbb2126f6236824e589d55cd6e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T19:10:12Z",
+    "match": "itf-m15-antalya-13-2026-jianu-vs-popko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.566106,
+     0.433894
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "dmitry-popko"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-shylov-vs-mashtakov-r1",
+   "state": "tba-locked",
+   "sha256": "bd25c82ad5a0000b1ba7c109c77f72bfaf10e02820f4fa485a2005129fe5781c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T19:10:12Z",
+    "match": "itf-m15-antalya-13-2026-shylov-vs-mashtakov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mashtakov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.19161,
+     0.80839
+    ],
+    "players": [
+     "heorhii-shylov",
+     "nikita-mashtakov"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-prisacariu-vs-lacinova-r1",
+   "state": "tba-locked",
+   "sha256": "f31bc25aa98f01585b5c83448ccb354cb33a6b82e96d89e6b1bcdedc4f3a13bc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T19:10:12Z",
+    "match": "itf-w15-antalya-13-2026-prisacariu-vs-lacinova",
+    "model": "v1.1-2026-12",
+    "most_likely": "A. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.43498,
+     0.56502
+    ],
+    "players": [
+     "andreea-prisacariu",
+     "lacinova-a"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T07:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-yoruk-vs-balan-r1",
+   "state": "tba-locked",
+   "sha256": "8524a9508f6c9cb37b78a0b6c9185e9abd176a704db52634deaa1e2eebe97dae",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-25T19:10:12Z",
+    "match": "itf-w15-antalya-13-2026-yoruk-vs-balan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Victoria Balan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.289602,
+     0.710398
+    ],
+    "players": [
+     "ilay-yoruk",
+     "sara-victoria-balan"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2026-12-26T07:00:00Z",
+    "tour": "wta"
    }
   }
  ]
