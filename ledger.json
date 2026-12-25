@@ -63574,9 +63574,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-banks-vs-ruoxi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c6a7d514454ab9fd4e1114a091802b5771bcb9109a089b34d20c6abac5063ec8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
