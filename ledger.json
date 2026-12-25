@@ -63184,9 +63184,9 @@
   },
   {
    "name": "itf-w35-pune-2026-bednarz-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6f3be2fb9cd73c9d47d593d75b022eda6757eea4c62036ca09786c38805bc5c2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
