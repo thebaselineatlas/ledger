@@ -63034,9 +63034,9 @@
   },
   {
    "name": "itf-w35-pune-2026-yamalapalli-vs-bhamidipaty-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9634d922a6350cf2ca5d1e3641ed80a0ab34270fee344b7127d1bd785dee0bc2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
