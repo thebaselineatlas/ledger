@@ -63394,9 +63394,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-popko-vs-azkara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "01689777d51bd85f0f13d9da40923b98ea323c28629782afd391f4666b426361",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
