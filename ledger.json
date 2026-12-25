@@ -63154,9 +63154,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-weber-vs-prihodko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe3a592a34927c339a11e5d819c9fa62972760fadd3cd76d964bf57564901050",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
