@@ -63064,9 +63064,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-matsuda-vs-rifqi-fitriadi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "09496e59f133b38e69d3394a38b410d13d68d98b8b7c9cfeb53fbf9c21d38fe8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -63094,9 +63094,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-sasikumar-vs-strombachs-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9d0871579913c14d25b73cdc6ede8b4fb5d620daca63e25597674bb57844b7dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
