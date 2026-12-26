@@ -63904,9 +63904,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-jianu-vs-popko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "43b31d451b05c319f9d21c00eef9f1863f232ccbb2126f6236824e589d55cd6e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -63994,9 +63994,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-yoruk-vs-balan-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8524a9508f6c9cb37b78a0b6c9185e9abd176a704db52634deaa1e2eebe97dae",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
