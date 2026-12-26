@@ -63814,9 +63814,9 @@
   },
   {
    "name": "itf-w35-pune-2026-yamalapalli-vs-sziedat-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d609703fe41324eb7138a5808bd1eabba94aa3747f028c151dc136616c090f47",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
