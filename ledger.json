@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2140,
+ "count": 2142,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63844,9 +63844,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-matsuda-vs-boogaard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8cd4df8a8692af5d6ea5504f136a0255b514483a99ee6e2c2942f43823c71c7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
@@ -64200,6 +64200,66 @@
     "season": 2026,
     "start_utc": "2026-12-27T03:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-antalya-13-2026-jianu-vs-mashtakov-r1",
+   "state": "tba-locked",
+   "sha256": "00177454cf2a017a12f53e62ced2ade02a5f3597b84c67cc55a09ae498776aa5",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-26T19:10:13Z",
+    "match": "itf-m15-antalya-13-2026-jianu-vs-mashtakov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cristian Jianu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.614996,
+     0.385004
+    ],
+    "players": [
+     "filip-cristian-jianu",
+     "nikita-mashtakov"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-27T07:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-antalya-13-2026-prisacariu-vs-balan-r1",
+   "state": "tba-locked",
+   "sha256": "b048ac93b61788681af8e06d7968bdac2d6bbb4e8e12e083c3919ddf422ce176",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-antalya-13",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-26T19:10:13Z",
+    "match": "itf-w15-antalya-13-2026-prisacariu-vs-balan",
+    "model": "v1.1-2026-12",
+    "most_likely": "Victoria Balan in 2",
+    "most_likely_score": "",
+    "p": [
+     0.45416,
+     0.54584
+    ],
+    "players": [
+     "andreea-prisacariu",
+     "sara-victoria-balan"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-27T07:00:00Z",
+    "tour": "wta"
    }
   }
  ]
