@@ -63874,9 +63874,9 @@
   },
   {
    "name": "itf-m15-bali-5-2026-weber-vs-strombachs-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2ad1efb86ad417a928d75c58b47df86ad494359a0328ed3b61636d4917e2228f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-bali-5",
