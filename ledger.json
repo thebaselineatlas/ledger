@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2139,
+ "count": 2140,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64140,6 +64140,36 @@
     "season": 2026,
     "start_utc": "2026-12-26T09:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2026-milovanova-vs-yamalapalli-r1",
+   "state": "tba-locked",
+   "sha256": "e5649c6d5e84196850fccdd5902ef42b54442a656c968442654b6ae3276e3ce1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-26T16:40:13Z",
+    "match": "itf-w35-pune-2026-milovanova-vs-yamalapalli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milovanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.627033,
+     0.372967
+    ],
+    "players": [
+     "victoria-milovanova",
+     "sahaja-yamalapalli"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2026-12-27T04:30:00Z",
+    "tour": "wta"
    }
   },
   {
