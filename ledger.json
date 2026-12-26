@@ -64024,9 +64024,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-banks-vs-kumru-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4076bb7ba2985e3baad211b8566d55d5a5da31010d7e4712fb7ee2c4e72e053b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -64114,9 +64114,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-nordquist-vs-jones-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "409e97b6c255ed4bbf3cbc4383283427429d317ec039e6a702fac4d9d234da1a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
