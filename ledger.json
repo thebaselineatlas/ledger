@@ -63934,9 +63934,9 @@
   },
   {
    "name": "itf-m15-antalya-13-2026-shylov-vs-mashtakov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bd25c82ad5a0000b1ba7c109c77f72bfaf10e02820f4fa485a2005129fe5781c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-antalya-13",
@@ -63964,9 +63964,9 @@
   },
   {
    "name": "itf-w15-antalya-13-2026-prisacariu-vs-lacinova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f31bc25aa98f01585b5c83448ccb354cb33a6b82e96d89e6b1bcdedc4f3a13bc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-antalya-13",
