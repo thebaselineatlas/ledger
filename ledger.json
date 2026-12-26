@@ -64054,9 +64054,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-ivanovic-vs-biolay-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "11befd984bd4a9d0a7d1fc6ee64252bafa13ef8a42d2ff65442859ca4f465aff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
@@ -64084,9 +64084,9 @@
   },
   {
    "name": "itf-m15-monastir-45-2026-elamin-vs-nesterov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe4b27fc0a433d652032f3ab182e1031c029ac16d1367da0777e66a8cf28a15c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-45",
