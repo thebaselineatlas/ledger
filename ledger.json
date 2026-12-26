@@ -63784,9 +63784,9 @@
   },
   {
    "name": "itf-w35-pune-2026-seidel-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d95d56285d5efd9b1fb94f8e6e43c3b4631fd67a466d6b752489f381a02d208e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
