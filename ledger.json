@@ -64144,9 +64144,9 @@
   },
   {
    "name": "itf-w35-pune-2026-milovanova-vs-yamalapalli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e5649c6d5e84196850fccdd5902ef42b54442a656c968442654b6ae3276e3ce1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune",
