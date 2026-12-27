@@ -64264,9 +64264,9 @@
   },
   {
    "name": "itf-w15-monastir-37-2026-banks-vs-ivanovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "56a269451b3e7043369b61af889c60600eef550abe13218dc16a5d517b5f71a2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-37",
