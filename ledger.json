@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2149,
+ "count": 2152,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64469,6 +64469,96 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-29T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-desai-vs-yashina-r1",
+   "state": "tba-locked",
+   "sha256": "1822bd6b0fa8d16cef52ab01177ec238aa450ca75ec33ab1f28691fe4effd808",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-28T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-desai-vs-yashina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Desai in 2",
+    "most_likely_score": "",
+    "p": [
+     0.513129,
+     0.486871
+    ],
+    "players": [
+     "zeel-desai",
+     "ekaterina-yashina-neu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-29T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-nitture-vs-yamazaki-r1",
+   "state": "tba-locked",
+   "sha256": "26f5f38ea6ac52c286cca1aa43dec809bb8dea72238cd3db5d222786810600c4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-28T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-nitture-vs-yamazaki",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamazaki in 2",
+    "most_likely_score": "",
+    "p": [
+     0.182698,
+     0.817302
+    ],
+    "players": [
+     "akanksha-dileep-nitture",
+     "ikumi-yamazaki"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-29T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-ozeki-vs-pawlikowska-r1",
+   "state": "tba-locked",
+   "sha256": "c24a9b50f260f074e802a6bdc2dd93c784e06e16990d9de7d22f31d742040082",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-28T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-ozeki-vs-pawlikowska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pawlikowska in 2",
+    "most_likely_score": "",
+    "p": [
+     0.235271,
+     0.764729
+    ],
+    "players": [
+     "michika-ozeki",
+     "zuzanna-pawlikowska"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-29T06:30:00Z",
     "tour": "wta"
    }
   }
