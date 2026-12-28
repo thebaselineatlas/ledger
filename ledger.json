@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2152,
+ "count": 2153,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64559,6 +64559,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-29T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-kumru-vs-brunet-brady-r1",
+   "state": "tba-locked",
+   "sha256": "948122ae925438de6bfd4182bbd1f40ed08d1e74086deac75055a1c2273fca26",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-28T21:55:14Z",
+    "match": "itf-w15-monastir-38-2026-kumru-vs-brunet-brady",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kumru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.863658,
+     0.136342
+    ],
+    "players": [
+     "ada-kumru",
+     "anna-brunet-brady"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-29T09:30:00Z",
     "tour": "wta"
    }
   }
