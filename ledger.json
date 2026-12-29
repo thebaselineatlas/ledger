@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2178,
+ "count": 2182,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65163,6 +65163,66 @@
    }
   },
   {
+   "name": "itf-w35-pune-2-2026-bhamidipaty-vs-chaudhari-r1",
+   "state": "tba-locked",
+   "sha256": "040275af6e6a2a03bcae0032416eb93df7db07c3ec1cc46b4074b05d8ac0f5c1",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-bhamidipaty-vs-chaudhari",
+    "model": "v1.1-2026-12",
+    "most_likely": "Chaudhari in 2",
+    "most_likely_score": "",
+    "p": [
+     0.476385,
+     0.523615
+    ],
+    "players": [
+     "shrivalli-rashmikaa-bhamidipaty",
+     "vaidehi-chaudhari"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-golovina-vs-panwar-r1",
+   "state": "tba-locked",
+   "sha256": "3c8f0d98656d64deaa44ab4a6f99e5fe7a7cd6c574004ed72726a52f9c3262fc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-golovina-vs-panwar",
+    "model": "v1.1-2026-12",
+    "most_likely": "Golovina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.968932,
+     0.031068
+    ],
+    "players": [
+     "maria-golovina",
+     "panwar-y"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-pune-2-2026-mundhe-vs-sziedat-r1",
    "state": "tba-locked",
    "sha256": "0606caafa4f926ba89350083338267b3a77325f240b9422c26e80d22dc6e8d01",
@@ -65189,6 +65249,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-seidel-vs-chanta-r1",
+   "state": "tba-locked",
+   "sha256": "5ecb060055f2ef606522f59e60c1c7510a2502d16abe4c403b671339d06b588d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-seidel-vs-chanta",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seidel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.825345,
+     0.174655
+    ],
+    "players": [
+     "ella-seidel",
+     "aunchisa-chanta"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T06:30:00Z",
     "tour": "wta"
    }
   },
@@ -65339,6 +65429,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-arora-vs-reguer-r1",
+   "state": "tba-locked",
+   "sha256": "2ea550445574d9cf364d92af3d3ffd032f7d39b4b87e3dac69b6a2da09820830",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-arora-vs-reguer",
+    "model": "v1.1-2026-12",
+    "most_likely": "Reguer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.435628,
+     0.564372
+    ],
+    "players": [
+     "anya-arora",
+     "alyssa-reguer"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T06:30:00Z",
     "tour": "wta"
    }
   }
