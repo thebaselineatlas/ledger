@@ -634,6 +634,8 @@ da20cef96b8c6398a3cf14d048ed5892a843aedd306d084db63d0346e733cbb0  records/itf-m1
 a2cbb85d78d227d37f01ef084e42b1bff2e1f62d879cb97a246298779e3f8cc5  records/itf-m15-monastir-45-2026-zick-vs-tepmahc-r1.json
 412c7b6448e5c3dce4f67cd9266b94b1979a139fbfe3a04db56530d6adf2448a  records/itf-m15-monastir-46-2026-bosio-vs-syed-r1.json
 669e45be7ca096146cce02f49aa6c8f2f163cbe6a2087f33a968036593557b11  records/itf-m15-monastir-46-2026-elamin-vs-van-wyk-r1.json
+b66773598cbec8bc3e17a87503b23eb01e77c3675dd5c48737697c9a01647a3f  records/itf-m15-monastir-46-2026-maurice-vs-robert-r1.json
+6e54ba422181620b654493b009c158af4744d9a53b2baeeedbc15289314d2ee9  records/itf-m15-monastir-46-2026-omarkhanov-vs-trifi-r1.json
 c4a6d00075c59da88d08cb5daa010b83c70fd0027d8d50ba82056ac391d0224a  records/itf-m15-monastir-46-2026-qabazard-vs-idrees-r1.json
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
 4055d4da6aea893c8b7986ebc9373016eb3597a735ce20cad0cce2ee6b8f9427  records/itf-m15-san-diego-ca-2-2026-braswell-vs-poertner-r1.json
@@ -1448,8 +1450,11 @@ b93da32e49c675a3f6294d407ad112a0300368071f79218f9ce692071901418b  records/itf-w1
 49e9a7928a7fcab6344ee99905102b7c2b9a4b29b2248581f000ad12139a52b5  records/itf-w15-monastir-38-2026-ben-ezzedine-vs-jialin-r1.json
 7e4531c306b5a39ed7b97cc1a3441cf44d7f38820f330acb29cbf187c2be2ab9  records/itf-w15-monastir-38-2026-cora-bruneton-vs-michalkova-r1.json
 97e20702be528eebcabdd0f0957ad32c61cb824762210945d619f4d8394547f3  records/itf-w15-monastir-38-2026-el-sayed-vs-pawelska-r1.json
+6831c23582345f13a073968f6463d0afa3d6d9d2a33faee55a9067b6c0ac7e06  records/itf-w15-monastir-38-2026-hansen-vs-zoppas-r1.json
 846d8007cb6ca04e6d9154445bd4e5ab1be998d51b5ca3a2187fb2e3439120b6  records/itf-w15-monastir-38-2026-houas-vs-mandelikova-r1.json
 948122ae925438de6bfd4182bbd1f40ed08d1e74086deac75055a1c2273fca26  records/itf-w15-monastir-38-2026-kumru-vs-brunet-brady-r1.json
+cd12da5d7413558ec9c5df83e416b7eef9dd7b9253337f5029209ebbe69a3da4  records/itf-w15-monastir-38-2026-moneva-vs-phanthala-r1.json
+807c2de16cf7004ba7adf02b3679e6f8bc5b50a5f3000be41df07098699d1c89  records/itf-w15-monastir-38-2026-skopintseva-vs-ruoxi-r1.json
 770e4828bc4b5c7da05ee78e2e5bc38f9a33807631982f035d95a2d57e0c0b34  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-sedysheva-r1.json
 45d15ae533bc1ede123fdfa70280e1992b7132b201e06ee60704eb24af969bb9  records/itf-w15-sharm-elsheikh-22-2026-daems-vs-visscher-r1.json
 fe36adb83f21620b68d9ac1bf0ba252e9257298f70b92a71670fe4f472da5c58  records/itf-w15-sharm-elsheikh-22-2026-ewald-vs-terentyeva-r1.json

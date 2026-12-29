@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2182,
+ "count": 2187,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65459,6 +65459,156 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-maurice-vs-robert-r1",
+   "state": "tba-locked",
+   "sha256": "b66773598cbec8bc3e17a87503b23eb01e77c3675dd5c48737697c9a01647a3f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T20:40:13Z",
+    "match": "itf-m15-monastir-46-2026-maurice-vs-robert",
+    "model": "v1.1-2026-12",
+    "most_likely": "Robert in 2",
+    "most_likely_score": "",
+    "p": [
+     0.138032,
+     0.861968
+    ],
+    "players": [
+     "hugo-maurice",
+     "nicolas-robert"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-omarkhanov-vs-trifi-r1",
+   "state": "tba-locked",
+   "sha256": "6e54ba422181620b654493b009c158af4744d9a53b2baeeedbc15289314d2ee9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T20:40:13Z",
+    "match": "itf-m15-monastir-46-2026-omarkhanov-vs-trifi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Omarkhanov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.539391,
+     0.460609
+    ],
+    "players": [
+     "amir-omarkhanov",
+     "alaa-trifi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T08:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-hansen-vs-zoppas-r1",
+   "state": "tba-locked",
+   "sha256": "6831c23582345f13a073968f6463d0afa3d6d9d2a33faee55a9067b6c0ac7e06",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T20:40:13Z",
+    "match": "itf-w15-monastir-38-2026-hansen-vs-zoppas",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zoppas in 2",
+    "most_likely_score": "",
+    "p": [
+     0.39389,
+     0.60611
+    ],
+    "players": [
+     "sarafina-olivia-hansen",
+     "louna-zoppas"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-moneva-vs-phanthala-r1",
+   "state": "tba-locked",
+   "sha256": "cd12da5d7413558ec9c5df83e416b7eef9dd7b9253337f5029209ebbe69a3da4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T20:40:13Z",
+    "match": "itf-w15-monastir-38-2026-moneva-vs-phanthala",
+    "model": "v1.1-2026-12",
+    "most_likely": "Phanthala in 2",
+    "most_likely_score": "",
+    "p": [
+     0.084454,
+     0.915546
+    ],
+    "players": [
+     "yoana-moneva",
+     "margot-phanthala"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-skopintseva-vs-ruoxi-r1",
+   "state": "tba-locked",
+   "sha256": "807c2de16cf7004ba7adf02b3679e6f8bc5b50a5f3000be41df07098699d1c89",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T20:40:13Z",
+    "match": "itf-w15-monastir-38-2026-skopintseva-vs-ruoxi",
+    "model": "v1.1-2026-12",
+    "most_likely": "RuoXi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.085057,
+     0.914943
+    ],
+    "players": [
+     "polina-skopintseva",
+     "ma-ruoxi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T08:30:00Z",
     "tour": "wta"
    }
   }
