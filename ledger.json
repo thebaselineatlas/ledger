@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2197,
+ "count": 2201,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65909,6 +65909,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-andreev-vs-guarducci-r1",
+   "state": "tba-locked",
+   "sha256": "5848d7a50bcc7ba8ba4b73a846f3117e0961609b77fef74e012b81361d924cb7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T22:40:46Z",
+    "match": "itf-m25-marrakech-2-2026-andreev-vs-guarducci",
+    "model": "v1.1-2026-12",
+    "most_likely": "Andreev in 2",
+    "most_likely_score": "",
+    "p": [
+     0.984497,
+     0.015503
+    ],
+    "players": [
+     "adrian-andreev",
+     "federico-guarducci"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-clarke-vs-pennaforti-r1",
+   "state": "tba-locked",
+   "sha256": "819a86d4e56f9ad3e68941a13d73765a8f99eb7231c19bf365262fb6d779b4bb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T22:40:46Z",
+    "match": "itf-m25-marrakech-2-2026-clarke-vs-pennaforti",
+    "model": "v1.1-2026-12",
+    "most_likely": "Clarke in 2",
+    "most_likely_score": "",
+    "p": [
+     0.793617,
+     0.206383
+    ],
+    "players": [
+     "jay-clarke",
+     "gabriele-pennaforti"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-nijboer-vs-pujol-navarro-r1",
+   "state": "tba-locked",
+   "sha256": "3223db75a4b1d6b19737287f6106e12f3817755e79c5299aebebc03768e3d751",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T22:40:46Z",
+    "match": "itf-m25-marrakech-2-2026-nijboer-vs-pujol-navarro",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nijboer in 2",
+    "most_likely_score": "",
+    "p": [
+     0.867162,
+     0.132838
+    ],
+    "players": [
+     "ryan-nijboer",
+     "bruno-pujol-navarro"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T10:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-nurlanuly-vs-cuenin-r1",
+   "state": "tba-locked",
+   "sha256": "0d2215633bb8916bf4b7aa9f0571189d988c082efed94036424f81fe0d69315a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T22:40:45Z",
+    "match": "itf-m25-marrakech-2-2026-nurlanuly-vs-cuenin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cuenin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.088303,
+     0.911697
+    ],
+    "players": [
+     "zangar-nurlanuly",
+     "sean-cuenin"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T10:30:00Z",
     "tour": "atp"
    }
   }
