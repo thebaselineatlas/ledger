@@ -64774,9 +64774,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-bosio-vs-syed-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "412c7b6448e5c3dce4f67cd9266b94b1979a139fbfe3a04db56530d6adf2448a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -64804,9 +64804,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-elamin-vs-van-wyk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "669e45be7ca096146cce02f49aa6c8f2f163cbe6a2087f33a968036593557b11",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -64894,9 +64894,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-ben-ezzedine-vs-jialin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "49e9a7928a7fcab6344ee99905102b7c2b9a4b29b2248581f000ad12139a52b5",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -64954,9 +64954,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-el-sayed-vs-pawelska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "97e20702be528eebcabdd0f0957ad32c61cb824762210945d619f4d8394547f3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
