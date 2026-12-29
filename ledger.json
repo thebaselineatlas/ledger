@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2187,
+ "count": 2192,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65610,6 +65610,156 @@
     "season": 2026,
     "start_utc": "2026-12-30T08:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-campana-lee-vs-kivattsev-r1",
+   "state": "tba-locked",
+   "sha256": "f49bf9ce1722b760fe7272b19182d21ec04e25f8b5a9cf927a5af1c8c3c93548",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:10:12Z",
+    "match": "itf-m25-marrakech-2-2026-campana-lee-vs-kivattsev",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lee G. in 2",
+    "most_likely_score": "",
+    "p": [
+     0.842491,
+     0.157509
+    ],
+    "players": [
+     "campana-lee-g",
+     "kirill-kivattsev"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-el-aouni-vs-djuric-r1",
+   "state": "tba-locked",
+   "sha256": "8b44202503d2b570e91d46c463eb1567f08a96b8a076cd0062fcb1d4d5492e42",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:10:12Z",
+    "match": "itf-m25-marrakech-2-2026-el-aouni-vs-djuric",
+    "model": "v1.1-2026-12",
+    "most_likely": "Djuric in 2",
+    "most_likely_score": "",
+    "p": [
+     0.068122,
+     0.931878
+    ],
+    "players": [
+     "reda-el-aouni",
+     "branko-djuric"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-kopp-vs-de-krom-r1",
+   "state": "tba-locked",
+   "sha256": "5a535ce61beee338cb18f668d7f30193cb5e22e2d415a752c13d088bfaad3c73",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:10:12Z",
+    "match": "itf-m25-marrakech-2-2026-kopp-vs-de-krom",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kopp in 2",
+    "most_likely_score": "",
+    "p": [
+     0.855001,
+     0.144999
+    ],
+    "players": [
+     "sandro-kopp",
+     "michiel-de-krom"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-lalami-laaroussi-vs-gakhov-r1",
+   "state": "tba-locked",
+   "sha256": "40c63d0a45d0ecaea2de4d464ac06b256d2d87442fcb766b1f0ea143c9325930",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:10:12Z",
+    "match": "itf-m25-marrakech-2-2026-lalami-laaroussi-vs-gakhov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gakhov in 2",
+    "most_likely_score": "",
+    "p": [
+     0.05129,
+     0.94871
+    ],
+    "players": [
+     "younes-lalami-laaroussi",
+     "ivan-gakhov"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-miletich-vs-aubriot-r1",
+   "state": "tba-locked",
+   "sha256": "29216744a44603ea4f6ee9c64291847026a9351e25c7c38aad2232ab6fc1b16d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:10:12Z",
+    "match": "itf-m25-marrakech-2-2026-miletich-vs-aubriot",
+    "model": "v1.1-2026-12",
+    "most_likely": "Miletich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.61879,
+     0.38121
+    ],
+    "players": [
+     "iannis-miletich",
+     "alexandre-aubriot"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:00:00Z",
+    "tour": "atp"
    }
   }
  ]
