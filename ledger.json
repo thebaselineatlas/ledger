@@ -64834,9 +64834,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-qabazard-vs-idrees-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c4a6d00075c59da88d08cb5daa010b83c70fd0027d8d50ba82056ac391d0224a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
