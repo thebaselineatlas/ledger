@@ -64924,9 +64924,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-cora-bruneton-vs-michalkova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7e4531c306b5a39ed7b97cc1a3441cf44d7f38820f330acb29cbf187c2be2ab9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
