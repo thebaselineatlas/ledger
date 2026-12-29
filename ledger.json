@@ -64534,9 +64534,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-ozeki-vs-pawlikowska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c24a9b50f260f074e802a6bdc2dd93c784e06e16990d9de7d22f31d742040082",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
