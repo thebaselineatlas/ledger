@@ -64474,9 +64474,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-desai-vs-yashina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1822bd6b0fa8d16cef52ab01177ec238aa450ca75ec33ab1f28691fe4effd808",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -64504,9 +64504,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-nitture-vs-yamazaki-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "26f5f38ea6ac52c286cca1aa43dec809bb8dea72238cd3db5d222786810600c4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
