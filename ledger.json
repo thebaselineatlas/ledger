@@ -64864,9 +64864,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-kumru-vs-brunet-brady-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "948122ae925438de6bfd4182bbd1f40ed08d1e74086deac75055a1c2273fca26",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -64984,9 +64984,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-houas-vs-mandelikova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "846d8007cb6ca04e6d9154445bd4e5ab1be998d51b5ca3a2187fb2e3439120b6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
