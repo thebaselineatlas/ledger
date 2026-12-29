@@ -64354,9 +64354,9 @@
   },
   {
    "name": "itf-m25-bali-2026-funk-vs-ryan-ziegann-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c4027ed77bb47027bedeecf6312737b7684161396275da72861515ff23c0f90b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -64384,9 +64384,9 @@
   },
   {
    "name": "itf-m25-bali-2026-mueller-vs-koay-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3608ec3123bb95866d08e6946625aaaa33aad039d97ef8cf0ce4598b3ddc3750",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
