@@ -64444,9 +64444,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-naklo-vs-bednarz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1a0d1423c51b0185de2289e29f1f4b73076321490784bb51bc6c300baa2ab81b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
