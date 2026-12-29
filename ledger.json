@@ -64324,9 +64324,9 @@
   },
   {
    "name": "itf-m25-bali-2026-chen-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0846a07fb0972f43b644a0ac93baa42ad2cc5286207eadbce146d289f344489a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -64414,9 +64414,9 @@
   },
   {
    "name": "itf-m25-bali-2026-prihodko-vs-sornlaksup-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7c34df53f46b7e116051d7b78698fc877a458bd86d65a83d19f3749234b99ff0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
