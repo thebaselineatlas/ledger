@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2167,
+ "count": 2169,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65010,6 +65010,66 @@
     "season": 2026,
     "start_utc": "2026-12-29T11:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-barki-vs-trismuwantara-r1",
+   "state": "tba-locked",
+   "sha256": "a96f30a3030bdfd71ade76a840c22a5e5c7aff69ad2e0007321eda10e7b1b1b9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T05:25:15Z",
+    "match": "itf-m25-bali-2026-barki-vs-trismuwantara",
+    "model": "v1.1-2026-12",
+    "most_likely": "Anthony Barki in 2",
+    "most_likely_score": "",
+    "p": [
+     0.567759,
+     0.432241
+    ],
+    "players": [
+     "nathan-anthony-barki",
+     "gunawan-trismuwantara"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-29T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-visaya-vs-peliwo-r1",
+   "state": "tba-locked",
+   "sha256": "8f52468427a26011101cfe818373bc2ff88328d55d728fb88d5f422bb735224f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T05:25:15Z",
+    "match": "itf-m25-bali-2026-visaya-vs-peliwo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Peliwo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.279819,
+     0.720181
+    ],
+    "players": [
+     "azuma-visaya",
+     "filip-peliwo"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-29T15:00:00Z",
+    "tour": "atp"
    }
   }
  ]
