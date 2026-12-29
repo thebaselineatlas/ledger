@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2169,
+ "count": 2172,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65013,6 +65013,36 @@
    }
   },
   {
+   "name": "itf-m25-bali-2026-alam-vs-dougaz-r1",
+   "state": "tba-locked",
+   "sha256": "30edf81eeac512dec55f03b0bbff7e0eb7bc017fcd44bbbc5b6c4ab8f495540e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T12:40:46Z",
+    "match": "itf-m25-bali-2026-alam-vs-dougaz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dougaz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.069372,
+     0.930628
+    ],
+    "players": [
+     "shaheed-alam",
+     "aziz-dougaz"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T00:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-barki-vs-trismuwantara-r1",
    "state": "tba-locked",
    "sha256": "a96f30a3030bdfd71ade76a840c22a5e5c7aff69ad2e0007321eda10e7b1b1b9",
@@ -65039,6 +65069,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-29T15:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-da-costa-vs-weber-r1",
+   "state": "tba-locked",
+   "sha256": "8c3e05c62ddfbc1ab8f99d2e1a4d03867ed78b4cad3031737810f49a31cc1ab9",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T12:40:46Z",
+    "match": "itf-m25-bali-2026-da-costa-vs-weber",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.12659,
+     0.87341
+    ],
+    "players": [
+     "rafalentino-ali-da-costa",
+     "arthur-weber"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T00:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-susanto-vs-echargui-r1",
+   "state": "tba-locked",
+   "sha256": "f76bd84865d18ec980dc71e520618491f37ef9aafc208aa4d201c4a5712bdd68",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T12:40:46Z",
+    "match": "itf-m25-bali-2026-susanto-vs-echargui",
+    "model": "v1.1-2026-12",
+    "most_likely": "Echargui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.031074,
+     0.968926
+    ],
+    "players": [
+     "anthony-susanto",
+     "moez-echargui"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T00:30:00Z",
     "tour": "atp"
    }
   },
