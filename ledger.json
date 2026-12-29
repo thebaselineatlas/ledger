@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2192,
+ "count": 2197,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65523,6 +65523,96 @@
    }
   },
   {
+   "name": "itf-m15-monastir-46-2026-abibsi-vs-derepasko-r1",
+   "state": "tba-locked",
+   "sha256": "1b26911992cdb3c37521a74982ddd368bb55cbda262e9371d48ad30ba5ee0483",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:40:13Z",
+    "match": "itf-m15-monastir-46-2026-abibsi-vs-derepasko",
+    "model": "v1.1-2026-12",
+    "most_likely": "Derepasko in 2",
+    "most_likely_score": "",
+    "p": [
+     0.203429,
+     0.796571
+    ],
+    "players": [
+     "mohamed-ali-abibsi",
+     "timofei-derepasko"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-ciocca-vs-hamza-reguig-r1",
+   "state": "tba-locked",
+   "sha256": "17e40e4555ec2caa9f5935316c2e5f744faf9b2883be8c4d83011ad787f29a86",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:40:13Z",
+    "match": "itf-m15-monastir-46-2026-ciocca-vs-hamza-reguig",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hamza Reguig in 2",
+    "most_likely_score": "",
+    "p": [
+     0.1613,
+     0.8387
+    ],
+    "players": [
+     "giovanni-ciocca",
+     "samir-hamza-reguig"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-makhlouf-vs-knani-r1",
+   "state": "tba-locked",
+   "sha256": "f1ec7d1d53dbff3599943d2087ecbada74705dfd92fe0564ff78195e1d1909cb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:40:13Z",
+    "match": "itf-m15-monastir-46-2026-makhlouf-vs-knani",
+    "model": "v1.1-2026-12",
+    "most_likely": "Makhlouf in 2",
+    "most_likely_score": "",
+    "p": [
+     0.945886,
+     0.054114
+    ],
+    "players": [
+     "nazim-makhlouf",
+     "omar-knani"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-38-2026-hansen-vs-zoppas-r1",
    "state": "tba-locked",
    "sha256": "6831c23582345f13a073968f6463d0afa3d6d9d2a33faee55a9067b6c0ac7e06",
@@ -65609,6 +65699,66 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-banks-vs-iankovskaia-r1",
+   "state": "tba-locked",
+   "sha256": "1d0b4361784758689827b39efb52eca91b900281fd8191e8af073bce69780be3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:40:13Z",
+    "match": "itf-w15-monastir-38-2026-banks-vs-iankovskaia",
+    "model": "v1.1-2026-12",
+    "most_likely": "Banks in 2",
+    "most_likely_score": "",
+    "p": [
+     0.931604,
+     0.068396
+    ],
+    "players": [
+     "amarni-banks",
+     "aleksandra-iankovskaia"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-zabolotnaia-vs-iancu-r1",
+   "state": "tba-locked",
+   "sha256": "dc5bbc91d5dfa350d1ced3ff9e66390a31bd5a2a4e5599af12dc0a85b9e20dbd",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-29T21:40:13Z",
+    "match": "itf-w15-monastir-38-2026-zabolotnaia-vs-iancu",
+    "model": "v1.1-2026-12",
+    "most_likely": "Shara Iancu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.464496,
+     0.535504
+    ],
+    "players": [
+     "eva-zabolotnaia",
+     "alexia-shara-iancu"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T09:30:00Z",
     "tour": "wta"
    }
   },
