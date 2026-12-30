@@ -66274,9 +66274,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-hemery-vs-jamji-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "11ace7e7ffcbda9cf71fde09f700ec8fbb1f1e5d11f95f400da7dc8d76c8ca4c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
