@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2212,
+ "count": 2216,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65524,9 +65524,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-abibsi-vs-derepasko-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1b26911992cdb3c37521a74982ddd368bb55cbda262e9371d48ad30ba5ee0483",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -65644,9 +65644,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-rahmani-vs-heinrich-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ff808e77936cc4e10ae89c2236aed3d3acfe2d9ebde7160220f6598d3b8e3ed0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -65854,9 +65854,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-cirotte-vs-levinsky-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a26aa5c41d3bd13cbb5a520481314fbd729dc874974829a4026816c6a42116a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -65884,9 +65884,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-dogan-vs-sholokhova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c56f628c98c281c7bf04f0ceb2ec79ee3578eb1b38a618442f7f98f8819559f8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -66154,9 +66154,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-nijboer-vs-pujol-navarro-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3223db75a4b1d6b19737287f6106e12f3817755e79c5299aebebc03768e3d751",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66329,6 +66329,126 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T12:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-sasikumar-vs-weber-r1",
+   "state": "tba-locked",
+   "sha256": "cf17d12bb5253cebdcae15dc79274a367d207a4d8873c3dfb6a047fe7af78eb2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T13:40:51Z",
+    "match": "itf-m25-bali-2026-sasikumar-vs-weber",
+    "model": "v1.1-2026-12",
+    "most_likely": "Weber in 2",
+    "most_likely_score": "",
+    "p": [
+     0.300516,
+     0.699484
+    ],
+    "players": [
+     "sasikumar-m",
+     "arthur-weber"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-chang-vs-dougaz-r1",
+   "state": "tba-locked",
+   "sha256": "218b46c4053b8ffe49e2855b2dd52277ca35da2d74aad2550476dd312b666aa8",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T13:40:51Z",
+    "match": "itf-m25-bali-2026-chang-vs-dougaz",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dougaz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.184403,
+     0.815597
+    ],
+    "players": [
+     "alexander-chang",
+     "aziz-dougaz"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-taguchi-vs-dhamne-r1",
+   "state": "tba-locked",
+   "sha256": "81353a2e09edd954a377be573552fe277de54f0d4b81db422ad98a93da442761",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T13:40:51Z",
+    "match": "itf-m25-bali-2026-taguchi-vs-dhamne",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dhamne in 2",
+    "most_likely_score": "",
+    "p": [
+     0.310546,
+     0.689454
+    ],
+    "players": [
+     "taguchi-r",
+     "manas-dhamne"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-matsuda-vs-trismuwantara-r1",
+   "state": "tba-locked",
+   "sha256": "319b5a8bd4a66da35454bff1015be2a66834ff3196e83e457b8a148315c5bdff",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T13:40:51Z",
+    "match": "itf-m25-bali-2026-matsuda-vs-trismuwantara",
+    "model": "v1.1-2026-12",
+    "most_likely": "Matsuda in 2",
+    "most_likely_score": "",
+    "p": [
+     0.818314,
+     0.181686
+    ],
+    "players": [
+     "ryuki-matsuda",
+     "gunawan-trismuwantara"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T01:30:00Z",
     "tour": "atp"
    }
   },
