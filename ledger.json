@@ -65944,9 +65944,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-campana-lee-vs-kivattsev-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f49bf9ce1722b760fe7272b19182d21ec04e25f8b5a9cf927a5af1c8c3c93548",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66124,9 +66124,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-clarke-vs-pennaforti-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "819a86d4e56f9ad3e68941a13d73765a8f99eb7231c19bf365262fb6d779b4bb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
