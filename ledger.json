@@ -66004,9 +66004,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-kopp-vs-de-krom-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5a535ce61beee338cb18f668d7f30193cb5e22e2d415a752c13d088bfaad3c73",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66034,9 +66034,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-lalami-laaroussi-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "40c63d0a45d0ecaea2de4d464ac06b256d2d87442fcb766b1f0ea143c9325930",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
