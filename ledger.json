@@ -66094,10 +66094,10 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-andreev-vs-guarducci-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "5848d7a50bcc7ba8ba4b73a846f3117e0961609b77fef74e012b81361d924cb7",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m25-marrakech-2",
     "format": "BO3",
