@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2216,
+ "count": 2220,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65824,9 +65824,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-bhopal-vs-wainwright-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2f9c76c251f05642701f2e7c18e57f9f4eb2986c1a775483c99f04f548bf0c07",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -65914,9 +65914,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-ren-vs-jovanovic-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c986b5c2a2252b0e7dd85e610be85c0af98b6b44725f83244c6cc273f839cac0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -66303,6 +66303,36 @@
    }
   },
   {
+   "name": "itf-m25-bali-2026-sornlaksup-vs-ryan-ziegann-r1",
+   "state": "tba-locked",
+   "sha256": "f047e0a277771ba9e0bf1aba834c0da186e5c377a0b26146ec109bc4ac9e749f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T15:10:15Z",
+    "match": "itf-m25-bali-2026-sornlaksup-vs-ryan-ziegann",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sornlaksup in 2",
+    "most_likely_score": "",
+    "p": [
+     0.507886,
+     0.492114
+    ],
+    "players": [
+     "pawit-sornlaksup",
+     "sam-ryan-ziegann"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-marrakech-2-2026-ahouda-vs-dlimi-r1",
    "state": "tba-locked",
    "sha256": "3d5f4e7a27814ec15df54998acdca4fb9373ed7cc8f1f5f524a935943312de54",
@@ -66363,6 +66393,36 @@
    }
   },
   {
+   "name": "itf-m25-bali-2026-visaya-vs-echargui-r1",
+   "state": "tba-locked",
+   "sha256": "ec46f230e0efa342fd5bbd0f93c56f29d17057ebf4bed3c7f9a8e9ca6fbbca31",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T15:10:15Z",
+    "match": "itf-m25-bali-2026-visaya-vs-echargui",
+    "model": "v1.1-2026-12",
+    "most_likely": "Echargui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.110611,
+     0.889389
+    ],
+    "players": [
+     "azuma-visaya",
+     "moez-echargui"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-chang-vs-dougaz-r1",
    "state": "tba-locked",
    "sha256": "218b46c4053b8ffe49e2855b2dd52277ca35da2d74aad2550476dd312b666aa8",
@@ -66389,6 +66449,66 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-31T01:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-rifqi-fitriadi-vs-takahata-r1",
+   "state": "tba-locked",
+   "sha256": "98f3059f509df8a43bc24b6474ebac3fe836152ee56a9779a846bda99d136273",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T15:10:15Z",
+    "match": "itf-m25-bali-2026-rifqi-fitriadi-vs-takahata",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rifqi Fitriadi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.810629,
+     0.189371
+    ],
+    "players": [
+     "m-rifqi-fitriadi",
+     "riku-takahata"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T03:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-strombachs-vs-mueller-r1",
+   "state": "tba-locked",
+   "sha256": "781b3e8c6923a05d5e74f09895671a8ede4cebfc79e7c5dcf7cf317769ae1b57",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T15:10:15Z",
+    "match": "itf-m25-bali-2026-strombachs-vs-mueller",
+    "model": "v1.1-2026-12",
+    "most_likely": "Strombachs in 2",
+    "most_likely_score": "",
+    "p": [
+     0.831576,
+     0.168424
+    ],
+    "players": [
+     "robert-strombachs",
+     "calvin-mueller"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T03:00:00Z",
     "tour": "atp"
    }
   },
