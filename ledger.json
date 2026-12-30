@@ -65254,9 +65254,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-seidel-vs-chanta-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5ecb060055f2ef606522f59e60c1c7510a2502d16abe4c403b671339d06b588d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
