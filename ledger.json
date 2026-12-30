@@ -64564,9 +64564,9 @@
   },
   {
    "name": "itf-m25-bali-2026-bax-vs-matsuda-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "21a07822325a7610ce0732f8c9c67332ed33fe6106e22a09c3b60586864eb375",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
