@@ -64594,9 +64594,9 @@
   },
   {
    "name": "itf-m25-bali-2026-delage-vs-chang-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f665c90944aa8478d9540cdf9f4f733abdfa985ffbc90d16e043b56ca45a5289",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -64684,9 +64684,9 @@
   },
   {
    "name": "itf-m25-bali-2026-rifqi-fitriadi-vs-ionel-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a494ffd4844b736a305af9c2730b544ba5e7a8c3a5617b46b2d0309cab0efa1f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -64714,9 +64714,9 @@
   },
   {
    "name": "itf-m25-bali-2026-strombachs-vs-mehrotra-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1640698a220aa8979f087ee5322d67f5dcd22fc896900d7c3963bbce934635ea",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -65224,9 +65224,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-mundhe-vs-sziedat-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0606caafa4f926ba89350083338267b3a77325f240b9422c26e80d22dc6e8d01",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
