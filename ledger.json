@@ -65434,9 +65434,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-arora-vs-reguer-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2ea550445574d9cf364d92af3d3ffd032f7d39b4b87e3dac69b6a2da09820830",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
