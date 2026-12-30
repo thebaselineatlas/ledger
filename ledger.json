@@ -65164,9 +65164,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-bhamidipaty-vs-chaudhari-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "040275af6e6a2a03bcae0032416eb93df7db07c3ec1cc46b4074b05d8ac0f5c1",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -65194,9 +65194,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-golovina-vs-panwar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3c8f0d98656d64deaa44ab4a6f99e5fe7a7cd6c574004ed72726a52f9c3262fc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
