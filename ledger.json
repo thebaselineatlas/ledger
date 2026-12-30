@@ -65104,9 +65104,9 @@
   },
   {
    "name": "itf-m25-bali-2026-susanto-vs-echargui-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f76bd84865d18ec980dc71e520618491f37ef9aafc208aa4d201c4a5712bdd68",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -65134,9 +65134,9 @@
   },
   {
    "name": "itf-m25-bali-2026-visaya-vs-peliwo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8f52468427a26011101cfe818373bc2ff88328d55d728fb88d5f422bb735224f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
