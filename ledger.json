@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2210,
+ "count": 2211,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65464,9 +65464,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-maurice-vs-robert-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b66773598cbec8bc3e17a87503b23eb01e77c3675dd5c48737697c9a01647a3f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -65494,9 +65494,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-omarkhanov-vs-trifi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6e54ba422181620b654493b009c158af4744d9a53b2baeeedbc15289314d2ee9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -65674,9 +65674,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-hansen-vs-zoppas-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6831c23582345f13a073968f6463d0afa3d6d9d2a33faee55a9067b6c0ac7e06",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -65704,9 +65704,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-moneva-vs-phanthala-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cd12da5d7413558ec9c5df83e416b7eef9dd7b9253337f5029209ebbe69a3da4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -65734,9 +65734,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-skopintseva-vs-ruoxi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "807c2de16cf7004ba7adf02b3679e6f8bc5b50a5f3000be41df07098699d1c89",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -66299,6 +66299,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T13:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-ahouda-vs-dlimi-r1",
+   "state": "tba-locked",
+   "sha256": "3d5f4e7a27814ec15df54998acdca4fb9373ed7cc8f1f5f524a935943312de54",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T11:10:51Z",
+    "match": "itf-m25-marrakech-2-2026-ahouda-vs-dlimi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dlimi in 2",
+    "most_likely_score": "",
+    "p": [
+     0.465377,
+     0.534623
+    ],
+    "players": [
+     "walid-ahouda",
+     "yassine-dlimi"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T12:30:00Z",
     "tour": "atp"
    }
   }
