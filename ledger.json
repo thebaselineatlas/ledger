@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2220,
+ "count": 2224,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66543,6 +66543,66 @@
    }
   },
   {
+   "name": "itf-w35-pune-2-2026-yashina-vs-zaytseva-r1",
+   "state": "tba-locked",
+   "sha256": "fa6eb4659fa59f2353dcf702b407641373fa50dd4975c810448c96a4d0982589",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T16:10:50Z",
+    "match": "itf-w35-pune-2-2026-yashina-vs-zaytseva",
+    "model": "v1.1-2026-12",
+    "most_likely": "Zaytseva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.081684,
+     0.918316
+    ],
+    "players": [
+     "ekaterina-yashina-neu",
+     "ksenia-zaytseva-neu"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-nepliy-vs-leong-r1",
+   "state": "tba-locked",
+   "sha256": "4a6d33e7e42c6e5afc65e9dd48d79ede327bedcf49ce292a643c80f91eaf33ce",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T16:10:50Z",
+    "match": "itf-w35-pune-2-2026-nepliy-vs-leong",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nepliy in 2",
+    "most_likely_score": "",
+    "p": [
+     0.571135,
+     0.428865
+    ],
+    "players": [
+     "elina-nepliy",
+     "shihomi-li-xuan-leong"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-matsuda-vs-trismuwantara-r1",
    "state": "tba-locked",
    "sha256": "319b5a8bd4a66da35454bff1015be2a66834ff3196e83e457b8a148315c5bdff",
@@ -66570,6 +66630,66 @@
     "season": 2026,
     "start_utc": "2026-12-31T01:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-golovina-vs-naklo-r1",
+   "state": "tba-locked",
+   "sha256": "c7f50b3af78dfc7b2f745ca57b613dfc672875040bddf7e1a26c48da62d39dee",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T16:10:50Z",
+    "match": "itf-w35-pune-2-2026-golovina-vs-naklo",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naklo in 2",
+    "most_likely_score": "",
+    "p": [
+     0.427014,
+     0.572986
+    ],
+    "players": [
+     "maria-golovina",
+     "thasaporn-naklo"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-seidel-vs-yamazaki-r1",
+   "state": "tba-locked",
+   "sha256": "4dedfdb1bbb7e18e3f7c0312bb9c977f5f40ab98163e9eaf7ba604896d9796a0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T16:10:50Z",
+    "match": "itf-w35-pune-2-2026-seidel-vs-yamazaki",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seidel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.833916,
+     0.166084
+    ],
+    "players": [
+     "ella-seidel",
+     "ikumi-yamazaki"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T04:00:00Z",
+    "tour": "wta"
    }
   },
   {
