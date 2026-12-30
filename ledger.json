@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2244,
+ "count": 2245,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67320,6 +67320,36 @@
     "season": 2026,
     "start_utc": "2026-12-31T09:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-bennani-vs-marti-pujolras-r1",
+   "state": "tba-locked",
+   "sha256": "c1606daa70bac17e865e685da62133f5cecc995c72920ed4203fbcb511858908",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T23:10:13Z",
+    "match": "itf-m25-marrakech-2-2026-bennani-vs-marti-pujolras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Marti Pujolras in 2",
+    "most_likely_score": "",
+    "p": [
+     0.432671,
+     0.567329
+    ],
+    "players": [
+     "karim-bennani",
+     "alex-marti-pujolras"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T11:00:00Z",
+    "tour": "atp"
    }
   }
  ]
