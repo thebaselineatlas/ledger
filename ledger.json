@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2224,
+ "count": 2227,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66603,6 +66603,36 @@
    }
   },
   {
+   "name": "itf-w35-pune-2-2026-rao-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "d755a4df4ebaa6d49db4d526f7a4fc33d002e4873cc922d09837826c83ba1e2f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T17:10:13Z",
+    "match": "itf-w35-pune-2-2026-rao-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milovanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.134462,
+     0.865538
+    ],
+    "players": [
+     "sandeepti-singh-rao",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-matsuda-vs-trismuwantara-r1",
    "state": "tba-locked",
    "sha256": "319b5a8bd4a66da35454bff1015be2a66834ff3196e83e457b8a148315c5bdff",
@@ -66663,6 +66693,36 @@
    }
   },
   {
+   "name": "itf-w35-pune-2-2026-mundhe-vs-bhamidipaty-r1",
+   "state": "tba-locked",
+   "sha256": "6a1c8991f91c8a58a9dbd13ebeb54a43ceea86023fa8d6c7c29714e0a9424bf4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T17:10:13Z",
+    "match": "itf-w35-pune-2-2026-mundhe-vs-bhamidipaty",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rashmikaa Bhamidipaty in 2",
+    "most_likely_score": "",
+    "p": [
+     0.200368,
+     0.799632
+    ],
+    "players": [
+     "parthsarthi-arun-mundhe",
+     "shrivalli-rashmikaa-bhamidipaty"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-pune-2-2026-seidel-vs-yamazaki-r1",
    "state": "tba-locked",
    "sha256": "4dedfdb1bbb7e18e3f7c0312bb9c977f5f40ab98163e9eaf7ba604896d9796a0",
@@ -66689,6 +66749,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-31T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-reguer-vs-pawlikowska-r1",
+   "state": "tba-locked",
+   "sha256": "5e528b47b8c981552399b59177f63b70fad53001d211f0bf303ea3f09d0ce7fb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T17:10:13Z",
+    "match": "itf-w35-pune-2-2026-reguer-vs-pawlikowska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pawlikowska in 2",
+    "most_likely_score": "",
+    "p": [
+     0.21268,
+     0.78732
+    ],
+    "players": [
+     "alyssa-reguer",
+     "zuzanna-pawlikowska"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T05:00:00Z",
     "tour": "wta"
    }
   },
