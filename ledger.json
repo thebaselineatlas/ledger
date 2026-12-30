@@ -65374,9 +65374,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-nepliy-vs-sawant-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "adf92f2b108208db12c06b6f611c236e3a6a9f55576aa9b5434f0c1d9d8a870c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -65404,9 +65404,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-rachapudi-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "926c957bae28831fa56aeb6b7503422bd4cd10a30cae6080e7e2cb8b769681c7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
