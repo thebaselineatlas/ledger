@@ -65284,9 +65284,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-yamalapalli-vs-bartone-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "13c12df5552a49c9193d9ff4243a81dd00f496f75da37163e446813d710a7128",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -65314,9 +65314,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-rao-vs-patil-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8e637ce72398430b9d68c7831d97752c6ca6be3500643eb770c0f049046f3df7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
