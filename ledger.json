@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2209,
+ "count": 2210,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66269,6 +66269,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-hemery-vs-jamji-r1",
+   "state": "tba-locked",
+   "sha256": "11ace7e7ffcbda9cf71fde09f700ec8fbb1f1e5d11f95f400da7dc8d76c8ca4c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T01:10:45Z",
+    "match": "itf-m25-marrakech-2-2026-hemery-vs-jamji",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hemery in 2",
+    "most_likely_score": "",
+    "p": [
+     0.925051,
+     0.074949
+    ],
+    "players": [
+     "calvin-hemery",
+     "amine-jamji"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T13:00:00Z",
     "tour": "atp"
    }
   }
