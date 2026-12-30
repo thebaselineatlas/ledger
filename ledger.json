@@ -64624,9 +64624,9 @@
   },
   {
    "name": "itf-m25-bali-2026-dzhavakian-vs-takahata-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "49eada2fb917260e5969752e0b042d7d0542665d6f2974933d96ec79a038a488",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
