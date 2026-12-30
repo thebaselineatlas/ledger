@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2211,
+ "count": 2212,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -65794,9 +65794,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-zabolotnaia-vs-iancu-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dc5bbc91d5dfa350d1ced3ff9e66390a31bd5a2a4e5599af12dc0a85b9e20dbd",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -65974,9 +65974,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-el-aouni-vs-djuric-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8b44202503d2b570e91d46c463eb1567f08a96b8a076cd0062fcb1d4d5492e42",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66064,9 +66064,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-miletich-vs-aubriot-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "29216744a44603ea4f6ee9c64291847026a9351e25c7c38aad2232ab6fc1b16d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66329,6 +66329,36 @@
     "round": "r32",
     "season": 2026,
     "start_utc": "2026-12-30T12:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-munoz-fuster-vs-guarducci-r1",
+   "state": "tba-locked",
+   "sha256": "fc1ff83ec7f839bbd215156929fff2e1ed9925c825e0a318b59c2bbb620c2fc6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T12:40:13Z",
+    "match": "itf-m25-marrakech-2-2026-munoz-fuster-vs-guarducci",
+    "model": "v1.1-2026-12",
+    "most_likely": "Munoz Fuster in 2",
+    "most_likely_score": "",
+    "p": [
+     0.851425,
+     0.148575
+    ],
+    "players": [
+     "javier-munoz-fuster",
+     "federico-guarducci"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2026,
+    "start_utc": "2026-12-30T13:40:08Z",
     "tour": "atp"
    }
   }
