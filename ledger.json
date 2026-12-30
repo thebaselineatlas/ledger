@@ -65014,9 +65014,9 @@
   },
   {
    "name": "itf-m25-bali-2026-alam-vs-dougaz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "30edf81eeac512dec55f03b0bbff7e0eb7bc017fcd44bbbc5b6c4ab8f495540e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -65074,9 +65074,9 @@
   },
   {
    "name": "itf-m25-bali-2026-da-costa-vs-weber-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8c3e05c62ddfbc1ab8f99d2e1a4d03867ed78b4cad3031737810f49a31cc1ab9",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
