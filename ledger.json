@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2245,
+ "count": 2248,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66873,6 +66873,36 @@
    }
   },
   {
+   "name": "itf-m25-marrakech-2-2026-kivattsev-vs-cuenin-r1",
+   "state": "tba-locked",
+   "sha256": "1feaf478a72cf386bc50737d8c79a2ed76171f9d9e63a7706c7f4efd270f273b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T23:40:44Z",
+    "match": "itf-m25-marrakech-2-2026-kivattsev-vs-cuenin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cuenin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.15915,
+     0.84085
+    ],
+    "players": [
+     "kirill-kivattsev",
+     "sean-cuenin"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m15-monastir-46-2026-bosio-vs-robert-r1",
    "state": "tba-locked",
    "sha256": "be3bc427e6d2c6143529dcca4bfc167dcdb3d326f9e875d3dc02addc78fbda81",
@@ -67323,6 +67353,36 @@
    }
   },
   {
+   "name": "itf-m25-marrakech-2-2026-kopp-vs-khotchenkov-r1",
+   "state": "tba-locked",
+   "sha256": "09aec798eabeb0335f1d7f77a5d7fe8ab8b5d8eeaf141e4bc9dddcc3a3104d00",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T23:40:44Z",
+    "match": "itf-m25-marrakech-2-2026-kopp-vs-khotchenkov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kopp in 2",
+    "most_likely_score": "",
+    "p": [
+     0.959727,
+     0.040273
+    ],
+    "players": [
+     "sandro-kopp",
+     "egor-khotchenkov"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-marrakech-2-2026-bennani-vs-marti-pujolras-r1",
    "state": "tba-locked",
    "sha256": "c1606daa70bac17e865e685da62133f5cecc995c72920ed4203fbcb511858908",
@@ -67349,6 +67409,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-31T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-hemery-vs-kadiri-hassani-r1",
+   "state": "tba-locked",
+   "sha256": "f7bdec6223f05be174b9bdc794d9d9cd023fc4eb21cf84572860546a5644c14f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T23:40:44Z",
+    "match": "itf-m25-marrakech-2-2026-hemery-vs-kadiri-hassani",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hemery in 2",
+    "most_likely_score": "",
+    "p": [
+     0.938031,
+     0.061969
+    ],
+    "players": [
+     "calvin-hemery",
+     "youssef-kadiri-hassani"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T11:30:00Z",
     "tour": "atp"
    }
   }
