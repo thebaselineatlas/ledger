@@ -66334,9 +66334,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-ahouda-vs-dlimi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3d5f4e7a27814ec15df54998acdca4fb9373ed7cc8f1f5f524a935943312de54",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66694,9 +66694,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-munoz-fuster-vs-guarducci-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fc1ff83ec7f839bbd215156929fff2e1ed9925c825e0a318b59c2bbb620c2fc6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
