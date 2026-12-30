@@ -65044,10 +65044,10 @@
   },
   {
    "name": "itf-m25-bali-2026-barki-vs-trismuwantara-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "a96f30a3030bdfd71ade76a840c22a5e5c7aff69ad2e0007321eda10e7b1b1b9",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m25-bali",
     "format": "BO3",
