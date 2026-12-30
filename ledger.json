@@ -66214,9 +66214,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-baadi-vs-marti-pujolras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d71aaa4ec301af04e2bd6267efc1f0a76637787e5ed0960b83416743678bf814",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
