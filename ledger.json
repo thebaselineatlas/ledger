@@ -66184,9 +66184,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-nurlanuly-vs-cuenin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d2215633bb8916bf4b7aa9f0571189d988c082efed94036424f81fe0d69315a",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -66244,9 +66244,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-kadiri-hassani-vs-missoum-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "246afc49d24ca882d6c8583289e4ea71a236c459563d43ba36e8441a82636ecb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
