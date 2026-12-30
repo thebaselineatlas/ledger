@@ -65554,9 +65554,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-ciocca-vs-hamza-reguig-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "17e40e4555ec2caa9f5935316c2e5f744faf9b2883be8c4d83011ad787f29a86",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -65614,9 +65614,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-dorokhov-vs-collignon-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "901534c81d1a847d626d1f312085545fa989600aabe6b22cbda4f48c9d8a6eaa",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -65764,9 +65764,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-banks-vs-iankovskaia-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1d0b4361784758689827b39efb52eca91b900281fd8191e8af073bce69780be3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
