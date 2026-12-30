@@ -64654,9 +64654,9 @@
   },
   {
    "name": "itf-m25-bali-2026-kumasaka-vs-dhamne-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2aadcf48c7001f0ffcc98c5889ac451137918aecff8565de8fa3a97a79c8a1d6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -64744,9 +64744,9 @@
   },
   {
    "name": "itf-m25-bali-2026-taguchi-vs-bailly-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d3587c81400504709c65b67c6d051b5978b26cef6fd1996bbcf5466e83e353ae",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -65344,9 +65344,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-kuwata-vs-leong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3401c5c9de679b0b1a1672136c9b4be6477961105f858da2377627723d7603ad",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
