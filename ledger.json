@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2234,
+ "count": 2241,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66933,6 +66933,96 @@
    }
   },
   {
+   "name": "itf-m15-monastir-46-2026-knani-vs-sahtali-r1",
+   "state": "tba-locked",
+   "sha256": "905c434efc7072117cde116a4ef649f63f42f57ffb675c08e97c5326c77e7f7d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-m15-monastir-46-2026-knani-vs-sahtali",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sahtali in 2",
+    "most_likely_score": "",
+    "p": [
+     0.04692,
+     0.95308
+    ],
+    "players": [
+     "omar-knani",
+     "toufik-sahtali"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-rahmani-vs-qabazard-r1",
+   "state": "tba-locked",
+   "sha256": "44e5d95f952945afca975ddc942d93891f7f076d24d841109cb7d2c043f67d9b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-m15-monastir-46-2026-rahmani-vs-qabazard",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rahmani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.9401,
+     0.0599
+    ],
+    "players": [
+     "kasra-rahmani",
+     "essa-qabazard"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-serazhetdinov-vs-van-wyk-r1",
+   "state": "tba-locked",
+   "sha256": "c7abd94f4efb31dba2be0f9e16167fddf8da31e1393a5483c72f5add7bbe2501",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-m15-monastir-46-2026-serazhetdinov-vs-van-wyk",
+    "model": "v1.1-2026-12",
+    "most_likely": "van Wyk in 2",
+    "most_likely_score": "",
+    "p": [
+     0.169183,
+     0.830817
+    ],
+    "players": [
+     "ruslan-serazhetdinov",
+     "kris-van-wyk"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-38-2026-cirotte-vs-phanthala-r1",
    "state": "tba-locked",
    "sha256": "5de0412dba2af7fa3581522b9d8d474c87eb818f470dc22a822837936b509aa5",
@@ -67019,6 +67109,126 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-31T08:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-el-sayed-vs-wainwright-r1",
+   "state": "tba-locked",
+   "sha256": "6d1de71b1783b4ff0134d04882ecf85f02f1157b6bf7b5428b6c368861165ed7",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-w15-monastir-38-2026-el-sayed-vs-wainwright",
+    "model": "v1.1-2026-12",
+    "most_likely": "El Sayed in 2",
+    "most_likely_score": "",
+    "p": [
+     0.765189,
+     0.234811
+    ],
+    "players": [
+     "aya-el-sayed",
+     "mia-wainwright"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-kumru-vs-michalkova-r1",
+   "state": "tba-locked",
+   "sha256": "5cb75ac59c36ace53a76865529df17212773d34e89f124276253dbc294723bd4",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-w15-monastir-38-2026-kumru-vs-michalkova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kumru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.875178,
+     0.124822
+    ],
+    "players": [
+     "ada-kumru",
+     "barbora-michalkova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-mandelikova-vs-sholokhova-r1",
+   "state": "tba-locked",
+   "sha256": "22d91e51f1be63f0f91f973c28ebfab2b9566fd4caf9325a804e5d7cf4debb10",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-w15-monastir-38-2026-mandelikova-vs-sholokhova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sholokhova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.224885,
+     0.775115
+    ],
+    "players": [
+     "katerina-mandelikova",
+     "maria-sholokhova"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-ruoxi-vs-jialin-r1",
+   "state": "tba-locked",
+   "sha256": "df922a98ba984e5b9cb272968c401da9a32feda51dff566ff27188310fdf712b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-30T21:40:14Z",
+    "match": "itf-w15-monastir-38-2026-ruoxi-vs-jialin",
+    "model": "v1.1-2026-12",
+    "most_likely": "Jialin in 2",
+    "most_likely_score": "",
+    "p": [
+     0.476734,
+     0.523266
+    ],
+    "players": [
+     "ma-ruoxi",
+     "tian-jialin"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T09:30:00Z",
     "tour": "wta"
    }
   }
