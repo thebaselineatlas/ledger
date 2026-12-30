@@ -65584,10 +65584,10 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-makhlouf-vs-knani-r1",
-   "state": "tba-locked",
+   "state": "tba-voided",
    "sha256": "f1ec7d1d53dbff3599943d2087ecbada74705dfd92fe0564ff78195e1d1909cb",
    "grade": "not_due",
-   "void": "",
+   "void": "match_cancelled",
    "record": {
     "event": "itf-m15-monastir-46",
     "format": "BO3",
