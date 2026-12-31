@@ -66514,9 +66514,9 @@
   },
   {
    "name": "itf-m25-bali-2026-taguchi-vs-dhamne-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "81353a2e09edd954a377be573552fe277de54f0d4b81db422ad98a93da442761",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
