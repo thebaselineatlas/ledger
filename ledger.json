@@ -66484,9 +66484,9 @@
   },
   {
    "name": "itf-m25-bali-2026-strombachs-vs-mueller-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "781b3e8c6923a05d5e74f09895671a8ede4cebfc79e7c5dcf7cf317769ae1b57",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -66574,9 +66574,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-nepliy-vs-leong-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4a6d33e7e42c6e5afc65e9dd48d79ede327bedcf49ce292a643c80f91eaf33ce",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -66664,9 +66664,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-golovina-vs-naklo-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c7f50b3af78dfc7b2f745ca57b613dfc672875040bddf7e1a26c48da62d39dee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -66724,9 +66724,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-seidel-vs-yamazaki-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4dedfdb1bbb7e18e3f7c0312bb9c977f5f40ab98163e9eaf7ba604896d9796a0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
