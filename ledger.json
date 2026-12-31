@@ -66814,9 +66814,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-nijboer-vs-aubriot-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "39ee9b5fa1b83726b27496e2b967d82c16cf473c64805987229c3d9da6872985",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
