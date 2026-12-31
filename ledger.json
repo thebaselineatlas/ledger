@@ -66364,9 +66364,9 @@
   },
   {
    "name": "itf-m25-bali-2026-sasikumar-vs-weber-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf17d12bb5253cebdcae15dc79274a367d207a4d8873c3dfb6a047fe7af78eb2",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
