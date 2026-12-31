@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2255,
+ "count": 2257,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67623,6 +67623,36 @@
    }
   },
   {
+   "name": "itf-w35-pune-2-2026-nepliy-vs-yashina-r1",
+   "state": "tba-locked",
+   "sha256": "a565febecb01bb087be815526edef93fc421d1adf0d79c236a29e6605416091e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T17:10:49Z",
+    "match": "itf-w35-pune-2-2026-nepliy-vs-yashina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Nepliy in 2",
+    "most_likely_score": "",
+    "p": [
+     0.723774,
+     0.276226
+    ],
+    "players": [
+     "elina-nepliy",
+     "ekaterina-yashina-neu"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-rifqi-fitriadi-vs-echargui-r1",
    "state": "tba-locked",
    "sha256": "4e9b6fb135af7d868e654dd4af3bf4caa88b4c2d56fc3aa756293a37abd57061",
@@ -67650,6 +67680,36 @@
     "season": 2026,
     "start_utc": "2027-01-01T00:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-yamalapalli-vs-pawlikowska-r1",
+   "state": "tba-locked",
+   "sha256": "7d1a4e7e1ff683f2c1b100547361246f9dd30c452a0cc22ee2b64cb40e2e17dc",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T17:10:49Z",
+    "match": "itf-w35-pune-2-2026-yamalapalli-vs-pawlikowska",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamalapalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.594743,
+     0.405257
+    ],
+    "players": [
+     "sahaja-yamalapalli",
+     "zuzanna-pawlikowska"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T05:00:00Z",
+    "tour": "wta"
    }
   }
  ]
