@@ -66544,9 +66544,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-yashina-vs-zaytseva-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fa6eb4659fa59f2353dcf702b407641373fa50dd4975c810448c96a4d0982589",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
