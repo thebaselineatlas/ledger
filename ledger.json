@@ -66844,9 +66844,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-clarke-vs-djuric-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bef52543c965aac6c82ed004a43ce03b05a98017b236254b7c04d28c62092222",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -67054,9 +67054,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-knani-vs-sahtali-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "905c434efc7072117cde116a4ef649f63f42f57ffb675c08e97c5326c77e7f7d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -67084,9 +67084,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-rahmani-vs-qabazard-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "44e5d95f952945afca975ddc942d93891f7f076d24d841109cb7d2c043f67d9b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -67114,9 +67114,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-serazhetdinov-vs-van-wyk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c7abd94f4efb31dba2be0f9e16167fddf8da31e1393a5483c72f5add7bbe2501",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -67264,9 +67264,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-el-sayed-vs-wainwright-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6d1de71b1783b4ff0134d04882ecf85f02f1157b6bf7b5428b6c368861165ed7",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -67324,9 +67324,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-mandelikova-vs-sholokhova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "22d91e51f1be63f0f91f973c28ebfab2b9566fd4caf9325a804e5d7cf4debb10",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -67354,9 +67354,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-ruoxi-vs-jialin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "df922a98ba984e5b9cb272968c401da9a32feda51dff566ff27188310fdf712b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -67414,9 +67414,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-bennani-vs-marti-pujolras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "c1606daa70bac17e865e685da62133f5cecc995c72920ed4203fbcb511858908",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
