@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2254,
+ "count": 2255,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67500,6 +67500,36 @@
     "season": 2026,
     "start_utc": "2026-12-31T11:30:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "united-cup-2027-vekic-vs-putintseva-tie-r1",
+   "state": "tba-locked",
+   "sha256": "212e2774b90513841822b747c4e6d1fd531f6a8e1c1516462162f77af3c4033e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T15:10:17Z",
+    "match": "united-cup-2027-vekic-vs-putintseva-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Putintseva in 2",
+    "most_likely_score": "",
+    "p": [
+     0.360707,
+     0.639293
+    ],
+    "players": [
+     "donna-vekic",
+     "yulia-putintseva"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-01T03:10:00Z",
+    "tour": "wta"
    }
   },
   {
