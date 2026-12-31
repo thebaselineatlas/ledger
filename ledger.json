@@ -66424,9 +66424,9 @@
   },
   {
    "name": "itf-m25-bali-2026-chang-vs-dougaz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "218b46c4053b8ffe49e2855b2dd52277ca35da2d74aad2550476dd312b666aa8",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -66634,9 +66634,9 @@
   },
   {
    "name": "itf-m25-bali-2026-matsuda-vs-trismuwantara-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "319b5a8bd4a66da35454bff1015be2a66834ff3196e83e457b8a148315c5bdff",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
