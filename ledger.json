@@ -66754,9 +66754,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-reguer-vs-pawlikowska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5e528b47b8c981552399b59177f63b70fad53001d211f0bf303ea3f09d0ce7fb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
