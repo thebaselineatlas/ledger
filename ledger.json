@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2248,
+ "count": 2249,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66899,6 +66899,36 @@
     "round": "r16",
     "season": 2026,
     "start_utc": "2026-12-31T11:30:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-dlimi-vs-pereira-r1",
+   "state": "tba-locked",
+   "sha256": "fe77eb64fc5c6c98b8ad61c56a183043891eb1c93eebd2c94f9e3e8a2dbadb46",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T00:40:13Z",
+    "match": "itf-m25-marrakech-2-2026-dlimi-vs-pereira",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pereira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.40007,
+     0.59993
+    ],
+    "players": [
+     "yassine-dlimi",
+     "tiago-pereira"
+    ],
+    "revision": 1,
+    "round": "r16",
+    "season": 2026,
+    "start_utc": "2026-12-31T12:30:00Z",
     "tour": "atp"
    }
   },
