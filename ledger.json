@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2267,
+ "count": 2273,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67833,6 +67833,126 @@
    }
   },
   {
+   "name": "itf-m25-marrakech-2-2026-djuric-vs-kivattsev-r1",
+   "state": "tba-locked",
+   "sha256": "42a2fba11115795765e7fd9396b1d8ead288f1ee6792bddd8e0b5962ee5314fe",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T23:10:17Z",
+    "match": "itf-m25-marrakech-2-2026-djuric-vs-kivattsev",
+    "model": "v1.1-2026-12",
+    "most_likely": "Djuric in 2",
+    "most_likely_score": "",
+    "p": [
+     0.794001,
+     0.205999
+    ],
+    "players": [
+     "branko-djuric",
+     "kirill-kivattsev"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-kopp-vs-gakhov-r1",
+   "state": "tba-locked",
+   "sha256": "581b224eac63c997242a31f61c9bb4fdb95c1e0584b7dc9adbc0bf80e5b06337",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T23:10:17Z",
+    "match": "itf-m25-marrakech-2-2026-kopp-vs-gakhov",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kopp in 2",
+    "most_likely_score": "",
+    "p": [
+     0.509469,
+     0.490531
+    ],
+    "players": [
+     "sandro-kopp",
+     "ivan-gakhov"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-hemery-vs-marti-pujolras-r1",
+   "state": "tba-locked",
+   "sha256": "dd0feb18fc2b66586d5cb0806d030ea569c2c36d03810b841df1ce8aa4444a2c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T23:10:17Z",
+    "match": "itf-m25-marrakech-2-2026-hemery-vs-marti-pujolras",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hemery in 2",
+    "most_likely_score": "",
+    "p": [
+     0.627725,
+     0.372275
+    ],
+    "players": [
+     "calvin-hemery",
+     "alex-marti-pujolras"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-marrakech-2-2026-nijboer-vs-pereira-r1",
+   "state": "tba-locked",
+   "sha256": "5476388899d68b874110426dfba30e87b7b310b742aebce8e5ff89fa7fe519ee",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-marrakech-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T23:10:17Z",
+    "match": "itf-m25-marrakech-2-2026-nijboer-vs-pereira",
+    "model": "v1.1-2026-12",
+    "most_likely": "Pereira in 2",
+    "most_likely_score": "",
+    "p": [
+     0.476835,
+     0.523165
+    ],
+    "players": [
+     "ryan-nijboer",
+     "tiago-pereira"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w15-monastir-38-2026-cirotte-vs-ren-r1",
    "state": "tba-locked",
    "sha256": "3747a37654a36a3e84c7146b116993da6088be73ce48ec36b7319d786405d29d",
@@ -67923,6 +68043,36 @@
    }
   },
   {
+   "name": "itf-w15-monastir-38-2026-zabolotnaia-vs-banks-r1",
+   "state": "tba-locked",
+   "sha256": "16a38fd340724c8592a286da060ac55ffc609df5cbca78fb0c9768057b4d433f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T23:10:17Z",
+    "match": "itf-w15-monastir-38-2026-zabolotnaia-vs-banks",
+    "model": "v1.1-2026-12",
+    "most_likely": "Banks in 2",
+    "most_likely_score": "",
+    "p": [
+     0.068933,
+     0.931067
+    ],
+    "players": [
+     "eva-zabolotnaia",
+     "amarni-banks"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T11:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m15-monastir-46-2026-bosio-vs-ciocca-r1",
    "state": "tba-locked",
    "sha256": "4e1ae2ba60c6a8663b7bcc995a1145492dcb9d37f65060da6c77a26cb6674ebb",
@@ -68009,6 +68159,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-omarkhanov-vs-sahtali-r1",
+   "state": "tba-locked",
+   "sha256": "bb55de1b0bf7ca5bd37966a058530e5205c0fd0948b0f67482b9f858a461b366",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T23:10:17Z",
+    "match": "itf-m15-monastir-46-2026-omarkhanov-vs-sahtali",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sahtali in 2",
+    "most_likely_score": "",
+    "p": [
+     0.495376,
+     0.504624
+    ],
+    "players": [
+     "amir-omarkhanov",
+     "toufik-sahtali"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T11:00:00Z",
     "tour": "atp"
    }
   }
