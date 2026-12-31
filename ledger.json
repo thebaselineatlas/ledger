@@ -66394,9 +66394,9 @@
   },
   {
    "name": "itf-m25-bali-2026-visaya-vs-echargui-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "ec46f230e0efa342fd5bbd0f93c56f29d17057ebf4bed3c7f9a8e9ca6fbbca31",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -66694,9 +66694,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-mundhe-vs-bhamidipaty-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "6a1c8991f91c8a58a9dbd13ebeb54a43ceea86023fa8d6c7c29714e0a9424bf4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
