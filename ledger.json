@@ -67474,9 +67474,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-hemery-vs-kadiri-hassani-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f7bdec6223f05be174b9bdc794d9d9cd023fc4eb21cf84572860546a5644c14f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
