@@ -66994,9 +66994,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-omarkhanov-vs-dorokhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "e667fc00a00f2d8af36d504fafb54bb40726c7ff88e5da3cad544d499b0475e4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
@@ -67204,9 +67204,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-pikkaart-vs-banks-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "9c50d5371896fed487baaf4504fa55a0831c28eccc9d056fcbc477685502dda6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -67234,9 +67234,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-zoppas-vs-ren-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a7462b8fe9913454d1fe087314d60c0e3f859c18ad99b5677a2a86d7c0de4b78",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
