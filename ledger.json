@@ -67144,9 +67144,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-guarducci-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "476a130b831b17c1950620a880fc4241c5ff3c097f8c1276d21e487829be9fc3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -67294,9 +67294,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-kumru-vs-michalkova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5cb75ac59c36ace53a76865529df17212773d34e89f124276253dbc294723bd4",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
