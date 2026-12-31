@@ -633,6 +633,7 @@ da20cef96b8c6398a3cf14d048ed5892a843aedd306d084db63d0346e733cbb0  records/itf-m1
 6ddcb6df05046c83a941a493ba1416345fe9c97a542a9dbd876054a9bbb2a6cb  records/itf-m15-monastir-45-2026-van-wyk-vs-maurice-r1.json
 a2cbb85d78d227d37f01ef084e42b1bff2e1f62d879cb97a246298779e3f8cc5  records/itf-m15-monastir-45-2026-zick-vs-tepmahc-r1.json
 1b26911992cdb3c37521a74982ddd368bb55cbda262e9371d48ad30ba5ee0483  records/itf-m15-monastir-46-2026-abibsi-vs-derepasko-r1.json
+4e1ae2ba60c6a8663b7bcc995a1145492dcb9d37f65060da6c77a26cb6674ebb  records/itf-m15-monastir-46-2026-bosio-vs-ciocca-r1.json
 be3bc427e6d2c6143529dcca4bfc167dcdb3d326f9e875d3dc02addc78fbda81  records/itf-m15-monastir-46-2026-bosio-vs-robert-r1.json
 412c7b6448e5c3dce4f67cd9266b94b1979a139fbfe3a04db56530d6adf2448a  records/itf-m15-monastir-46-2026-bosio-vs-syed-r1.json
 17e40e4555ec2caa9f5935316c2e5f744faf9b2883be8c4d83011ad787f29a86  records/itf-m15-monastir-46-2026-ciocca-vs-hamza-reguig-r1.json
@@ -642,11 +643,13 @@ be3bc427e6d2c6143529dcca4bfc167dcdb3d326f9e875d3dc02addc78fbda81  records/itf-m1
 f1ec7d1d53dbff3599943d2087ecbada74705dfd92fe0564ff78195e1d1909cb  records/itf-m15-monastir-46-2026-makhlouf-vs-knani-r1.json
 b66773598cbec8bc3e17a87503b23eb01e77c3675dd5c48737697c9a01647a3f  records/itf-m15-monastir-46-2026-maurice-vs-robert-r1.json
 1e03daf28d568920c0e8f82dc14a308b3e750f54bd175c3a917abd37ffae9e5d  records/itf-m15-monastir-46-2026-naw-vs-grasso-r1.json
+8772e0ceb7e8cd115e14dd929ffdc4f95a7351fbfc09e8d3b6d03df086ecd7db  records/itf-m15-monastir-46-2026-naw-vs-zick-r1.json
 e667fc00a00f2d8af36d504fafb54bb40726c7ff88e5da3cad544d499b0475e4  records/itf-m15-monastir-46-2026-omarkhanov-vs-dorokhov-r1.json
 6e54ba422181620b654493b009c158af4744d9a53b2baeeedbc15289314d2ee9  records/itf-m15-monastir-46-2026-omarkhanov-vs-trifi-r1.json
 c4a6d00075c59da88d08cb5daa010b83c70fd0027d8d50ba82056ac391d0224a  records/itf-m15-monastir-46-2026-qabazard-vs-idrees-r1.json
 ff808e77936cc4e10ae89c2236aed3d3acfe2d9ebde7160220f6598d3b8e3ed0  records/itf-m15-monastir-46-2026-rahmani-vs-heinrich-r1.json
 44e5d95f952945afca975ddc942d93891f7f076d24d841109cb7d2c043f67d9b  records/itf-m15-monastir-46-2026-rahmani-vs-qabazard-r1.json
+88ca92665c2b1424797dbfd7b5b55cf820e47c81e6885faa41d0a45564f28bca  records/itf-m15-monastir-46-2026-rahmani-vs-van-wyk-r1.json
 c7abd94f4efb31dba2be0f9e16167fddf8da31e1393a5483c72f5add7bbe2501  records/itf-m15-monastir-46-2026-serazhetdinov-vs-van-wyk-r1.json
 57f99a01aeba82fc7dc96893b164221c28bf482a662be1eda79e467578ea04be  records/itf-m15-monastir-46-2026-zick-vs-derepasko-r1.json
 df6cd4baee4da406cd26cd0020c36284b11a899859b3ed9296ed740d5a637135  records/itf-m15-san-diego-ca-2-2026-braswell-vs-o-connell-r1.json
@@ -1498,14 +1501,17 @@ b93da32e49c675a3f6294d407ad112a0300368071f79218f9ce692071901418b  records/itf-w1
 2f9c76c251f05642701f2e7c18e57f9f4eb2986c1a775483c99f04f548bf0c07  records/itf-w15-monastir-38-2026-bhopal-vs-wainwright-r1.json
 4a26aa5c41d3bd13cbb5a520481314fbd729dc874974829a4026816c6a42116a  records/itf-w15-monastir-38-2026-cirotte-vs-levinsky-r1.json
 5de0412dba2af7fa3581522b9d8d474c87eb818f470dc22a822837936b509aa5  records/itf-w15-monastir-38-2026-cirotte-vs-phanthala-r1.json
+3747a37654a36a3e84c7146b116993da6088be73ce48ec36b7319d786405d29d  records/itf-w15-monastir-38-2026-cirotte-vs-ren-r1.json
 7e4531c306b5a39ed7b97cc1a3441cf44d7f38820f330acb29cbf187c2be2ab9  records/itf-w15-monastir-38-2026-cora-bruneton-vs-michalkova-r1.json
 c56f628c98c281c7bf04f0ceb2ec79ee3578eb1b38a618442f7f98f8819559f8  records/itf-w15-monastir-38-2026-dogan-vs-sholokhova-r1.json
 97e20702be528eebcabdd0f0957ad32c61cb824762210945d619f4d8394547f3  records/itf-w15-monastir-38-2026-el-sayed-vs-pawelska-r1.json
+33637541e00f677d8187e377a31eca9e5f06598ec92eda0a1db54d9c51b8efcf  records/itf-w15-monastir-38-2026-el-sayed-vs-sholokhova-r1.json
 6d1de71b1783b4ff0134d04882ecf85f02f1157b6bf7b5428b6c368861165ed7  records/itf-w15-monastir-38-2026-el-sayed-vs-wainwright-r1.json
 6831c23582345f13a073968f6463d0afa3d6d9d2a33faee55a9067b6c0ac7e06  records/itf-w15-monastir-38-2026-hansen-vs-zoppas-r1.json
 846d8007cb6ca04e6d9154445bd4e5ab1be998d51b5ca3a2187fb2e3439120b6  records/itf-w15-monastir-38-2026-houas-vs-mandelikova-r1.json
 948122ae925438de6bfd4182bbd1f40ed08d1e74086deac75055a1c2273fca26  records/itf-w15-monastir-38-2026-kumru-vs-brunet-brady-r1.json
 5cb75ac59c36ace53a76865529df17212773d34e89f124276253dbc294723bd4  records/itf-w15-monastir-38-2026-kumru-vs-michalkova-r1.json
+fca9f116735c8f8525e71cec60cd48cceca9aa7833ce9177d2f86c4a59ed5d3d  records/itf-w15-monastir-38-2026-kumru-vs-ruoxi-r1.json
 22d91e51f1be63f0f91f973c28ebfab2b9566fd4caf9325a804e5d7cf4debb10  records/itf-w15-monastir-38-2026-mandelikova-vs-sholokhova-r1.json
 cd12da5d7413558ec9c5df83e416b7eef9dd7b9253337f5029209ebbe69a3da4  records/itf-w15-monastir-38-2026-moneva-vs-phanthala-r1.json
 9c50d5371896fed487baaf4504fa55a0831c28eccc9d056fcbc477685502dda6  records/itf-w15-monastir-38-2026-pikkaart-vs-banks-r1.json
@@ -2228,6 +2234,7 @@ b187d9569e74c9df7c0ba3aae9105820cb748d569d18a7327087b1f4f2f39d8f  records/trnava
 2ef5e10490d40d87a9858ea56c91ca4d166e635951906535c6e7874908f37074  records/trnava-challenger-2026-young-vs-maxted-f-r1.json
 5bc9296b35b1229e251d6edbcd19dabd9cedd5eb94d03ced5222bfa4cd51d5ad  records/trnava-challenger-2026-young-vs-siniakov-qf-r1.json
 f2db4befdbad5a99daa95dc8c51fd2891b899ed10eb1c470952c867e9ad57c2f  records/united-cup-2027-chwalinska-vs-bencic-tie-r1.json
+1c2cfd54b329cb7f2970828319bce8d74e0e7d81a1c522e5c4272732910991e0  records/united-cup-2027-hurkacz-vs-kym-tie-r1.json
 31a6e33dcc5776c6b4d34b6272fee9b4c78e8d36776923536ea293c6c87d72df  records/united-cup-2027-prizmic-vs-shevchenko-tie-r1.json
 212e2774b90513841822b747c4e6d1fd531f6a8e1c1516462162f77af3c4033e  records/united-cup-2027-vekic-vs-putintseva-tie-r1.json
 d981e9fcff1d4e19e324bb530b3a3ccd6e2abde276a1673138d985775fe72a07  records/wta-finals-2026-andreeva-vs-muchova-rr-r1.json

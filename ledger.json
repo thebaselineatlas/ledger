@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2260,
+ "count": 2267,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63813,6 +63813,36 @@
    }
   },
   {
+   "name": "united-cup-2027-hurkacz-vs-kym-tie-r1",
+   "state": "tba-locked",
+   "sha256": "1c2cfd54b329cb7f2970828319bce8d74e0e7d81a1c522e5c4272732910991e0",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "united-cup-2027-hurkacz-vs-kym-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Hurkacz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.700697,
+     0.299303
+    ],
+    "players": [
+     "hubert-hurkacz",
+     "jerome-kym"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-01T10:10:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-pune-2026-seidel-vs-milovanova-r1",
    "state": "tba-graded",
    "sha256": "d95d56285d5efd9b1fb94f8e6e43c3b4631fd67a466d6b752489f381a02d208e",
@@ -67800,6 +67830,186 @@
     "season": 2026,
     "start_utc": "2027-01-01T06:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-cirotte-vs-ren-r1",
+   "state": "tba-locked",
+   "sha256": "3747a37654a36a3e84c7146b116993da6088be73ce48ec36b7319d786405d29d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "itf-w15-monastir-38-2026-cirotte-vs-ren",
+    "model": "v1.1-2026-12",
+    "most_likely": "Cirotte in 2",
+    "most_likely_score": "",
+    "p": [
+     0.819042,
+     0.180958
+    ],
+    "players": [
+     "astrid-cirotte",
+     "ke-ren"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-el-sayed-vs-sholokhova-r1",
+   "state": "tba-locked",
+   "sha256": "33637541e00f677d8187e377a31eca9e5f06598ec92eda0a1db54d9c51b8efcf",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "itf-w15-monastir-38-2026-el-sayed-vs-sholokhova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sholokhova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.246907,
+     0.753093
+    ],
+    "players": [
+     "aya-el-sayed",
+     "maria-sholokhova"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-kumru-vs-ruoxi-r1",
+   "state": "tba-locked",
+   "sha256": "fca9f116735c8f8525e71cec60cd48cceca9aa7833ce9177d2f86c4a59ed5d3d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "itf-w15-monastir-38-2026-kumru-vs-ruoxi",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kumru in 2",
+    "most_likely_score": "",
+    "p": [
+     0.635023,
+     0.364977
+    ],
+    "players": [
+     "ada-kumru",
+     "ma-ruoxi"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-bosio-vs-ciocca-r1",
+   "state": "tba-locked",
+   "sha256": "4e1ae2ba60c6a8663b7bcc995a1145492dcb9d37f65060da6c77a26cb6674ebb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "itf-m15-monastir-46-2026-bosio-vs-ciocca",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bosio in 2",
+    "most_likely_score": "",
+    "p": [
+     0.79177,
+     0.20823
+    ],
+    "players": [
+     "gabriele-bosio",
+     "giovanni-ciocca"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-naw-vs-zick-r1",
+   "state": "tba-locked",
+   "sha256": "8772e0ceb7e8cd115e14dd929ffdc4f95a7351fbfc09e8d3b6d03df086ecd7db",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "itf-m15-monastir-46-2026-naw-vs-zick",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.62382,
+     0.37618
+    ],
+    "players": [
+     "hazem-naw",
+     "sydney-zick"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-rahmani-vs-van-wyk-r1",
+   "state": "tba-locked",
+   "sha256": "88ca92665c2b1424797dbfd7b5b55cf820e47c81e6885faa41d0a45564f28bca",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T22:10:46Z",
+    "match": "itf-m15-monastir-46-2026-rahmani-vs-van-wyk",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rahmani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.733531,
+     0.266469
+    ],
+    "players": [
+     "kasra-rahmani",
+     "kris-van-wyk"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T10:00:00Z",
+    "tour": "atp"
    }
   }
  ]
