@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2253,
+ "count": 2254,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -63783,6 +63783,36 @@
    }
   },
   {
+   "name": "united-cup-2027-prizmic-vs-shevchenko-tie-r1",
+   "state": "tba-locked",
+   "sha256": "31a6e33dcc5776c6b4d34b6272fee9b4c78e8d36776923536ea293c6c87d72df",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T14:10:19Z",
+    "match": "united-cup-2027-prizmic-vs-shevchenko-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Prizmic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.569638,
+     0.430362
+    ],
+    "players": [
+     "dino-prizmic",
+     "alexander-shevchenko"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-01T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-pune-2026-seidel-vs-milovanova-r1",
    "state": "tba-graded",
    "sha256": "d95d56285d5efd9b1fb94f8e6e43c3b4631fd67a466d6b752489f381a02d208e",
@@ -66874,9 +66904,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-kivattsev-vs-cuenin-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1feaf478a72cf386bc50737d8c79a2ed76171f9d9e63a7706c7f4efd270f273b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -67384,9 +67414,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-kopp-vs-khotchenkov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "09aec798eabeb0335f1d7f77a5d7fe8ab8b5d8eeaf141e4bc9dddcc3a3104d00",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
