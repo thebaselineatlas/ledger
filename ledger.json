@@ -66934,9 +66934,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-dlimi-vs-pereira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fe77eb64fc5c6c98b8ad61c56a183043891eb1c93eebd2c94f9e3e8a2dbadb46",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
