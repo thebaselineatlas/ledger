@@ -66604,9 +66604,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-rao-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d755a4df4ebaa6d49db4d526f7a4fc33d002e4873cc922d09837826c83ba1e2f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
