@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2257,
+ "count": 2259,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67683,6 +67683,36 @@
    }
   },
   {
+   "name": "itf-w35-pune-2-2026-seidel-vs-bhamidipaty-r1",
+   "state": "tba-locked",
+   "sha256": "271224f336b7f844b816138f8d46b0f40707b2e863c6d0953611b07d83aac298",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-seidel-vs-bhamidipaty",
+    "model": "v1.1-2026-12",
+    "most_likely": "Seidel in 2",
+    "most_likely_score": "",
+    "p": [
+     0.734828,
+     0.265172
+    ],
+    "players": [
+     "ella-seidel",
+     "shrivalli-rashmikaa-bhamidipaty"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T06:30:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-w35-pune-2-2026-yamalapalli-vs-pawlikowska-r1",
    "state": "tba-locked",
    "sha256": "7d1a4e7e1ff683f2c1b100547361246f9dd30c452a0cc22ee2b64cb40e2e17dc",
@@ -67709,6 +67739,36 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2027-01-01T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-golovina-vs-milovanova-r1",
+   "state": "tba-locked",
+   "sha256": "93f498dabfe094d1d2d6e728306461f4017e21a28849b0da03da7db9b811598c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2026-12-31T18:40:14Z",
+    "match": "itf-w35-pune-2-2026-golovina-vs-milovanova",
+    "model": "v1.1-2026-12",
+    "most_likely": "Milovanova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.482409,
+     0.517591
+    ],
+    "players": [
+     "maria-golovina",
+     "victoria-milovanova"
+    ],
+    "revision": 1,
+    "round": "qf",
+    "season": 2026,
+    "start_utc": "2027-01-01T06:30:00Z",
     "tour": "wta"
    }
   }
