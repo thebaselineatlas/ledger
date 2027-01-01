@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2275,
+ "count": 2278,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67893,6 +67893,36 @@
    }
   },
   {
+   "name": "united-cup-2027-cocciaretto-vs-tauson-tie-r1",
+   "state": "tba-locked",
+   "sha256": "bb2f1c616fddc7a5625a7c6a2a38689a6323fc6150c5a66006d9536b69797729",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T14:10:18Z",
+    "match": "united-cup-2027-cocciaretto-vs-tauson-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Tauson in 2",
+    "most_likely_score": "",
+    "p": [
+     0.482796,
+     0.517204
+    ],
+    "players": [
+     "elisabetta-cocciaretto",
+     "clara-tauson"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T02:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-marrakech-2-2026-djuric-vs-kivattsev-r1",
    "state": "tba-locked",
    "sha256": "42a2fba11115795765e7fd9396b1d8ead288f1ee6792bddd8e0b5962ee5314fe",
@@ -68249,6 +68279,66 @@
     "round": "qf",
     "season": 2026,
     "start_utc": "2027-01-01T11:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-dhamne-vs-strombachs-r1",
+   "state": "tba-locked",
+   "sha256": "0466046eb38d1ef439a7c351447da59a920e9cfb7217b213f9205704cf7fe508",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T14:10:18Z",
+    "match": "itf-m25-bali-2026-dhamne-vs-strombachs",
+    "model": "v1.1-2026-12",
+    "most_likely": "Strombachs in 2",
+    "most_likely_score": "",
+    "p": [
+     0.357941,
+     0.642059
+    ],
+    "players": [
+     "manas-dhamne",
+     "robert-strombachs"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-dougaz-vs-echargui-r1",
+   "state": "tba-locked",
+   "sha256": "cf98baef856b91153bec82cb60ed73a8a265c38715d09988cd4b027acdc9430d",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T14:10:18Z",
+    "match": "itf-m25-bali-2026-dougaz-vs-echargui",
+    "model": "v1.1-2026-12",
+    "most_likely": "Dougaz in 2",
+    "most_likely_score": "",
+    "p": [
+     0.519421,
+     0.480579
+    ],
+    "players": [
+     "aziz-dougaz",
+     "moez-echargui"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T02:00:00Z",
     "tour": "atp"
    }
   }
