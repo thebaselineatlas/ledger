@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2282,
+ "count": 2283,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64259,6 +64259,36 @@
     "round": "tie",
     "season": 2027,
     "start_utc": "2027-01-02T03:10:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "united-cup-2027-lehecka-vs-tsitsipas-tie-r1",
+   "state": "tba-locked",
+   "sha256": "0d14f8b32826d0ecde9e677e17c48a70e8298f1b8c82b1de1f86913066671231",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T19:40:17Z",
+    "match": "united-cup-2027-lehecka-vs-tsitsipas-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Lehecka in 2",
+    "most_likely_score": "",
+    "p": [
+     0.618864,
+     0.381136
+    ],
+    "players": [
+     "jiri-lehecka",
+     "stefanos-tsitsipas"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T07:40:00Z",
     "tour": "atp"
    }
   },
