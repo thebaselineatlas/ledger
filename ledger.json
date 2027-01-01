@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2280,
+ "count": 2281,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68399,6 +68399,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2027-01-02T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-bhamidipaty-vs-golovina-r1",
+   "state": "tba-locked",
+   "sha256": "f2d083e44e912fa8596023e90546798c41117ddcef3d9765b8c25068fd864665",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T18:10:51Z",
+    "match": "itf-w35-pune-2-2026-bhamidipaty-vs-golovina",
+    "model": "v1.1-2026-12",
+    "most_likely": "Golovina in 2",
+    "most_likely_score": "",
+    "p": [
+     0.378408,
+     0.621592
+    ],
+    "players": [
+     "shrivalli-rashmikaa-bhamidipaty",
+     "maria-golovina"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T06:00:00Z",
     "tour": "wta"
    }
   }
