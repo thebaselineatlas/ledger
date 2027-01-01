@@ -67744,9 +67744,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-seidel-vs-bhamidipaty-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "271224f336b7f844b816138f8d46b0f40707b2e863c6d0953611b07d83aac298",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
@@ -67804,9 +67804,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-golovina-vs-milovanova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "93f498dabfe094d1d2d6e728306461f4017e21a28849b0da03da7db9b811598c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
