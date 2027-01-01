@@ -63814,9 +63814,9 @@
   },
   {
    "name": "united-cup-2027-hurkacz-vs-kym-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1c2cfd54b329cb7f2970828319bce8d74e0e7d81a1c522e5c4272732910991e0",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
