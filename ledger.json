@@ -68284,9 +68284,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-omarkhanov-vs-sahtali-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bb55de1b0bf7ca5bd37966a058530e5205c0fd0948b0f67482b9f858a461b366",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
