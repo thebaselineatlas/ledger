@@ -67924,9 +67924,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-kopp-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "581b224eac63c997242a31f61c9bb4fdb95c1e0584b7dc9adbc0bf80e5b06337",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -67984,9 +67984,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-nijboer-vs-pereira-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5476388899d68b874110426dfba30e87b7b310b742aebce8e5ff89fa7fe519ee",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -68044,9 +68044,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-el-sayed-vs-sholokhova-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "33637541e00f677d8187e377a31eca9e5f06598ec92eda0a1db54d9c51b8efcf",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
