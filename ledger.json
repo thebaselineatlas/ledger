@@ -67624,9 +67624,9 @@
   },
   {
    "name": "itf-m25-bali-2026-ryan-ziegann-vs-dougaz-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "33b79a39e7899ce6e90d4d083aabb3f1295b73484e93f2b33b6c7406790145eb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -67714,9 +67714,9 @@
   },
   {
    "name": "itf-m25-bali-2026-rifqi-fitriadi-vs-echargui-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4e9b6fb135af7d868e654dd4af3bf4caa88b4c2d56fc3aa756293a37abd57061",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
