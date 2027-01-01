@@ -63784,9 +63784,9 @@
   },
   {
    "name": "united-cup-2027-prizmic-vs-shevchenko-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "31a6e33dcc5776c6b4d34b6272fee9b4c78e8d36776923536ea293c6c87d72df",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
