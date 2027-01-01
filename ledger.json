@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2273,
+ "count": 2274,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -67564,9 +67564,9 @@
   },
   {
    "name": "united-cup-2027-chwalinska-vs-bencic-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f2db4befdbad5a99daa95dc8c51fd2891b899ed10eb1c470952c867e9ad57c2f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
@@ -67589,6 +67589,36 @@
     "round": "tie",
     "season": 2027,
     "start_utc": "2027-01-01T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "united-cup-2027-parry-vs-raducanu-tie-r1",
+   "state": "tba-locked",
+   "sha256": "da301259ab701f5ee46ea03fdb99d762b444b622c756468cb5aa8d97f9bc32f6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T11:40:19Z",
+    "match": "united-cup-2027-parry-vs-raducanu-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Raducanu in 2",
+    "most_likely_score": "",
+    "p": [
+     0.451657,
+     0.548343
+    ],
+    "players": [
+     "diane-parry",
+     "emma-raducanu"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-01T23:30:00Z",
     "tour": "wta"
    }
   },
