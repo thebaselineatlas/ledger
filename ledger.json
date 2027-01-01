@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2278,
+ "count": 2279,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64233,6 +64233,36 @@
    }
   },
   {
+   "name": "united-cup-2027-cobolli-vs-rune-tie-r1",
+   "state": "tba-locked",
+   "sha256": "d38b6912bea37d6d3a193d2b98a3f9d8a278c1901bb13012d0b71b6995471049",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T15:10:20Z",
+    "match": "united-cup-2027-cobolli-vs-rune-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rune in 2",
+    "most_likely_score": "",
+    "p": [
+     0.422177,
+     0.577823
+    ],
+    "players": [
+     "flavio-cobolli",
+     "holger-rune"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T03:10:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-pune-2026-milovanova-vs-yamalapalli-r1",
    "state": "tba-graded",
    "sha256": "e5649c6d5e84196850fccdd5902ef42b54442a656c968442654b6ae3276e3ce1",
@@ -67924,9 +67954,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-djuric-vs-kivattsev-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "42a2fba11115795765e7fd9396b1d8ead288f1ee6792bddd8e0b5962ee5314fe",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -68134,9 +68164,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-zabolotnaia-vs-banks-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "16a38fd340724c8592a286da060ac55ffc609df5cbca78fb0c9768057b4d433f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
