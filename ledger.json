@@ -67594,9 +67594,9 @@
   },
   {
    "name": "itf-m25-bali-2026-matsuda-vs-dhamne-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f1c43b909d630c744b46147260bf37eb351d6a189a4197e95b37c4339d7c5ce6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
@@ -67654,9 +67654,9 @@
   },
   {
    "name": "itf-m25-bali-2026-strombachs-vs-sasikumar-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "5576898e1ebb2658128bd5d538e04ec915168fadaadfc61b2c48a04a78fb9ceb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
