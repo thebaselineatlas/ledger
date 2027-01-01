@@ -67954,9 +67954,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-hemery-vs-marti-pujolras-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "dd0feb18fc2b66586d5cb0806d030ea569c2c36d03810b841df1ce8aa4444a2c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -68194,9 +68194,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-rahmani-vs-van-wyk-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "88ca92665c2b1424797dbfd7b5b55cf820e47c81e6885faa41d0a45564f28bca",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
