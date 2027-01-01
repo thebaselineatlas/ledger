@@ -67774,9 +67774,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-yamalapalli-vs-pawlikowska-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "7d1a4e7e1ff683f2c1b100547361246f9dd30c452a0cc22ee2b64cb40e2e17dc",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
