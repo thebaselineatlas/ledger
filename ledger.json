@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2281,
+ "count": 2282,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68399,6 +68399,36 @@
     "round": "sf",
     "season": 2026,
     "start_utc": "2027-01-02T05:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "united-cup-2027-samson-vs-sakkari-tie-r1",
+   "state": "tba-locked",
+   "sha256": "b626ce72504e3eb1e0ce09a933dae3d4504117ae0555a00848f018185d901e4c",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T18:40:18Z",
+    "match": "united-cup-2027-samson-vs-sakkari-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sakkari in 2",
+    "most_likely_score": "",
+    "p": [
+     0.161518,
+     0.838482
+    ],
+    "players": [
+     "laura-samson",
+     "maria-sakkari"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T06:30:00Z",
     "tour": "wta"
    }
   },
