@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2283,
+ "count": 2288,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68073,6 +68073,36 @@
    }
   },
   {
+   "name": "united-cup-2027-gauff-vs-putintseva-tie-r1",
+   "state": "tba-locked",
+   "sha256": "f2fe925bbc6e3231186e65f794453e5c0e32351ea293d9ed11b2be49107ef8a3",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T21:10:20Z",
+    "match": "united-cup-2027-gauff-vs-putintseva-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Gauff in 2",
+    "most_likely_score": "",
+    "p": [
+     0.845722,
+     0.154278
+    ],
+    "players": [
+     "coco-gauff",
+     "yulia-putintseva"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-marrakech-2-2026-nijboer-vs-pereira-r1",
    "state": "tba-graded",
    "sha256": "5476388899d68b874110426dfba30e87b7b310b742aebce8e5ff89fa7fe519ee",
@@ -68490,6 +68520,126 @@
     "season": 2026,
     "start_utc": "2027-01-02T06:00:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-rahmani-vs-bosio-r1",
+   "state": "tba-locked",
+   "sha256": "2bf948fb43f0d70a5be3c9d38d370f771089d124db285b4c78d5328753a5ab22",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T21:10:20Z",
+    "match": "itf-m15-monastir-46-2026-rahmani-vs-bosio",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rahmani in 2",
+    "most_likely_score": "",
+    "p": [
+     0.743325,
+     0.256675
+    ],
+    "players": [
+     "kasra-rahmani",
+     "gabriele-bosio"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T09:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-cirotte-vs-banks-r1",
+   "state": "tba-locked",
+   "sha256": "09c9d71231e6beebd64e1973a60116ad15772fbe0d6298da57ed1ab628246627",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T21:10:20Z",
+    "match": "itf-w15-monastir-38-2026-cirotte-vs-banks",
+    "model": "v1.1-2026-12",
+    "most_likely": "Banks in 2",
+    "most_likely_score": "",
+    "p": [
+     0.377542,
+     0.622458
+    ],
+    "players": [
+     "astrid-cirotte",
+     "amarni-banks"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-w15-monastir-38-2026-sholokhova-vs-kumru-r1",
+   "state": "tba-locked",
+   "sha256": "1a3bf3e508b77a2dcb24eb9b280ab775b3d45f4a3f8a4e79487522ec01fecb0f",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w15-monastir-38",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T21:10:20Z",
+    "match": "itf-w15-monastir-38-2026-sholokhova-vs-kumru",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sholokhova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.548249,
+     0.451751
+    ],
+    "players": [
+     "maria-sholokhova",
+     "ada-kumru"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T09:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "itf-m15-monastir-46-2026-naw-vs-sahtali-r1",
+   "state": "tba-locked",
+   "sha256": "a7919cd827c7abd8743dec3e7937b1fe5bdb0c9a9e96fffaa52f90feadef38da",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m15-monastir-46",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T21:10:20Z",
+    "match": "itf-m15-monastir-46-2026-naw-vs-sahtali",
+    "model": "v1.1-2026-12",
+    "most_likely": "Naw in 2",
+    "most_likely_score": "",
+    "p": [
+     0.573817,
+     0.426183
+    ],
+    "players": [
+     "hazem-naw",
+     "toufik-sahtali"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T09:00:00Z",
+    "tour": "atp"
    }
   }
  ]

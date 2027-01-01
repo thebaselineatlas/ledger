@@ -643,11 +643,13 @@ be3bc427e6d2c6143529dcca4bfc167dcdb3d326f9e875d3dc02addc78fbda81  records/itf-m1
 f1ec7d1d53dbff3599943d2087ecbada74705dfd92fe0564ff78195e1d1909cb  records/itf-m15-monastir-46-2026-makhlouf-vs-knani-r1.json
 b66773598cbec8bc3e17a87503b23eb01e77c3675dd5c48737697c9a01647a3f  records/itf-m15-monastir-46-2026-maurice-vs-robert-r1.json
 1e03daf28d568920c0e8f82dc14a308b3e750f54bd175c3a917abd37ffae9e5d  records/itf-m15-monastir-46-2026-naw-vs-grasso-r1.json
+a7919cd827c7abd8743dec3e7937b1fe5bdb0c9a9e96fffaa52f90feadef38da  records/itf-m15-monastir-46-2026-naw-vs-sahtali-r1.json
 8772e0ceb7e8cd115e14dd929ffdc4f95a7351fbfc09e8d3b6d03df086ecd7db  records/itf-m15-monastir-46-2026-naw-vs-zick-r1.json
 e667fc00a00f2d8af36d504fafb54bb40726c7ff88e5da3cad544d499b0475e4  records/itf-m15-monastir-46-2026-omarkhanov-vs-dorokhov-r1.json
 bb55de1b0bf7ca5bd37966a058530e5205c0fd0948b0f67482b9f858a461b366  records/itf-m15-monastir-46-2026-omarkhanov-vs-sahtali-r1.json
 6e54ba422181620b654493b009c158af4744d9a53b2baeeedbc15289314d2ee9  records/itf-m15-monastir-46-2026-omarkhanov-vs-trifi-r1.json
 c4a6d00075c59da88d08cb5daa010b83c70fd0027d8d50ba82056ac391d0224a  records/itf-m15-monastir-46-2026-qabazard-vs-idrees-r1.json
+2bf948fb43f0d70a5be3c9d38d370f771089d124db285b4c78d5328753a5ab22  records/itf-m15-monastir-46-2026-rahmani-vs-bosio-r1.json
 ff808e77936cc4e10ae89c2236aed3d3acfe2d9ebde7160220f6598d3b8e3ed0  records/itf-m15-monastir-46-2026-rahmani-vs-heinrich-r1.json
 44e5d95f952945afca975ddc942d93891f7f076d24d841109cb7d2c043f67d9b  records/itf-m15-monastir-46-2026-rahmani-vs-qabazard-r1.json
 88ca92665c2b1424797dbfd7b5b55cf820e47c81e6885faa41d0a45564f28bca  records/itf-m15-monastir-46-2026-rahmani-vs-van-wyk-r1.json
@@ -1506,6 +1508,7 @@ b93da32e49c675a3f6294d407ad112a0300368071f79218f9ce692071901418b  records/itf-w1
 1d0b4361784758689827b39efb52eca91b900281fd8191e8af073bce69780be3  records/itf-w15-monastir-38-2026-banks-vs-iankovskaia-r1.json
 49e9a7928a7fcab6344ee99905102b7c2b9a4b29b2248581f000ad12139a52b5  records/itf-w15-monastir-38-2026-ben-ezzedine-vs-jialin-r1.json
 2f9c76c251f05642701f2e7c18e57f9f4eb2986c1a775483c99f04f548bf0c07  records/itf-w15-monastir-38-2026-bhopal-vs-wainwright-r1.json
+09c9d71231e6beebd64e1973a60116ad15772fbe0d6298da57ed1ab628246627  records/itf-w15-monastir-38-2026-cirotte-vs-banks-r1.json
 4a26aa5c41d3bd13cbb5a520481314fbd729dc874974829a4026816c6a42116a  records/itf-w15-monastir-38-2026-cirotte-vs-levinsky-r1.json
 5de0412dba2af7fa3581522b9d8d474c87eb818f470dc22a822837936b509aa5  records/itf-w15-monastir-38-2026-cirotte-vs-phanthala-r1.json
 3747a37654a36a3e84c7146b116993da6088be73ce48ec36b7319d786405d29d  records/itf-w15-monastir-38-2026-cirotte-vs-ren-r1.json
@@ -1524,6 +1527,7 @@ cd12da5d7413558ec9c5df83e416b7eef9dd7b9253337f5029209ebbe69a3da4  records/itf-w1
 9c50d5371896fed487baaf4504fa55a0831c28eccc9d056fcbc477685502dda6  records/itf-w15-monastir-38-2026-pikkaart-vs-banks-r1.json
 c986b5c2a2252b0e7dd85e610be85c0af98b6b44725f83244c6cc273f839cac0  records/itf-w15-monastir-38-2026-ren-vs-jovanovic-r1.json
 df922a98ba984e5b9cb272968c401da9a32feda51dff566ff27188310fdf712b  records/itf-w15-monastir-38-2026-ruoxi-vs-jialin-r1.json
+1a3bf3e508b77a2dcb24eb9b280ab775b3d45f4a3f8a4e79487522ec01fecb0f  records/itf-w15-monastir-38-2026-sholokhova-vs-kumru-r1.json
 807c2de16cf7004ba7adf02b3679e6f8bc5b50a5f3000be41df07098699d1c89  records/itf-w15-monastir-38-2026-skopintseva-vs-ruoxi-r1.json
 16a38fd340724c8592a286da060ac55ffc609df5cbca78fb0c9768057b4d433f  records/itf-w15-monastir-38-2026-zabolotnaia-vs-banks-r1.json
 dc5bbc91d5dfa350d1ced3ff9e66390a31bd5a2a4e5599af12dc0a85b9e20dbd  records/itf-w15-monastir-38-2026-zabolotnaia-vs-iancu-r1.json
@@ -2247,6 +2251,7 @@ f2db4befdbad5a99daa95dc8c51fd2891b899ed10eb1c470952c867e9ad57c2f  records/united
 d38b6912bea37d6d3a193d2b98a3f9d8a278c1901bb13012d0b71b6995471049  records/united-cup-2027-cobolli-vs-rune-tie-r1.json
 bb2f1c616fddc7a5625a7c6a2a38689a6323fc6150c5a66006d9536b69797729  records/united-cup-2027-cocciaretto-vs-tauson-tie-r1.json
 9361f178fde7e167a87c1d33cfbc02762b3c42b0576971351d09bd4d7b88603e  records/united-cup-2027-fils-vs-fery-tie-r1.json
+f2fe925bbc6e3231186e65f794453e5c0e32351ea293d9ed11b2be49107ef8a3  records/united-cup-2027-gauff-vs-putintseva-tie-r1.json
 1c2cfd54b329cb7f2970828319bce8d74e0e7d81a1c522e5c4272732910991e0  records/united-cup-2027-hurkacz-vs-kym-tie-r1.json
 0d14f8b32826d0ecde9e677e17c48a70e8298f1b8c82b1de1f86913066671231  records/united-cup-2027-lehecka-vs-tsitsipas-tie-r1.json
 da301259ab701f5ee46ea03fdb99d762b444b622c756468cb5aa8d97f9bc32f6  records/united-cup-2027-parry-vs-raducanu-tie-r1.json
