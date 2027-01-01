@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2274,
+ "count": 2275,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64203,6 +64203,36 @@
    }
   },
   {
+   "name": "united-cup-2027-fils-vs-fery-tie-r1",
+   "state": "tba-locked",
+   "sha256": "9361f178fde7e167a87c1d33cfbc02762b3c42b0576971351d09bd4d7b88603e",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T12:40:18Z",
+    "match": "united-cup-2027-fils-vs-fery-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Fils in 2",
+    "most_likely_score": "",
+    "p": [
+     0.757168,
+     0.242832
+    ],
+    "players": [
+     "arthur-fils",
+     "arthur-fery"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T00:40:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-w35-pune-2026-milovanova-vs-yamalapalli-r1",
    "state": "tba-graded",
    "sha256": "e5649c6d5e84196850fccdd5902ef42b54442a656c968442654b6ae3276e3ce1",
@@ -68104,9 +68134,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-bosio-vs-ciocca-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4e1ae2ba60c6a8663b7bcc995a1145492dcb9d37f65060da6c77a26cb6674ebb",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
