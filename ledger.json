@@ -67534,9 +67534,9 @@
   },
   {
    "name": "united-cup-2027-vekic-vs-putintseva-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "212e2774b90513841822b747c4e6d1fd531f6a8e1c1516462162f77af3c4033e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
