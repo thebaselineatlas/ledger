@@ -68044,9 +68044,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-cirotte-vs-ren-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "3747a37654a36a3e84c7146b116993da6088be73ce48ec36b7319d786405d29d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
