@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2279,
+ "count": 2280,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68370,6 +68370,36 @@
     "season": 2026,
     "start_utc": "2027-01-02T02:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-w35-pune-2-2026-yashina-vs-yamalapalli-r1",
+   "state": "tba-locked",
+   "sha256": "4775c4b30c6c8f67774836ce0c5b4215a0bcd1a7bade84320e097d475df83f13",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-w35-pune-2",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-01T17:10:21Z",
+    "match": "itf-w35-pune-2-2026-yashina-vs-yamalapalli",
+    "model": "v1.1-2026-12",
+    "most_likely": "Yamalapalli in 2",
+    "most_likely_score": "",
+    "p": [
+     0.169335,
+     0.830665
+    ],
+    "players": [
+     "ekaterina-yashina-neu",
+     "sahaja-yamalapalli"
+    ],
+    "revision": 1,
+    "round": "sf",
+    "season": 2026,
+    "start_utc": "2027-01-02T05:00:00Z",
+    "tour": "wta"
    }
   }
  ]
