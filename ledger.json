@@ -68014,9 +68014,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-kumru-vs-ruoxi-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "fca9f116735c8f8525e71cec60cd48cceca9aa7833ce9177d2f86c4a59ed5d3d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -68104,9 +68104,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-naw-vs-zick-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "8772e0ceb7e8cd115e14dd929ffdc4f95a7351fbfc09e8d3b6d03df086ecd7db",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
