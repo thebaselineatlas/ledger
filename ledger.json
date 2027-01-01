@@ -67684,9 +67684,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-nepliy-vs-yashina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a565febecb01bb087be815526edef93fc421d1adf0d79c236a29e6605416091e",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
