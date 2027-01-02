@@ -68074,9 +68074,9 @@
   },
   {
    "name": "united-cup-2027-gauff-vs-putintseva-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f2fe925bbc6e3231186e65f794453e5c0e32351ea293d9ed11b2be49107ef8a3",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
