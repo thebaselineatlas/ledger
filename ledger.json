@@ -68404,9 +68404,9 @@
   },
   {
    "name": "itf-m25-bali-2026-dougaz-vs-echargui-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "cf98baef856b91153bec82cb60ed73a8a265c38715d09988cd4b027acdc9430d",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
