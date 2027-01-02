@@ -68374,9 +68374,9 @@
   },
   {
    "name": "itf-m25-bali-2026-dhamne-vs-strombachs-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0466046eb38d1ef439a7c351447da59a920e9cfb7217b213f9205704cf7fe508",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-bali",
