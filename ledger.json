@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2290,
+ "count": 2291,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -64289,6 +64289,36 @@
     "round": "tie",
     "season": 2027,
     "start_utc": "2027-01-02T07:40:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "united-cup-2027-blockx-vs-etcheverry-tie-r1",
+   "state": "tba-locked",
+   "sha256": "04be6cac8e299b437ea9dad24c6b010e4fb7986a8d692a2f8257fa08386927e6",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T11:41:00Z",
+    "match": "united-cup-2027-blockx-vs-etcheverry-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Blockx in 2",
+    "most_likely_score": "",
+    "p": [
+     0.538844,
+     0.461156
+    ],
+    "players": [
+     "alexander-blockx",
+     "tomas-etcheverry"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-02T23:30:00Z",
     "tour": "atp"
    }
   },
