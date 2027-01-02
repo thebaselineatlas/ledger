@@ -68704,9 +68704,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-hemery-vs-gakhov-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "608ae69d84b09134bd3a056db4644af6fb1e69a9b27a633bbbfe34107338c60b",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
