@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2292,
+ "count": 2295,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68433,6 +68433,36 @@
    }
   },
   {
+   "name": "brisbane-2027-rakhimova-vs-kasatkina-r64-r1",
+   "state": "tba-locked",
+   "sha256": "0735caacf9dd53a4ff716e8e079704277186ba5b4463ab3f72db5d2c08d1aab2",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T13:10:22Z",
+    "match": "brisbane-2027-rakhimova-vs-kasatkina-r64",
+    "model": "v1.1-2026-12",
+    "most_likely": "Rakhimova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.531247,
+     0.468753
+    ],
+    "players": [
+     "kamilla-rakhimova",
+     "daria-kasatkina"
+    ],
+    "revision": 1,
+    "round": "r64",
+    "season": 2027,
+    "start_utc": "2027-01-03T01:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-dhamne-vs-strombachs-r1",
    "state": "tba-graded",
    "sha256": "0466046eb38d1ef439a7c351447da59a920e9cfb7217b213f9205704cf7fe508",
@@ -68614,9 +68644,9 @@
   },
   {
    "name": "itf-m25-marrakech-2-2026-pereira-vs-kivattsev-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "62cc8e42ed481b7f81d84e319997d01335c9113faca208130f0d7734c6908f08",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m25-marrakech-2",
@@ -68760,6 +68790,66 @@
     "season": 2026,
     "start_utc": "2027-01-02T09:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "itf-m25-bali-2026-dhamne-vs-echargui-r1",
+   "state": "tba-locked",
+   "sha256": "23349e7746b0745cc55780efe533810edf47f282f5514a3d722d683e5f631185",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "itf-m25-bali",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T13:10:22Z",
+    "match": "itf-m25-bali-2026-dhamne-vs-echargui",
+    "model": "v1.1-2026-12",
+    "most_likely": "Echargui in 2",
+    "most_likely_score": "",
+    "p": [
+     0.317014,
+     0.682986
+    ],
+    "players": [
+     "manas-dhamne",
+     "moez-echargui"
+    ],
+    "revision": 1,
+    "round": "f",
+    "season": 2026,
+    "start_utc": "2027-01-03T01:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
+   "name": "brisbane-2027-potapova-vs-noha-akugue-r64-r1",
+   "state": "tba-locked",
+   "sha256": "9f5b3528f9d73b7e116d5962b3c1eda3708a98394fbfdd1518a9626534ab196a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T13:10:22Z",
+    "match": "brisbane-2027-potapova-vs-noha-akugue-r64",
+    "model": "v1.1-2026-12",
+    "most_likely": "Potapova in 2",
+    "most_likely_score": "",
+    "p": [
+     0.662952,
+     0.337048
+    ],
+    "players": [
+     "anastasia-potapova",
+     "noma-noha-akugue"
+    ],
+    "revision": 1,
+    "round": "r64",
+    "season": 2027,
+    "start_utc": "2027-01-03T01:00:00Z",
+    "tour": "wta"
    }
   }
  ]
