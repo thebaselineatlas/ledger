@@ -67954,9 +67954,9 @@
   },
   {
    "name": "united-cup-2027-cocciaretto-vs-tauson-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "bb2f1c616fddc7a5625a7c6a2a38689a6323fc6150c5a66006d9536b69797729",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
