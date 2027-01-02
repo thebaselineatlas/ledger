@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2299,
+ "count": 2302,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68553,6 +68553,36 @@
    }
   },
   {
+   "name": "brisbane-2027-parks-vs-ruse-r64-r1",
+   "state": "tba-locked",
+   "sha256": "ce076f041744d59088336afd3ec441ec21e5fafbc385054f0f0e2e5d80ec206a",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T16:10:25Z",
+    "match": "brisbane-2027-parks-vs-ruse-r64",
+    "model": "v1.1-2026-12",
+    "most_likely": "Ruse in 2",
+    "most_likely_score": "",
+    "p": [
+     0.353284,
+     0.646716
+    ],
+    "players": [
+     "alycia-parks",
+     "elena-gabriela-ruse"
+    ],
+    "revision": 1,
+    "round": "r64",
+    "season": 2027,
+    "start_utc": "2027-01-03T04:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
    "name": "brisbane-2027-jones-vs-bucsa-r64-r1",
    "state": "tba-locked",
    "sha256": "3e99b7a3d4a41de38eb0347012722e0e1d31ac31d94d60f2c90c17a01d10725b",
@@ -68580,6 +68610,36 @@
     "season": 2027,
     "start_utc": "2027-01-03T02:30:00Z",
     "tour": "wta"
+   }
+  },
+  {
+   "name": "brisbane-2027-dedura-vs-faria-r32-r1",
+   "state": "tba-locked",
+   "sha256": "3d63dd50f6990c37e65c27c5f3c884f0d24a951905d89756dcdd1382a5a7ac33",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T16:10:25Z",
+    "match": "brisbane-2027-dedura-vs-faria-r32",
+    "model": "v1.1-2026-12",
+    "most_likely": "Faria in 2",
+    "most_likely_score": "",
+    "p": [
+     0.26896,
+     0.73104
+    ],
+    "players": [
+     "diego-dedura",
+     "jaime-faria"
+    ],
+    "revision": 1,
+    "round": "r32",
+    "season": 2027,
+    "start_utc": "2027-01-03T04:00:00Z",
+    "tour": "atp"
    }
   },
   {
@@ -68969,6 +69029,36 @@
     "round": "r64",
     "season": 2027,
     "start_utc": "2027-01-03T01:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "brisbane-2027-joint-vs-sasnovich-r64-r1",
+   "state": "tba-locked",
+   "sha256": "bc81f35eebc8f82f0db705d43a1296489c08e252c8287ef103e596052a460a90",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T16:10:25Z",
+    "match": "brisbane-2027-joint-vs-sasnovich-r64",
+    "model": "v1.1-2026-12",
+    "most_likely": "Sasnovich in 2",
+    "most_likely_score": "",
+    "p": [
+     0.412894,
+     0.587106
+    ],
+    "players": [
+     "maya-joint",
+     "aliaksandra-sasnovich"
+    ],
+    "revision": 1,
+    "round": "r64",
+    "season": 2027,
+    "start_utc": "2027-01-03T04:00:00Z",
     "tour": "wta"
    }
   }
