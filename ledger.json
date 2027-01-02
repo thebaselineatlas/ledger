@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2295,
+ "count": 2297,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -66813,6 +66813,36 @@
    }
   },
   {
+   "name": "united-cup-2027-hanfmann-vs-kym-tie-r1",
+   "state": "tba-locked",
+   "sha256": "ffb6e09b7b553602280d31a086638b378b227a69f01215f72be78bb284c96d54",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T14:10:53Z",
+    "match": "united-cup-2027-hanfmann-vs-kym-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Kym in 2",
+    "most_likely_score": "",
+    "p": [
+     0.393183,
+     0.606817
+    ],
+    "players": [
+     "yannick-hanfmann",
+     "jerome-kym"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-03T02:00:00Z",
+    "tour": "atp"
+   }
+  },
+  {
    "name": "itf-m25-bali-2026-matsuda-vs-trismuwantara-r1",
    "state": "tba-graded",
    "sha256": "319b5a8bd4a66da35454bff1015be2a66834ff3196e83e457b8a148315c5bdff",
@@ -68429,6 +68459,36 @@
     "round": "tie",
     "season": 2027,
     "start_utc": "2027-01-03T00:40:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "brisbane-2027-krueger-vs-birrell-r64-r1",
+   "state": "tba-locked",
+   "sha256": "d2a6487ffa1746f41f77cbd747ab34f82057fe8245aaaba95c254c6eaf8c25ab",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T14:10:53Z",
+    "match": "brisbane-2027-krueger-vs-birrell-r64",
+    "model": "v1.1-2026-12",
+    "most_likely": "Krueger in 2",
+    "most_likely_score": "",
+    "p": [
+     0.642863,
+     0.357137
+    ],
+    "players": [
+     "ashlyn-krueger",
+     "kimberly-birrell"
+    ],
+    "revision": 1,
+    "round": "r64",
+    "season": 2027,
+    "start_utc": "2027-01-03T02:00:00Z",
     "tour": "wta"
    }
   },
