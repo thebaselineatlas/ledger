@@ -68434,9 +68434,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-yashina-vs-yamalapalli-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "4775c4b30c6c8f67774836ce0c5b4215a0bcd1a7bade84320e097d475df83f13",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
