@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2298,
+ "count": 2299,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68459,6 +68459,36 @@
     "round": "tie",
     "season": 2027,
     "start_utc": "2027-01-03T00:40:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "united-cup-2027-korpatsch-vs-bencic-tie-r1",
+   "state": "tba-locked",
+   "sha256": "c6aa08fa8687cbc5aea766db6441395709d9e748e5af95f1880e0346e820e0bb",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T15:10:23Z",
+    "match": "united-cup-2027-korpatsch-vs-bencic-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bencic in 2",
+    "most_likely_score": "",
+    "p": [
+     0.128882,
+     0.871118
+    ],
+    "players": [
+     "tamara-korpatsch",
+     "belinda-bencic"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-03T03:10:00Z",
     "tour": "wta"
    }
   },
