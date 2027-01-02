@@ -68644,9 +68644,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-cirotte-vs-banks-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "09c9d71231e6beebd64e1973a60116ad15772fbe0d6298da57ed1ab628246627",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -68674,9 +68674,9 @@
   },
   {
    "name": "itf-w15-monastir-38-2026-sholokhova-vs-kumru-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "1a3bf3e508b77a2dcb24eb9b280ab775b3d45f4a3f8a4e79487522ec01fecb0f",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w15-monastir-38",
@@ -68704,9 +68704,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-naw-vs-sahtali-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "a7919cd827c7abd8743dec3e7937b1fe5bdb0c9a9e96fffaa52f90feadef38da",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
