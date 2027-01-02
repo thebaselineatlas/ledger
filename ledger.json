@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2291,
+ "count": 2292,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68400,6 +68400,36 @@
     "season": 2026,
     "start_utc": "2027-01-01T11:00:00Z",
     "tour": "atp"
+   }
+  },
+  {
+   "name": "united-cup-2027-mertens-vs-sierra-tie-r1",
+   "state": "tba-locked",
+   "sha256": "c36682ca9ecf1db5f7b8dc0acb5ae4bcb0c09efe84343079f87cd3afaebb6833",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "united-cup",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T12:40:24Z",
+    "match": "united-cup-2027-mertens-vs-sierra-tie",
+    "model": "v1.1-2026-12",
+    "most_likely": "Mertens in 2",
+    "most_likely_score": "",
+    "p": [
+     0.819962,
+     0.180038
+    ],
+    "players": [
+     "elise-mertens",
+     "solana-sierra"
+    ],
+    "revision": 1,
+    "round": "tie",
+    "season": 2027,
+    "start_utc": "2027-01-03T00:40:00Z",
+    "tour": "wta"
    }
   },
   {
