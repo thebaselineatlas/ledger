@@ -68584,9 +68584,9 @@
   },
   {
    "name": "itf-m15-monastir-46-2026-rahmani-vs-bosio-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "2bf948fb43f0d70a5be3c9d38d370f771089d124db285b4c78d5328753a5ab22",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-m15-monastir-46",
