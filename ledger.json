@@ -64234,9 +64234,9 @@
   },
   {
    "name": "united-cup-2027-cobolli-vs-rune-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "d38b6912bea37d6d3a193d2b98a3f9d8a278c1901bb13012d0b71b6995471049",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
