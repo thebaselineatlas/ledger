@@ -64264,9 +64264,9 @@
   },
   {
    "name": "united-cup-2027-lehecka-vs-tsitsipas-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "0d14f8b32826d0ecde9e677e17c48a70e8298f1b8c82b1de1f86913066671231",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
