@@ -1,6 +1,6 @@
 {
  "note": "Each record is the exact JSON that was hashed at lock time; records/<name>.json holds it byte for byte. sha256(records/<name>.json) must equal the sha256 field. state and grade are added beside the record.",
- "count": 2297,
+ "count": 2298,
  "records": [
   {
    "name": "stockholm-2026-shevchenko-vs-ruud-r16-r1",
@@ -68519,6 +68519,36 @@
     "round": "r64",
     "season": 2027,
     "start_utc": "2027-01-03T01:00:00Z",
+    "tour": "wta"
+   }
+  },
+  {
+   "name": "brisbane-2027-jones-vs-bucsa-r64-r1",
+   "state": "tba-locked",
+   "sha256": "3e99b7a3d4a41de38eb0347012722e0e1d31ac31d94d60f2c90c17a01d10725b",
+   "grade": "not_due",
+   "void": "",
+   "record": {
+    "event": "brisbane",
+    "format": "BO3",
+    "late": false,
+    "locked_at": "2027-01-02T14:40:22Z",
+    "match": "brisbane-2027-jones-vs-bucsa-r64",
+    "model": "v1.1-2026-12",
+    "most_likely": "Bucsa in 2",
+    "most_likely_score": "",
+    "p": [
+     0.444001,
+     0.555999
+    ],
+    "players": [
+     "emerson-jones",
+     "cristina-bucsa"
+    ],
+    "revision": 1,
+    "round": "r64",
+    "season": 2027,
+    "start_utc": "2027-01-03T02:30:00Z",
     "tour": "wta"
    }
   },
