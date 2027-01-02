@@ -68464,9 +68464,9 @@
   },
   {
    "name": "united-cup-2027-samson-vs-sakkari-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "b626ce72504e3eb1e0ce09a933dae3d4504117ae0555a00848f018185d901e4c",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
