@@ -68494,9 +68494,9 @@
   },
   {
    "name": "itf-w35-pune-2-2026-bhamidipaty-vs-golovina-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "f2d083e44e912fa8596023e90546798c41117ddcef3d9765b8c25068fd864665",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "itf-w35-pune-2",
