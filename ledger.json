@@ -67684,9 +67684,9 @@
   },
   {
    "name": "united-cup-2027-parry-vs-raducanu-tie-r1",
-   "state": "tba-locked",
+   "state": "tba-graded",
    "sha256": "da301259ab701f5ee46ea03fdb99d762b444b622c756468cb5aa8d97f9bc32f6",
-   "grade": "not_due",
+   "grade": "graded",
    "void": "",
    "record": {
     "event": "united-cup",
